@@ -1,6 +1,667 @@
 {
  "itens": [
   {
+   "id": "e8376aa2bd59856b",
+   "titulo": "Carf: pagamento de despesas pessoais de sócios pode virar remuneração indireta",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNWhXRVkwWGRiU0hjOWU2NmdUWmFicTRSRjdPTC11S3hQVTJVc05POGRTUm5naHFOdERfVnJCUXZmUElHR21zeTVJME1fWkVZTkR1ZHRjWEV5bDh5eVNYY0R5S3U4ejFLOVFtT3dOTFA3SmNuZjk5WS1qeXM4TDYydzhPQ013X3htTURmRkZ4MUdsMFRxYTJXZWFCd1psa3paRnVod181RlAwWEVlY3ZkbUVsdjFlMEU?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-11-29T12:08-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "CARF",
+   "resumo": "Segundo a manchete, o Conselho Administrativo de Recursos Fiscais avalia que o pagamento de despesas pessoais de sócios por empresas pode ser caracterizado como remuneração indireta. A discussão envolve a correta qualificação fiscal desses gastos e possíveis reflexos tributários para as companhias.",
+   "pratica": "Na prática, empresas e contribuintes devem redobrar o cuidado na separação entre contas corporativas e gastos particulares dos sócios para evitar autuações fiscais.",
+   "termos": [
+    {
+     "termo": "Remuneração indireta",
+     "explicacao": "Benefícios ou pagamentos de despesas particulares de sócios ou empregados pagos pela empresa, que podem ser tributados como rendimento."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3ecf1b312f5b9bd4",
+   "titulo": "Receita mantém retenção de 3,5% na nota fiscal de optantes pela CPRB",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDRYMGdhUjNfS3Z3NjNrZ3B0dHdhRlhyRnMycGVPMjAtV2FaWWw2REZlUEFCLWpVR01lMTZOc0JqWTJHbUltNUlzQm50WkJuT1VmdC11WFluaGdJejBGS0FXYXBtZlRpeDZLZ0NTdEpMQ0pxZUZfUkJHd2h2VVRtMy1vQXRWT1duR3d6emNaejdIb29Yck1nY3cxTVdockc1anlpT2QxSEg?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-11-29T11:56-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal decidiu manter a retenção de 3,5% na nota fiscal para as empresas que são optantes pela CPRB. Como o trecho original não foi fornecido, o resumo baseia-se estritamente na diretriz anunciada no título do periódico Mix Vale.",
+   "pratica": "Na prática, empresas optantes pela CPRB devem continuar atentas à aplicação da retenção de 3,5% em suas notas fiscais conforme a orientação da Receita.",
+   "termos": [
+    {
+     "termo": "CPRB",
+     "explicacao": "Contribuição Previdenciária sobre a Receita Bruta, substitutiva da contribuição patronal convencional."
+    },
+    {
+     "termo": "Retenção",
+     "explicacao": "Desconto de tributo realizado na fonte pagadora por ocasião do faturamento ou pagamento."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "beaf82552e086ba2",
+   "titulo": "Anuidade de 2027 do CFC: contadores pagarão R$ 749,00 e técnicos R$ 662,00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNak5RSmczZ2d0SkhtTENjNDVmbWxZVTAxWk1nT2d5c3A5eFEyeGgzXzMzaFhWWE9iVmZ1eXFsaG8wakU0cFNzQ1hRSUdWcW9BVENoMWFTVlRMWjJXbWEwN042UjJHalRUbmJlV3d2cE82TzNHS3dBazllc2ZDNWotQ2FQWE9obWR6dm5odFZLMWU5RGlpMWFXdUNydmVxSGo2WDBiTlVoYWt6SmpR?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-11-29T11:56-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "CFC",
+   "resumo": "Segundo a manchete, foram definidos os valores das anuidades do Conselho Federal de Contabilidade (CFC) para o exercício de 2027. Os contadores pagarão a quantia de R$ 749,00, enquanto os técnicos em contabilidade pagarão R$ 662,00.",
+   "pratica": "Na prática, a publicação orienta os profissionais da contabilidade sobre os custos de regularidade profissional para o ano de 2027.",
+   "termos": [
+    {
+     "termo": "Anuidade",
+     "explicacao": "Contribuição anual paga aos conselhos profissionais para o exercício regular da profissão."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "359966929bbc9139",
+   "titulo": "PGE-ES prorroga para 23 de dezembro prazo de adesão à transação do ICMS",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjV3cldXYnJ1VlBvMzBJcHpwNEZxMHBqaFF3YnI2TVdwTEdOYnA5VVdrTzNjN2hSNFNkM2tzanpLZ0taMDRGSWRGRDZ3Q3J5YUZCR3VvSlg0MklKNExqMkFGUFI5TGRwanNXOUg0ZFVlMmhtMm1xZEdVZ2NfcXdqc0JfZ3FhaTBNSXhYWFhIRjVQcWpqc2kybXdES1RDN0dlMEdiUFNPSVBCUmFfV2Mw?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-11-29T11:56-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "PGE-ES",
+   "resumo": "Segundo a manchete, a Procuradoria-Geral do Estado do Espírito Santo (PGE-ES) prorrogou o prazo para adesão à transação do ICMS até o dia 23 de dezembro de 2026. A medida amplia o período para que os contribuintes possam regularizar seus débitos fiscais com o Estado.",
+   "pratica": "Na prática, a decisão concede mais tempo para que advogados, contadores e empresas avaliem e formalizem acordos de transação tributária para regularização de ICMS junto ao Estado do Espírito Santo.",
+   "termos": [
+    {
+     "termo": "Transação do ICMS",
+     "explicacao": "Acordo entre o Estado e o contribuinte para facilitar a quitação de débitos relativos ao ICMS."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "712db7af2888a23c",
+   "titulo": "Reforma tributária: empresas têm cinco frentes para se preparar para 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGNyVEgyQjlqX3p0VHF6ankyRDBhZlJWd0RTOWJGQjhQSGFsbjZjUU1BREpRV3prUUdDOEJXU3V0MGlPWU5rY2pjSWlrc29RUi1oNlZYVENFeU4yZDIxOURJNERFOXhQRXFrX1ZKbEhZVldnWTdwaWVTbElFM2lMZkk4UnRpWDV6R0RaVktxd0JwajdVNlZIVU5Md04zY3J0N00xUFotSm9VbkkxXzZnaA?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-11-29T11:13-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária exige que as empresas fiquem atentas a cinco frentes distintas de preparação com vistas ao ano de 2027. O conteúdo destaca a necessidade de planejamento estratégico por parte dos contribuintes diante das mudanças normativas que se aproximam.",
+   "pratica": "Na prática, empresas, advogados e contadores devem mapear processos internos e antecipar ajustes operacionais para atender às novas regras da tributação que entrarão em vigor.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "475a002c3ab6b256",
+   "titulo": "STJ cria observatório para acompanhar Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc2lwSmpwajQteWNaQVJ6R3ppUHBrREZmYTE0TU5acUxMSk9SVnFGbDBpSmdqSkJ0bDJPM1hxYnhRVDlLMUx6a0FTWGZOYThCclJuZzZhRmQwX3hFeWJnUGdJSEpxWXM4ZVc0SEZUN1A1VkluaExvVmZseHkxaG5iYXczZjVvT2RwbnEw?oc=5",
+   "veiculo": "ClickPB",
+   "trecho": "",
+   "data": "2026-11-29T10:36-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça criou um observatório institucional para acompanhar os desdobramentos da Reforma Tributária. A iniciativa tem o propósito de monitorar as novas discussões decorrentes das alterações constitucionais e legais no sistema de arrecadação nacional.",
+   "pratica": "Na prática, a medida sinaliza que o Judiciário está se estruturando antecipadamente para lidar com o volume de litígios e debates que devem surgir com a transição do novo modelo de tributação.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais que alteram a estrutura de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "STJ",
+     "explicacao": "Superior Tribunal de Justiça, órgão responsável por uniformizar a interpretação da lei federal no país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "aca3d39d85e6b616",
+   "titulo": "STJ cria observatório para monitorar impactos da reforma tributária no Judiciário",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQakNPMHVRcFRsR2tQRXZSMkloT09ET1ZPTnh3aUdmaGZSUzA3cl9nc294VC13QURRNG9Hb01URTdyMmFIMl8zcUFGWkFHVFVMdm1CWnRiazladGZKYUROOU1NeFNPT0Y5ZFkyN3NMcnRQVlh6d1NNWFMta2h3REV5akR0cGNxUmRzZzFUZ0hJUy1DOFhpU21pYURvM2FNbngwZHNoYkxRNzMzT1YxMXZPZjgtS3N6NF81SzJuVE1fRUZfam1UVzY0V1hNS3BrTXczb0cxbjFUQUc?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-11-29T10:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça criou um observatório com a finalidade de monitorar os impactos da reforma tributária no âmbito do Poder Judiciário. A medida busca acompanhar a movimentação e a judicialização decorrentes das novas regras fiscais.",
+   "pratica": "Na prática, a iniciativa indica que o tribunal se prepara para um volume expressivo de litígios sobre a reforma, o que pode acelerar ou padronizar futuros entendimentos judiciais relevantes para os contribuintes.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de tributação sobre o consumo no Brasil."
+    },
+    {
+     "termo": "Judiciário",
+     "explicacao": "Poder da República responsável por julgar conflitos, incluindo aqueles entre contribuintes e o Fisco."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7a1a204ada843065",
+   "titulo": "Reforma tributária: 5 medidas para empresas se prepararem para 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUtnRmt5VklObzZlNXFkRjdwTjdUd0pfWWVQR2pFZ2J2dHVpNFVCZF9mQmJMM3RjTnVOaUM1N2E0VUdtYVo1NHlRTTc1emZuY2xTZ3Z5R0R5dTVSVEJTdXhhMlBFSzBfT3dqblZiMTZ0ZGJkdDRRQ3VlTDdmRU9VYTBzYXlic0RmVi1KdHhYRmVkNWs1S25vQUhPb3ZYclNMVlF0dFNzbkdfWWFmVHQ5aw?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-11-29T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Portal Contábeis destacou cinco medidas para que as empresas possam se preparar para a Reforma Tributária com vistas ao ano de 2027. Como não há um trecho detalhado disponível, o foco reside na necessidade de planejamento prévio por parte das companhias.",
+   "pratica": "Na prática, a notícia reforça a importância de advogados, contadores e gestores mapearem os impactos das novas regras e iniciarem a adaptação operacional de seus negócios para 2027.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Mudança estrutural na legislação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cd94b016bcf7cdae",
+   "titulo": "A prorrogação da Reforma Tributária e o STF",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdlhXRXdNUTJmbUNINWF2LXM1eERNMDhUa1Fod21mZ1dVU3Y5M2Jhc3I0R0QtV04wcEhpZE5SdTMwbXhUa0RSb0QydkdWXzdSZ3J5SUtXYjNxLWZINlZwbnl1a2l3MUt2Q2w2NWFxbklSbUhxaE5jMFJZNmhvUzN2VXZlbVNmcnRGQVY0?oc=5",
+   "veiculo": "Foco Cidade",
+   "trecho": "",
+   "data": "2026-11-29T09:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o tema em destaque aborda a relação entre a prorrogação da Reforma Tributária e o Supremo Tribunal Federal. Trata-se de um debate sobre os prazos e os desdobramentos constitucionais e normativos da reformulação do sistema tributário nacional no âmbito da Suprema Corte.",
+   "pratica": "Na prática, profissionais da área e contribuintes devem acompanhar os desdobramentos institucionais e judiciais sobre os prazos da Reforma Tributária para antecipar eventuais impactos no planejamento estratégico.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de cobrança de impostos do país."
+    },
+    {
+     "termo": "STF",
+     "explicacao": "Supremo Tribunal Federal, órgão máximo do Poder Judiciário brasileiro responsável pela guarda da Constituição."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "20c3b4c66d61d887",
+   "titulo": "Reforma Tributária: entenda regras que passam a valer a partir de 2027",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObVpLUjRGWHdkcEJTanpFRzRUd19DVUQ1cjZhVEMzSm9mNk5qcWdVSkh3TUhudktua2VnWmdEYzB1b3hZR0wxWUdJdHhIckJ5N1l1cVRXQmhDS3FzWDVLSUZPaEtrLUNVbUlaaGp0aVA0cGVUWGRvUlhOWFU2OTRkMFFzSXk3U2M3bjhrLVAxZWh2ZnhMRmIwV203U2dlQQ?oc=5",
+   "veiculo": "D24AM",
+   "trecho": "",
+   "data": "2026-11-29T09:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, foram divulgadas informações para compreender as regras da Reforma Tributária que passam a valer a partir de 2027. O material aborda as novas diretrizes normativas que impactarão o sistema tributário brasileiro no período estipulado.",
+   "pratica": "Na prática, profissionais e empresas devem se preparar e acompanhar a regulamentação para adaptar suas rotinas fiscais às exigências que entram em vigor em 2027.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam a estrutura dos impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4190348bf580efaa",
+   "titulo": "Pendências da reforma tributária colocam ajuste das contas do governo em risco",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3pIVTB3c0l5cmpDd0lMVzRZWE1ON2FmUUxMZU15YldQV0UtN0hIQnNtMzdMdzBNNlExM1pKWnZIUFBYMENxVnJkbUxHNHNhbFh6OHJvbzRPUkRCTlhuQzJocnNyU1NkMHFxV0RsYVhTSDZ2NzVNY3NWZXliTlNpaEdRWVVXckJucHBpbmtmalZKcXo0c2V1YUtENXBtd0pwdnkwcjEwejdqNnE5Sk1MM2dsZ0MtVFEtMnI0R1hJZUxmVkZucFJR?oc=5",
+   "veiculo": "ParaibaOnline",
+   "trecho": "",
+   "data": "2026-11-29T08:38-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, pendências relacionadas à reforma tributária estão colocando em risco o ajuste das contas do governo. A notícia destaca a preocupação com os impactos fiscais decorrentes das indefinições sobre o tema.",
+   "pratica": "Na prática, a instabilidade legislativa exige que advogados, contadores e empresas monitorem de perto os desdobramentos da reforma para mitigar riscos na gestão fiscal e no planejamento tributário.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de arrecadação de impostos do país."
+    },
+    {
+     "termo": "Contas do governo",
+     "explicacao": "Conjunto de registros financeiros que demonstram as receitas e despesas públicas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7af759a240e1ec61",
+   "titulo": "Reforma tributária: setor produtivo pressiona por adiamento e alerta para trava de R$ 42,7 bi no caixa das empresas",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZkpmVXRJQUJITnNrZllRc2l1SXhjWW9od2xBdHRCdm93NGVHU0V3aGRaTTQzaDR3OFFoeThidVJ2QXNRZ1FodzFFMHVCSnF4YVh1NDY5Wk9aSVJmUC1XeEdhaXRKVmt4ZDJRNDNodXhiTEkxS1Q1Zm5uUnlzS3dPZk9SbHI2Y3JTNXhxaXFUTGV5UFdDWjFXTUlibEVVWlduOU9BbzNaMC1sdmxQLVR5VEw0VGIwWjlBR2pJcUhjSDVtbmV4ancxam4zUUNYRThWX2FCS3FhOTFjOU04c1dFX3dfVEpOaDh6bXZIaUNMVlN3QmtIcllLQnVScw?oc=5",
+   "veiculo": "Times Brasil | CNBC",
+   "trecho": "",
+   "data": "2026-11-29T08:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o setor produtivo está pressionando pelo adiamento da reforma tributária. O grupo alerta para uma trava de R$ 42,7 bilhões no caixa das empresas.",
+   "pratica": "Na prática, a movimentação indica que contribuintes e entidades de classe buscam sensibilizar o legislador para evitar impactos financeiros de curto prazo decorrentes da transição.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Alteração nas regras de arrecadação de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "300b134c6d3d3a86",
+   "titulo": "Reforma tributária tem 30 dias para evitar rombo de R$ 50 bilhões",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc29vejlJWjhXWlpFMG5sYTZJVHlveklXUDFPYTlWSmQ3TFBYVWRUR2hvMGpvekNaamIzc0R2MnMwNlIwLWJXUXd0S1pPeTlTMzl4MHU2QmJiRVo1d0FNaVd3V2F4MGwzd2JJVExGYWZrcVR4d09xQ2dGUXRhZ1p5OTM1VFJVaWtWc0dsSmpSZTdYQU4yb09Ddm5lZmROdUZpOC1tUTUtUHZPU3NMdURtV25n?oc=5",
+   "veiculo": "TV Sim Brasil",
+   "trecho": "",
+   "data": "2026-11-29T08:23-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete da TV Sim Brasil de 29 de novembro de 2026, a reforma tributária tem um prazo de 30 dias para evitar um rombo estimado em R$ 50 bilhões. Como não há trecho detalhado, o resumo baseia-se estritamente na urgência temporal e no impacto financeiro anunciados no título.",
+   "pratica": "Advogados e contadores devem monitorar os desdobramentos legislativos e orçamentários da reforma tributária para antecipar possíveis impactos financeiros nas empresas.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Modificação estrutural nas regras de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e2fd826b90150d57",
+   "titulo": "Alagoano não vai pagar custo extra na conta de energia em dezembro",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRUY0N2VNeVRjRkNIWk9IeUJlSWtMdXR2TnJ0VTVQdzdOQ293R3lNSnJYeVNOQjdFMldIVnZwai1iejlhSXlWbHdQOE8zeFljNlBUS0xnd0twM2VodGQwUTBBMnBWX296MVh3ckZNZmJqMURiTDFYQUUtUHNFR1daTHpQbFIzekhTWVpUZS04WFFQZHZVLVZ2clNHbGVOZ0d4Z1NsRjNTMEtTLWdDczhtWV9IN2VPVVNl?oc=5",
+   "veiculo": "Correio do Povo Penedo",
+   "trecho": "",
+   "data": "2026-11-29T08:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, os consumidores do estado de Alagoas não pagarão custo extra na conta de energia elétrica no mês de dezembro de 2026. A notícia indica a ausência de cobranças adicionais nas tarifas de energia aplicáveis no período.",
+   "pratica": "Para os contribuintes e consumidores, isso representa uma previsibilidade positiva nos gastos com energia elétrica para o mês mencionado. Para profissionais da área, reflete o cenário tarifário regional.",
+   "termos": [
+    {
+     "termo": "conta de energia",
+     "explicacao": "Fatura mensal de consumo de energia elétrica sujeita a encargos e tarifas reguladas."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0c459d0f2e8ccd6a",
+   "titulo": "A um mês do recesso, Planalto concentra esforços em Orçamento, Imposto Seletivo e alíquota da CBS",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZGJqQmVaSjVaMEtHS0hYTFpQeTVUOV92dzJSLWkySXN5am9KQzFzdGFHRDBQWE9Da1RaQkdFVGU0WjljU19HbS16NjR5M3BVVnFfUkkwQXpadng0ZHdocjJURkJ5bkF6Mmt2MnE4VERVT0hPNmJfX2d2cFdfTnFmbGhkTDF6ZjhlckRjTFBad3ZPdy1RYnRvaHlJSTRySVczY29qdzlmT2JCWXBoYnJGX1Njd2diU3pBNk9EQ2RmeGg5aXVoa0JaQm5FRm5ySGFzc2V6M2VLOGRPMVdmQXhWUTIzeDA?oc=5",
+   "veiculo": "Goiás 246",
+   "trecho": "",
+   "data": "2026-11-29T08:07-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a um mês do recesso, o Planalto concentra esforços legislativos em pautas cruciais como o Orçamento, o Imposto Seletivo e a alíquota da CBS. O avanço dessas matérias na agenda governamental indica prioridade na tramitação de temas fiscais de grande impacto.",
+   "pratica": "Empresas e profissionais da área devem monitorar de perto as movimentações em Brasília, pois a definição da alíquota da CBS e do Imposto Seletivo impactará diretamente o planejamento tributário e a precificação.",
+   "termos": [
+    {
+     "termo": "Imposto Seletivo",
+     "explicacao": "Tributo previsto na Reforma Tributária incidente sobre produtos e serviços prejudiciais à saúde e ao meio ambiente."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, tributo federal criado pela Reforma Tributária para unificar a incidência sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "28fde887082c81f9",
+   "titulo": "Com a reforma, marketplaces passam a responder pelo imposto de vendedores irregulares",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmJncEE1R1NnQXFrQVVhYlMxN3ZINWs1VUdkMEdiaXJtVURKX19uXzBmOVUtQVl3OWRGdEZ6dFF0aEtPaEtDck5HcTMzSE1TM3lNZlVJZ3FkZC1WVDFFQTlWX245RnBmaGtOeGhQZWtqeXppeUZBREdzWGhXb3hoaE1HUlVJYUJxbUE1VVhTVDJUYjgtRGotZFZWYWJIUGlkM1d3NnNjOXp1UV9scmxJUkJR?oc=5",
+   "veiculo": "Exame",
+   "trecho": "",
+   "data": "2026-11-29T08:06-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Exame, as regras da reforma tributária estabelecem que os marketplaces passam a responder pelo pagamento do imposto devido por vendedores irregulares. A medida atribui nova responsabilidade tributária às plataformas de comércio eletrônico.",
+   "pratica": "Na prática, os marketplaces precisarão reforçar o controle e a conformidade sobre os lojistas cadastrados para evitar a responsabilização por débitos fiscais de terceiros, exigindo maior rigor no compliance digital.",
+   "termos": [
+    {
+     "termo": "marketplaces",
+     "explicacao": "Plataformas digitais de comércio eletrônico que intermediam transações entre compradores e vendedores."
+    },
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f8deb791a4609506",
+   "titulo": "Pejotização do ponto de vista tributário",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjV0OTVxRTVDaWdZMElqbENiRlVzaTZRbzVVdzBXV05kdjNuN0lPMHVrVnZOMW9JUTJsQndTTzhib2MzeGR3WU1RMWp6SW82R3pJUFZtVkdFZzRjZmk2Z0JJMGtNWEFnUXBHVksxYVhGWjNDWUlza1gzNFhzNURiNDFCSWd5VGdUWXkyby1KU3RaZkdlYzNqbWZfUmhVN0w2dXJRQmY2QWs?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-11-29T07:04-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete veiculada pelo Consultor Jurídico, o tema em debate é a chamada pejotização analisada sob a perspectiva estritamente tributária. Trata-se de uma discussão atual sobre os impactos fiscais da contratação de profissionais por meio de pessoas jurídicas.",
+   "pratica": "Na prática, a análise exige que advogados e contadores redobrem a cautela no planejamento tributário e na estruturação de contratos para evitar questionamentos sobre a legalidade desse modelo.",
+   "termos": [
+    {
+     "termo": "Pejotização",
+     "explicacao": "Prática de contratação de serviços profissionais por meio de pessoa jurídica em vez do vínculo empregatício tradicional."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f40ba95754aa518f",
+   "titulo": "Relator muda voto e Carf não aplica tema do STF para reduzir multa de perdimento",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUxBcXRjVFc5WWJfR2pncFhDUEJRTzhyQW92NjU4ejFKVXRqQ1ZlMHludzZUa1VoQXNwTlplSmtHU2J5SElUWFl5TnRCei1mcmVlQmxpeDQ2UEpXdzB4TmlEeWs0c2hRM2c2dTB2ZVJESmF0aDRPWUw3SlpmRnpPRTdFSGJRNHhhZm9qdEJoODdNQlh6UzVCdThnaTI2OXJHN0JaTnBtZlVVNXN6SzI4eA?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-11-29T06:47-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Outros temas",
+   "orgao": "CARF",
+   "resumo": "Segundo a manchete, o relator mudou seu voto no CARF, resultando na não aplicação de um tema do STF que serviria para reduzir a multa de perdimento. O caso demonstra uma divergência na aplicação de entendimento do Supremo Tribunal Federal no âmbito do contencioso administrativo federal.",
+   "pratica": "Na prática, a decisão sinaliza cautela para advogados e contribuintes que esperavam a automática redução de multas de perdimento no CARF com base em jurisprudência do STF.",
+   "termos": [
+    {
+     "termo": "Multa de perdimento",
+     "explicacao": "Penalidade aplicada pela Receita Federal que resulta na perda da mercadoria ou equivalente em dinheiro."
+    },
+    {
+     "termo": "CARF",
+     "explicacao": "Conselho Administrativo de Recursos Fiscais, órgão que julga recursos de autuações fiscais federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3010e2c5e2703c17",
+   "titulo": "13º salário: prazo para primeira parcela termina nesta segunda-feira (30)",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjI3UXJKWVZ6aTVkT0dEdVRNRTJEbE51c283YjRGNkQ2aTg5WGlLZVlqOS1yckpuWDFZZTdwOGoyZjBuaDM2ZFNENWg4VEFvRGctVEF2QzhxUG83WmNDS1BmdGNWcmRrcWRPOVhFNGVwTU9FWUlBSmZ3VGZBVG1Ea1k2Y2U1d1I3U3FtZHJxSWxWSjlfN1dsdkVB?oc=5",
+   "veiculo": "Plox",
+   "trecho": "",
+   "data": "2026-11-29T06:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o prazo para o pagamento da primeira parcela do 13º salário termina nesta segunda-feira (30). A obrigação trabalhista possui reflexos diretos no cálculo e no recolhimento de encargos sociais e tributários.",
+   "pratica": "Empresas e departamentos contábeis devem atentar-se ao prazo limite para evitar autuações e garantir o correto recolhimento dos tributos incidentes sobre a folha.",
+   "termos": [
+    {
+     "termo": "13º salário",
+     "explicacao": "Gratificação salarial anual paga aos empregados, sujeita à incidência de encargos trabalhistas e previdenciários."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5d692c5a783d7681",
+   "titulo": "Transação tributária para grandes contribuintes: qual deve ser o próximo passo?",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM1BEdkZGRkJ3WmZjWmV5LVhGUHpDNFp0U09iY00ySF9mdk84R2F6LWw4dGdPdHU4TkVHQjhWQ1JxXzlXaEZmS2hiWDUwQXJJNHZVMnZjVXBBb3VuMkwxOVE2LWV2NGtWLVF3X0hJWGZLQmFncWJvY0lGVF9naUJHdHZFOGFYMnY5YW5JRk1kM3A4T0xBd2N6UzROYWN0U1cxMENMcjJXRnc5dXFtcGhZU3h6d0F2dXhtTEN1Rjc5M1VVUlE2OXoyTTllSWlxZ2VHRUVLeA?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-11-29T05:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se qual deve ser o próximo passo para a transação tributária voltada a grandes contribuintes. O tema aborda os caminhos e a evolução dos acordos fiscais de grande impacto para o contencioso tributário.",
+   "pratica": "Na prática, a discussão sinaliza possíveis evoluções nas regras e oportunidades de negociação de grandes débitos fiscais para empresas e contribuintes.",
+   "termos": [
+    {
+     "termo": "Transação tributária",
+     "explicacao": "Modalidade de acordo entre o Fisco e o contribuinte para a resolução de litígios fiscais."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2a6947c4247f0204",
+   "titulo": "Reforma tributária: veja como preparar empresas do varejo para as mudanças",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qN2xGSlZKTlNUN1FGNXI5REpVZUtpOGlwX1lvd3hSY2p1WklONnF4TWF2b1dvWDZFa2ZmTk51RXBxOVZNdlQ5cl8xZmY4OFJpMzZleEQ4N0R1SEluT3lLTWtYeFpXMElmckx3SkR0MlNCWEFMamNDYw?oc=5",
+   "veiculo": "Diário do Comércio",
+   "trecho": "",
+   "data": "2026-11-29T05:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Diário do Comércio aborda a necessidade de preparar as empresas do varejo para as mudanças trazidas pela reforma tributária. O conteúdo destaca estratégias e adaptações exigidas pelo novo cenário fiscal para o setor comercial.",
+   "pratica": "Na prática, os profissionais e empresas do varejo devem iniciar o planejamento e a revisão de seus processos internos para se adequarem às novas regras da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Modificação estrutural na legislação dos impostos do país."
+    },
+    {
+     "termo": "Varejo",
+     "explicacao": "Setor econômico voltado à venda de mercadorias diretamente ao consumidor final."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3daa5c9a5ab75dc7",
+   "titulo": "Reforma tributária: a um mês da CBS, falta de regras dificulta preparo das empresas para novo imposto",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUHdjT3A1ODJCeDJCczE5bm1QbjBFS1N2ZnhPSmZpdkw1OUVVb1NDSDdSc2VobGh5SHc5NTdQYWdOTHk5N0RoQVlYa1J5ZmV3US03MHpFQnU3MmpZbE5ObWhGbGlCMjFVVnE1LUNGUUgtWnlmT1czMWQtaEVnTDVFTUItNUItR25UYnlWbVdibDZJRXJWZDlvLS1xcnZRTmhUNWtma1lCRC1DWjE0b2k2LVZWemxIa1BWdG1kMEhTdnM2X1ZfSDM0N1dFd05TVktCeG12Ump0YThSSVRsRTNRd09pal9ZMDdGc1lNUkNSQdIB_gFBVV95cUxQc05xYlVTY2VUVnhCOUVjeXpLSkJBbXhDd1BDa3dYM3c2cF9VcUNOaDdmY1A2WHhSc1RjYUFfTXluR05YN2dWcFpLNVo0MktsM3BhMlZLUkJiLWVEUEpfRUZJa3RtcUJ6QWhlRENlYVJEVlN3Y0t0YTFfUk9kRk9iZ2RyRE9NQzRiVUFLVnlSQThLYm96Xzl3WjJSWWV4UzFPSjd3Qm9JSWV1MUlKNTZCZ2lkM2RydERSaHJOTDFsMEJXZkYyaVlqTU1GaFd6blpNMGRSTURZN3haWExYQ0hudF9GQXFjMUxraFdqUVQxcmp0Tk5NcFdRN2xZNVN6dw?oc=5",
+   "veiculo": "O GLOBO",
+   "trecho": "",
+   "data": "2026-11-29T04:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a um mês da chegada da CBS, a falta de regras específicas está dificultando a preparação das empresas para o novo imposto. O cenário evidencia a apreensão do setor produtivo quanto à segurança jurídica e operacional da reforma tributária.",
+   "pratica": "Na prática, as empresas enfrentam dificuldades para adaptar seus sistemas e rotinas contábeis a tempo, exigindo cautela e acompanhamento rigoroso das futuras regulamentações.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, o novo tributo federal criado pela reforma tributária para substituir o PIS e a Cofins."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cecb766a6b4db62b",
+   "titulo": "Custos ambientais nas empresas podem gerar créditos de PIS e Cofins",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODJWUDI4TUd3V3RmVFRQOVNGYkhqazdlbkRfeWFmMTlRZDFfQ0l2aFhMakU1ZGtSSUNsSFlmQ3I0elFkTkk5Z3VNNUJVeUptQ05jeUFGSXdBVDk0SktvSTd2R2J2aGF0UW1NUzhJSXRucWk2NW1oTkc0S3FKRnpjbjdoMVA4NHM0?oc=5",
+   "veiculo": "Imprensa 24h",
+   "trecho": "",
+   "data": "2026-11-29T03:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "PIS/Cofins",
+   "orgao": "",
+   "resumo": "Segundo a manchete, custos ambientais incorridos por empresas podem ter o potencial de gerar créditos de PIS e Cofins. A discussão envolve a possibilidade de aproveitamento desses dispêndios no âmbito das referidas contribuições federais.",
+   "pratica": "Na prática, profissionais da contabilidade e do direito tributário devem monitorar o tema para avaliar a viabilidade de aproveitamento desses créditos em seus planejamentos tributários, conforme o desdobramento do debate.",
+   "termos": [
+    {
+     "termo": "PIS e Cofins",
+     "explicacao": "Contribuições federais incidentes sobre a receita ou faturamento das empresas."
+    },
+    {
+     "termo": "Créditos",
+     "explicacao": "Valores que os contribuintes podem descontar do montante do tributo a pagar."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9ad1aa7dd6c2bb1b",
+   "titulo": "Sustentabilidade tem preço: esse custo pode gerar créditos de PIS/Cofins?",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN2dJU2NPU1RRMXpvVjQ2R3RpOUxvdFA2U2hQd3IxR0U4VVo1TjgyZklOenM3N1FYRDd5M0cxRHRPY1BhNF9hcXF0UWlQOFB1aWVPczlzN1kzSzd1WHFuZHBvU21ZUXAxd1YtYlBUbzhBdXBLMHBZNXFjV0pIcmlXRmtsUEt4T0dsUTh5MDd2VHpMci1adXNuZmFkNXpXZGVWb0E5YTAxbktWSG02SFpXMkNaTWpscHk4VXdz?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-11-29T03:04-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "PIS/Cofins",
+   "orgao": "",
+   "resumo": "Segundo a manchete do JOTA Info, discute-se se os custos relacionados à sustentabilidade empresarial podem gerar créditos de PIS/Cofins. O debate aborda a possibilidade de aproveitamento fiscal desses dispêndios no âmbito das contribuições federais.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar as discussões sobre a cumulatividade e a essencialidade desses custos para avaliar eventuais oportunidades de creditamento de PIS/Cofins.",
+   "termos": [
+    {
+     "termo": "PIS/Cofins",
+     "explicacao": "Contribuições federais incidentes sobre a receita ou faturamento das empresas."
+    },
+    {
+     "termo": "Créditos de PIS/Cofins",
+     "explicacao": "Valores que os contribuintes podem descontar do montante devido dessas contribuições com base em custos e despesas autorizados pela lei."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c886e4245256d61e",
+   "titulo": "Cashback da reforma tributária preocupa setores",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tN291SW90Mi12dUd0STVUMWIwWDllaEx0QmhiTU5zSGxERTJwUUpqTm9HQ0NkM3lnS3hrSkszN2VIelB1S29randYWGs2TG1oR1FiVTJIVVdEdU5WV0VGUUVXTUNNYlRzeGhhTHhLaWF4RWs4SE5RMw?oc=5",
+   "veiculo": "Seu Crédito Digital",
+   "trecho": "",
+   "data": "2026-11-29T01:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o mecanismo de cashback previsto na reforma tributária tem gerado preocupação em diferentes setores da economia. A discussão envolve a operacionalização e os impactos dessa devolução de tributos para os contribuintes e o sistema fiscal.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar os debates legislativos e regulatórios sobre o cashback para antecipar eventuais impactos nos preços e na carga tributária de suas operações.",
+   "termos": [
+    {
+     "termo": "Cashback",
+     "explicacao": "Mecanismo de devolução parcial de tributos pagos, previsto para beneficiar determinados públicos na reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3fbb5eeb11a2d5eb",
+   "titulo": "Brasil — Acordos internacionais da OMC não impedem Cide sobre direitos autorais, decide Carf",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbVJJODQyenBQVTFBbHhTVzF1TG9jY1hHQ0tHQTRpTGdkd1AxbFJsM2FkV2JCWmcyUUdUTjNQT05PTWoyaDBfNWxXZkJ1RDBZRHM5dXB5N3liVVN2a1FZMVpETnpFMEg0WG1sek94OHB6V19VSGljRVlNTzZzRWVPYUpLVV82eEZ0Y1V6MWRGQzhqVE8zR0VUUHdRbkw0WGpDN0Y0anF4YjhmaHNXUlJiM2xVYWRnQzBZNTRvb0dMdFQ0R2JNUWk0?oc=5",
+   "veiculo": "Prensa Mercosur",
+   "trecho": "",
+   "data": "2026-11-28T22:53-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Outros temas",
+   "orgao": "CARF",
+   "resumo": "Segundo a manchete, o Conselho Administrativo de Recursos Fiscais (Carf) decidiu que os acordos internacionais da OMC não impedem a cobrança da Cide sobre direitos autorais. A discussão envolve a aplicação de tratados de comércio exterior em face da legislação tributária interna.",
+   "pratica": "Na prática, a decisão reforça a exigibilidade da contribuição sobre remessas ao exterior envolvendo direitos autorais, servindo de alerta para empresas que pretendiam afastar a exação com base em normas da OMC.",
+   "termos": [
+    {
+     "termo": "Cide",
+     "explicacao": "Contribuição de Intervenção no Domínio Econômico incidente sobre remessas ao exterior."
+    },
+    {
+     "termo": "Carf",
+     "explicacao": "Órgão administrativo que julga recursos de autuações fiscais federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a6e95a8b41073727",
+   "titulo": "Um dos próprios pais da Reforma Tributária quer adiá-la",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ETlpTcERHY3p1c3VVRHI2MFE0UzdmUHlydnBNa0ZqSzZ4ZTJYSHlYRXM2a1hRcjhwdkdleUZ3MTRZX01UQ2NnaDZ6QjB1bWRqbFBlZlhDU1F5TUw0WS1YVmowOWM4OU5tNDFRdjRjcnNKVXcxNnk4UzI1TlbSAXxBVV95cUxPRE5aU3BER2N6dXN1VURyNjBRNFM3ZlB5cnZwTWtGaks2eGUyWEh5WEVzNmtYUXI4cHZHZXlGdzE0WV9NVENjZ2g2ekIwdW1kamxQZWZYQ1NReU1MNFktWFZqMDljODlObTQxUXY0Y3JzSlV3MTZ5OFMyNU5W?oc=5",
+   "veiculo": "Jornal O Sul",
+   "trecho": "",
+   "data": "2026-11-28T22:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do jornal O Sul de novembro de 2026, um dos idealizadores da Reforma Tributária manifestou o desejo de adiá-la. A notícia aponta para possíveis discussões sobre o cronograma de implementação das novas regras fiscais.",
+   "pratica": "Na prática, a discussão sobre o adiamento gera alerta para profissionais e empresas, que devem acompanhar de perto eventuais mudanças no calendário de transição do sistema tributário.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e427ce149d52c2da",
+   "titulo": "Novo presidente do Corinthians já foi condenado por sonegação de impostos; decisão foi anulada",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWVZ4LXdOa09PdHV6NUMtaDJUZXJNLWVXVExaVEQwU2h1NVNmRFNEWW1LckM3RFppeF85ODlKaWJvNklsMXRWTHd1a1ZhMEU2RnR0dGxjZjJmb0Iwa1RQS0RvM2FTM2g5OF9DR1FTVGxvYm1nSUZKbXN3Z25uQm04SS1FbXU5SFB1NnIxS09kZTNOLURVbFR3ME1WZ2hoaFdIbDl5QVNwWWlIMG5LVU5qUVFaRlNod1pEckpvemxFbEl4N3JiMEFTb1YtRGRmOVp5MG95RVU4RmZzekc3eHNfLUI0c0ZZclh2RDhyQ2RCUTcwdUll?oc=5",
+   "veiculo": "Mais Goiás",
+   "trecho": "",
+   "data": "2026-11-28T20:36-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o novo presidente do Corinthians já foi condenado por sonegação de impostos, mas a decisão acabou sendo anulada. A notícia envolve um caso de repercussão pública sobre crime contra a ordem tributária e a reversão judicial da condenação.",
+   "pratica": "Na prática, ilustra como contenciosos envolvendo crimes tributários podem passar por reviravoltas judiciais que anulou os efeitos de condenações anteriores.",
+   "termos": [
+    {
+     "termo": "sonegação de impostos",
+     "explicacao": "Crime contra a ordem tributária que consiste em omitir informações ou prestar declarações falsas para pagar menos tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "27de3368f4919772",
+   "titulo": "STJ instala Observatório da Reforma Tributária para monitorar novos impostos",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOW9mLU9sZEVPcjhELTRJZm8zT2NfVVNTeUFHdlRya1FzZzRnUnZNTi00QWVXakNpakZQMTFvRzNVemg4Y3Y3NkFYSndGQmxhNHJTSlZqa2tjZVV2b3ltQ0U0TTZpQkl3RGE3RE05Rjh1Tlk3RFZ1U0hJX0lTVThHY29EblZGX3ZvcGwySS1adkdTUXl6d3FfNmZTczJNVHBOSml5MEpwRQ?oc=5",
+   "veiculo": "Jurinews",
+   "trecho": "",
+   "data": "2026-11-28T19:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça instalou o Observatório da Reforma Tributária. A iniciativa tem o objetivo de monitorar os novos impostos decorrentes das mudanças no sistema tributário.",
+   "pratica": "Na prática, a criação do observatório sinaliza que o Judiciário está se estruturando para acompanhar de perto a chegada dos novos tributos, o que pode antecipar discussões e debates sobre a nova legislação.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "Novos impostos",
+     "explicacao": "Tributos instituídos ou modificados no âmbito da reforma para simplificar a arrecadação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "46993e780275b99e",
    "titulo": "Em defesa de Parintins e dos municípios, Prefeito Mateus Assayag cobra revisão na divisão do ICMS",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWndtX2VnU040RnBETmVmclpHLVAwcHZIZHUtd0dKWFJoRXNBX3FiOWlidkZZajluTWtwcWZPTnVxaC1pYkFRVjVkWFRrRlNzeXJYMnhkdUdHU2xURUFxU2UzcHJiZzFUaDVuMlRlQnVfTTFhd19HZFotOGMtbVJhbnduX3p1aWpkb3Nlck5wcmh0UWVhVDJXd3NLeDY0THg1bktBWlphOHJsU0VBR3pFMkUwRGZNdXBpSWprMzkyOHJ1M0YxZmFpMU9tSUw?oc=5",
@@ -25400,7 +26061,8 @@
   "2026-11-25": "Nesta edição, destacam-se as novas regras do Simples Nacional e do Imposto Seletivo decorrentes da Reforma Tributária, que exigem adaptações normativas, revisão de preços, contratos e sistemas pelas empresas a partir de 2027. Além disso, a sanção da lei do ajuste fiscal sem vetos estabelece novas normas para gastos e finanças públicas, entrando em vigor imediatamente. Por fim, o Senado debateu a redução da sonegação para diminuir a alíquota da CBS para menos de 10%, enquanto estudos apontam que o desconto de 60% no IBS e na CBS não garante, isoladamente, uma carga tributária menor, exigindo atenção redobrada do contribuinte no planejamento tributário.",
   "2026-11-26": "Nesta edição, destacam-se os avanças e debates em torno da Reforma Tributária, com o Congresso iniciando a discussão sobre as regras e a Medida Provisória do Imposto Seletivo, além das avaliações sobre os impactos macroeconômicos e a pressão na inflação e nos preços de produtos a partir de 2027. Importam também as movimentações do setor produtivo, como o pedido de adiamento da reforma ao STF por confederações empresariais e os alertas da CNA e da CNC sobre os reflexos da alíquota da CBS. Por fim, na seara jurisprudencial e normativa, o STJ definiu temas cruciais sobre contribuições previdenciárias e sucessão de dívidas por fundações extintas, e o Confaz atualizou a pauta fiscal do PMPF para o ICMS sobre combustíveis.",
   "2026-11-27": "O boletim de hoje destaca os desdobramentos da Reforma Tributária, com forte repercussão econômica e institucional: entidades setoriais como CNA, CNT e CNC protocolaram pedido no STF buscando o adiamento das novas regras de transição, enquanto o STJ criou um observatório para monitorar os impactos e efeitos práticos das mudanças. No âmbito jurisprudencial, o STJ afetou tema em recursos repetitivos para definir a incidência de IRRF sobre horas de repouso e alimentação após a reforma trabalhista, buscando pacificar a natureza tributária da verba. Por fim, o CGSN oficializou no DOU as novas regras do MEI para janeiro de 2027, elevando o limite de faturamento para R$ 110 mil e permitindo a contratação de até dois empregados.",
-  "2026-11-28": "O destaque do dia concentra-se nas decisões do Supremo Tribunal Federal sobre o ICMS em Áreas de Livre Comércio e sobre os requisitos para multa na distribuição de lucros por devedores federais, além da movimentação de entidades que pedem ao STF o adiamento da reforma tributária. Esses temas importam porque impactam diretamente benefícios fiscais estaduais, estabelecem critérios para a responsabilização tributária de companhias e refletem a intensa reação do setor produtivo quanto à implementação e aos prazos das novas regras do sistema fiscal nacional."
+  "2026-11-28": "O destaque do dia concentra-se nas decisões do Supremo Tribunal Federal sobre o ICMS em Áreas de Livre Comércio e sobre os requisitos para multa na distribuição de lucros por devedores federais, além da movimentação de entidades que pedem ao STF o adiamento da reforma tributária. Esses temas importam porque impactam diretamente benefícios fiscais estaduais, estabelecem critérios para a responsabilização tributária de companhias e refletem a intensa reação do setor produtivo quanto à implementação e aos prazos das novas regras do sistema fiscal nacional.",
+  "2026-11-29": "Nesta edição, destacam-se os impactos e a urgência em torno da Reforma Tributária, que exige planejamento estratégico das empresas para 2027 e enfrenta pressões do setor produtivo por adiamento, alertas sobre riscos de travas de caixa e rombos bilionários, além de debates sobre a alíquota da CBS, o Imposto Seletivo e a responsabilização de marketplaces por vendedores irregulares. No âmbito do contencioso administrativo, o Carf avaliou que o pagamento de despesas pessoais de sócios pode ser caracterizado como remuneração indireta e decidiu que acordos internacionais da OMC não impedem a cobrança da Cide sobre direitos autorais. Por fim, o Superior Tribunal de Justiça criou um observatório para monitorar os impactos das novas regras fiscais no Poder Judiciário."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -25983,9 +26645,21 @@
   "Áreas de Livre Comércio": "Regiões geográficas que possuem benefícios fiscais e aduaneiros especiais para fomentar o desenvolvimento regional.",
   "distribuição de lucros": "Repasse de ganhos da empresa aos seus sócios ou acionistas.",
   "novos tributos": "Cobranças fiscais instituídas recentemente que passam a integrar o sistema tributário brasileiro.",
-  "Adquirente": "A pessoa que compra ou adquire o imóvel."
+  "Adquirente": "A pessoa que compra ou adquire o imóvel.",
+  "Remuneração indireta": "Benefícios ou pagamentos de despesas particulares de sócios ou empregados pagos pela empresa, que podem ser tributados como rendimento.",
+  "Retenção": "Desconto de tributo realizado na fonte pagadora por ocasião do faturamento ou pagamento.",
+  "Anuidade": "Contribuição anual paga aos conselhos profissionais para o exercício regular da profissão.",
+  "Transação do ICMS": "Acordo entre o Estado e o contribuinte para facilitar a quitação de débitos relativos ao ICMS.",
+  "Judiciário": "Poder da República responsável por julgar conflitos, incluindo aqueles entre contribuintes e o Fisco.",
+  "Contas do governo": "Conjunto de registros financeiros que demonstram as receitas e despesas públicas.",
+  "conta de energia": "Fatura mensal de consumo de energia elétrica sujeita a encargos e tarifas reguladas.",
+  "marketplaces": "Plataformas digitais de comércio eletrônico que intermediam transações entre compradores e vendedores.",
+  "Multa de perdimento": "Penalidade aplicada pela Receita Federal que resulta na perda da mercadoria ou equivalente em dinheiro.",
+  "Varejo": "Setor econômico voltado à venda de mercadorias diretamente ao consumidor final.",
+  "sonegação de impostos": "Crime contra a ordem tributária que consiste em omitir informações ou prestar declarações falsas para pagar menos tributos.",
+  "Novos impostos": "Tributos instituídos ou modificados no âmbito da reforma para simplificar a arrecadação."
  },
- "atualizado_em": "2026-11-28T14:18-03:00",
+ "atualizado_em": "2026-11-29T14:18-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
