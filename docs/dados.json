@@ -1,6 +1,575 @@
 {
  "itens": [
   {
+   "id": "d7b9d717c285880e",
+   "titulo": "Appy quer mais tempo para testar reforma tributária e se oferece",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR3h6Ty1Db3Ztd1lhTG9wQm82OW9wNUt0dG5BTEI3RVkwUG1ZQUQ1VXUyU29FLXh1eDF5dng1djJ6WmtnanhUck5lRG85ZE5UeXp4M1Y3cUZ5d0p3THdTVDR5em5TaHVRdHdBMzJKX2ptMTdGUXB1VFRFc0pqcmF2VjJn?oc=5",
+   "veiculo": "tmc.com.br",
+   "trecho": "",
+   "data": "2026-12-06T13:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, Appy deseja obter mais tempo para a realização de testes na reforma tributária e teria se oferecido para essa tarefa. Como não há trecho disponível, trata-se de um resumo prudente restrito às informações do título.",
+   "pratica": "Na prática, a movimentação indica possíveis discussões sobre o cronograma de transição e testes da reforma tributária, o que exige atenção de profissionais e empresas.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural no sistema de tributação do consumo no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f052d5f9aa9dbe5e",
+   "titulo": "Juiz determina inscrição de débitos para empresa parcelar dívida",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTQ2VGtReU1fUXJLYVBmSFg2NWJlbHB6SlJtcDBlVklTWkExZ1Z6SWpIZm1iNVhEZF81N2dMeXNTRmI4SEk5dnJ3T19LbFVuTFowZVVyUWNtc0EzTXUxSDlVNUhnX0hzVXZvQlh3VlUtV1dYemZxTXNMd2lKZ0VRdktzZWIyWnY4bldka1ZuQTJ4Ym5qcFJxaDRfUm1XbjVZRlV4MVduallLSGs?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-06T13:01-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Transação e dívida ativa",
+   "orgao": "Poder Judiciário",
+   "resumo": "Segundo a manchete, um juiz determinou a inscrição de débitos fiscais para viabilizar o parcelamento da dívida por parte de uma empresa. A medida busca regularizar a situação fiscal do contribuinte por meio da inclusão dos valores em cobrança.",
+   "pratica": "Na prática, a decisão pode abrir caminho para que empresas utilizem o parcelamento como alternativa de regularização de débitos inscritos, facilitando a gestão do passivo tributário.",
+   "termos": [
+    {
+     "termo": "Inscrição de débitos",
+     "explicacao": "Ato de registrar a dívida tributária para fins de cobrança e formalização na dívida ativa."
+    },
+    {
+     "termo": "Parcelamento de dívida",
+     "explicacao": "Forma de quitação do débito fiscal dividido em prestações mensais."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7491d89a5667ad94",
+   "titulo": "Associação tenta derrubar ICMS em compensação de energia em MT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0NLQlE4QldacEFidEY1SWZraV95aUtyel9LT2FjOXBqYWRuWGdZT1cyemhURzBuU1BxV19GZUp1cDhoU0JVVDY3SWk1S25PUFJfaGxINFlhR21xS2xQTWxqZDJjLUdsLVlmckNzUEN3OXNBTkxCNzFhMVVNNWVtdWtCWjZfZFhDeUswejd4NFlQbUtaWWR2NEFXR25VY2wxb1I5Z3VTaFFMdU0?oc=5",
+   "veiculo": "FOLHAMAX",
+   "trecho": "",
+   "data": "2026-12-06T12:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, uma associação ajuizou tentativa para derrubar a incidência de ICMS sobre a compensação de energia elétrica no estado de Mato Grosso. A discussão envolve a tributação estadual aplicável ao setor de energia e à geração distribuída.",
+   "pratica": "Na prática, a iniciativa pode gerar expectativas para consumidores e empresas do setor elétrico mato-grossense que buscam afastar o imposto estadual sobre a energia compensada. Contudo, por se tratar apenas de notícia de tentativa judicial, ainda não há alteração definitiva aplicável aos contribuintes.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e prestação de serviços de transporte e energia."
+    },
+    {
+     "termo": "Compensação de energia",
+     "explicacao": "Sistema de abatimento em que a energia excedente gerada pelo consumidor é injetada na rede e convertida em créditos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "11fca19cc58cffcd",
+   "titulo": "Entre o adiamento e a prontidão: a Reforma Tributária deve começar Crônica-ensaio XXIV da série Elementos da Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaFZDOUFSdmdCNnJ4XzFWdkFwZGg4azVDYTdVU2R4dTV6aENwQnR3LXV6RkNkUjJzaEJ4RXhpSHc1V0lLTHp2UVFUSGlyWjBVMnZudTd2eERGRzRwWWZGZ0Izb0lyM0lEclN0QV9HbmVYS2dQRE5vTkZCYjRPNGtmc2FXQ2VXS29MbjQ1Wk9fMmQwbXlON0NqY3ozTnN2TWhJNU9ucFU5NF9kUlhYVDZsNkdTelhOOTQ3X19hZjRsMkE5SXVxR2kzNUpDNnFlbW9WT2RBSnp5WVBEY0lYV0hvZU8xQU1kd0hqSkxKUU40eUZuS3BCamtXSE16N3pVbXZxRW5qblhacw?oc=5",
+   "veiculo": "Luiz Armando Costa",
+   "trecho": "",
+   "data": "2026-12-06T12:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o ensaio aborda o dilema entre o adiamento e a prontidão no contexto do início da Reforma Tributária. O texto faz parte da série Elementos da Reforma Tributária assinada por Luiz Armando Costa.",
+   "pratica": "",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "64daf8b8bdf06d79",
+   "titulo": "AGU diz que cigarro mais caro pode levar consumidor ao mercado ilegal",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzdSOE0xelNhQUdiMXNycHZrQmtyZ0FRZUVxV19ZbVVVdDlzVDdNMVc1QjJfdlQ0T25Pb0RrZUJRcElVZnhDazlmUXRNM3psSVA5czVNNEJzTVNINWRkS2drZzU2b3dPZTY4WTlSMEhlaklwQXljMkU5MDFfanMwR1paajhKeEVyM1lHSmduVEU0OHJiVG9ZSDdZNzBkQnpoYlJLVG1FeGhTMlplOGNKZ0twLVVsVzhsYkx2TzZaZ1BSUdIBxwFBVV95cUxNNTBleG1fcUdYMV83TnA4Xy1Oazl6cnFwVTB3TlpkWU5la2ZSOTdHZTNta29KZ0xLVW43a0wzZjRVR1ZuOWFPVV9jbDIyc0JnMmpIamVKMm81TTNDLWF4SmVNTlVENlZZSGlNUEFYMFVNYU5LUjgwYTNIUzlaODhJQWtucktRWDJCNDJONjRUQ1VoSXhkd2J6Z3F1aFkyUmNpU1ZqMzN0R1dXdklBUERqdFhmMHpWZ0c1V0lPNEUyckxMNjZTcTdZ?oc=5",
+   "veiculo": "Estadão",
+   "trecho": "",
+   "data": "2026-12-06T12:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "AGU",
+   "resumo": "Segundo a manchete do jornal Estadão de 6 de dezembro de 2026, a Advocacia-Geral da União (AGU) alertou que o aumento no preço do cigarro pode estimular a migração dos consumidores para o mercado ilegal. O debate envolve reflexões econômicas e tributárias sobre a política de preços e tributação de produtos específicos.",
+   "pratica": "Na prática, a discussão alerta profissionais e operadores do direito tributário sobre os reflexos extrafiscais da tributação, como o incentivo à informalidade e ao contrabando decorrentes de uma carga tributária elevada.",
+   "termos": [
+    {
+     "termo": "mercado ilegal",
+     "explicacao": "Comércio marginal que opera à margem da lei e da tributação oficial, frequentemente impulsionado por alta carga tributária."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d4c70d5ab99ca7fb",
+   "titulo": "Revenda de veículos usados na reforma: crédito presumido do art. 171 da LC 214 e questões em aberto",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2k3cjI0UGppelpZbUhkSF9xQkR6ZkpqZTZzTkxNZGpudXRabWlBQVcwQ3gwbDN3aEF3U0V4UVItcXh0bE1xOWhZVFRRNnhibzR0ME5oUkM2My1zNXZ5ODFaNFJSd0NrLVJIVWhYRVZPMnBxdF8wVlh3dWRrMV9nLXF3NnUxMTljRHF3?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-06T11:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o debate gira em torno da revenda de veículos usados no contexto da reforma tributária. O foco está na análise do crédito presumido previsto no artigo 171 da Lei Complementar nº 214 e nas questões ainda em aberto sobre o tema.",
+   "pratica": "Na prática, profissionais e empresas do setor automotivo devem acompanhar as discussões sobre a aplicação do crédito presumido para adequar seus planejamentos tributários às novas regras da reforma.",
+   "termos": [
+    {
+     "termo": "crédito presumido",
+     "explicacao": "Benefício fiscal que concede um crédito de tributo calculado de forma simplificada, independentemente do imposto efetivamente pago nas etapas anteriores."
+    },
+    {
+     "termo": "LC 214",
+     "explicacao": "Lei Complementar número 214, norma de destaque no processo de implementação da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "648c244d75805b45",
+   "titulo": "Santa Catarina aprova redução de multas tributárias e abre caminho para aliviar dívidas de empresas e famílias",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSXdTZXZ6UWR1Y0Y4eVhEdVR5dHIxN1NHcVVJOVF0SmNHcHZXRG5idXNIRFVRcFJLWjZmal9lZlJmcHpMOEN5dGsyT19xN3ppd0hyMUZPbnAzY1MxRHA0TTFlM1p3VGQ3Q0NkbUNDZzlOYzVmaU1pdGNzVzdtWElDLXJsN05NakVaektBb0Ywa3VwdkZiVUlwWXZiWkU1eXVXNkp0RGs2TDhybWpjT2ZHbUR0djBWeFdSazRTbnR3dU1RVG1WRnEtRlBLbmVMU2lGTl83c1ZtYnlkZmxxWXFaSmIzWlE3Q2ExaXkyOTQxSHBYZEkzc3c?oc=5",
+   "veiculo": "NSC Total",
+   "trecho": "",
+   "data": "2026-12-06T11:01-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Transação e dívida ativa",
+   "orgao": "Santa Catarina",
+   "resumo": "Segundo a manchete, o estado de Santa Catarina aprovou a redução de multas tributárias. A medida tem como objetivo abrir caminho para aliviar as dívidas de empresas e famílias no âmbito estadual.",
+   "pratica": "Na prática, a novidade pode representar uma oportunidade para contribuintes locais negociarem débitos fiscais com condições mais vantajosas. Profissionais da área devem acompanhar a regulamentação para orientar clientes sobre a adesão.",
+   "termos": [
+    {
+     "termo": "multas tributárias",
+     "explicacao": "Penalhidaes pecuniárias aplicadas pelo descumprimento de obrigações fiscais."
+    },
+    {
+     "termo": "dívidas",
+     "explicacao": "Valores em aberto devidos pelos contribuintes ao Fisco."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3ce9b31c80114b17",
+   "titulo": "Senado inicia semana decisiva para definir alíquota da CBS prevista na reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUzZiSDFzdUtwZ285ZWRWYzZ1Ri1wQzF3MTVpeURiWFVsNUZEUm5TLU54bWlQaE1QZDZab0lMblZ6eWxNUVBfU2MwNWh1VG10cmlGNzM1RzJBRTAtZGtHV2ZDYjBxTmoxR3J3aVE5ckZvU3dYUjVpRjhBeHpRRGFzVDFnVzJzSGxpQUJOZDhKcTBTOHNEVVBnRFJhcHZ6OUF4LXR1Um9lOTFySnFVaDdtTktkcm5jY1B3ME8yVjd5Y0xhby03OGc?oc=5",
+   "veiculo": "Rádio Itatiaia",
+   "trecho": "",
+   "data": "2026-12-06T10:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete da Rádio Itatiaia, o Senado inicia uma semana decisiva para definir a alíquota da CBS, tributo federal previsto na reforma tributária. A discussão no Parlamento é um passo fundamental na regulamentação do novo sistema de consumo.",
+   "pratica": "A definição da alíquota da CBS impacta diretamente o planejamento tributário e o cálculo de custos das empresas com a transição para o novo modelo de tributação sobre o consumo.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, imposto federal proposto na reforma tributária para unificar tributos como PIS e Cofins."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "35a719889ef0e11d",
+   "titulo": "Plano de regularização de dívidas de ICMS já está valendo no RJ e prevê perdão parcial de debitos do setor de petróleo e gás natural",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSFowcm1OS1pRUnBGNGItNUNrd0Zwd2tZbEFTWmdIV3RNOXlEbm81alpfZFdSSnpJNS1sTGNKc2RUTE1nTV9HX09wbGR3VGlKWkJ1ZjR6eE9VTm1FSFluc1lyblRoYV9TcGZJQklnanYxY2dBVTgyWW9mUFNleUstQ25GLXU4bXdDVHhPNDE4MGNpTjladHNUbkhXeG40aWozTWVXdlZUUzFBMjQ3NmV6MFVaUnJRRGpJTWYtZlRQRnJaaURQVTRYZXY2ZXYtUkY1eDVaQVNNNGNSMnhhNE9xU2MzSk5ad2NON3VXOFhQdnpqZ2dkSzJNRE1UMHU3N0k4STI3LThaS1dzdw?oc=5",
+   "veiculo": "Elizeu Pires",
+   "trecho": "",
+   "data": "2026-12-06T10:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "Estado do Rio de Janeiro",
+   "resumo": "Segundo a manchete, já está em vigor no estado do Rio de Janeiro um plano de regularização de dívidas de ICMS. A medida prevê o perdão parcial de débitos voltados especificamente para o setor de petróleo e gás natural.",
+   "pratica": "Na prática, contribuintes do setor de petróleo e gás natural no Rio de Janeiro encontram uma oportunidade para regularizar pendências fiscais relativas ao ICMS com condições vantajosas de perdão parcial.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência estadual."
+    },
+    {
+     "termo": "Dívida ativa",
+     "explicacao": "Conjunto de débitos de natureza tributária ou não tributária registrados pelos órgãos públicos para cobrança."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6666fcf1f9d70808",
+   "titulo": "Reforma tributária muda disputa em venda de tecnologia",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVE1KVmdRdjFxYmw5U2l3dFhiWm5ILXBMQXBMckNTWGJWRGpDczF2UllDNmFQOGxJNWVYSS1ZaWlBMmp1eVVLb094UGxobWthc0FPNkZ5VU80NzRLZlM1ampKRmM2YlNGdXg4OFJCdXk5LXk2cHlBb2VuU1VLckdQX1g2dFZ1ZFBXOGtPZEFPcXllVlNuVWpr?oc=5",
+   "veiculo": "CartaCapital",
+   "trecho": "",
+   "data": "2026-12-06T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da CartaCapital, a reforma tributária altera o panorama das disputas judiciais ou administrativas envolvendo a comercialização de tecnologia. A novidade legislativa e regulamentar promete redefinir regras aplicadas a esse setor dinâmico da economia.",
+   "pratica": "Empresas e profissionais da área devem revisar suas estratégias contratuais e contábeis para se adaptarem às novas regras de tributação sobre a venda de tecnologia.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "Venda de tecnologia",
+     "explicacao": "Operação comercial envolvendo a circulação de bens e serviços tecnológicos, historicamente alvo de complexas discussões fiscais."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "69d726e3cfc09ee9",
+   "titulo": "Em artigo publicado no Rota Jurídica, o advogado Eder Gomes, sócio do ABR Advogados, analisa os desafios enfrentados pelas empresas na utilização desses incentivos, os riscos para o planejamento tributário e os impactos da Reforma Tributária sobre os",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03TndQd0NYdkxvTkVHaXBvVXhObXk0bzFER3hLWkMwd2xZR3NCcVluRlItcnByeGNVRVF5VHM1cUh1Q1hFbXdvRGpLOTFUQkJNcFE?oc=5",
+   "veiculo": "Instagram",
+   "trecho": "",
+   "data": "2026-12-06T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o advogado Eder Gomes publicou artigo no Rota Jurídica analisando os desafios das empresas na utilização de incentivos fiscais. O texto também aborda os riscos para o planejamento tributário e os impactos gerados pela Reforma Tributária.",
+   "pratica": "Na prática, a análise serve de alerta para profissionais e empresas revisarem suas estratégias de planejamento tributário frente às mudanças trazidas pela Reforma Tributária e ao uso de incentivos.",
+   "termos": [
+    {
+     "termo": "Planejamento tributário",
+     "explicacao": "Conjunto de ações legais para reduzir a carga tributária de uma empresa."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural na legislação dos tributos do país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f1f4846fd70a258c",
+   "titulo": "Empresas que empregarem presos e ex-detentos poderão pagar menos ICMS em MT",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkdCUVo2YmVYWjJEc1Bydm1KbWpONi10NzYzSDJRUWJVeXFLRi1wWUFKNUZiUUVDaEg5eXhVYlE4MER6ZjdJbjJnMmpRYmNnVUtYQW1NcVFBV1g2SDZVR0lhVnBZY05WUVZTQWZqTjBBMmk4RWJlaS1Qc1dsZnczYzVWemFvOG9PYXBMekNMQjNOcWxGODRCWVYyUEtmMklwSUhodldCQU1pemoxMHktdklFSmhqdXNjOHpkX3ZWWUpydnUySXc?oc=5",
+   "veiculo": "Fatos de Mato Grosso",
+   "trecho": "",
+   "data": "2026-12-06T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete do veículo Fatos de Mato Grosso, empresas que empregarem presos e ex-detentos poderão ter redução no pagamento de ICMS no estado de Mato Grosso. A proposta conecta incentivos fiscais a políticas de reinserção social no âmbito estadual.",
+   "pratica": "Na prática, caso a medida seja implementada, as empresas mato-grossenses poderão planejar suas contratações visando a otimização da carga tributária estadual.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre a Circulação de Mercadorias e Serviços, de competência dos Estados e do Distrito Federal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f874123a8d5464a0",
+   "titulo": "Minas vota prorrogação de imposto extra sobre cerveja; entenda o impacto nos preços neste Natal",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHZfUTZDWWpsdTRUZ0NKT3N5VzZsek1xclpTQU5RblhPNlpjaDhDX3RxV3J1ZTFjQlB5N3lCMTFGMWZoMlpHeDVvU29VUTdoQUtyT0dUN0dXUXNQa2JvcjAwZkpSM21mTmNEeFA0UXNxVWg3cFFlaUwtdmVqbzdpd2ZlWDdsM2NjbVVNaWFWYklybkU?oc=5",
+   "veiculo": "Plox",
+   "trecho": "",
+   "data": "2026-12-06T09:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Minas",
+   "resumo": "Segundo a manchete, o estado de Minas Gerais vota a prorrogação de um imposto extra incidente sobre a cerveja. A discussão envolve o impacto dessa medida sobre os preços do produto nas festas de Natal.",
+   "pratica": "Na prática, a decisão pode alterar a carga tributária incidente sobre a cadeia da cerveja no estado, afetando a formação de preços para o consumidor final neste período festivo.",
+   "termos": [
+    {
+     "termo": "imposto extra",
+     "explicacao": "Adicional de tributação que incide sobre produtos específicos, muitas vezes relacionado a bebidas alcoólicas."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "34e6dafde34eb86f",
+   "titulo": "Santo Anastácio propõe taxa de coleta de lixo; especialista explica limites da cobrança",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckM0MFFaY0F2VHBMM3prU0ZlRXhJTnlJTTRfaklVOFJMODMxamZXZjRydzFhSWxBUnU0UFdhd1U0b050VmllMTlJWVdRZlpxeU95ZEUwZFFka3BxUGRNMERXSnNRRVFUTDlNTElKekl0NUthcERhV2RiLXhEYmVRSnY1U21zVkdmWWJkVEhvbXZwV0I3VlFUZFdBRWhXMGo1UUw4VXdNaFQwNkxpckRIQzVVM1Utb3Nu?oc=5",
+   "veiculo": "sentidohorario.com.br",
+   "trecho": "",
+   "data": "2026-12-06T09:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o município de Santo Anastácio propôs a criação de uma taxa de coleta de lixo. A notícia destaca a análise de especialista a respeito dos limites legais para a cobrança desse tributo municipal.",
+   "pratica": "Na prática, a movimentação exige que contribuintes e profissionais fiquem atentos à legalidade e aos limites constitucionais da instituição de taxas municipais de serviços públicos.",
+   "termos": [
+    {
+     "termo": "Taxa de coleta de lixo",
+     "explicacao": "Tributo municipal cobrado em razão da prestação específica e divisível de serviço público de coleta de resíduos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0291716f39c8a879",
+   "titulo": "Consensualismo deve ir além do acordo de mérito, diz advogado",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX3hJakJKVWpWYWV4aE5KTEFibDItamdfT29CdlRRbmR1TlB3b0JQWnliZnRvUFRMbFVXX0hEVDQyc1NzR1A0aTl4LURDYkplZFpUOHpYQmtsQ0w3bU4ydGxIeWRDdDIwQVBERFRobUIydzRlcEZJUk95NWlNWm9xa3lEVUp1MDVLX3NWNjdsaFdzbFNmUDh3SzBSbw?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-06T08:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um advogado aponta que o consensualismo no direito deve ir além do simples acordo de mérito. A discussão envolve a ampliação de práticas consensuais nas relações jurídicas e tributárias.",
+   "pratica": "Na prática, a reflexão indica que profissionais da área devem buscar soluções negociais mais amplas com o Fisco, indo além do debate sobre o mérito da cobrança.",
+   "termos": [
+    {
+     "termo": "Consensualismo",
+     "explicacao": "Abordagem que prioriza a solução de conflitos por meio de acordo entre as partes."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e631e2960a0afb19",
+   "titulo": "Appy defende ampliar testes da reforma tributária em até 9 meses e se coloca à disposição de Trabuco",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2poaDhaZWZPRUpIT1hBY3BpMjQ5eHh1eTUtTURZWUVwX08yMWk0X0c1V2VGVURKRWlseGNBUU5mOUNHQWVtZF82ZlRoRVJxaFlMWHFDcGY5TFdrMFMwR0w2Q05LTnNyTFBhVVNIUFQ2RzVfVVhMOW5aaU93VTFsVGgwTjJuY2F4clBCaTVXa29mSDN4TDd5TVFzTkVuUFNKakEtUEljNDI3c1JIRXJ0aW1FVm9QREZMUi1FX2RUaDFHOTJjd25j?oc=5",
+   "veiculo": "Exame",
+   "trecho": "",
+   "data": "2026-12-06T08:01-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, Appy defendeu a ampliação do período de testes da reforma tributária em até nove meses. Além disso, ele se colocou à disposição de Trabuco para debater o tema.",
+   "pratica": "A ampliação dos testes pode conceder mais tempo para que empresas e profissionais da área contábil e jurídica adaptem seus sistemas e rotinas às novas regras.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de mudanças estruturais na cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "33ebee13c728a49e",
+   "titulo": "'Taxa de coleta' no interior de SP: o que o município pode cobrar dos moradores?",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcThMRGlvanhGSGxMQi1Ud3RzdG9nX3lqR3BubEx4NnR5OWl2ZkhLd0M5UjRQT0c5Z2lXWUJjTEFpRVZ5TjBDN2dMQnExWWFlWFJNUEJyNzZ5REFCNkZIbzJETlVvSjZqZ0t1NEZwQjhBZENFb29aZS12UlAxVUtjUk5CWEZ6NUJFa3hUUHBhTEt1c055cjJ0alExUG82RVYxeFRBYWRXMmFvWmx0Y1pfUWR5MkZ4MzF0NnZTS3lWSUVHVWhHelNNdnlTR2JyZ3NFOFhJM1ZLX25pMDdZSGM2NjhGZ01SYy1pODFrcjBzRHJUaU1FcTBEaNIB-AFBVV95cUxPcThMRGlvanhGSGxMQi1Ud3RzdG9nX3lqR3BubEx4NnR5OWl2ZkhLd0M5UjRQT0c5Z2lXWUJjTEFpRVZ5TjBDN2dMQnExWWFlWFJNUEJyNzZ5REFCNkZIbzJETlVvSjZqZ0t1NEZwQjhBZENFb29aZS12UlAxVUtjUk5CWEZ6NUJFa3hUUHBhTEt1c055cjJ0alExUG82RVYxeFRBYWRXMmFvWmx0Y1pfUWR5MkZ4MzF0NnZTS3lWSUVHVWhHelNNdnlTR2JyZ3NFOFhJM1ZLX25pMDdZSGM2NjhGZ01SYy1pODFrcjBzRHJUaU1FcTBEaA?oc=5",
+   "veiculo": "G1",
+   "trecho": "",
+   "data": "2026-12-06T08:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete do portal G1 de dezembro de 2026, discute-se o que os municípios do interior de São Paulo podem cobrar dos moradores a título de taxa de coleta. A notícia aborda os limites da cobrança dessa taxa municipal pelos governos locais.",
+   "pratica": "Na prática, a questão orienta advogados e contribuintes a analisarem a legalidade e os limites constitucionais das taxas de coleta de lixo cobradas pelos municípios.",
+   "termos": [
+    {
+     "termo": "Taxa de coleta",
+     "explicacao": "Tributo cobrado por municípios em razão da prestação efetiva ou potencial de serviços públicos específicos e divisíveis de coleta de resíduos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cddf0f75e68d1b66",
+   "titulo": "Aumento do ICMS sobre combustíveis em 2027 pode encarecer alimentos e pesar no bolso dos mais pobres",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWZpVmlmVl9zQmp1MEdkcEVpVFp4QndjSUJ1Sm9EQklDaWZDQmVYZUc0SUZZSENVcmIwMTd3Tks3emxqUEFWdkkxS3VDd1c3REJIZTJCdzRmZ0FtNXE4dWdwcFpmT2hQNEpLa0RiQzhBVFBSUFhBY0ZqRFg4eGZyazYtUlc?oc=5",
+   "veiculo": "Brasil Fora da Caverna",
+   "trecho": "",
+   "data": "2026-12-06T07:34-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um possível aumento do ICMS sobre os combustíveis previsto para 2027 pode gerar um encarecimento no preço dos alimentos e impactar financeiramente a população de menor renda. Trata-se de um debate sobre os reflexos econômicos e sociais da tributação estadual sobre insumos essenciais.",
+   "pratica": "Na prática, a discussão alerta profissionais e empresas do setor de transporte e logística sobre a necessidade de monitorar futuros reflexos nos custos operacionais e na formação de preços.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual que incide sobre a circulação de mercadorias e a prestação de serviços de transporte e comunicação."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1e2c5ba57e6d7483",
+   "titulo": "Ajustes na reforma tributária não afastam insegurança jurídica",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVHREcjZac1M0cHJTYkFVeElsQ0dEX24tYkwwMzZ3Zk8zRTZFaThUNlRmQjBkb2t6QXpkbjBCRUxaN2pyWXdUbHZPTVdmN2pMNUVoNmN6cTg5V1lzNXY1ZUZhc0cySmpYOFBnZS1uU2VtTjdCaWoxQnJRX0g5VHZBcFVXNEZZekZTanFGTWMzTHJBbzhwcHNERXFOSnVXM0g0aXpaVnI5UjVfQQ?oc=5",
+   "veiculo": "Poder360",
+   "trecho": "",
+   "data": "2026-12-06T07:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do Poder360 de 6 de dezembro de 2026, recentes ajustes realizados na reforma tributária ainda não são suficientes para afastar a insegurança jurídica. O cenário indica que o ambiente normativa gerado pelas mudanças na tributação continua a suscitar dúvidas entre os operadores do direito.",
+   "pratica": "Na prática, advogados e contadores devem manter uma postura de cautela redobrada na análise de novos dispositivos e na orientação estratégica de clientes. A persistência da insegurança jurídica exige acompanhamento contínuo da regulamentação para mitigar riscos de contencioso.",
+   "termos": [
+    {
+     "termo": "Insegurança jurídica",
+     "explicacao": "Falta de previsibilidade e clareza nas leis, o que dificulta a interpretação e a aplicação correta das normas tributárias."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c967b816db599a0c",
+   "titulo": "STJ dá aval a tributação menor para obras de concessionárias de energia elétrica",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnRmRWozODU1MzZVLWtmeDJlLVdCSDZ2SVlZZGZfbWNiT0FSTXMtaTdtcWZPYmVhQkthNWI0X2sweE5mYVZhd1BZZFk0cEMyM3RQTUN4QWZfcU9BTWVfaXpRbHg3SDJVWHlSZTU5bXIyR01sV3hoN0Vwa1Z2ZWtuMkc3SkJveF9pV2g1c012di1USzBCd0YyTF9SSGExTnVPUXdCRkZ1bW93d0hfNXBjZQ?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-06T07:12-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça deu aval para a aplicação de uma tributação menor em relação a obras realizadas por concessionárias de energia elétrica. A decisão atinge um setor estratégico e impacta a carga tributária incidente sobre essas atividades.",
+   "pratica": "Na prática, a orientação sinaliza uma possibilidade de otimização da carga fiscal para concessionárias de energia elétrica envolvidas em obras, embora os detalhes específicos da aplicação dependam da fundamentação do acórdão.",
+   "termos": [
+    {
+     "termo": "Concessionárias de energia elétrica",
+     "explicacao": "Empresas autorizadas pelo Estado a prestar serviços públicos de fornecimento de energia."
+    },
+    {
+     "termo": "Tributação menor",
+     "explicacao": "Redução da carga de impostos ou contribuições incidentes sobre uma atividade ou operação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6ed720af029c61cb",
+   "titulo": "Reforma tributária ainda ameaça fluxo de caixa empresarial em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3lYMXEyclFZMXJCVXpQZlBXdWVjOHNOVUNUQTJMbnlITzdSaklxbWR0ZXlFQkJ4VnM5eVVZTnNCVHpobzJVQm5CVHlabFZfUWlJdHhiOFpnT3hGOUtnZ210aXFUZW9XbzFfWVFlMUlXWlFLTXNwdFBjbjduc1JMUlRwVERqVjVRWl9Oc0QtVi1CUVhYelhLQ1dNdlRZdGdsZW9r?oc=5",
+   "veiculo": "Agora Litoral",
+   "trecho": "",
+   "data": "2026-12-06T07:11-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a reforma tributária ainda representa uma ameaça ao fluxo de caixa empresarial no ano de 2027. Trata-se de um debate sobre os impactos financeiros da transição tributária para as companhias.",
+   "pratica": "Na prática, as empresas devem redobrar o planejamento financeiro e de compliance para mitigar eventuais impactos no caixa previstos para o período.",
+   "termos": [
+    {
+     "termo": "fluxo de caixa",
+     "explicacao": "Controle das entradas e saídas de recursos financeiros da empresa."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "52d283fdf6afaff5",
+   "titulo": "Reforma tributária ameaça capital de giro de empresas em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHN2R3hIcEhhSUllOHUzQzQ1UF9aLWJvN0xiYUVKM19OOXdSUk1qNXA4M2VUX3ZmTEpkbHpqb0xqQjFoVmtjMWRma0NXSHloWURYeXJNdFUtS1NWcU0yV0JwcUVhRVJkeDR6eTk3VDd6aWE5WUlZd0hlNFoyeEZ4OTF4UlFjcTFjSG1HRDBiTl9vbThncVdpVDNKcDAzeXZkRDlDaFRVb3Q?oc=5",
+   "veiculo": "Poder360",
+   "trecho": "",
+   "data": "2026-12-06T06:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do Poder360 de 06/12/2026, a reforma tributária representa uma ameaça ao capital de giro das empresas a partir do ano de 2027. A notícia aponta preocupações com os impactos financeiros da transição do novo modelo sobre a liquidez dos contribuintes.",
+   "pratica": "Na prática, advogados, contadores e empresas devem redobrar a atenção no planejamento financeiro e tributário para mitigar os impactos na liquidez previstos para 2027.",
+   "termos": [
+    {
+     "termo": "Capital de giro",
+     "explicacao": "Recursos financeiros necessários para manter as operações correntes da empresa no dia a dia."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f18c54b5be36639c",
+   "titulo": "A suspensão do crédito tributário via seguro garantia e fiança bancária pós-LC 236",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVRDeW1JU0RuTnk3dmNnejgyOG9FOXhueTF0N1BteFhWcm5CMnV5V05wLXRxQlJIMnVPWXdEdDg5UTV6ajVrQnktcXNMUWVCVk0zbDJ1c0djN0wyUktPbXlQaWx3bmV5TzVSZEwydGhZMWpDWEMtTG43bjZvOFVBU1VWMVpkU0tRclAwQTZnTHd3b3Q1djFtRGNOZmRfRjF5WG1WeVpsZzlKT0JHQ3UxWGtCLXlUeW5nVmhqbUs2cGMzR1I4aWdnTHY1cGlmZkQ0dHVwVC1wSDE5RWc?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-06T05:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, debate-se a suspensão do crédito tributário por meio de seguro garantia e fiança bancária após o advento da LC 236. A discussão envolve a utilização dessas modalidades de garantia para paralisar a exigibilidade do tributo.",
+   "pratica": "Na prática, a novidade legislativa exige que advogados e contribuintes reavaliem as estratégias de garantia em execuções fiscais e contencioso tributário. É fundamental acompanhar os desdobramentos da LC 236 para garantir a correta suspensão da exigibilidade do crédito.",
+   "termos": [
+    {
+     "termo": "Crédito tributário",
+     "explicacao": "O valor devido pelo contribuinte que já foi constituído formalmente pelo Fisco."
+    },
+    {
+     "termo": "Seguro garantia",
+     "explicacao": "Modalidade de garantia aceita para garantir débitos em discussão com o Fisco."
+    },
+    {
+     "termo": "Fiança bancária",
+     "explicacao": "Garantia prestada por instituição financeira para assegurar o pagamento de obrigações tributárias."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c7e4e49d2fc65bd5",
+   "titulo": "Aposentado em tratamento contra o câncer descobre que tem direito à isenção do Imposto de Renda e pode pedir a devolução",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaGtjRk51OG95WU52ZUMwdUJ3RlcwWHNpQlJCX3hETTBlZW96ekllbFhYb05vYkU4ZTJZNUNXVFRxN3ljU05wanRHbldtZzU5b3lZMWNCQ0xrSXQ1dTcwMHdXTWFxeERPcXUwck13dW1NQWxHR0l3bVlNM1EydldVTi1IbGxnSVhhOXZacHBYbHJza2pmdHFueWJHckk0WlVrQWdybW4zb2hISy05YkhUU0tycHR2Tl9keHlOX0RUMVlXLVBoQ1ZEQmN6OVBMVHNjb1h2MVJGLUJKQnpaSmE2NFJvZVVja0FzQ25LR0hfeU5fVXFZald6eFlnY1hFRW5z?oc=5",
+   "veiculo": "O Antagonista",
+   "trecho": "",
+   "data": "2026-12-06T01:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um aposentado em tratamento contra o câncer descobriu que possui direito à isenção do Imposto de Renda. Além disso, a publicação indica que o contribu nesta situação pode solicitar a devolução dos valores pagos indevidamente.",
+   "pratica": "Na prática, a notícia serve como alerta para contribuintes aposentados portadores de doenças graves buscarem seus direitos quanto à isenção e à restituição de valores retidos.",
+   "termos": [
+    {
+     "termo": "Isenção do Imposto de Renda",
+     "explicacao": "Dispensa legal do pagamento do imposto concedida a determinadas categorias, como aposentados com doenças graves."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "910b81b6c723feb0",
+   "titulo": "Seminário da Suframa sobre Reforma Tributária reunirá 1,5 mil pessoas",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGdNWkt4YVo4cUxTZnh1a3pDb2lvZS15dnRjakh0OTZJeC0yMjdudnVSeE9lZjZBTHcybHZvcG5XSmowMnAzZldPMG5iS2duX01SY2s2dmRERE5JSEhGWFZ4UHdrTHdTWTY1a2xVN2U3NXBvSjV2TEhXdXVMT3M3aGRLbWpkWVg0ZmRPN3doV3NBcVJ1LW1R?oc=5",
+   "veiculo": "Portal Você Online",
+   "trecho": "",
+   "data": "2026-12-06T01:19-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Suframa",
+   "resumo": "Segundo a manchete, um seminário promovido pela Suframa com foco na Reforma Tributária deverá reunir cerca de 1,5 mil pessoas. O evento indica debates importantes sobre os impactos e as mudanças que a reforma trará para a região e para o cenário econômico.",
+   "pratica": "Na prática, o evento serve como espaço de discussão e alinhamento para profissionais e empresas entenderem os desdobramentos da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Suframa",
+     "explicacao": "Superintendência da Zona Franca de Manaus, autarquia federal ligada ao desenvolvimento regional."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de impostos do país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
    "id": "91f898a8812f8156",
    "titulo": "Arrecadação do Ceará chega a R$ 22 bilhões e é a maior em cinco anos",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGQ2Wl9KX2VISkFGVkttVWc3ODhvNWFVVnpvbGljOUp1SDFOa2g5QkZnSFUta2RWREI2RmVFak9haWt3a0lSblUwSlR6cmhwOERTWGhreHgxOFpXbkNkZEVfQldZZFQ1TExoR3ltNjlkZmNUZ2RkUzBpT1Rma1d5MkZ5c2FtOUtJTjVqVlQ3Z25ab2tfSDFCbGZrSm9HenRveGlla0FVZmtEUjZISWxPSUVrdnUyYkJZTjhoSlFwWlpXX0dTcXBzX1Jn?oc=5",
@@ -30047,7 +30616,8 @@
   "2026-12-02": "Nesta edição, destacamos três temas fundamentais do direito tributário brasileiro. Primeiramente, o Supremo Tribunal Federal afastou a cobrança de ICMS da Bahia e de Rondônia sobre a subvenção federal destinada à tarifa social de energia, impedindo a incidência do imposto sobre esses repasses. Em segundo lugar, a Reforma Tributária segue gerando intensos debates e preocupações, destacando-se a discussão no Consultor Jurídico sobre a inclusão do IBS e da CBS na base de cálculo do ICMS, o que afeta diretamente o futuro da cumulatividade. Por fim, a Receita Federal reafirmou os requisitos para a aplicação dos percentuais reduzidos de presunção do IRPJ e da CSLL aos serviços de saúde, reforçando as condições exigidas para o benefício fiscal.",
   "2026-12-03": "No boletim de hoje, destacam-se a confirmação pelo Carf da cobrança de R$ 17 bilhões em IRPJ e CSLL contra a Vale, o que representa um expressivo contencioso administrativo fiscal, e as discussões em torno da Reforma Tributária, que envolvem desde ajustes nas regras da CBS e do IBS para reduzir a insegurança jurídica até questionamentos judiciais e institucionais sobre o cronograma de implementação e cobrança previstos para 2027. Esses assuntos importam porque evidenciam os elevados impactos financeiros para grandes contribuintes e os complexos desafios de transição e conformidade do novo sistema de tributação sobre o consumo no país.",
   "2026-12-04": "Nesta edição, destacam-se três importantes movimentações no cenário tributário. No âmbito do Supremo Tribunal Federal, a Corte acolheu argumentos da OAB e restringiu a aplicação de multa por distribuição de lucros e bonificações, limitando a atuação punitiva do Fisco. Além disso, o STF estabeleceu um prazo de cinco dias para que o Governo e outras autoridades se manifestem sobre a Reforma Tributária, enquanto crescem as chances e discussões sobre o adiamento de sua implementação para 2027. Por fim, a Lei Complementar 239 instituiu o crédito de Tântalo, impondo uma nova limitação às compensações fiscais e afetando diretamente a apuração de créditos tributários no setor do agronegócio.",
-  "2026-12-05": "O boletim de hoje destaca, em primeiro lugar, a publicação pelo governo de alterações nos regulamentos do IBS e da CBS, medida que impacta diretamente a estrutura dos novos tributos da Reforma Tributária e exige adaptação urgente das empresas diante da iminência de 2027. Outro ponto relevante foi a decisão do Supremo Tribunal Federal que invalidou regras do Espírito Santo restritivas a benefícios de ICMS a produtos locais, reforçando princípios constitucionais como a não-discriminação tributária. Por fim, a Receita Federal definiu novas regras para pedidos de habilitação em regimes especiais, benefícios fiscais e créditos financeiros, atualizando importantes diretrizes procedimentais para a conformidade fiscal dos contribuintes."
+  "2026-12-05": "O boletim de hoje destaca, em primeiro lugar, a publicação pelo governo de alterações nos regulamentos do IBS e da CBS, medida que impacta diretamente a estrutura dos novos tributos da Reforma Tributária e exige adaptação urgente das empresas diante da iminência de 2027. Outro ponto relevante foi a decisão do Supremo Tribunal Federal que invalidou regras do Espírito Santo restritivas a benefícios de ICMS a produtos locais, reforçando princípios constitucionais como a não-discriminação tributária. Por fim, a Receita Federal definiu novas regras para pedidos de habilitação em regimes especiais, benefícios fiscais e créditos financeiros, atualizando importantes diretrizes procedimentais para a conformidade fiscal dos contribuintes.",
+  "2026-12-06": "O boletim de hoje destaca os principais desdobramentos da reforma tributária, com o Senado iniciando uma semana decisiva para definir a alíquota da CBS e discussões sobre a ampliação do período de testes em até nove meses, temas fundamentais para a regulamentação e mitigação de riscos ao fluxo de caixa e capital de giro empresarial em 2027. No âmbito estadual, destacam-se medidas de regularização fiscal e transação, como a aprovação de Santa Catarina para reduzir multas tributárias e a entrada em vigor no Rio de Janeiro de um plano de regularização de ICMS com perdão parcial para o setor de petróleo e gás natural. Por fim, o STJ deu aval à tributação menor para obras de concessionárias de energia elétrica."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -30740,9 +31310,27 @@
   "regimes especiais": "Tratamentos tributários diferenciados concedidos a determinados setores ou operações.",
   "créditos financeiros": "Valores que os contribuintes podem aproveitar para abater de tributos devidos, conforme a legislação.",
   "unidades de carga": "Estruturas utilizadas para o transporte de mercadorias, como contêineres e reboques, sujeitas a controles aduaneiros e fiscais.",
-  "Prestação de Contas": "Obrigação legal de demonstrar a correta aplicação dos recursos públicos."
+  "Prestação de Contas": "Obrigação legal de demonstrar a correta aplicação dos recursos públicos.",
+  "Inscrição de débitos": "Ato de registrar a dívida tributária para fins de cobrança e formalização na dívida ativa.",
+  "Parcelamento de dívida": "Forma de quitação do débito fiscal dividido em prestações mensais.",
+  "Compensação de energia": "Sistema de abatimento em que a energia excedente gerada pelo consumidor é injetada na rede e convertida em créditos.",
+  "mercado ilegal": "Comércio marginal que opera à margem da lei e da tributação oficial, frequentemente impulsionado por alta carga tributária.",
+  "crédito presumido": "Benefício fiscal que concede um crédito de tributo calculado de forma simplificada, independentemente do imposto efetivamente pago nas etapas anteriores.",
+  "multas tributárias": "Penalhidaes pecuniárias aplicadas pelo descumprimento de obrigações fiscais.",
+  "dívidas": "Valores em aberto devidos pelos contribuintes ao Fisco.",
+  "Venda de tecnologia": "Operação comercial envolvendo a circulação de bens e serviços tecnológicos, historicamente alvo de complexas discussões fiscais.",
+  "imposto extra": "Adicional de tributação que incide sobre produtos específicos, muitas vezes relacionado a bebidas alcoólicas.",
+  "Taxa de coleta de lixo": "Tributo municipal cobrado em razão da prestação específica e divisível de serviço público de coleta de resíduos.",
+  "Consensualismo": "Abordagem que prioriza a solução de conflitos por meio de acordo entre as partes.",
+  "Taxa de coleta": "Tributo cobrado por municípios em razão da prestação efetiva ou potencial de serviços públicos específicos e divisíveis de coleta de resíduos.",
+  "Insegurança jurídica": "Falta de previsibilidade e clareza nas leis, o que dificulta a interpretação e a aplicação correta das normas tributárias.",
+  "Concessionárias de energia elétrica": "Empresas autorizadas pelo Estado a prestar serviços públicos de fornecimento de energia.",
+  "Tributação menor": "Redução da carga de impostos ou contribuições incidentes sobre uma atividade ou operação.",
+  "Seguro garantia": "Modalidade de garantia aceita para garantir débitos em discussão com o Fisco.",
+  "Fiança bancária": "Garantia prestada por instituição financeira para assegurar o pagamento de obrigações tributárias.",
+  "Suframa": "Superintendência da Zona Franca de Manaus, autarquia federal ligada ao desenvolvimento regional."
  },
- "atualizado_em": "2026-12-05T14:38-03:00",
+ "atualizado_em": "2026-12-06T14:35-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
