@@ -1,6 +1,663 @@
 {
  "itens": [
   {
+   "id": "145d2df1f7e42b0f",
+   "titulo": "Governo Lula aumenta de 20 para 25% imposto de bancos e fixa novas taxas para big techs e super-ricos do agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRZ01rQUJ0YXpnaXgwaUw0TjdDYllCQlBGeFRMRXhQc3QzTHVOdk1xLU5CTEhYUlZjN2hCZVZNcWtlU05sZUduSFo4M1JrR2Y2eGJuRkE1T1U?oc=5",
+   "veiculo": "www.plantaobrasil.net",
+   "trecho": "",
+   "data": "2026-12-07T18:29-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Governo Federal",
+   "resumo": "Segundo a manchete, o governo federal promoveu um aumento na alíquota do imposto incidente sobre os bancos, elevando o patamar de 20% para 25%. Além disso, foram fixadas novas taxas direcionadas a big techs e ao setor de super-ricos do agronegócio.",
+   "pratica": "Na prática, a medida altera a carga tributária incidente sobre as instituições financeiras e introduz novos custos fiscais para grandes empresas de tecnologia e produtores do agronegócio de alta renda, exigindo revisão no planejamento tributário desses setores.",
+   "termos": [
+    {
+     "termo": "alíquota",
+     "explicacao": "Percentual aplicado sobre a base de cálculo para determinar o valor do tributo devido."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1528cdc37a0626de",
+   "titulo": "Reforma: NF-e e NFC-e ganham novo leiaute com ajustes",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oM3RsS2hlUFZBQjg2Zjg3OVU4WlNkY2ZfU2MtUTVLc2lfclNlWTRlSl9ZMF9Rb2RFcEJENnVONGdMdHRERk5rU3hjd3EtUzRfazFCSm82bk5NSzBGcTVZaUJoMUpvUQ?oc=5",
+   "veiculo": "IOB Notícias",
+   "trecho": "",
+   "data": "2026-12-07T18:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária trouxe alterações e um novo leiaute para a Nota Fiscal Eletrônica (NF-e) e a Nota Fiscal de Consumidor Eletrônica (NFC-e). A atualização contempla os ajustes necessários decorrentes do novo contexto normativo.",
+   "pratica": "Na prática, empresas e profissionais da contabilidade devem adaptar seus sistemas de emissão para atender ao novo leiaute das notas fiscais exigido pelas mudanças da reforma.",
+   "termos": [
+    {
+     "termo": "NF-e",
+     "explicacao": "Documento digital utilizado para registrar operações comerciais de circulação de mercadorias."
+    },
+    {
+     "termo": "NFC-e",
+     "explicacao": "Documento digital emitido para registrar vendas ao consumidor final de forma eletrônica."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "22e3483bfda5bd90",
+   "titulo": "Liminar afasta IBS e CBS da base do ICMS durante a transição da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeURTcjMxWkNkV3oybUFsM1NvQnpVdWo2VkVrRmlrQjNnMmJTUTBsNnRzeWVMMDF3VFI2OURTU0VBSE44TWlqNkM4Z1Z3dWFPUDhabENGTUVweUlBLUQtYWxSdVFFZnVXRW44bXoxc0JaUGNkSjZMMDFmS3p6ZGpoY2tZUTZZZEFfSTI5Vy1EeFF6YWdYR3I2U21Sc00zazFrYllaS1BSVmpadm4zcnRnSERVYw?oc=5",
+   "veiculo": "Debate Jurídico",
+   "trecho": "",
+   "data": "2026-12-07T18:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, foi concedida uma liminar para afastar a inclusão do IBS e da CBS da base de cálculo do ICMS. A medida aplica-se durante o período de transição da reforma tributária. Como o texto original não fornece mais detalhes, trata-se de um resumo prudente baseado exclusivamente no título.",
+   "pratica": "Na prática, a decisão abre precedente para que empresas questionem judicialmente a cumulação desses novos tributos na apuração do ICMS enquanto durar a transição.",
+   "termos": [
+    {
+     "termo": "Liminar",
+     "explicacao": "Decisão judicial provisória concedida em caráter de urgência."
+    },
+    {
+     "termo": "IBS e CBS",
+     "explicacao": "Novos tributos sobre o consumo criados no âmbito da reforma tributária."
+    },
+    {
+     "termo": "Base do ICMS",
+     "explicacao": "O montante sobre o qual se aplica a alíquota do Imposto sobre Circulação de Mercadorias e Serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5793868a71af5ae2",
+   "titulo": "Governo propõe novo ajuste fiscal com alta de imposto para 25% bancos e agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUzVZZjVYbER5YldNLVN0MjJhQk9YWklmcmc3Zld1dnJ2Y2dNdnd5dUNvdVcwVHRtZURQb09rYmZjb0FwR2t1bGc0bklIT2JkZUNYZUF1YWxsSWhmTzZPOWxIV3JQNFBaNjRHSGZ0QTQyajRBWVN3a3MzUEVVMDBPY3hSMklBTllMWHRBaDJLdmE0Z2lLcGNkRTRvNTd5aGVWU2pUWkRRd2k3aXdjelI1ek1fSFctTlVEUWt6QkFkdy0?oc=5",
+   "veiculo": "Paraná Urgente",
+   "trecho": "",
+   "data": "2026-12-07T17:57-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo propôs um novo ajuste fiscal que prevê a alta de impostos para 25% voltada a bancos e ao agronegócio. A medida integra discussões sobre finanças públicas e tributação setorial.",
+   "pratica": "Na prática, caso a proposta avance, empresas dos setores de bancos e agronegócio devem se preparar para uma possível elevação da carga tributária. Contadores e advogados devem monitorar os desdobramentos legislativos da medida.",
+   "termos": [
+    {
+     "termo": "ajuste fiscal",
+     "explicacao": "Conjunto de medidas adotadas pelo governo para equilibrar as contas públicas, muitas vezes envolvendo aumento de tributos."
+    },
+    {
+     "termo": "alta de imposto",
+     "explicacao": "Elevação da alíquota cobrada sobre determinada atividade ou setor econômico."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "33c64e7be0dacb90",
+   "titulo": "COM DÍVIDA DE 83,7% DO PIB: Governo prepara aumento de imposto para bancos e agronegócio e trava para gastos",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEtiM19JbG0xTzZSYTNEM1pJTUsxMVg2dVY0ZnFHUWluUl9WLXJSMmI5YnlBOFFxNjc0TXI5RUpSZGFHNW9oU05kQ1NRT1I1Z1pPV0p3RGxSdWUzRHFpMzVvQ1lMR0ZuVmVJeWFXeWZOVElfSThhNTFvU2FsZEszTmRTbFVtQmNjUmNJR1g3Y1Q1Uzlna2pzN1ZTeW9fZHJ6NHREdVdSU0dqR3IwOXVaODVoVG1fTXpnWHJpaWg2LWNyMVA2WFZiSTljU0ZVYjg?oc=5",
+   "veiculo": "Blog do BG",
+   "trecho": "",
+   "data": "2026-12-07T17:51-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo prepara um aumento de impostos para bancos e o agronegócio, além de travas para os gastos públicos, em um cenário de dívida de 83,7% do PIB. Trata-se de uma movimentação voltada para a área de finanças públicas e tributação.",
+   "pratica": "Na prática, empresas dos setores de bancos e agronegócio devem monitorar possíveis propostas de majoração tributária para antecipar impactos no planejamento financeiro e fiscal.",
+   "termos": [
+    {
+     "termo": "PIB",
+     "explicacao": "Soma de todas as riquezas produzidas pelo país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0c2575cc3901eb29",
+   "titulo": "Após 27 anos, Estado terá de devolver R$ 45,6 mi a empresa por cobrança de ICMS",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcVBYWEs5bU1QVEZJdHdJVWdMaFB5U2hZX3E4UzN6LUNwdXZuWEZBNk9GVjN0LXItVlZjMjkyN0hNeEJLNVNiVG01MjZaVW12V3F2dlZoN1lST2JBWVNhcC1BS1dZaGtyck04cWk1M1FLUTlmZlpWRHgwME1jY2RncU83VUthX2ZmWGZBNFJDTk1BUTRQQUExWnF6TVU3ZHlrYkRtUU5CbzRScWJSUzdLQm5OSDN6b2NSVWFtUmhB?oc=5",
+   "veiculo": "Campo Grande News",
+   "trecho": "",
+   "data": "2026-12-07T17:45-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Estado foi condenado a devolver R$ 45,6 milhões a uma empresa após 27 anos de litígio envolvendo a cobrança de ICMS. A situação evidencia a longa duração de contenciosos tributários judiciais sobre o imposto estadual.",
+   "pratica": "Demonstra a relevância estratégica de teses voltadas à recuperação de créditos tributários pagos indevidamente, embora reforce a lentidão histórica do contencioso judicial.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre a Circulação de Mercadorias e Serviços, de competência dos Estados e do Distrito Federal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a8d8fc75fed703ef",
+   "titulo": "STF pode adiar a reforma tributária? Entenda a controvérsia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjlqcEsxMEZpNVJybk9JcGVVb3UtcXBwdE11ZTVSMDk2QXVNaUhZcUhKZE00c3NVUnROZl9xbkRMdzhQcEVxZ3lsMkZQRlhyNUZ0R2JZbjZ1bE5wT3oyZlFzMklvUlZMOFJoRkxGLTJjLVNBUUkwdXFNQlR6VXg2R3pIczdMRlo4eHd0UzcwWjc3Z19Wb2VLV0pLU2RqQllGZzFB?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-07T17:41-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal pode debater o adiamento da reforma tributária. A discussão aponta para uma controvérsia jurídica em torno dos prazos e da implementação das novas regras.",
+   "pratica": "Na prática, a incerteza jurídica exige que empresas e profissionais redobrem a atenção no planejamento estratégico para a adaptação ao novo sistema tributário.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "eab4c94230d771e0",
+   "titulo": "CBS em 2027 muda o caixa de frigoríficos e cooperativas",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHcwMmk3c04xWHhOVkk5Zl9yQWt5cFFYMUM4LWtZOU9uMHJxMmd6WHdCUDd4MTFkaVBzQ1dSSndSMmdTaHM2QzZfVTkxMlhNNkZjVnE0bHRuVUhhdUZmUkdFeGhBZ3ZwUFd4VzhvZ0JNZWY4aU1VZ2tkNEN4a2VfYXFOcXRpbWwtWXlINHkybnJzTDln?oc=5",
+   "veiculo": "SpaceMoney",
+   "trecho": "",
+   "data": "2026-12-07T17:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a implementação da CBS em 2027 trará impactos diretos sobre o fluxo de caixa de frigoríficos e cooperativas. Trata-se de uma projeção sobre os efeitos práticos da Reforma Tributária nesses setores específicos.",
+   "pratica": "Na prática, empresas e cooperativas do setor frigorífico devem revisar seu planejamento financeiro e operacional para se adaptarem à nova dinâmica de caixa decorrente da introdução da CBS.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma dos tributos federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d2e24aa5ce370ff6",
+   "titulo": "Corinthians chega a seis meses de atraso em acordo e mantém risco de perder desconto de R$ 600 mi",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSXhiM2J2Wk1PUEJPVDZ1WkJVZlJxWXplbE9IdmhQanZhR0RyUEJOUGQ0X2E4V1poNFo4WEc0am9yUmJzWTlzWUx5TkVCZ2daMnlwWV9nVXBDT1hSQjF2ZGNocnlPdGFWUFVSVVJyblBSTFppcHZBcWdIaVdOVkpXanpoZE95ZWlRd0VfRzQzZ1Rvc2pIX0ZYTXVWaEU5LXEwYmxiZXp4MnoxZnFHQ0VBY0U5SERaNk5kbjBDX01XMXFWdTB3bUVWRHRxaF8tQVhTNmM1WHBFNEZYRS1HNWN0MXFEYnBTVjEycGxIbWZkSC1pRWRQU1FIOHZsWGN2MTFGM1VFYXNWMlNnZGfSAYsCQVVfeXFMTkl4YjNidlpNT1BCT1Q2dVpCVWZScVl6ZWxPSHZoUGp2YUdEclBCTlBkNF9hOFdaaDRaOFhHNGpvclJic1k5c1lMeU5FQmdnWjJ5cFlfZ1VwQ09YUkIxdmRjaHJ5T3RhVlBVUlVScm5QUkxaaXB2QXFnSGlXTlZKV2p6aGRPeWVpUXdFX0c0M2dUb3NqSF9GWE11VmhFOS1xMGJsYmV6eDJ6MWZxR0NFQWNFOUhEWjZOZG4wQ19NVzFxVnUwd21FVkR0cWhfLUFYUzZjNVhwRTRGWEUtRzVjdDFxRGJwU1YxMnBsSG1mZEgtaUVkUFNRSDh2bFhjdjExRjNVRWFzVjJTZ2Rn?oc=5",
+   "veiculo": "ge",
+   "trecho": "",
+   "data": "2026-12-07T17:29-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Corinthians atingiu seis meses de atraso no cumprimento de um acordo, mantendo o risco concreto de perder um desconto expressivo de R$ 600 milhões. A situação evidencia os riscos jurídicos e financeiros associados ao descumprimento de avenças envolvendo passivos expressivos.",
+   "pratica": "Na prática, ilustra para advogados e contadores a criticidade do rigor no cumprimento de acordos de transação tributária ou de grandes dívidas, cujo inadimplemento pode rescindir os benefícios fiscais e negociais obtidos.",
+   "termos": [
+    {
+     "termo": "Acordo",
+     "explicacao": "Ajuste negociado para a quitação ou regularização de débitos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "90f837c511432dda",
+   "titulo": "Gasolina e diesel podem subir até R$ 0,72 em 2027 - BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MWWQ0YUhXcnF0UldkbkhwbVZXYkVGcDg4ZkVPM0I4MUxjY204U2hrNkxGM0ZXSXZzcXctS0JFNTdWcGUtZk50YklsV2IzZmsyWGNaSFNON1Job0x2WE1XR2xIdnA3ZnZHSHJZZjVIMTVhYWc?oc=5",
+   "veiculo": "BNT - Boca no Trombone",
+   "trecho": "",
+   "data": "2026-12-07T17:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, existe a possibilidade de alta nos preços da gasolina e do diesel em até R$ 0,72 no ano de 2027. A informação repercute expectativas de impacto financeiro sobre os combustíveis.",
+   "pratica": "Na prática, a variação prevista pode impactar diretamente o planejamento financeiro e a logística de empresas e contribuintes que dependem do transporte.",
+   "termos": [
+    {
+     "termo": "Gasolina e diesel",
+     "explicacao": "Combustíveis cujos preços e tributação são frequentemente monitorados pelo mercado e pelo setor de transportes."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b83a91a10a2d4bc3",
+   "titulo": "CBS: indefinição da alíquota preocupa empresas para 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEpZZUNjSFY4NnFkbVE3ekgwYXQ2akRxNG04WElaWXZFWmFuVl9hdm83WTdlbUtZNHoyTDE5eVNZVWhvZThyT2tBSHdiNFhhbmRrRjRtNW5sUDJLM3VDMWxZN0tLWmlkbnpGZkNGY0xjYWl5UnhkSTJtMXUyTExPeW1hN0VmSk5FUkpBdjlzYl8yUQ?oc=5",
+   "veiculo": "BPMoney",
+   "trecho": "",
+   "data": "2026-12-07T17:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a indefinição em torno da alíquota da CBS gera preocupação entre as empresas com vistas ao ano de 2027. O cenário reflete a apreensão do setor corporativo diante de futuras regras e custos da nova tributação.",
+   "pratica": "Na prática, a ausência de uma alíquota definida dificulta o planejamento financeiro e orçamentário das empresas para o horizonte de 2027. Contribuintes e profissionais devem monitorar o tema para ajustar suas estratégias de conformidade assim que houver novidades.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7b9affa9b9fbb96c",
+   "titulo": "Crescimento em marketplaces esconde armadilha de margem",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT1dlczlVVm80Z1pxZTd6SlJMUHdlTFdHQTR6bTJuU0hIdk9FbFNEbExlVy1TbzFjcHpWSHZEVU1GbWdVWmxobjVlUHpVRi1YbVhXeW9oVmdLUlp6cTRJeFlFcXd4OWp5c2pSS1ZHMFRrOVdkX2RnZ3A3b21wUXNxekxuX0J1allZbFg2NUdqNDZ0UlhNM0UxVWpQcFdPSGtoYWE2MzdrdEFhTVhyWlBhRXJNcV9sZmhoREJxVUV1d2kzZXpjbDJueFhfN0Z1X3BTR2x4QXZPM2xkZWlMeGlmTnptUHlwNDRqN1J1TXlKcw?oc=5",
+   "veiculo": "Portal UAI",
+   "trecho": "",
+   "data": "2026-12-07T17:19-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o crescimento das vendas em marketplaces pode esconder armadilhas relacionadas às margens de lucro dos contribuintes. A discussão alerta operadores do comércio eletrônico sobre os riscos fiscais e financeiros envolvidos nessa modalidade de negócio.",
+   "pratica": "Na prática, advogados e contadores devem intensificar a revisão das margens de lucro e dos custos tributários incidentes sobre as operações realizadas em plataformas digitais para evitar surpresas fiscais.",
+   "termos": [
+    {
+     "termo": "Marketplaces",
+     "explicacao": "Plataformas digitais de comércio eletrônico que intermediam transações entre lojistas e consumidores."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d962b898e4f5b32a",
+   "titulo": "NF-e terá 14 novos eventos para IBS e CBS em 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZG5HVkI3WmxicmFTbndVUDBKVmhLcGw5bUFsci1yNnpxODVod0pxQ19HXy1qQ0s3UUp6X244eGVzRHBNUWg5OFZ5UXdXcXZpTUpfWnk0aVZMMHctV1RMMldMR2dVYTFmemRzeFE1SVI3MmJtSTRDcFZCd19IRFJPbzFjN05HdF9ISDdrZjNib0RiT1BaRE9HaG1B?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-12-07T17:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Portal Contabeis de 07/12/2026, a Nota Fiscal Eletrônica (NF-e) passará a contar com 14 novos eventos voltados para o IBS e a CBS a partir de 2027. A medida prepara a infraestrutura digital dos documentos fiscais para a nova realidade da tributação sobre o consumo trazida pela Reforma Tributária.",
+   "pratica": "Na prática, empresas e profissionais da contabilidade precisarão adaptar seus sistemas de emissão e gestão fiscal para processar esses novos eventos do IBS e da CBS até 2027.",
+   "termos": [
+    {
+     "termo": "NF-e",
+     "explicacao": "Nota Fiscal Eletrônica utilizada para registrar operações de circulação de mercadorias."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado no âmbito da Reforma Tributária."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e739bb9eed958f8f",
+   "titulo": "Por que a transição da CBS desafia os estoques de medicamentos",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEMxRTZrT05MOUNla25kVVRSQXVGVXZTTm9qQ2RJU0p4cG9WS0ZzZFBocm5CeFVDZllyb2dPWkROQ1pieFZSVlRsRUFCMWRJR0ZsTXVuUi05bW8tR3ZBdHBTbUZmMXBESVljY3EtSWt4ekhrRGt5b0pBQzQzUS1GaElOUGtzdHlzME9CSk9KSWd4ZzY1OHZUejFfVUtobWlUaHQtckduSQ?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-07T16:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a transição da CBS apresenta desafios específicos para a gestão dos estoques de medicamentos no contexto da nova tributação. O debate envolve as complexidades práticas que as empresas do setor farmacêutico enfrentam com a mudança do modelo tributário.",
+   "pratica": "Na prática, exige que profissionais e empresas do setor farmacêutico monitorem com atenção as regras de transição para evitar impactos financeiros indesejados na gestão de seus estoques.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da Reforma Tributária para unificar tributos federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "710b1787aaa618e5",
+   "titulo": "Receita Federal muda regras do CPF e quem já tem nova identidade terá de pedir outra via para corrigir dados",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ1FhZVN5dVVJdXB6UmlnU0N0RXhkdWNSc3ItMHNmeG9wb3pVODlkM1pQMDNhb0ZTQXQ2d2Etc3ZuRk9RN1BXQlN6TjJFSExtVUh2Q0hEWldZSU1pWHlBcW9yaU1RQ3lkTlV3by1IUHVwX0N3ME04X3hBVk84Zk5ZLWJUeF9RQ2I5Rzg3dDduUU4zUE5CaXR0MmFPRjRRbC14ZzdiZ21KYWxWM29pNEpZM2c2QzVjWndyQ1NKTldoM0ZQczRMSThJYUxaR29WWEczbXF5dUtMWGRZNGJySkRlRk1fUzFxUHQz0gHoAUFVX3lxTE9nUWFlU3l1VUl1cHpSaWdTQ3RFeGR1Y1Jzci0wc2Z4b3BvelU4OWQzWlAwM2FvRlNBdDZ3YS1zdm5GT1E3UFdCU3pOMkVITG1VSHZDSERaV1lJTWlYeUFxb3JpTVFDeWROVXdvLUhQdXBfQ3cwTThfeEFWTzhmTlktYlR4X1FDYjlHODd0N25RTjNQTkJpdHQyYU9GNFFsLXhnN2JnbUphbFYzb2k0SlkzZzZDNWNad3JDU0pOV2gzRlBzNExJOElhTFpHb1ZYRzNtcXl1S0xYZFk0YnJKRGVGTV9TMXFQdDM?oc=5",
+   "veiculo": "GMC Online",
+   "trecho": "",
+   "data": "2026-12-07T16:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete do GMC Online de 07/12/2026, a Receita Federal mudou as regras do CPF. Com isso, quem já possui a nova identidade precisará pedir outra via para corrigir dados cadastrais.",
+   "pratica": "Na prática, contribuintes que já emitiram a nova identidade precisarão solicitar uma nova via junto ao órgão competente para adequar suas informações cadastrais.",
+   "termos": [
+    {
+     "termo": "CPF",
+     "explicacao": "Cadastro de Pessoas Físicas administrado pela Receita Federal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e91e17c018f7eba0",
+   "titulo": "Procurador-geral do MPC-PE ministra curso sobre Reforma Tributária para equipes da Sefin-RO em Porto Velho",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUFgzQVBrNTVVbVQzOWg0Z2lIeUdzMEVORzRmdERHdUQzZzVWdno0TG9QUjNSSk9xWThiS3pVUDZxMzE2YlRXYnQxNk56UmJJRDRURGgyV3JXQ21EOWhqTG5rOEt1WFdqdFlxc1lYbWl3Zy1kNlg4bWFTWGoxMFE1Wm04ckF0XzJ0VEk4OFRESUxwc2Fic1RvQU9lVm5MTDM1ZkthRThncndkYnVCbXlMZGhmMEFQdUN5TnRneWJBVnc3aEtuNWQ2TDgxaU1CWFBSM1hlUVg4YkI4d3NVNDZQY3VjYw?oc=5",
+   "veiculo": "Extraderondonia.com.br",
+   "trecho": "",
+   "data": "2026-12-07T16:34-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Sefin-RO",
+   "resumo": "Segundo a manchete, o procurador-geral do MPC-PE ministrou um curso sobre a Reforma Tributária direcionado às equipes da Sefin-RO em Porto Velho. A capacitação abordou as mudanças trazidas pela reforma no âmbito da administração pública e fiscal.",
+   "pratica": "A iniciativa indica que os órgãos de fiscalização estadual estão buscando alinhar suas equipes para as novas regras e impactos da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de tributos do país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "149ef9d35c798e98",
+   "titulo": "Reforma tributária no tranco",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGxlYldQbGdoZl9PZlZ6elRCeDBVYTFXLVhsNll1V2hrV0c2QktHUXpIOTVkXzJSRDFKdmtqTTQtQ0xSUTFBT2VMR2Y3QldfQnU3R19PNUl2cGMzTXg3Z2c1bmdCOGxWdGVFWC1vMmpwajZYcnQyeC1UX2tTQXpnM3k2U2pRT0ZNMzRVQ0FGMnNFODVLeG1aQl9PeGNONndydWN1MUxR0gGrAUFVX3lxTE9LdFhhSFZYRERyRzE0eURlM1oyZE9wMHVFWENzWlFlYng3NnBNUVNBVjNZalphXzNFMmUyelJXTlloRnIwVUhqQ0VHYVA4aFEwOUl6WVo3WHQ1b2tpcmRCR3R6alBDZmczWVJLdDF2eU5uNEVzd29YUm16OHRrdUlmaUxacHYwRDI5RF9wTlEzZTZQUnJ5UTRzTzNXZmJhVDYwT1FUSnFlRkp5bw?oc=5",
+   "veiculo": "Correio Braziliense",
+   "trecho": "",
+   "data": "2026-12-07T16:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do jornal Correio Braziliense, a regulamentação da reforma tributária avança em ritmo acelerado no final de 2026. O andamento das pautas legislativas exige atenção redobrada dos operadores do direito e da contabilidade diante das novas regras do sistema.",
+   "pratica": "Na prática, empresas e profissionais devem intensificar o monitoramento das discussões legislativas para antecipar os impactos operacionais das novas exibições normativas. A adaptação preventiva é essencial para garantir a conformidade e evitar distorções na apuração dos futuros tributos.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais destinadas a modificar a estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1e639d840f29ce8e",
+   "titulo": "Deputados votam mérito do aumento do ICMS para 19%; tema divide opiniões",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0FOODFjVWYxNDdvX0RRTUJsOXQ4SHpod2xVa2lvTTY2MW1kZFpvdnp5SUxCbWtvdjFjSEo0U0tCUXZPRXpFNEpPQUpGVnFrUHk3engxSnBZeEJIUjdMSEJ1cVU4dE1xV3haWmZBblN1eHdGNVoxMl9qN3otcWFfUldPckVIZzdJdUVtUW1fSHZjeVB1VEExQW81bkRaclE5dTFVSFhlNmwyM2RJUWlENXluOXDSAbgBQVVfeXFMUFdjcnRFSXVySHFoV0l6SDRyZmEzMURtRFhsUVExLVNNT0FRbi1veEhIY0RWNVNOTDk5WFJqVVd6Nld1Z0ZoWFp3TXFBc1BzRkFvWWtUa2dsRlloOFEzTEsxbXZBVlFQdEQtVHdOX0lQMXRvQnk5UDJxX2NRbjZMaWNOcEpCZXNJYXVjZUpEY1RFQzRoTnZGSjU4REtGOWFpQm51eW41SldHMHJlcjVvOVhNU2pCc19aZQ?oc=5",
+   "veiculo": "Top Mídia News",
+   "trecho": "",
+   "data": "2026-12-07T16:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, deputados estão votando o mérito do aumento da alíquota do ICMS para 19%. O tema tem gerado divisão de opiniões no cenário legislativo.",
+   "pratica": "Na prática, a alteração da alíquota pode impactar diretamente a carga tributária sobre operações relativas à circulação de mercadorias e serviços no estado.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência estadual."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6aa7ba6751209874",
+   "titulo": "Reforma tributária exige planejamento das empresas para mudanças a partir de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTlo2RU01OEI3bkFBZE1BTHExdW5jNlFIUXRBX3BfTEZjZTQyNFpiSnJ3S1ZqeEJQendWYmx5VGRCd2E1VGNyNTB6dFYzSVp2aXJwTXlxYmhMdlpjV3NFbzdCbFpEdHZDbEVTTnhOUVVqYWViYWlRXzJfX3hYZWRoZ2Y2MHVMazI4VTBQaGNPcURsd0xDX2J4d1NzcHRNdDBXdms5NE13ZTQ2N2pIYTU5a2hESQ?oc=5",
+   "veiculo": "Leouve",
+   "trecho": "",
+   "data": "2026-12-07T16:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária exigirá que as empresas realizem planejamento para lidar com as mudanças previstas a partir de 2027. O alerta destaca a necessidade de preparação prévia frente às novas regras do sistema tributário.",
+   "pratica": "Na prática, os contribuintes e profissionais devem antecipar estudos e estratégias fiscais para se adequarem às futuras exigências da reforma e evitar impactos negativos na operação.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Alteração profunda nas regras de cobrança de impostos no país."
+    },
+    {
+     "termo": "Planejamento",
+     "explicacao": "Organização prévia das atividades empresariais para otimizar a carga tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "23e095b5dd3d573d",
+   "titulo": "Pacote do governo prevê decreto presidencial para taxar títulos como LCI e LCA com IOF",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW8xemRXOTVjMmp3blFqNXVNTElvTEhobE1VVlNaUk5YVUx6T1NPZFdIMmx4UEZxd0xZTFpVZkF1QnAxVzNETmNDaTh3cklISGh0dG1HXzhwbXlPLUFrSncxTmFsZmhSbE1Tc1NwS3pEUHdSSFJkN0ZGRjdvc2NCT3Q2U1Q0UktYNzVRQmoxeldPcUJIZFg2dUIydUc4ekd3VGt2ekVYVlJta2FrdTdweDE2eFZzQUw1dXduYQ?oc=5",
+   "veiculo": "avozdocampo.com",
+   "trecho": "",
+   "data": "2026-12-07T16:11-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Governo Federal",
+   "resumo": "Segundo a manchete, um pacote do governo prevê a edição de decreto presidencial para instituir a cobrança de IOF sobre títulos de renda fixa que atualmente são isentos, como LCI e LCA. A medida faz parte de discussões sobre novas frentes de arrecadação fiscal pelo Executivo.",
+   "pratica": "Na prática, caso o decreto seja publicado, a incidência de IOF sobre LCI e LCA poderá reduzir a rentabilidade desses investimentos e alterar as estratégias de alocação de recursos por parte de contribuintes e investidores.",
+   "termos": [
+    {
+     "termo": "IOF",
+     "explicacao": "Imposto sobre Operações Financeiras incidente sobre créditos, câmbio, seguros e títulos."
+    },
+    {
+     "termo": "LCI",
+     "explicacao": "Letra de Crédito Imobiliário, título de renda fixa ligado ao setor imobiliário."
+    },
+    {
+     "termo": "LCA",
+     "explicacao": "Letra de Crédito do Agronegócio, título de renda fixa vinculado ao setor agropecuário."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0994ccad4dff47e3",
+   "titulo": "Alíquota da CBS para 2027 está na pauta da CAE do Senado nesta terça",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3YwVHFQaXBKUTNmMU1rQVdVY3Z5WkNSZGVES2FEcW9kN0o0VDNOaTZYUGhKdmszRXBYanNEZzNvYkZVRGVtcmYwT2pmckRudnJYSWVzV2NZcldyVURScHptMXhjRjJWUUNmVWRtUks4TE5LeTZhbFNLYnFsa3BrVnc5bkVoXzRCRHdub3hLcXdYdnFsM2h5YWRZZWhlSUJRRnNuRzlyNTExOU45NERiOQ?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-07T16:06-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, a alíquota da CBS para o ano de 2027 está na pauta da Comissão de Assuntos Econômicos (CAE) do Senado nesta terça-feira. O tema central envolve discussões legislativas sobre a implementação dos novos tributos decorrentes da reforma tributária.",
+   "pratica": "Acompanhar os debates legislativos permite que profissionais e empresas antecipem possíveis impactos na carga tributária e se preparem para as exigências da nova tributação sobre consumo.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, o novo tributo federal criado pela reforma tributária para unificar PIS e Cofins."
+    },
+    {
+     "termo": "CAE",
+     "explicacao": "Comissão de Assuntos Econômicos do Senado Federal, responsável por analisar matérias de natureza econômica e tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6f959f5f0dd70cd6",
+   "titulo": "Produzir no Paraguai nem sempre significa economizar para vender no Brasil - A ZF de Manaus como alternativa",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWlVFODJqOHhoVzJYNmpPdFdDV1dqb3ZiZU5ndHR1ZU5qdENxWk5fQ3NqMnNIcVFfeFRTazdLRHh1VktOa3JWdHVxYklyRXFmUk5kQ2lMY0J3el9PLWdYNkp0RWV4RkFDd0kxWFJZdHFhUlNDaFczV202ZzZjWjFhUFYyenplamRtQThMdkRseU9EN3BqcFdVNl83OW93bmt5dW1zR2NXaGtqVlhIbDVJMkNWVzFSektBV1J1TXpuTmNLZzA5b0xsdVhHbHlSQ3RTSHBDQ2VhMy1HUQ?oc=5",
+   "veiculo": "Conexão Tocantins",
+   "trecho": "",
+   "data": "2026-12-07T16:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete, produzir mercadorias no Paraguai nem sempre resulta em economia tributária para a comercialização no mercado brasileiro. O título aponta a Zona Franca de Manaus como uma alternativa estratégica viável nesse contexto.",
+   "pratica": "Na prática, profissionais e empresas devem reavaliar suas estratégias de planejamento tributário e locacional ao comparar custos de produção estrangeiros com os incentivos fiscais nacionais disponíveis.",
+   "termos": [
+    {
+     "termo": "Zona Franca de Manaus",
+     "explicacao": "Modelo de desenvolvimento econômico que oferece incentivos fiscais para atrair empresas para a região."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "655379f6e2f2aa8b",
+   "titulo": "Receita fixa presunção de 32% para SaaS no lucro presumido",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2t4UTRGTEs1aE5IUGxQT0ZKaWlwMjVKbWFSTzF5WHEyRDhUbjF1bHVMX05WTm1mYWwyOG5vS2g3QkUwQVpUdkIwNF8yMEt3ZDh3YlFKckNOdXBJODIyYVRObFJGal9iVG5NbFZid2p4SjZPLV9sMzlHa1FQdExSN2dXWVU4Qk9fZmRUenVfQTN0dnFJVF9iUzJGTXBZQkpScHpzNQ?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-12-07T16:00-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Imposto de Renda",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal fixou a presunção de 32% para empresas de SaaS (Software as a Service) adeptas ao regime do lucro presumido. A medida impacta diretamente a forma de apuração de tributos para esse modelo de negócio tecnológico.",
+   "pratica": "Na prática, a definição do percentual de presunção orienta advogados e contadores na correta apuração de tributos federais para empresas de software, trazendo maior segurança jurídica ao setor.",
+   "termos": [
+    {
+     "termo": "Lucro Presumido",
+     "explicacao": "Regime de tributação simplificado em que o imposto é calculado sobre uma margem de lucro fixada por lei."
+    },
+    {
+     "termo": "SaaS",
+     "explicacao": "Modelo de comercialização de software como serviço, geralmente por meio de assinaturas na nuvem."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c7b7ca264b4ea3d0",
+   "titulo": "Reforma Tributária no Lucro Real: créditos, incentivos e caixa",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUWZZRkM4QW1SbUlhVnROaG45S1JrU0NPT0dDMjdHTHpLZy1vZ04tTE1FYlNzUmZKdGFvM0VGbThFNUFLMFE1ellZc2FCNmpIOEdzMThwVTlWbnZaUjZqRU1sMTFWbkhGaXduWDAyZXVLNFo4QXh5NkRkZGljTVFKUlBHTlNlaFR6d0RVbmF2NGFnTWM?oc=5",
+   "veiculo": "Serasa Experian",
+   "trecho": "",
+   "data": "2026-12-07T15:54-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o tema em debate envolve os impactos da Reforma Tributária no regime de Lucro Real. A discussão aborda questões fundamentais como créditos, incentivos fiscais e a gestão do fluxo de caixa das empresas.",
+   "pratica": "Na prática, profissionais e contribuintes sob o regime de Lucro Real devem acompanhar os desdobramentos da reforma para recalcular créditos e planejar o impacto financeiro em seus caixas.",
+   "termos": [
+    {
+     "termo": "Lucro Real",
+     "explicacao": "Regime de apuração do Imposto de Renda baseado no lucro efetivo da empresa."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "528c60694a10a226",
+   "titulo": "Nota Técnica da Reforma Tributária flexibiliza regras da NF-e na transição",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORG5McjhsZmcyYWswak5vVU1VTW80ajJVWUxGdDFwZUZXNW5Hb1FaeHFUdHdPQVNtQnZfQ192N3V2YnZnQ3pSVUY0U0cwRzg3ZG5BYzY1LXVLblY2RnlCa0VlTm9hTFlHcm1TVjNxd29WQVIzRzJGX3M1VVhWYzhqb2FR?oc=5",
+   "veiculo": "Omie",
+   "trecho": "",
+   "data": "2026-12-07T15:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, foi emitida uma Nota Técnica da Reforma Tributária que flexibiliza as regras da Nota Fiscal Eletrônica (NF-e) durante o período de transição. A medida busca adaptar os controles fiscais às novas exigências do sistema tributário em fase de implementação.",
+   "pratica": "Na prática, a flexibilização tende a facilitar a adaptação operacional dos contribuintes e das empresas às novas exigências da Nota Fiscal Eletrônica durante a transição.",
+   "termos": [
+    {
+     "termo": "NF-e",
+     "explicacao": "Documento digital utilizado para registrar operações comerciais para fins fiscais."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural na legislação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "99f78e30590a7fd7",
+   "titulo": "Secretaria Fazenda define calendário de pagamento do IPTU 2027. Valor lançado é de R$ 34,5 milhões",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY3RXa292b2U3Zktna3VvbGJvTkVjcWs5UDRaR0VNbndhalJfZERxV3k0ODJSR3NZUzhwa001ZXJVZ0x6RVA4VU5lVUFWWkluanA1V0lnbjU4aWh5cTlQdUh0RDgxUWhyc2R5OEZUUnFaMnpMLW1xWXloXzJJN2o5Y0JxR2FTZzRGSWhuU2s2YjBaNll1NlpsY3ZKQ3NVWEwyNHFUdTFwRWdLaTJKc3ZtNFM0LXhFYVRqZGgwNU9jcFdmeEdyQlE2VXpwcWdwWHN6azd5NjhDUQ?oc=5",
+   "veiculo": "Radio Fandango FM 102.5",
+   "trecho": "",
+   "data": "2026-12-07T15:42-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Secretaria Fazenda",
+   "resumo": "Segundo a manchete, a Secretaria de Fazenda definiu o calendário de pagamento do IPTU para o exercício de 2027. Além da definição das datas, foi informado que o valor total lançado do imposto municipal atinge a cifra de R$ 34,5 milhões.",
+   "pratica": "Na prática, contribuintes e profissionais da área devem atentar-se às datas estabelecidas no novo calendário para o adimplemento tempestivo da obrigação tributária municipal e planejamento financeiro.",
+   "termos": [
+    {
+     "termo": "IPTU",
+     "explicacao": "Imposto predial e territorial urbano de competência municipal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "45381a3b9b39473a",
+   "titulo": "Fachin atende Prefeitura de São Luís e restabelece regra do ISS na construção civil",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS0wyYWo3cWFPS2ZWU2dFQ1VTNEpCRkthSGR0LWVqemxTa1hjWWVEUjYyc3pNOHMxV0RseWZtd1BUaEh1amNVa1U2dHRSdi0yTmIzXy0xWll4OFRMZ3N1dmM4UjZNRVBjOGhOU1ZoRlJGWnNIc3huakt4NVZnN3g4TjdzNFdteHdhaE9vTlFQbkNBenRzRW9PX0xxaVIyTURuWVNncVUzV0gzN2p5YTFKYTR5dEFhLU1pdU8tUjdpel8xQm5WSnBNMWMxZ0NvY0F6RVE?oc=5",
+   "veiculo": "O Imparcial",
+   "trecho": "",
+   "data": "2026-12-07T15:41-03:00",
+   "tipo": "Julgamento",
+   "tema": "ISS",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Fachin atendeu a um pedido da Prefeitura de São Luís para restabelecer a regra do ISS aplicável à construção civil. A decisão afeta a forma como o imposto municipal é cobrado nesse setor na localidade.",
+   "pratica": "Na prática, a decisão altera as diretrizes de recolhimento do ISS para as empresas e profissionais da construção civil no município envolvido, exigindo atenção imediata às regras restabelecidas.",
+   "termos": [
+    {
+     "termo": "ISS",
+     "explicacao": "Imposto sobre Serviços, de competência dos municípios."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1bbb9d55e2032de6",
+   "titulo": "CBS: a menos de um mês da cobrança, mudanças em regras preocupam Sescon-SP",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUXJzSC0tS0tBU0NMRC1BcXVXakZYSmZmQ2l6dEE3OGgtWUt2MC1PcVY2T2RRRElONjA4dkJKTUdHdDFjQXVIQnZPS0JiZmFxdlJhdHdlUnVJYXZfbERWbGVpYk1qcHI1LS1vS0FDTGlSR2NnTE83bWhXenc4SjF5U2tKbjhMbkQ4NnpVaEp1dWxiNlFuemNrNlF4czNDcU1ZektmYWhKRDI?oc=5",
+   "veiculo": "Monitor Mercantil",
+   "trecho": "",
+   "data": "2026-12-07T15:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Sescon-SP",
+   "resumo": "Segundo a manchete, a menos de um mês do início da cobrança da CBS, mudanças em suas regras estão gerando preocupação na entidade Sescon-SP. A situação evidencia a apreensão dos contribuintes e profissionais quanto à segurança jurídica e à adaptação iminente ao novo tributo.",
+   "pratica": "Na prática, a proximidade da cobrança somada a alterações normativas exige atenção redobrada de empresas e profissionais da contabilidade e do direito para evitar falhas de compliance. É recomendável revisar urgentemente os procedimentos internos de apuração frente às novas diretrizes.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7f01f0a4b4dfad89",
+   "titulo": "Stock Options: STJ decide a favor dos contribuintes",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2FMSmhDRVh1NG4tN01xbUUtRzAtMXpDRmduU1Z5STN2Vkh1d3ZQbmZ6SWhUeHlwNFg2OC1KcHJpYXlrelhwcnhRaE13YW5vRTZLNUF4S1c4VHd6NkZtUkNIRTM0N1hNcy1pcTh0WWRER3hqU0hiU3FheC0wZEtSR1dyRUhaMHFMQjFB?oc=5",
+   "veiculo": "Portal Juristas",
+   "trecho": "",
+   "data": "2026-12-07T15:36-03:00",
+   "tipo": "Julgamento",
+   "tema": "Imposto de Renda",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete do Portal Juristas de 7 de dezembro de 2026, o Superior Tribunal de Justiça decidiu favoravelmente aos contribuintes em matéria de Stock Options. A controvérsia sobre a natureza jurídica dessa remuneração ganha desfecho positivo para os beneficiários na jurisprudência da Corte.",
+   "pratica": "Na prática, a decisão traz maior segurança jurídica para empresas e executivos que utilizam planos de opção de compra de ações, podendo impactar a exigência de tributos federais sobre esses valores.",
+   "termos": [
+    {
+     "termo": "Stock Options",
+     "explicacao": "Plano que oferece aos funcionários a opção de comprar ações da empresa após certo período e sob determinadas condições."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
    "id": "d7b9d717c285880e",
    "titulo": "Appy quer mais tempo para testar reforma tributária e se oferece",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR3h6Ty1Db3Ztd1lhTG9wQm82OW9wNUt0dG5BTEI3RVkwUG1ZQUQ1VXUyU29FLXh1eDF5dng1djJ6WmtnanhUck5lRG85ZE5UeXp4M1Y3cUZ5d0p3THdTVDR5em5TaHVRdHdBMzJKX2ptMTdGUXB1VFRFc0pqcmF2VjJn?oc=5",
@@ -30617,7 +31274,8 @@
   "2026-12-03": "No boletim de hoje, destacam-se a confirmação pelo Carf da cobrança de R$ 17 bilhões em IRPJ e CSLL contra a Vale, o que representa um expressivo contencioso administrativo fiscal, e as discussões em torno da Reforma Tributária, que envolvem desde ajustes nas regras da CBS e do IBS para reduzir a insegurança jurídica até questionamentos judiciais e institucionais sobre o cronograma de implementação e cobrança previstos para 2027. Esses assuntos importam porque evidenciam os elevados impactos financeiros para grandes contribuintes e os complexos desafios de transição e conformidade do novo sistema de tributação sobre o consumo no país.",
   "2026-12-04": "Nesta edição, destacam-se três importantes movimentações no cenário tributário. No âmbito do Supremo Tribunal Federal, a Corte acolheu argumentos da OAB e restringiu a aplicação de multa por distribuição de lucros e bonificações, limitando a atuação punitiva do Fisco. Além disso, o STF estabeleceu um prazo de cinco dias para que o Governo e outras autoridades se manifestem sobre a Reforma Tributária, enquanto crescem as chances e discussões sobre o adiamento de sua implementação para 2027. Por fim, a Lei Complementar 239 instituiu o crédito de Tântalo, impondo uma nova limitação às compensações fiscais e afetando diretamente a apuração de créditos tributários no setor do agronegócio.",
   "2026-12-05": "O boletim de hoje destaca, em primeiro lugar, a publicação pelo governo de alterações nos regulamentos do IBS e da CBS, medida que impacta diretamente a estrutura dos novos tributos da Reforma Tributária e exige adaptação urgente das empresas diante da iminência de 2027. Outro ponto relevante foi a decisão do Supremo Tribunal Federal que invalidou regras do Espírito Santo restritivas a benefícios de ICMS a produtos locais, reforçando princípios constitucionais como a não-discriminação tributária. Por fim, a Receita Federal definiu novas regras para pedidos de habilitação em regimes especiais, benefícios fiscais e créditos financeiros, atualizando importantes diretrizes procedimentais para a conformidade fiscal dos contribuintes.",
-  "2026-12-06": "O boletim de hoje destaca os principais desdobramentos da reforma tributária, com o Senado iniciando uma semana decisiva para definir a alíquota da CBS e discussões sobre a ampliação do período de testes em até nove meses, temas fundamentais para a regulamentação e mitigação de riscos ao fluxo de caixa e capital de giro empresarial em 2027. No âmbito estadual, destacam-se medidas de regularização fiscal e transação, como a aprovação de Santa Catarina para reduzir multas tributárias e a entrada em vigor no Rio de Janeiro de um plano de regularização de ICMS com perdão parcial para o setor de petróleo e gás natural. Por fim, o STJ deu aval à tributação menor para obras de concessionárias de energia elétrica."
+  "2026-12-06": "O boletim de hoje destaca os principais desdobramentos da reforma tributária, com o Senado iniciando uma semana decisiva para definir a alíquota da CBS e discussões sobre a ampliação do período de testes em até nove meses, temas fundamentais para a regulamentação e mitigação de riscos ao fluxo de caixa e capital de giro empresarial em 2027. No âmbito estadual, destacam-se medidas de regularização fiscal e transação, como a aprovação de Santa Catarina para reduzir multas tributárias e a entrada em vigor no Rio de Janeiro de um plano de regularização de ICMS com perdão parcial para o setor de petróleo e gás natural. Por fim, o STJ deu aval à tributação menor para obras de concessionárias de energia elétrica.",
+  "2026-12-07": "Nesta edição, destacam-se três assuntos centrais para o direito tributário brasileiro. Primeiramente, o avanço da regulamentação da Reforma Tributária e a discussão sobre a alíquota da CBS no Senado geram forte apreensão nas empresas e em entidades como o Sescon-SP diante dos impactos no caixa e nos prazos de 2027. Em segundo lugar, o Superior Tribunal de Justiça decidiu favoravelmente aos contribuintes em matéria de Stock Options, trazendo um desfecho positivo na jurisprudência sobre a natureza jurídica dessa remuneração. Por fim, o governo federal propôs um pacote de ajuste fiscal com aumento da alíquota do imposto de bancos de 20% para 25%, além de novas taxas para big techs e super-ricos do agronegócio, refletindo diretamente nas finanças públicas e na tributação setorial."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -31328,9 +31986,21 @@
   "Tributação menor": "Redução da carga de impostos ou contribuições incidentes sobre uma atividade ou operação.",
   "Seguro garantia": "Modalidade de garantia aceita para garantir débitos em discussão com o Fisco.",
   "Fiança bancária": "Garantia prestada por instituição financeira para assegurar o pagamento de obrigações tributárias.",
-  "Suframa": "Superintendência da Zona Franca de Manaus, autarquia federal ligada ao desenvolvimento regional."
+  "Suframa": "Superintendência da Zona Franca de Manaus, autarquia federal ligada ao desenvolvimento regional.",
+  "NFC-e": "Documento digital emitido para registrar vendas ao consumidor final de forma eletrônica.",
+  "Liminar": "Decisão judicial provisória concedida em caráter de urgência.",
+  "IBS e CBS": "Novos tributos sobre o consumo criados no âmbito da reforma tributária.",
+  "alta de imposto": "Elevação da alíquota cobrada sobre determinada atividade ou setor econômico.",
+  "PIB": "Soma de todas as riquezas produzidas pelo país.",
+  "Acordo": "Ajuste negociado para a quitação ou regularização de débitos.",
+  "Gasolina e diesel": "Combustíveis cujos preços e tributação são frequentemente monitorados pelo mercado e pelo setor de transportes.",
+  "Marketplaces": "Plataformas digitais de comércio eletrônico que intermediam transações entre lojistas e consumidores.",
+  "LCI": "Letra de Crédito Imobiliário, título de renda fixa ligado ao setor imobiliário.",
+  "LCA": "Letra de Crédito do Agronegócio, título de renda fixa vinculado ao setor agropecuário.",
+  "CAE": "Comissão de Assuntos Econômicos do Senado Federal, responsável por analisar matérias de natureza econômica e tributária.",
+  "Stock Options": "Plano que oferece aos funcionários a opção de comprar ações da empresa após certo período e sob determinadas condições."
  },
- "atualizado_em": "2026-12-06T14:35-03:00",
+ "atualizado_em": "2026-12-07T19:20-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
