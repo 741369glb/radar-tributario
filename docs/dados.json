@@ -1,6 +1,797 @@
 {
  "itens": [
   {
+   "id": "23a2f1dd4ffd511e",
+   "titulo": "ALERJ APROVA MUDANÇAS NO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA DO ICMS",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xbWF1cUoxcXl6U3BfUnhYVTBsM3BpSFI4T0pXUDMwbDNvVTF2cHUyWUwtZzFnRzQ3elFQU3o3ekpZZzJHVWowNVlDcHJ0QmE5RmpkaFl4aTdsbXZvZXJCVg?oc=5",
+   "veiculo": "Alerj",
+   "trecho": "",
+   "data": "2026-12-08T17:32-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "ALERJ",
+   "resumo": "Segundo a manchete, a Assembleia Legislativa do Estado do Rio de Janeiro aprovou mudanças no regime de substituição tributária do ICMS. A medida altera as regras aplicadas a essa modalidade de arrecadação do imposto estadual.",
+   "pratica": "Na prática, advogados, contadores e empresas devem acompanhar a sanção e a publicação oficial para verificar quais setores e mercadorias serão afetados pelas novas regras do ICMS.",
+   "termos": [
+    {
+     "termo": "Substituição tributária do ICMS",
+     "explicacao": "Regime em que a responsabilidade pelo recolhimento do imposto é atribuída a outro contribuinte da cadeia produtiva."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e3243cef5259119a",
+   "titulo": "Que imposto é esse: Senado pode fazer duas mudanças que reduzem alíquota da CBS, diz assessor da Fazenda",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUFhybjRtTDRkSVdueW1yek5xX0JfNThRMTZabkRHQ0FOVzRVa0FfM1daRi1GNEpubC1ya2hTUmlIZzhzZlRLSE91YW44empPN2lkT0NaWUZZSURlcDlqcmlEZUVPWU1OS0hoRlJkUVkwc09rdmxlM0MxV2VmZXZFYmZhbGxHS0NSSlRLY21tR2RpWnRYZ2lZcEp0TWdQUTcwRG9iaUU4TVV4M25Nbl81SmJIRERYLWtyYWFkdHYzR0cxRE1FMUN5Q043c3FYZTU5VWY3OXpnekN2eWJ5SlM3YTVUd3Z4OGc?oc=5",
+   "veiculo": "Folha de S.Paulo",
+   "trecho": "",
+   "data": "2026-12-08T17:18-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado pode realizar duas alterações capazes de reduzir a alíquota da Contribuição sobre Bens e Serviços (CBS). A informação foi divulgada por um assessor da Fazenda.",
+   "pratica": "Na prática, a movimentação legislativa indica que a carga tributária da nova contribuição poderá sofrer reduções, exigindo acompanhamento atento por parte de advogados e contadores.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista na reforma tributária para substituir tributos federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "689044bf48a914de",
+   "titulo": "Carf mantém IRPJ e CSLL sobre descontos na recuperação judicial",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZC1hdEEwRkVxSENaTncxbHhlN25uNGQwTkU5T29mSXpHcDlxNE0tMnJTbGRMU1k0Q2N3dHJVY0RGMFV2T1h1UHZJbzZtSUNTNi03ZXl0TnBWcmhYNGFoVG94WkxkbmJWV2pYeGh2SVMzQ1h5TERnRTZhV3QxWjVZaHdCdjBhMmNncmthT1d2UU43RlFBeUlCU01ySDJiX1h3Vk1fb2toM3NlR2pl?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-12-08T17:15-03:00",
+   "tipo": "Julgamento",
+   "tema": "Imposto de Renda",
+   "orgao": "CARF",
+   "resumo": "Segundo a manchete, o Conselho Administrativo de Recursos Fiscais (Carf) manteve a incidência do IRPJ e da CSLL sobre os descontos obtidos em processos de recuperação judicial. A decisão reforça o entendimento fiscal sobre a tributação desses valores no âmbito administrativo federal.",
+   "pratica": "Na prática, a decisão sinaliza que empresas em recuperação judicial continuam enfrentando o risco de cobrança de IRPJ e CSLL sobre os descontos de dívidas obtidos, exigindo atenção de advogados e contadores na gestão desse passivo.",
+   "termos": [
+    {
+     "termo": "IRPJ",
+     "explicacao": "Imposto de Renda da Pessoa Jurídica, tributo federal incidente sobre os lucros das empresas."
+    },
+    {
+     "termo": "CSLL",
+     "explicacao": "Contribuição Social sobre o Lucro Líquido, destinada ao financiamento da seguridade social."
+    },
+    {
+     "termo": "Recuperação judicial",
+     "explicacao": "Processo que visa evitar a falência de uma empresa por meio da renegociação de suas dívidas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fa39020085ae9168",
+   "titulo": "Comprador fecha a compra de um apartamento e descobre que a prefeitura não pode cobrar o ITBI sobre um valor de referência maior que o preço pago, segundo o STJ",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObXdnTFJZOENkaGV6WmZhVEQxRkZLM3NQbFN5ZV9SWUZFaC1EeWlHQlJxR21tS3d4Qzgxa3kxc1J0Z1hRTUl6YThiUllEQTdwTWxwcUc5bU1jYlNtY0VNOFliY3RiV1lIUkdrOXJSVnFzNjhMMGZ2VUh6WWNlYVFLUXMzT183LUMtbTlXQ21FcU5GNkVWR2doWG03Zjg0TTFkMDZZM3BNNVNuenZoZXEzZG1UYjhqaUlSTWRJM3MyTFZCSnBFcmJFYmM1R0lkNmk5OV96Z3loMkNkbFduYkdyUHZoWk50WGtobjRDT2VTRjZNaGdFLXJqS0tLSjcwaVJYNHcyWEJBM0VzODZKWkViVFNxRlFfWWZLY0d1dVVSTVg1enZBNVAxcFlHSExvUmY1ZEhsRg?oc=5",
+   "veiculo": "O Antagonista",
+   "trecho": "",
+   "data": "2026-12-08T17:13-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça firmou entendimento de que a Prefeitura não pode cobrar o ITBI sobre um valor de referência superior ao preço efetivamente pago pelo comprador na aquisição do imóvel. A notícia destaca a proteção ao contribuígeno contra bases de cálculo desproporcionais.",
+   "pratica": "Na prática, a decisão impede que os municípios utilizem valores venais de referência fictícios ou inflados para a cobrança do ITBI, garantindo que o tributo incida sobre o valor real da transação.",
+   "termos": [
+    {
+     "termo": "ITBI",
+     "explicacao": "Imposto municipal incidente sobre a transmissão Onerosa de Bens Imóveis."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ff3b5808f0e8b370",
+   "titulo": "Reforma tributária: Lições de 2026 e desafios para 2027",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRnE1VHhPUXl0ai1yX0dfemV5SVpCUHJ0ZGdMekpMZFY3b2dzN3ZwcjRiamcwSUo4anZGTGlscXlIUzFjSzdvSmptdkNNYUxySGphTk5BUmhmWXZPajZnb3JFNUNmVXpza0xkdEZxLVlRZ0dfV19wWnRQMFhLNW1QRXZoOTlNVEdIY2NmU0RlZlpPVVJOaEdwV1NldTM?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-08T17:09-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o debate sobre a reforma tributária destaca as lições aprendidas ao longo de 2026 e aponta os principais desafios que se desenham para o ano de 2027. O tema central envolve a transição e a implementação das novas regras do sistema tributário brasileiro.",
+   "pratica": "Na prática, profissionais e empresas devem monitorar o balanço das mudanças ocorridas e antecipar o planejamento estratégico para enfrentar os novos desafios regulatórios e operacionais previstos para o próximo ano.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que reestruturam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "008a0a20956e1432",
+   "titulo": "Leis aprovadas mudam cobrança do ICMS no Estado do Rio",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3ZCT0o2Vm14eEQ2OHl4TTROZVhwRkxlQTJRR1VabzZQVWF0QUZvQVN0Zmk5SjlvX05WMUJCRkRVLVBjUVd6Wms3U2M5QU1PdGJKSC1lbXFQX0RUZTZXRS1JMnFmVTlSREJrUnRjNUx5MnVrcGVGWFdKQWl0WE5aRzFOSjZqNkZUMFFxYTlaQUpvUzA?oc=5",
+   "veiculo": "A Tribuna RJ",
+   "trecho": "",
+   "data": "2026-12-08T17:01-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Estado do Rio",
+   "resumo": "Segundo a manchete, foram aprovadas leis que promovem alterações na cobrança do ICMS no Estado do Rio de Janeiro. A novidade legislativa impacta diretamente a dinâmica tributária estadual aplicável aos contribuintes locais.",
+   "pratica": "Na prática, as empresas e profissionais que atuam no Estado do Rio devem revisar seus procedimentos fiscais para se adequarem às novas regras de cobrança do imposto.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c87fa46b1e38f8ba",
+   "titulo": "Reforma Tributária: pessoas físicas de Cabo Frio que exercem atividade econômica devem ficar atentas à inscrição no CNPJ",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb05fbXVaby1OOTQ5X1ZLZGttOGIwV0R5ZFJOcmotVDkzeDFQY0lNV28yVUFRdl9TRVk0U3lCdy1FaW16VklqQ1RWZl9tdE4zNS1UOWtxdF9nSUc3NnRyZTZPcFUzc0hJa3JrdFpfUkJrbll4R28ySXhjaUROdVhqanFqaXVqNC10NVI0N3UyLWs1MjBVNy16MFR5MWxkeWF2RWNOWWcxU1QwVjk0a2VSWnFlOG9sUEtFLXl0cG9iTzV3UWxDS2NFdk52WEk1M1dsbUZXc3lRUjdqeVlZMFlzbEU4T1V0V2RKbmhCNQ?oc=5",
+   "veiculo": "Prefeitura de Cabo Frio",
+   "trecho": "",
+   "data": "2026-12-08T16:50-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Prefeitura de Cabo Frio",
+   "resumo": "Segundo a manchete, a Reforma Tributária traz alertas importantes para as pessoas físicas do município de Cabo Frio que exercem atividade econômica. A orientação principal é para que esses contribuintes fiquem atentos à necessidade de inscrição no CNPJ.",
+   "pratica": "Na prática, profissionais autônomos e pessoas físicas que exercem atividades econômicas na região devem regularizar suas inscrições cadastrais para se adequarem às exigências decorrentes da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "CNPJ",
+     "explicacao": "Cadastro Nacional da Pessoa Jurídica utilizado para identificar contribuintes e empresas."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "68e43c05f57c1e70",
+   "titulo": "STJ permite bloqueio de ativos antes de citação por edital",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0w2V2YxcXMyVjBvaWxqbG9sdmlHaXJ0VWd2SUhqbFVVTWlCenNmOXBxeV9hY1kwelRjOENScWZQUHJlb0k2aEpYM1VPRnZMOTQtS1FkY3Q2V1JteVNRQ2M0NFFiTkU5aWUwcGprU2JsTi1IUE5EeXhDZGE2SUVSNXhsdHBUU3ZuQWdjR2I4MTJVaTF1SkswV2V5MVpCU1BHNktiNmV3?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-12-08T16:45-03:00",
+   "tipo": "Julgamento",
+   "tema": "Transação e dívida ativa",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça permitiu a realização de bloqueio de ativos financeiros antes que ocorra a citação por edital do contribuinte. A medida agiliza a atuação do Fisco na localização de bens em execuções fiscais.",
+   "pratica": "Na prática, os advogados e contribuintes devem redobrar a atenção para o risco de indisponibilidade de patrimônio em etapas iniciais de cobranças judiciais em que a localização seja difícil.",
+   "termos": [
+    {
+     "termo": "Citação por edital",
+     "explicacao": "Ato de comunicação processual feito por publicação oficial quando o réu não é localizado."
+    },
+    {
+     "termo": "Bloqueio de ativos",
+     "explicacao": "Constrição de valores em contas bancárias para garantir o pagamento de dívidas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "148d8800b2dba2fa",
+   "titulo": "Contabilidade Barros aposta em contabilidade estratégica e planejamento tributário para empresas de Pedro Leopoldo; saiba mais",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVzZHcHlzUUFfbjRodUJlNktJRGNyaGV3dGwzczVLbmxvckZla2I3YjNLUXlMaUQ1Z0dfREJWT0I2UmF2T1h0eDQ0ZE16c21uQUdBQXpQMUtRc1h2bTlpeHJpX3RlNEgxQjd0Vy1TVlB1U2FWemotNGRSQXd5cVowb2ZaZlFQRjd6bFl4emQxVUNoWGlfX2lyUGhFcWJZd3M3NUh0a3BpV3Z5SUkzeHlSTTRxYkZpY0ZxLWtJM2lLUnFvOW52bnowTjVwZTZjN0lUNWowUVJyTTBVYzNVZTMtaGk0WkxNREJKNjlFelJB?oc=5",
+   "veiculo": "Por Dentro de Tudo",
+   "trecho": "",
+   "data": "2026-12-08T16:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Contabilidade Barros está apostando em contabilidade estratégica e planejamento tributário voltados para empresas de Pedro Leopoldo. A notícia aborda a importância da gestão fiscal para o desenvolvimento empresarial na região.",
+   "pratica": "Na prática, destaca a relevância de adotar estratégias tributárias preventivas para otimizar a carga fiscal das empresas locais.",
+   "termos": [
+    {
+     "termo": "planejamento tributário",
+     "explicacao": "Conjunto de ações legais para reduzir o pagamento de tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "602a0ad8e5181326",
+   "titulo": "Depositar ficou indispensável e mais caro: A reforma tributária e a nova economia do contencioso",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUt0dlU4Y0EwMHlKWFo0VmY4S2NHMFppOGdrWm8zYmdOaks5Q2N3dEVQbDJBN0VuOHlnUFdfaFZERl9hYWVXVUR2VlNTaGFPRFNpYWNJU2diT0hicnE4SE1NNnh1bGg5T3dKZmp6RVdjQzZYdGNxcW5oTE9jaUZWVU9zWFdZbEhRUTJac21UYncwalRLR29uT3M0NWM5RkszRl85WkJTQQ?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-08T16:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o depósito tornou-se indispensável e mais oneroso com a reforma tributária. O cenário aponta para uma transformação na dinâmica financeira do contencioso tributário.",
+   "pratica": "Na prática, os contribuintes e empresas deverão redobrar o planejamento financeiro para arcar com os novos custos dos depósitos exigidos no contencioso.",
+   "termos": [
+    {
+     "termo": "Contencioso",
+     "explicacao": "Conjunto de discussões e litígios judiciais ou administrativos entre o contribuinte e o fisco."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9fcd6a67b3d9ff15",
+   "titulo": "LC 241 garante à ANP acesso a notas fiscais para fiscalizar combustíveis",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXhiMWwwRHNKajRCN05pcWhOUktuSWJTRjN5VDhlNGdIUHZESDVWUG4yU0stUm4yeGFMV3J0OFRPbVhvQmU2cVZUZG5yV3I5RE55VXZLa1RYTkthVjJOYXQ4cjVNMG52ZXE3VEt4R2lZVUFwTndDMDg1czRqTzNHWTBBYTE5RnJEYThWcEdVSkt3TDJXcDVaRS00Uk0ySUlxWlJDT0ZjbTdKRXItcEpLdExnTHM?oc=5",
+   "veiculo": "www.bra1.com.br",
+   "trecho": "",
+   "data": "2026-12-08T16:07-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a Lei Complementar 241 garantiu à Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) o acesso a notas fiscais para o exercício da fiscalização no setor de combustíveis. A medida instrumentaliza o órgão regulador com documentos fiscais essenciais para o monitoramento das atividades do mercado. A norma impacta diretamente a dinâmica de controle e fiscalização da cadeia de combustíveis no país.",
+   "pratica": "Na prática, as empresas do setor de combustíveis devem redobrar a atenção com a conformidade de suas notas fiscais, pois a ANP passa a ter acesso direto a esses documentos para fiscalização. Contissionais e advogados precisam orientar os clientes sobre essa maior integração no escopo de controle regulatório e tributário.",
+   "termos": [
+    {
+     "termo": "LC 241",
+     "explicacao": "Lei Complementar citada que concede à ANP acesso a notas fiscais para fins de fiscalização."
+    },
+    {
+     "termo": "ANP",
+     "explicacao": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, órgão regulador do setor."
+    },
+    {
+     "termo": "Notas fiscais",
+     "explicacao": "Documentos fiscais que registram as operações de circulação de mercadorias e prestações de serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ee4e2e7f815d2d41",
+   "titulo": "Reforma tributária 2027: Simples não sobe; MEI paga R$ 1",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfZlpFQVdqdEY4cVE5ZFptazk2SXVMNzVFM0ZVa3kxUVVIMEVsQXM3azEwSHJwMVVVbDZTVHZkdUJjMGZVMEl0c2FRbGtuRUVGRnBzSlluX3hVZUM3Q0V0a0poWG1EMWk0cmVmajZxaEQ0aEdFSVE?oc=5",
+   "veiculo": "CONEXÃO MT",
+   "trecho": "",
+   "data": "2026-12-08T16:03-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete veiculada pelo Conexão MT em dezembro de 2026, as regras da reforma tributária previstas para 2027 determinam que o Simples Nacional não terá aumento de carga tributária e que o MEI pagará o valor de R$ 1. Como não há texto detalhado disponível, a informação restringe-se estritamente aos impactos divulgados no título da notícia.",
+   "pratica": "Na prática, traz previsibilidade para os microempreendedores individuais e para as empresas optantes pelo Simples Nacional em relação à transição da reforma tributária em 2027.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime tributário diferenciado e simplificado para microempresas e empresas de pequeno porte."
+    },
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, figura jurídica com tributação favorecida."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2d7bafacbecf91a0",
+   "titulo": "Ideias para regulamentar imposto das altas rendas e dos lucros? Receita quer saber",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZzZhUzlnczEzalFLalRqbW5iQTI2Nzh1UEtwUWFUN0tjUkxRdk05SGZSY3F5eHBpYU5XNWVtbEdIRG01bFVWX29zbmhtMjk2LTR2dEw1Ujc2ZFJEeDBiN3hELUVfeml0WERrdTdDOXFQcEFfS0JoXzQwRFlwcWJRWGtMTjV4aHlaNFNWcDByMTNhSDBpRHdxeVBzODJzS1ZlQ3VhMUN0Ml9sVGF1OS1WNnlNUzNBV2FGb2I5djJsOHBfTkVxb09qTFRVRXU1SVR0REtDb2lvVVRCSlotdUtZTWNpVVU2d2ptd1g2WTV2eFRWdmVSc3dlMTlvbUdxbEpJZGE3TmZfUQ?oc=5",
+   "veiculo": "Agência Gov",
+   "trecho": "",
+   "data": "2026-12-08T16:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal está em busca de ideias para a regulamentação do imposto sobre altas rendas e lucros. A iniciativa indica um movimento do Fisco voltado para a discussão e formulação de regras nessa área.",
+   "pratica": "Na prática, profissionais e contribuintes devem acompanhar os próximos passos do Fisco, pois propostas de regulamentação de altas rendas e lucros podem impactar o planejamento tributário e a tributação de pessoas físicas de maior patrimônio e distribuição de lucros.",
+   "termos": [
+    {
+     "termo": "altas rendas e lucros",
+     "explicacao": "Parcela da tributação voltada a contribuintes com maior capacidade contributiva e rendimentos de capital."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "58f6f198f91a2c35",
+   "titulo": "Comissão do Senado adia análise da CBS para a próxima quarta-feira (9)",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR285SzRtYnNoVHgwOUtEUEJWSW15QV85X2FkbFZ3OG91Z1puenJrTU1SR0N1ZzZFU3F4WWRPOVJ4V3ZUNUtPc3lVbmtLRDR1cm5rbDdiM2F5TURLUzRlZlhLc2o4X21GUEQzc1RKMTdlQlh4U3N5UkxGYVpFUTFqMVl1eXVvb3RmTlFVMGlQVHNnZzhhSF9uQlU4UjZUVEtMaXpfamo4ajRhQXRIbVQwdWFjNGZkeGgzaElF0gHAAUFVX3lxTE5tUTA3bl9PbVA4RV9PZ29jYld6MFdXclQzV21BZWo5MkNhZXpwOUs4VkRjblhveG1NVVdfNTNTRmxaSk9jMGVhc0NJZU5tUzNiM2lfNGk3SUpkbUdOY0ltaVc4Qk8zc0d4bVB5T0RmV3kwY1VIWnhub1h0YXJrTTE2VVF1cXN4VkVvRk1heVBGRWxRSnFpZDVpNHp1b2lMem1aNFp0VEstdVIwQ0VaaWp3cmQyRWdkVHhTTnZxZVdiZQ?oc=5",
+   "veiculo": "Diário do Poder",
+   "trecho": "",
+   "data": "2026-12-08T15:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, a Comissão do Senado responsável pela análise da CBS (Contribuição sobre Bens e Serviços) adiou a votação da matéria para a próxima quarta-feira (9). Com isso, a discussão sobre a nova contribuição que integra a reforma tributária ganha novos prazos no âmbito legislativo.",
+   "pratica": "Para profissionais e contribuintes, o adiamento prolonga a expectativa em relação às definições finais das regras da CBS, exigindo acompanhamento contínuo dos trâmites no Congresso.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista no contexto da reforma tributária para unificar tributos federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b85f02d3f44b3a53",
+   "titulo": "Receita Federal terá novo concurso para auditor-fiscal e analista-tributário",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSkpoTjBOeUZ4SW01YVpEcGJaVi0yWTc5Z1NvdXFseGtSc0I5RDhIR2FaNGMzSGRKYnJPRmVBbGt5WGdIYzQtN1pLdWUyN3pSWkcybXl5OVdSbDdCMFJsdUlrSVhpZVlYMTU3MldzZDFsVDZTVkVUZjZpN1JtRzBzMGlqN2J4VlRfVXRWN01ON0xUalBfSlpCYlVycWloWkJQS3NVV1R1QTNvMHBrYWNRWmdpV2wzZ2xsNmVRc0pB?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-12-08T15:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal terá um novo concurso público voltado para os cargos de auditor-fiscal e analista-tributário. A notícia indica a abertura de novas vagas para a composição dos quadros do órgão responsável pela administração tributária federal.",
+   "pratica": "Na prática, a realização do concurso representa uma oportunidade para profissionais que desejam atuar na fiscalização e administração de tributos federais, além de sinalizar o reforço na estrutura operacional da Receita Federal.",
+   "termos": [
+    {
+     "termo": "auditor-fiscal",
+     "explicacao": "Cargo responsável por fiscalizar o cumprimento da legislação tributária e aduaneira federal."
+    },
+    {
+     "termo": "analista-tributário",
+     "explicacao": "Cargo que apoia as atividades de fiscalização, tributação e arrecadação na Receita Federal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a150f67f56c2334f",
+   "titulo": "Incertezas na Reforma Tributária preocupam empresários",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6cmZEWW5KbnBNYVBlcTJKWXZFX0Fwem1MZHJ3M09EcnRvOUdVMjc0bWtvYUlqeWRlNkhpcnFmLXNqY1I4czdFRGh0YnBXMmtGSW8wMWdncVlOX2VhWF9RaGtJbW5PSlQ5MjRsb0JkZ28?oc=5",
+   "veiculo": "ES Brasil",
+   "trecho": "",
+   "data": "2026-12-08T15:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do veículo ES Brasil, incertezas relacionadas à Reforma Tributária têm gerado preocupação entre os empresários. O cenário regulatório em transformação impacta o ambiente de negócios e exige atenção dos contribuintes.",
+   "pratica": "Na prática, as incertezas exigem cautela redobrada no planejamento estratégico das empresas para mitigar riscos decorrentes das mudanças normativas.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Processo de alteração profunda nas regras de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "79cd6378a9b22753",
+   "titulo": "Mudanças no ICMS são aprovadas após acordo para preservar setores produtivos",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzhHdHVVRDgtZ1FYNjlyUERDZWUwbWFoZGxIMUg4N3A3eWZtaTRVc21PNjY3RXZmWXF1RUJFZ3VpSnFCMzBsOHFCcWRvM1FKVURRMlZQXzJvcEVKU01tNFNaMnF6RDRTMldBYzhub2NzOUowS2l6YkZGX0NRXzdWcEc1U0xEUTljQUcwUzBqTFh6TVktaTI5LV9pTE9Bdkk5T3FJTExzcFR3Zw?oc=5",
+   "veiculo": "Agenda do Poder",
+   "trecho": "",
+   "data": "2026-12-08T15:18-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, foram aprovadas mudanças no ICMS após a realização de um acordo. O objetivo da medida é preservar os setores produtivos.",
+   "pratica": "Na prática, a alteração pode impactar a carga tributária e a rotina de apuração do imposto para as empresas dos setores envolvidos, exigindo atenção dos profissionais.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência estadual."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "07a5325f5ce7cb09",
+   "titulo": "Alerj aprova pacote do ICMS; leis mudam regras para substituição tributária e multas do imposto no Rio",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlVEZCRWVRSTJXSnFJVE9KNkZhdlg3SWUxN1YyMTl6bF93Z1JOcXNVc2c3WmplR3NKSEYybkFZMDBnQ2UwYVIxekN5MklLODlRdmE3elJ5TkcwMDRId0VOTGU0VU8wRDVWeHNoZDktZldwYTI3NklPYXBkLU5PQQ?oc=5",
+   "veiculo": "Tempo Real",
+   "trecho": "",
+   "data": "2026-12-08T15:15-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Alerj",
+   "resumo": "Segundo a manchete, a Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou um pacote legislativo sobre o ICMS. As novas leis promovem alterações nas regras aplicadas à substituição tributária e ao regime de multas do imposto no estado.",
+   "pratica": "Na prática, as empresas fluminenses que operam sob o regime de substituição tributária ou que estão sujeitas a autuações precisarão revisar seus procedimentos de compliance para se adequar às novas normas estaduais.",
+   "termos": [
+    {
+     "termo": "substituição tributária",
+     "explicacao": "Regime em que a responsabilidade pelo recolhimento do imposto é atribuída a um terceiro na cadeia produtiva."
+    },
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b18480f564c220f1",
+   "titulo": "Uma decisão tomada ainda este ano pode reduzir seu Imposto de Renda de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSi1Wb1lLb29tU2lKOXF5SXR3S055Q1o3ZTNVOW5uNWtPUF9zbTltZmFvTnFHU0QyaWV4dUxnNUpYZGJ2UjJZZnBqM3VFMGxZaWx6MThnd3BzR1RhQzJOZk0zN19hNkxmVnd4cDJaWG1kTkZfYm9zSll6YUR5T2U4MWUtTDJvNHpKX1lhT0lzY3lRcUcxVmpKb2tpLU84UFBkOERGT0xmT1VROFl2djItSmtydmJZb1lKOVY40gHAAUFVX3lxTE5tWXpINHBxNlBubnIwUnAySFN5Z05ON2F2Tm5NdU9sYmd6MGdJQ0t3QmpHVUlfYmpTWXhiVlRJcUhlWFFlN05hVlBKQTBqZ3pmblR0RGowZV9CbXl3Rm1hbEh1ejBIdlhLSWY0Nl9TWHZNTF80d3hSeUFaV0FJMFBvakh5QmFtaXhXbFZhMTNDYnRNdDB2N19XaldWVlNvaVRfZmM3UHQtSWxXOXlhRGxIdldNRktTRzR3VEZWaTNOWA?oc=5",
+   "veiculo": "InfoMoney",
+   "trecho": "",
+   "data": "2026-12-08T15:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, uma decisão tomada ainda no ano corrente de 2026 tem o potencial de reduzir o valor do Imposto de Renda a ser pago pelo contribuinte em 2027. Como não há o texto completo da notícia, os detalhes específicos da medida não foram informados.",
+   "pratica": "Na prática, pode indicar a necessidade de avaliar medidas de planejamento tributário atuais para alcançar a redução futura do imposto.",
+   "termos": [
+    {
+     "termo": "Imposto de Renda",
+     "explicacao": "Tributo federal incidente sobre a renda e os proventos de contribuintes."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "914e14f05f2302e2",
+   "titulo": "ICMS on fuels rises up to 11.3% and affects agribusiness",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0lQRG5ZYjRGTVhCQUFCTmFVT0hiRXl5ZFdHaThTRTNPTzJtNXdwOWVDWWt4X01aem1zXzhTbnFHRlQ2MXpfNnFhV2xkbHVXclVTMjdyS0YwYXpDN1FnQ3VSakJDaWNTcDlsX0ZQMWlMak1tbGFLS2NIc3R6Rko0el95NVdaOXVQTFNHTW1YUjV3Y2JRRkE?oc=5",
+   "veiculo": "bntonline.com.br",
+   "trecho": "",
+   "data": "2026-12-08T14:57-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, houve um aumento no ICMS incidente sobre combustíveis que chega a 11,3%. A medida tem potencial de reflexo direto sobre o setor do agronegócio.",
+   "pratica": "Na prática, a alta do imposto estadual eleva os custos logísticos e operacionais das atividades do agronegócio, exigindo atenção redobrada no planejamento financeiro e de escoamento de safras.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual que incide sobre a circulação de mercadorias e a prestação de serviços de transporte interestadual, intermunicipal e de comunicação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2c4375903710513f",
+   "titulo": "Reforma tributária: Rodrigo Gonçalves Pimentel explica quando a boa-fé pode afastar multas",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZm5BNTNsRDh1Mk11QUlUOVM5QjIwLXdXa3V1WUpVYUIxWjlYYW9hMnloQUdhbXc2elltcXZ3WUNhM1Y4V3R0bV91eW5ZMEVVWnh1NVZLRHZ4bW11S25OWDZsakk5WGJJTzNjcEp6N0M5V3FNZVN0UW1BQjJJLTdMdzhHTFoxRTRRa3NpVi13MjVsQkJyX3paNnpiWTk2b2VyZDlBV0lDenpOTGZMY1g4TXF4bFhTZTd4cHhoa1N5NVBVcFpqdlAwMGVRMUlmQ2dHUm9UVy1HSE5nMXVVOWJKOFhlcDZOc1BXQTR2YlZNamZQdlVY?oc=5",
+   "veiculo": "Estadão Blue Studio",
+   "trecho": "",
+   "data": "2026-12-08T14:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, Rodrigo Gonçalves Pimentel explica em publicação do Estadão Blue Studio como a boa-fé pode ser utilizada para afastar a aplicação de multas no contexto da reforma tributária. Como o trecho original não foi fornecido, os detalhes específicos da análise dependem integralmente do conteúdo abordado no título da reportagem.",
+   "pratica": "Na prática, o tema acende o alerta para que advogados, contadores e empresas fiquem atentos à comprovação da boa-fé em suas operações e procedimentos para tentar evitar penalidades financeiras.",
+   "termos": [
+    {
+     "termo": "Boa-fé",
+     "explicacao": "Princípio jurídico que avalia a intenção correta e honesta do contribuinte no cumprimento de suas obrigações."
+    },
+    {
+     "termo": "Multas",
+     "explicacao": "Sanções pecuniárias aplicadas pelo Fisco em caso de descumprimento de obrigações tributárias."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cde81493cb90bcc0",
+   "titulo": "Tributária: saneamento aguarda reforma com pendências em contratos",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaHhobFFSU3h3SEJSQnFfU09RYUpKallDc0ZCajFjN25xMVVZd1NBbXMzVWRCbFFNamNZcS1meUMwX3dFSVJjbWhKdnhzOElleFRlMFMzeVZScGxrRlptMDh2c3FEclFwS0ZIbTlmZGtpWk9SVHRpR3NyMGE3NGpWT3Vkb3pCVXdtbzRyS3NNQ0RmMHV0djBmWTd1bmc?oc=5",
+   "veiculo": "Agência iNFRA",
+   "trecho": "",
+   "data": "2026-12-08T14:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete da Agência iNFRA publicada em 08/12/2026, o processo de saneamento na área tributária está aguardando o andamento da reforma. Além disso, há pendências relacionadas a contratos que cercam o tema.",
+   "pratica": "Na prática, profissionais e contribuintes devem acompanhar os desdobramentos legislativos da reforma para entender como serão tratadas as pendências contratuais afetadas pelas mudanças.",
+   "termos": [
+    {
+     "termo": "saneamento",
+     "explicacao": "Processo de regularização ou limpeza de pendências jurídicas e fiscais."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "83a59a53a92298ff",
+   "titulo": "Sefin-RO recebe capacitação sobre Reforma Tributária com procurador-geral do MPC-PE",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdDRZR1FBLUZGLWxJOURDVnRPM09JelBHVVlkSTRSOXlvWUczdDBvMGVCc3E4Y3BFQm9qTzZTdW1ZTjN5R0lCNnIzVnhBVnJKdnVCQlVzS1pqblpCR2VfVWU1dk9MVEpxeXZmcW53eURsdTVfSjY2SmtabHVHbzA2UGZoWlpjVWJDd09CVk9GZ0ZRMERqWWFtMHotcXJCMG1iTS1lVWZZeHhEUGZSZEtfUFlYVFJpYWk3R0ZyXzRya01VeE5nMDZsSFln0gHPAUFVX3lxTFBUeExMSlJTeXhWQ0NUUU9kYXhEQWsxTllyOHJyMFRhZlJoUUZuZVU3SnpRanF3Y09qVG5IOFNYb3BZLXQ5UE1DYlhBQm5xcl9jSXlhaWwtVVpHWGFKa014OHNCV1N5Q1RLWDVrTWhlWm1KOVBQVHB1NHo4WTE2ZkVTWFIxM1hyc0NsV2RwZmNVSVNMUl9hQU1aSzJzZzZwR0k0TjJrVG1kSGY1R3JVcDZxYjI1VG5YSjlaOENCNFh5dE5LdTdZUWdlRXNwZXJ4UQ?oc=5",
+   "veiculo": "Na Hora Online",
+   "trecho": "",
+   "data": "2026-12-08T14:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Sefin-RO",
+   "resumo": "Segundo a manchete, a Sefin-RO recebeu uma capacitação sobre a Reforma Tributária ministrada pelo procurador-geral do MPC-PE. A iniciativa busca preparar o órgão estadual para as mudanças decorrentes da nova legislação.",
+   "pratica": "Na prática, demonstra a movimentação dos fiscos estaduais na preparação e adaptação de suas equipes para as novas regras e impactos da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redefinem o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6f5c94c66c9882bd",
+   "titulo": "Reforma Tributária: quem ganha e quem perde?",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yYUdTXzVPR1lEQWFxc21DbWFaQTB4T1hVS253RE1rMk5lYmNKZ2U4ZTA0ekM5ZjVxanM4U21pUEg0OTg2MC15UGFHZnhaQkF5QTlxQ3J0Ny1rLUk2Vy1lVk5STU1rZGlMVjlDanRfUDdUY3hyajVJYWtWMFo2dw?oc=5",
+   "veiculo": "Debate Jurídico",
+   "trecho": "",
+   "data": "2026-12-08T14:29-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o debate jurídico aborda os impactos da Reforma Tributária, analisando os possíveis beneficiados e prejudicados com as novas regras. Trata-se de uma discussão panorâmica sobre as mudanças trazidas pelo novo sistema de tributação.",
+   "pratica": "Na prática, profissionais e empresas devem monitorar as discussões sobre a Reforma Tributária para antecipar impactos em sua carga tributária e planejar a adaptação aos novos tributos.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e4144f6d70f3930a",
+   "titulo": "Receita Federal libera inscrição no CNPJ para quem exerce atividade como pessoa física",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xN3FFWWNFcFBSbVVfN3pvNl9mQTJPTDY3SEplSWdaUnpXTjZ3S1NKeGprWml1cUQyNlhDNkJ6dEpVaTV5MlVjXzhvVERRN1FIRDM1R0RBeFBzUXllT0pYSnRyNnVGWDdmRUhfV3FtOUtlODhFYUE?oc=5",
+   "veiculo": "Agora RN",
+   "trecho": "",
+   "data": "2026-12-08T14:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal liberou a inscrição no CNPJ para contribuintes que exercem atividades como pessoa física. A medida impacta a formalização de profissionais e a organização de suas atividades perante o Fisco.",
+   "pratica": "Na prática, a facilitação da obtenção do CNPJ pode alterar a forma de atuação e a regularização fiscal de profissionais que antes operavam apenas como pessoa física.",
+   "termos": [
+    {
+     "termo": "CNPJ",
+     "explicacao": "Cadastro Nacional da Pessoa Jurídica administrado pela Receita Federal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "42581fffea59321a",
+   "titulo": "Comissão aprova parecer favorável a projeto de isenções para tecnologias assistivas",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc3p1VWUxQkg2TURiNjRyRnN5cnp6MzhtcnNIMDlMTTFyRWpIVmRWNVV0eVFra3BENWJwS1dLbTNYVUpWN1JpeE9uTXZjbWNjUWN3QjRMOTJuemhuNEJUM28tRDNQUzZkVTc1cUJRS202TnFGOTZmQTI0Ry0xcWFxdTlueHlHeDc0N1A5anlVUDRDRm8zbnNFN3BmN0wxUE1QNTkwY2FDYlZYUQ?oc=5",
+   "veiculo": "atlaspublico.com.br",
+   "trecho": "",
+   "data": "2026-12-08T14:17-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, uma comissão aprovou parecer favorável a um projeto que propõe isenções tributárias para tecnologias assistivas. A medida ainda depende de trâmites legislativos adicionais para sua aprovação definitiva.",
+   "pratica": "Na prática, a iniciativa sinaliza uma futura desoneração tributária para o setor de tecnologias assistivas, o que poderá reduzir custos para contribuintes e empresas voltados à acessibilidade, caso o projeto seja aprovado.",
+   "termos": [
+    {
+     "termo": "Isenções",
+     "explicacao": "Dispensa legal do pagamento de um tributo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "47618d6009a59943",
+   "titulo": "Condomínios ficam livres da obrigação de emitir nota fiscal prevista na Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTNKUU5yaThqb2lzSnJ3THdyTDFaUFFuRlByamJKdG9Bejk1QjdPNzlpM3FsTUNWLVNaNXhJUFhoU3pQSlF1YVZDbnQ2enctYV91a2ppUXFWUVU0bk5scHg2OVFrSGVrenBPUWh5T29ENGdhUVVMc3NtR3ZnMTE1OTI1c0MyVGpMTUVnbWRDUnFMSm1iNllpcVFtNmV3WElUZEppNHp3MUNSOW5aQUU3a0x5WFp3c1NZZWc?oc=5",
+   "veiculo": "Expresso 360 |",
+   "trecho": "",
+   "data": "2026-12-08T14:14-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, os condomínios foram desobrigados de emitir a nota fiscal que havia sido inicialmente prevista pelas regras da Reforma Tributária. A alteração traz um alívio operacional para a gestão condominial diante das novas exigências do sistema tributário.",
+   "pratica": "Na prática, administradores e síndicos deixam de se preocupar com essa obrigação acessória específica trazida pela reforma, simplificando a rotina fiscal dos condomínios.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais que alteram a estrutura de impostos no Brasil."
+    },
+    {
+     "termo": "Nota fiscal",
+     "explicacao": "Documento digital ou físico que registra operações relativas à circulação de mercadorias ou prestação de serviços."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "430072111d48bb29",
+   "titulo": "A pedido da Fazenda, Senado adia definição da alíquota da CBS para 9 de dezembro",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmE4aDNxSTRXT0xhYUpQSHlOWE1VbHJwTkJtOXoyd2o4cnpLdUQ1bmxpVXRMUUk3RWExMUxwQ2lFeGxWRDhCUDE2ZjgxY3dTR3kzNVFLS1FpUmUyTWNZLXFZcEY3ZmtneHcwa1g1QmJzMUhUSmdNUTFEYXBBQ0syWHQ5VU9IQTQ?oc=5",
+   "veiculo": "BPMoney",
+   "trecho": "",
+   "data": "2026-12-08T14:09-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado atendeu a um pedido da Fazenda e adiou a definição da alíquota da CBS para o dia 9 de dezembro de 2026. A votação que definiria o percentual da nova contribuição foi prorrogada.",
+   "pratica": "Para os profissionais e contribuintes, a medida prorroga a expectativa em torno da carga tributária aplicável, exigindo acompanhamento da nova data para planejamento estratégico.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "809964aa4e1462f8",
+   "titulo": "Tema 1.348 do STF: A imunidade incondicionada tem aplicabilidade imediata?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2g0Y21WdjdWWEJuQ0wteU5oQjRhZjZ6cnZtemJneWNGd09LM1FlWklaY0w0czJQcjJSeTg2aG5lbnNCS0ZzZk1Nd3FrREsyU1ZlZUlJY1FEREE3eVpmeGNNQ2tVSl95WnN3TDlyZVNZUFVNRUxUc2xkQ09vX0tGSFZRTGMzSDRWaV9zWEZEa1pRNElLQ1oydlNtTlhqV3JXdElNdGo5cUU?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-08T13:50-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal analisa o Tema 1.348 para definir se a imunidade incondicionada possui aplicabilidade imediata. A discussão aborda o alcance dessa garantia constitucional no âmbito tributário.",
+   "pratica": "Na prática, a definição do Tema 1.348 orientará contribuintes e profissionais sobre a exigibilidade imediata de tributos quando reconhecida a imunidade incondicionada.",
+   "termos": [
+    {
+     "termo": "Imunidade incondicionada",
+     "explicacao": "Garantia constitucional que impede a cobrança de tributos sem depender de requisitos adicionais."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5ca6b9e1d02a2fb3",
+   "titulo": "Fazenda alivia condições para manter agenda da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQW5BZU9nWkxMM181UGtNbkpjbEVXU21TblZDOVY1YXJ2b3RNVjdaaXdmajZSa0JjeGRqUlg0YlhNSFNkQlJNU3hWR3ZwOHJoaHVqNU9NMS1uTlR4WDJjVEl3N3pDNU41c2NCdHluVmxPMWFFSld5VXFkT0M4V1VHRkhZdUNFbmUtc2JVMW02SmZlblJJRmxjYkxiTmN5dWloTlZRdlIyQko?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-08T13:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Fazenda",
+   "resumo": "Segundo a manchete, o Ministério da Fazenda aliviou condições para conseguir manter a agenda da reforma tributária. A medida busca flexibilizar exigências em meio às discussões sobre as mudanças no sistema de tributos.",
+   "pratica": "Na prática, a flexibilização das condições pela Fazenda pode facilitar negociações e o avanço das pautas da reforma tributária junto aos atores envolvidos.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações legislativas para modificar o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a82ff0c323995a73",
+   "titulo": "Finanças aprova incentivo fiscal à reciclagem de plástico em SC",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ201RFpLak9pNm5ncXJhVUlQbWI4ckItb3NvUEM1RHl4UVlEMjdPQ1ZiVVZYNXl4X3Z4M2RpQlVMUHRqZnJuM1gxXzJ3RnVpa3J2aF84OFVUZkU3XzNFdWhSbndydUtGanVnSVpzOUpyTzVNQ0pfNm9FREZfeDBKcmdhYnVwTUZxZ3dNcE1LaVVYTkZDZVo5cQ?oc=5",
+   "veiculo": "Assembleia Legislativa do Estado de Santa Catarina",
+   "trecho": "",
+   "data": "2026-12-08T13:41-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Assembleia Legislativa de Santa Catarina",
+   "resumo": "Segundo a manchete, a Comissão de Finanças da Assembleia Legislativa do Estado de Santa Catarina aprovou um incentivo fiscal voltado para a reciclagem de plástico. A medida indica movimentação legislativa na área de tributação ambiental e concessão de benefícios fiscais no âmbito estadual.",
+   "pratica": "Na prática, caso a medida seja integralmente aprovada e publicada, poderá trazer novas oportunidades de planejamento tributário e redução de carga fiscal para empresas catarinenses do setor de reciclagem de plástico.",
+   "termos": [
+    {
+     "termo": "Incentivo fiscal",
+     "explicacao": "Redução ou eliminação de tributos concedida pelo Estado para estimular determinado setor econômico."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d906b51421965455",
+   "titulo": "A reforma tributária põe fim ao IOF sobre VGBL em 2027",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYkJNNzBvb3g1dF9LM2ItY0ZsTG1ZSXptTVlpWlFjZmhTVVRSdExDazZDMDk5TGlvQ2VrLUxXdElPR1NwTjZqNHBZT1dKVTRmQldfajBNWTdQTURJeFg0T3c2by1LSzUzTmdMQnhDelp4ODdYRFpsckZWNXFUN2NZVkZVcC1iQ1ZmS0dWYlAzNllTUEpZUGVqZ0NJMDQ?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-08T13:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do portal Migalhas, a reforma tributária estipula o fim da incidência do IOF sobre os planos VGBL no ano de 2027. A medida representa uma alteração significativa nas regras de tributação aplicadas a esse tipo de produto financeiro de previdência privada.",
+   "pratica": "Na prática, a extinção do IOF sobre o VGBL a partir de 2027 deve impactar o planejamento financeiro e sucessório dos contribuintes, tornando essa aplicação mais atrativa. Advogados e contadores devem monitorar o cronograma da reforma para orientar clientes sobre os reflexos dessa mudança tributária.",
+   "termos": [
+    {
+     "termo": "IOF",
+     "explicacao": "Imposto sobre Operações Financeiras incidente sobre operações de crédito, câmbio, seguro e títulos ou valores mobiliários."
+    },
+    {
+     "termo": "VGBL",
+     "explicacao": "Vida Gerador de Benefício Livre, um plano de previdência privada complementar voltado para acumulação de recursos."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "215b34b21ab5926d",
+   "titulo": "Reforma Tributária: prefeitura confirma inclusão de CBS e IBS no cálculo do ISS em PG",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNai1PdlVTZTFYMWV5eFM1NzhEVndXNGtfdTBsTXhacWRvVGZvVUpRRkpHNlZkbVQxQnR5XzlpWjhkR3NsWWJ0SFp1dkQzTGxnZTc5QzNBY2IyVUZvLVlLYWp0OHEyREpvY1N6MGd6VmVzS09WUFVNS3dSZ0Q4aENXSUUzV1pqT2ZPcENQOXp4ZXI4WHloRkwxNmoxVGxCVTR1d21lYTFRVURGLUozSkl5NjhpQkFKOTBLdTZGZ9IBwgFBVV95cUxNR0xBN0lpZjNhNWhRZ3BXVXJoeHBwRHZjd2JnY2IwU3hhc0V1ZXE5U1hRY1NlWkVRc1pVV2s4Wll2R2hXRlZfNGFRbnp2NUtKb0ZYVXVQd0RXMFNNVFlPeEc4ekhhUkg4RW10MWd6NFJIdjZZUTRXWDFfdktEM05kU252YWk0Ni1kZDR5REcxQzBTRVZMeUJpX1hpVV9HeDN1THJvVFBhRVlTSVFLcEZaTkwtcWtrMER4TG4wZTVLNDhFQQ?oc=5",
+   "veiculo": "Diário dos Campos",
+   "trecho": "",
+   "data": "2026-12-08T13:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Prefeitura",
+   "resumo": "Segundo a manchete, a prefeitura confirmou a inclusão da CBS e do IBS no cálculo do ISS em Ponta Grossa (PG). A notícia repercute os desdobramentos práticos da Reforma Tributária no âmbito dos tributos municipais e da apuração do ISS.",
+   "pratica": "Na prática, a inclusão da CBS e do IBS na base de cálculo do ISS pode impactar a carga tributária e a apuração dos tributos municipais pelas empresas, exigindo atenção redobrada dos profissionais da área contábil e jurídica.",
+   "termos": [
+    {
+     "termo": "ISS",
+     "explicacao": "Imposto sobre Serviços, de competência municipal."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, instituída pela Reforma Tributária."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços, que substituirá tributos na Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9e7060523f0c1bba",
+   "titulo": "Assembleia aprova teto salarial de R$ 46,3 mil para auditores tributários",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzN0RGx5bVVhR3pfcmduOHdnc2JYdHpGQTRHTmFsaFJFZ2FmUExnUVlIZFBERWVyRldRQXZoR1BFazU4dlBMX2Q5UkNneVFkV3A1Y3ZGbkdsZ2h4S3BobGdzX1pnVnZlRHhTNXJkdW5qeTZ0N1VLbUpCV2wydk01VndzWTIzdWx6aFpJSWFTWTJrME1RYlZVbUhvSGFjdF9VOWFNVVl0V19qdEpNREg1WFBRVlZjRW8?oc=5",
+   "veiculo": "Campo Grande News",
+   "trecho": "",
+   "data": "2026-12-08T13:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Assembleia",
+   "resumo": "Segundo a manchete, a Assembleia aprovou um teto salarial de R$ 46,3 mil para auditores tributários. A medida estabelece um limite remuneratório para esses profissionais na esfera correspondente.",
+   "pratica": "A decisão impacta diretamente a estrutura de gastos com pessoal e o regime remuneratório dos fiscais tributários locais.",
+   "termos": [
+    {
+     "termo": "teto salarial",
+     "explicacao": "Limite máximo que pode ser pago como remuneração a agentes públicos."
+    },
+    {
+     "termo": "auditores tributários",
+     "explicacao": "Servidores responsáveis pela fiscalização e arrecadação de tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c5e6319abfca56d4",
+   "titulo": "ICMS sobre combustíveis sobe até 11,3% e afeta agronegócio - BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNC1EamJyWndUMWtWcXh5VXd3STdGakkzd3JMdDdJci03MmRub2Qtb01TVlotZUdkSWNzc0tDYVVXd1JDNHNMbXhaWnhiMVlXVlpsMFBMaFNfUHFYOXdWNTFENnJCaEx1ZGY3c1lnd1FzZGNkcWY1WW1DZlRKc0tGVmR3?oc=5",
+   "veiculo": "BNT - Boca no Trombone",
+   "trecho": "",
+   "data": "2026-12-08T13:06-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o ICMS incidente sobre combustíveis apresentou alta de até 11,3%, gerando impactos diretos sobre o setor do agronegócio. A variação na carga tributária estadual afeta os custos operacionais das atividades econômicas ligadas ao transporte e à produção rural.",
+   "pratica": "Na prática, empresas e produtores rurais devem recalcular seus custos logísticos e orçamentários para absorver o aumento na carga tributária dos combustíveis. O cenário exige maior atenção no planejamento financeiro e de precificação.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual que incide sobre a circulação de mercadorias e sobre serviços de transporte interestadual, intermunicipal e de comunicação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "145d2df1f7e42b0f",
    "titulo": "Governo Lula aumenta de 20 para 25% imposto de bancos e fixa novas taxas para big techs e super-ricos do agronegócio",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRZ01rQUJ0YXpnaXgwaUw0TjdDYllCQlBGeFRMRXhQc3QzTHVOdk1xLU5CTEhYUlZjN2hCZVZNcWtlU05sZUduSFo4M1JrR2Y2eGJuRkE1T1U?oc=5",
@@ -31275,7 +32066,8 @@
   "2026-12-04": "Nesta edição, destacam-se três importantes movimentações no cenário tributário. No âmbito do Supremo Tribunal Federal, a Corte acolheu argumentos da OAB e restringiu a aplicação de multa por distribuição de lucros e bonificações, limitando a atuação punitiva do Fisco. Além disso, o STF estabeleceu um prazo de cinco dias para que o Governo e outras autoridades se manifestem sobre a Reforma Tributária, enquanto crescem as chances e discussões sobre o adiamento de sua implementação para 2027. Por fim, a Lei Complementar 239 instituiu o crédito de Tântalo, impondo uma nova limitação às compensações fiscais e afetando diretamente a apuração de créditos tributários no setor do agronegócio.",
   "2026-12-05": "O boletim de hoje destaca, em primeiro lugar, a publicação pelo governo de alterações nos regulamentos do IBS e da CBS, medida que impacta diretamente a estrutura dos novos tributos da Reforma Tributária e exige adaptação urgente das empresas diante da iminência de 2027. Outro ponto relevante foi a decisão do Supremo Tribunal Federal que invalidou regras do Espírito Santo restritivas a benefícios de ICMS a produtos locais, reforçando princípios constitucionais como a não-discriminação tributária. Por fim, a Receita Federal definiu novas regras para pedidos de habilitação em regimes especiais, benefícios fiscais e créditos financeiros, atualizando importantes diretrizes procedimentais para a conformidade fiscal dos contribuintes.",
   "2026-12-06": "O boletim de hoje destaca os principais desdobramentos da reforma tributária, com o Senado iniciando uma semana decisiva para definir a alíquota da CBS e discussões sobre a ampliação do período de testes em até nove meses, temas fundamentais para a regulamentação e mitigação de riscos ao fluxo de caixa e capital de giro empresarial em 2027. No âmbito estadual, destacam-se medidas de regularização fiscal e transação, como a aprovação de Santa Catarina para reduzir multas tributárias e a entrada em vigor no Rio de Janeiro de um plano de regularização de ICMS com perdão parcial para o setor de petróleo e gás natural. Por fim, o STJ deu aval à tributação menor para obras de concessionárias de energia elétrica.",
-  "2026-12-07": "Nesta edição, destacam-se três assuntos centrais para o direito tributário brasileiro. Primeiramente, o avanço da regulamentação da Reforma Tributária e a discussão sobre a alíquota da CBS no Senado geram forte apreensão nas empresas e em entidades como o Sescon-SP diante dos impactos no caixa e nos prazos de 2027. Em segundo lugar, o Superior Tribunal de Justiça decidiu favoravelmente aos contribuintes em matéria de Stock Options, trazendo um desfecho positivo na jurisprudência sobre a natureza jurídica dessa remuneração. Por fim, o governo federal propôs um pacote de ajuste fiscal com aumento da alíquota do imposto de bancos de 20% para 25%, além de novas taxas para big techs e super-ricos do agronegócio, refletindo diretamente nas finanças públicas e na tributação setorial."
+  "2026-12-07": "Nesta edição, destacam-se três assuntos centrais para o direito tributário brasileiro. Primeiramente, o avanço da regulamentação da Reforma Tributária e a discussão sobre a alíquota da CBS no Senado geram forte apreensão nas empresas e em entidades como o Sescon-SP diante dos impactos no caixa e nos prazos de 2027. Em segundo lugar, o Superior Tribunal de Justiça decidiu favoravelmente aos contribuintes em matéria de Stock Options, trazendo um desfecho positivo na jurisprudência sobre a natureza jurídica dessa remuneração. Por fim, o governo federal propôs um pacote de ajuste fiscal com aumento da alíquota do imposto de bancos de 20% para 25%, além de novas taxas para big techs e super-ricos do agronegócio, refletindo diretamente nas finanças públicas e na tributação setorial.",
+  "2026-12-08": "Nesta edição, destacamos três temas fundamentais do direito tributário brasileiro. Primeiramente, a Assembleia Legislativa do Rio de Janeiro aprovou um pacote de leis que altera as regras de substituição tributária e o regime de multas do ICMS estadual. No âmbito federal e jurisprudencial, o Superior Tribunal de Justiça firmou o entendimento de que a prefeitura não pode cobrar o ITBI com base em um valor de referência superior ao preço efetivamente pago pelo comprador. Por fim, no contexto da Reforma Tributária, os condomínios foram oficialmente desobrigados de emitir a nota fiscal inicialmente prevista, o que traz um importante alívio operacional para a gestão condominial diante das novas exigências normativas."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -31998,9 +32790,27 @@
   "LCI": "Letra de Crédito Imobiliário, título de renda fixa ligado ao setor imobiliário.",
   "LCA": "Letra de Crédito do Agronegócio, título de renda fixa vinculado ao setor agropecuário.",
   "CAE": "Comissão de Assuntos Econômicos do Senado Federal, responsável por analisar matérias de natureza econômica e tributária.",
-  "Stock Options": "Plano que oferece aos funcionários a opção de comprar ações da empresa após certo período e sob determinadas condições."
+  "Stock Options": "Plano que oferece aos funcionários a opção de comprar ações da empresa após certo período e sob determinadas condições.",
+  "Substituição tributária do ICMS": "Regime em que a responsabilidade pelo recolhimento do imposto é atribuída a outro contribuinte da cadeia produtiva.",
+  "Bloqueio de ativos": "Constrição de valores em contas bancárias para garantir o pagamento de dívidas.",
+  "Contencioso": "Conjunto de discussões e litígios judiciais ou administrativos entre o contribuinte e o fisco.",
+  "LC 241": "Lei Complementar citada que concede à ANP acesso a notas fiscais para fins de fiscalização.",
+  "ANP": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, órgão regulador do setor.",
+  "Notas fiscais": "Documentos fiscais que registram as operações de circulação de mercadorias e prestações de serviços.",
+  "altas rendas e lucros": "Parcela da tributação voltada a contribuintes com maior capacidade contributiva e rendimentos de capital.",
+  "auditor-fiscal": "Cargo responsável por fiscalizar o cumprimento da legislação tributária e aduaneira federal.",
+  "analista-tributário": "Cargo que apoia as atividades de fiscalização, tributação e arrecadação na Receita Federal.",
+  "substituição tributária": "Regime em que a responsabilidade pelo recolhimento do imposto é atribuída a um terceiro na cadeia produtiva.",
+  "Boa-fé": "Princípio jurídico que avalia a intenção correta e honesta do contribuinte no cumprimento de suas obrigações.",
+  "Multas": "Sanções pecuniárias aplicadas pelo Fisco em caso de descumprimento de obrigações tributárias.",
+  "saneamento": "Processo de regularização ou limpeza de pendências jurídicas e fiscais.",
+  "Imunidade incondicionada": "Garantia constitucional que impede a cobrança de tributos sem depender de requisitos adicionais.",
+  "Incentivo fiscal": "Redução ou eliminação de tributos concedida pelo Estado para estimular determinado setor econômico.",
+  "VGBL": "Vida Gerador de Benefício Livre, um plano de previdência privada complementar voltado para acumulação de recursos.",
+  "teto salarial": "Limite máximo que pode ser pago como remuneração a agentes públicos.",
+  "auditores tributários": "Servidores responsáveis pela fiscalização e arrecadação de tributos."
  },
- "atualizado_em": "2026-12-07T19:20-03:00",
+ "atualizado_em": "2026-12-08T18:09-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
