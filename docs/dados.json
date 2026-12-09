@@ -1,6 +1,730 @@
 {
  "itens": [
   {
+   "id": "057de954b7e9ddf9",
+   "titulo": "Senado fixa alíquota da CBS em 10,5% para 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXB6Tkhhb19xWDlEMmFWc0FmNTZ2YWF0VXBsNUsyR1hPZVVMQV9XLXR5QTVXRG9Gd2JvRFhieVA0WkxKWlpER3JJRV94SWJCVmtUZzAySy04VmYtVWZVRUZNUkVZM1B0bnhoeWN6ZnFvUEpwVHV2dklwenZHMUxVaGlzWTZoUVJUekR2Q1VfZjM?oc=5",
+   "veiculo": "DComercio",
+   "trecho": "",
+   "data": "2026-12-09T20:14-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado fixou a alíquota da CBS em 10,5% para o ano de 2027. Como não há trecho detalhado disponível, a informação restringe-se a essa definição da nova contribuição pelo Poder Legislativo.",
+   "pratica": "Na prática, a definição da alíquota serve de parâmetro para que empresas e profissionais da contabilidade comecem a projetar o impacto financeiro da nova exação a partir de 2027.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c4c6f65aaeabac9f",
+   "titulo": "Reforma tributária: Senado aprova alíquota de referência de 10,5% para CBS em 2027",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeHlvdk9LSmNScGs4YmNTQ2dGMHVWeGdJRlBmQXNCRmp3STNWYjU2RTV2aXp1YUFDS19DaXJXZDEzazR1RmptbjhERXFlUTBOZVJQV1RyaHRWSlRueEhFd0ZWWUxDek8zXzN4UGhRLUpQbUZOcU5oUmQyMmtDMmtERmI2dEhQVlJJMC1LUFNHMlVVbmRDM01oZDVPd2pBYWxyRmVzNmhDczUzaV84M19jU24ybUpqWlnSAbwBQVVfeXFMTXBjNDRNcldkZWN5Q2hPTHVKMHlYdzRiNXhEWkRyU1VqYVhQRnExSXUtbk1ZejM0ZHV5dTFZVkZybVlWLUtDQmhhdFRZWjhDODJrb1FSejVGOGpTSDRhNXVaU29ELVo3TzBldFhkVjMtV3QwOHpDODhxLTRwVk5yNlhQcFZabnRpcHlqU1JHMFpNcDAwZnUwQUtYVkNyZ3JHQmJzMGpyUTIyVWZKUmJITVloRnNZS3JNMFI2dVo?oc=5",
+   "veiculo": "Estadão",
+   "trecho": "",
+   "data": "2026-12-09T20:12-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota de referência de 10,5% para a CBS com vigência prevista para o ano de 2027. A medida integra o processo de implementação das mudanças trazidas pela reforma tributária no sistema nacional.",
+   "pratica": "Na prática, a definição dessa alíquota permite que empresas e profissionais comecem a projetar o impacto financeiro da nova Contribuição sobre Bens e Serviços (CBS) em seus planejamentos tributários.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada no âmbito da reforma tributária para substituir tributos federais como o PIS e a Cofins."
+    },
+    {
+     "termo": "Alíquota de referência",
+     "explicacao": "Percentual padrão estimado para equilibrar a arrecadação federal com o novo modelo de imposto sobre valor agregado."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "332224d36eadc6ac",
+   "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 — Senado Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWlVPLVNsMVdPenpGTURETnZvcW9LLS1FeVBuS2JVNHJwaWhCcVZCM3lrbnQ2MDYyZVA1MzgtaVhBVDZ1amgyYjMzOEFINGN5bzRjVzI0eTY4aUJIN0ZtanZNelBwZUFjMGhVTXIzU0RsTHVSTnl2c3FXVU1ZNGxPekpKR2lQaVVmVXp6b3VEWE0xazZtTGk2dEQ4LUU4UFpyTTZlbHNoUnktVnBJbjZXRUtNQmx5UnUwcjVCZjFOc2s5R0dXV3Q3ZGJ5TQ?oc=5",
+   "veiculo": "Senado Federal",
+   "trecho": "",
+   "data": "2026-12-09T20:06-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado fixou em 10,5% a alíquota de referência da CBS para o ano de 2027. A medida define o parâmetro para o novo tributo instituído no âmbito da reforma.",
+   "pratica": "Na prática, a definição da alíquota de referência auxilia empresas e profissionais na projeção de custos e na adaptação contábil para o novo tributo a partir de 2027.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, novo tributo federal criado pela Reforma Tributária."
+    },
+    {
+     "termo": "Alíquota de referência",
+     "explicacao": "Percentual padrão estabelecido para calibrar a arrecadação do novo imposto."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "440675e334456a6f",
+   "titulo": "Reforma Tributária: Plenário do Senado aprova alíquota de 10,5% para a CBS",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY09qX0owcUFBQ25NZDZvb1ZnYWdCQm1PdzJQUVd1dVdXOFUzbERHNzk5X0J5aVpIdHdpczBEX2ViYURBTk9YZFJwZkU3bnRfN0twbTJ4YmJqYmpVdWpkaXNjVXFYdXJNTF9sWVVHYnVfam5xeVFXWmhHTjNYVzRDWGpBLTRiX09jZ0lWellrQUhwallDeGZHckdLR3JIZU55MFlxa3BRRU0yRHRfdUc5MkYzaVNHQQ?oc=5",
+   "veiculo": "ConvergenciaDigital",
+   "trecho": "",
+   "data": "2026-12-09T20:06-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Plenário do Senado aprovou a alíquota de 10,5% para a CBS no âmbito da Reforma Tributária. A informação indica um avanço importante nas discussões legislativas sobre a nova tributação sobre o consumo.",
+   "pratica": "Na prática, a definição da alíquota sinaliza os rumos da carga tributária sobre bens e serviços para as empresas e contribuintes. Profissionais devem acompanhar os desdobramentos legislativos para mensurar o impacto nos custos e na precificação.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista na Reforma Tributária para unificar tributos federais."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f4221abdbf1da343",
+   "titulo": "Alíquota da CBS é razoável diante das incertezas, diz ex-diretor da Secretaria da Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVG4tdW1jTWtqc0xpX3pwZU0yM19URjIxV1p5ZDBOUmRyNE1nSmJkZlFkcVltajFSbElPSXZFS3FPcHJwVE5IVHJBdndldldWTjR2NV9CaWZtLUM2ek1hQkhPWERKN1NMa1JDamQwOUtXSXplLWdXb0xaN1c0bXVNc0dZOUtpUUxnOUt3M1hGZThIM0xibFVlZGxwNVNqbDM3c09hb1YxTkhjZ19nXzFiUnZRUEJ1TjZ4SVE5Tkszb0UtTDE0QkhiMlo3UHlwa2hoTy1NeDB0TDl5NFVfbllKcHV0WmZuai1JMGd3eXhlLUY2NEVNNVHSAYQCQVVfeXFMTVAzSTA4Wk9xOHVfOGVXcWYxRjJEczhONjlESHRZOE0zaUhtM1FXZkRRRGIyLUVOUVhPTUg0NFdGWDNsRElVc1BTRENMSHN4d3pkSjZwMTBOWWNsTnptaF9yUnU3V0w1MVRFSlJxRDByeEc5ZFpteExDVnkxTFM4dXI5S2I3czFlaEJkM29YeWlsekQ5T1hTV2FZVGI2Mk4xejVKSlhzUzJXZmFsdktDaHNLWXAyNXI3NUtZTTZVdDNSU1ZRakJOcWIya21PZzBEWk10cG5mWGhFWXE2RnpBbTI3aUt0SG13YmxBX3lfV1VnQ21zMDNnR2xOTVZpc21MQ0lENUg?oc=5",
+   "veiculo": "O GLOBO",
+   "trecho": "",
+   "data": "2026-12-09T20:04-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Secretaria da Reforma Tributária",
+   "resumo": "Segundo a manchete, um ex-diretor da Secretaria da Reforma Tributária afirmou que a alíquota da CBS é razoável diante das incertezas atuais. O debate reflete as discussões em torno da implementação dos novos tributos sobre consumo.",
+   "pratica": "Ajuda profissionais e empresas a compreenderem o panorama político e econômico que envolve a fixação e a previsibilidade das novas alíquotas da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada no âmbito da Reforma Tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "038c89fcf905e5fa",
+   "titulo": "Reforma Tributária: Aprovada no Senado a alíquota para o CBS; saiba quanto e quando entra em vigor",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2VURjFLX01YVUc3bjVLRFVJbkJqdE05eUw2WGdoVE9tanJQYlpjMWJFRHBINGh6dmlDeUkxSnJFMVpiZ3EyTTBRTE5HajVNMkJMU3JhZTZTSkwyNlFSNkpIVEtVWW0zQ1dkN0EyZlcwVDRwMlNGdnlmQjg4THVZUHdzTFJFd0pRa1lZY3YzUE40NkpIMzNOemR3Zi11NndTX2FQYk9RbkVXYzFYVVFqWUFSNnVWMjdoNUpNYnNrSTA3LVlR?oc=5",
+   "veiculo": "www.abcmais.com",
+   "trecho": "",
+   "data": "2026-12-09T19:53-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado Federal aprovou a alíquota aplicável à Contribuição sobre Bens e Serviços (CBS). A notícia indica que foram definidos o percentual do tributo e o cronograma de entrada em vigor.",
+   "pratica": "Na prática, a decisão legislativa traz maior previsibilidade para advogados e contadores orientarem empresas sobre a transição e o impacto financeiro da CBS. Contudo, os detalhes operacionais exatos dependem da verificação do texto integral da norma.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da Reforma Tributária para substituir tributos federais como o PIS e a Cofins."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9d30d6be3c8304a9",
+   "titulo": "Senado aprova alíquota de 10,5% para novo imposto federal sobre consumo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemdQUmNjYk1ZTlF0RHlXNGlMdWJRdE5JQXdNWFpOSzNhQ1J6MkYxU0k3NVFjSEpYOERkSXhUOEJscXV4MVh6aHFfSmRqMkdabVhPTXVSOVpXd3ZCVzFCWGhuTnB6MXk2STNxaVFkcFdSZzI1U05QYjdQbU03RklrSFBoRk9tZ3VUamdyZjdfcHlVQ1FRNmQteEp6ZUU?oc=5",
+   "veiculo": "Transmissão Política",
+   "trecho": "",
+   "data": "2026-12-09T19:51-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota de 10,5% para o novo imposto federal sobre o consumo. A informação indica um avanço na pauta legislativa sobre a tributação do consumo no país.",
+   "pratica": "Na prática, a medida sinaliza a definição de parâmetros para o novo sistema de tributação sobre o consumo, exigindo acompanhamento por empresas e profissionais da área.",
+   "termos": [
+    {
+     "termo": "alíquota",
+     "explicacao": "Percentual aplicado sobre a base de cálculo para determinar o valor do tributo devido."
+    },
+    {
+     "termo": "imposto federal sobre consumo",
+     "explicacao": "Tributo de competência da União incidindo sobre operações com bens e serviços."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c283b34613bf0a53",
+   "titulo": "Senado aprova alíquota de 10,5% para a CBS em 2027",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM3ZxVjBlT2xfZVM1UDVYZ2JTT3FGR1ViWHlOQXNOVjJCclZrd3NFcUZRNDFxcFZsQVVMZEpWNGxZY0ZjUjJZTkhvX0Vjb1lDRU5vdEI2bjRVSDVvekt0bkRVUk8xR1VISGNHeFZuVUIwTTQ1Mm5FcENLNlZrUmdTclM3em1zLTRfQXZWN1JtbHZfRERKeUR3b3dJN1lBa3JqQnBxZnc4T0tvYkJHemNOM2tiYVE4N1l0RGFDU3FzN002R0xLdmM0VWdoT0VqUdIB3AFBVV95cUxOVGliT1ROQmFXMHNfNy1SdjZGenRLeXpYUkY3OWJjYzBXV3FwdmdhNzZoRVR6cy0tV2xKOGlBdXRYOWRDMWFTUExPbm9yNTZPSHpCSWlsNVB2WDlNdW90Tk5pc0RybDktN0ZYMm9ZRkNoLThsamhTN3ZVZG96U25RNTI2T1dlcVdZMk05ZXdCOWNkQ1p1WHhQNXVtYVAtekt5Um5tQkpzdzl6ZGw0X3hfUnRFR2pZZ00ycmZaYl9VZURmSl9TQzNmUDJvRmh0WERtQmJ3ZVB0amh5aHhR?oc=5",
+   "veiculo": "Pequenas Empresas & Grandes Negócios",
+   "trecho": "",
+   "data": "2026-12-09T19:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota de 10,5% para a CBS com vigência prevista para 2027. A informação reflete os desdobramentos legislativos da reforma tributária no âmbito do Congresso.",
+   "pratica": "Na prática, a definição da alíquota orienta o planejamento tributário e financeiro das empresas para o ano de 2027. Contadores e advogados devem acompanhar a consolidação da nova exação para adequar os cálculos de precificação e compliance.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c725c9e40bd947d3",
+   "titulo": "Senado aprova alíquota de referência de 10,5% para a CBS em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMlJ1Rlp2Sk5uQldXSFN4SHhYOVJyY0V0UGluNVdtOXdxdVM0cTRkNHJLbVM5QXR1TUxGRzZ2RWhOeF9TOUU0MUprcDNtb1BMMmtBbmk3TGFfU2VNaUthaGNYRHhfeGpGMy1pNTF6MFhzNmkzUE1ERnQ3V1VPNFhtYVNVa0RZdUpYSVVBdWlncHdCVG5WN2MyOXRlb0stUUh0bEtB0gGoAUFVX3lxTE9jWGRqTjdjRlZHbnplcmlfSkViX0ZvUUd5T1ZzMjB1U29pbnBWLUtpTFVLMXY3RUZ0aEZGLU9iWElRbXg2dElPTnRQRnFrQ3VvckI3Nm5wb1R4aXRkMjA4aF9FVERHZHF6NFhlM2tTdkRLN19yZHdhSFh2ZzdEVDgxalBkeUFBb3dlWHdOTUZKcjNFaDFJdlotRFlkQzRwaThTWHpBY0ZTTQ?oc=5",
+   "veiculo": "InfoMoney",
+   "trecho": "",
+   "data": "2026-12-09T19:31-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS) aplicável no ano de 2027. A medida integra o processo de regulamentação e transição do novo sistema tributário nacional.",
+   "pratica": "Na prática, a definição da alíquota orienta empresas e profissionais na projeção da carga tributária futura e no planejamento financeiro para a adaptação ao novo tributo federal.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da Reforma Tributária para unificar tributos federais sobre o consumo."
+    },
+    {
+     "termo": "Alíquota de referência",
+     "explicacao": "Percentual preliminar fixado para calcular a incidência do imposto durante a fase de testes e transição do novo modelo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1f1b173aebda2009",
+   "titulo": "Reforma Tributária: Senado aprova alíquota de 10,5% para o CBS",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVlnZWloME01U2JJdWtMZXNQRXJyQTh5LWdWS3lUUDQwMlZseGh5UVNmcFdSZGx5Y2NxTlVBekd0dGJncE96ejRPdlN1TTdtbEhrOTZEYTdHZml2MlVTcUc5cFliblBORGVrY2VzcGIxTHRnQnNkemh3OW5ZUlB6ODR4VVJBNVB1WmRMcEpNTFgybEFuM0Q0NVZGRWd6b2JqSnlZcU1UTQ?oc=5",
+   "veiculo": "SBT News",
+   "trecho": "",
+   "data": "2026-12-09T19:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota de 10,5% para o CBS no contexto da Reforma Tributária. A informação veiculada pelo SBT News em dezembro de 2026 destaca mais uma etapa na definição das novas regras de tributação sobre consumo.",
+   "pratica": "Na prática, a definição da alíquota orienta empresas e profissionais na projeção da carga tributária futura sobre bens e serviços. Contudo, sem o texto detalhado do trecho, recomenda-se cautela na atualização imediata de sistemas e planejamentos fiscais.",
+   "termos": [
+    {
+     "termo": "Contribuição sobre Bens e Serviços",
+     "explicacao": "Novo tributo federal sobre o consumo debatido no âmbito da Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6d125bf700d5b4ad",
+   "titulo": "Reforma tributária: Senado aprova alíquota de 10,5% da CBS",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzNlQ0F0MWc1ZGtrcFJPYmhMZGJETlV1UFJZRXYtOE5pb2xYaUFFbWQ1emZhMUUtTWduWkRGdzZIemJaLUllRzJlcU1UMWFBQUpCQzZJMklqb1VkTFJvcjZ5WHJ1eW9xNGZBX216d1hPYll5OUtUUElNVHkzdWdXN3ZJOTUwR3IxZlZR?oc=5",
+   "veiculo": "Exame",
+   "trecho": "",
+   "data": "2026-12-09T19:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete da Exame, o Senado aprovou a alíquota de 10,5% da CBS no contexto da reforma tributária. Como o trecho original não foi fornecido, trata-se de um resumo prudente baseado exclusivamente no título da notícia.",
+   "pratica": "A definição da alíquota da CBS impacta diretamente o planejamento tributário das empresas e a precificação de produtos e serviços sob o novo sistema.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada no âmbito da reforma tributária para unificar tributos federais."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b3730d2f5a72c828",
+   "titulo": "Senado aprova alíquota de 10,5% para a CBS da reforma tributária em 2027",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQW5EQ0pqaHVWR2s4NWZmeHVCQVRqSEthNFZHdUVZVG83UjNINnl3eXZhNWJZTk9reGdOVkUyWUlpQkk0MUhHUDYwZnM2TUxmLUFEYl9tS0FMdmZ4dXJvdW1UYk1WODdXYU5BWS1fTVdoYkVncmtrOGhvcS1NN3c4SVBSX3Z2LXEzSXlMb0YydndoSmtPNHQ0RHdQdFNuVkxVem9NWmhSNnhOX0tvR0J4S3ZPTWV3WW1YZjhrSklmVQ?oc=5",
+   "veiculo": "Folha de S.Paulo",
+   "trecho": "",
+   "data": "2026-12-09T19:22-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota de 10,5% para a CBS referente à reforma tributária, com vigência prevista para 2027. A medida representa um avanço importante na regulamentação e definição das novas regras de tributação sobre o consumo no país.",
+   "pratica": "Na prática, a definição da alíquota permite que empresas e profissionais comecem a projetar o impacto financeiro da nova tributação em seus planejamentos fiscais para 2027. Contudo, como os detalhes do trecho não foram fornecidos, é prudente aguardar a publicação oficial do texto para orientações definitivas.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela reforma tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5a64a29c010ee2a7",
+   "titulo": "Senado aprova CBS em 10,5% para 2027, abaixo do cálculo do TCU",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSXo1c1BTT2hGQ0U1bnVYTmxpemw0dElld0xjenpMMkRLR3Jsa0JhZ2FWcUhfSWswQkxhVnNzS2RHcVBlZnVNNW9zR2NOTExpbkM4WEYzTms1TFljS3ZvaldrTEVqWnEwbFgtRlZYcGZMMkhQWjNfTk9yZWlqMkMwQk81SDF0Q3VjdHNtWVN2cnM3Vjg4aHdHWEthSFF2dHEzZGRWdDVWZw?oc=5",
+   "veiculo": "Poder360",
+   "trecho": "",
+   "data": "2026-12-09T19:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota da CBS em 10,5% para o ano de 2027. A definição veio em um patamar que ficou abaixo do cálculo estimado pelo Tribunal de Contas da União (TCU).",
+   "pratica": "Na prática, a definição da alíquota pelo Senado impacta a projeção de carga tributária e o planejamento financeiro das empresas para o início da vigência da nova tributação em 2027.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da Reforma Tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6c679d01af777aaa",
+   "titulo": "TJMT mantém liminar de ICMS na energia compartilhada e manda checar 592 contas",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTRscWliV0JNeFh6MUZBUnRtV3FiZTVWVnF4elVRVGtxRDhEdzhDM2tFR0kxaWQyV1JuaVg0cm02RkNWQ21jYUMtVk0tYzFnSjd4ejdkdlA2ZHhMV19Ha0YtbHN0MjRfTkR6eDN5TV9pU1J1bm1OSWNPV2RQdm5wTm9neWdOYmFVLVY1VS00cm1mTVRQWDlucjR2bU1OMjlKeVpR?oc=5",
+   "veiculo": "JBNEWS",
+   "trecho": "",
+   "data": "2026-12-09T19:21-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "TJMT",
+   "resumo": "Segundo a manchete, o Tribunal de Justiça de Mato Grosso manteve liminar relativa à incidência de ICMS sobre a energia compartilhada e determinou a checagem de 592 contas. Como o trecho não foi fornecido, os detalhes específicos da decisão baseiam-se estritamente no título divulgado pelo veículo JBNEWS em 09/12/2026.",
+   "pratica": "Na prática, a manutenção da liminar garante segurança jurídica temporária aos contribuintes envolvidos no modelo de energia compartilhada em Mato Grosso, exigindo atenção quanto à verificação das contas indicadas pela decisão.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e prestação de serviços de transporte e comunicação."
+    },
+    {
+     "termo": "Energia compartilhada",
+     "explicacao": "Modelo de geração distribuída em que múltiplos consumidores dividem créditos de energia."
+    },
+    {
+     "termo": "Liminar",
+     "explicacao": "Decisão judicial provisória que suspende ou garante efeitos jurídicos antes do julgamento final."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0fb3a59a46bf7fc0",
+   "titulo": "Reforma Tributária: Senado aprova alíquota da CBS em 10,5%",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVFZcU05eUxxc2tXTTBUU29panEyQXNyV1p4ZnM4d09GaWJSWjRKdnVsaTFVSlp0eFRKYktNaENHZzIzRDlYX2FPOVV1TURYSVRNLXcwQkN4dnprc1RhZFMyZEhPMzZFVUFUMm9OWnRmWWFJX2RfZUFLck5VVzN1VVQ3blRQanlMbC1ZZjRsYmVtaURMZDNpa01pOXY1M1J3eXljeFMyTmphZmppOEtvTXlOM2otMU5LMWZiSVVn0gHMAUFVX3lxTE4tamNnSDVLNUY5QUd1eE1JOFZ4UHFlbDBVUUR4azUyVVZyN0E4ZGdXR195T3pmaHg4dkNIa0UyYkJPcVVsNGdWMGEtQ1ZuR1JfVWNoSDVKRG1oM204eW1MSDF5b0MyOWdjOFNWQWZxZldMZHFmSEI5YXZWQVBMcnRIZTJNNEY2OTF6YzMzUURRemx1N3NsUFVvd1ZXTXZiem9EVHU1NFBzb1hDMGJ0TDZaZXFPWkp0OWhqY2I4aTRWd0tQRS0tcUhuMDBZUA?oc=5",
+   "veiculo": "O GLOBO",
+   "trecho": "",
+   "data": "2026-12-09T19:18-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota da CBS em 10,5%. A medida integra as discussões e deliberações em torno da Reforma Tributária no âmbito legislativo.",
+   "pratica": "Na prática, a definição do percentual da alíquota impacta diretamente o planejamento tributário das empresas e a carga fiscal decorrente dessa nova contribuição.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da Reforma Tributária."
+    },
+    {
+     "termo": "Alíquota",
+     "explicacao": "Percentual aplicado sobre a base de cálculo para apurar o valor do tributo devido."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e0563c8047568e4a",
+   "titulo": "Reforma tributária: Senado aprova alíquota de 10,5% para novo tributo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlVpaE9QaUdJc2VQaGE4NjJiRVFndHNpcmVLQlltREd4WWVuTHNrN3N6ejFRdVczalN0ZWNCZVI1LV9WSFFPRklOQTB2VUNOUkp5ajgyNUotMmktakk5VzNiaFBSQzZoOXhZS1J2SDVucV9uS0lIX1FSLWVmUnM2UEFyWU1KQmRndUU1WXNKUmZ4aUt5elFSU1dlTVZvOVZwR2hvMXhRQQ?oc=5",
+   "veiculo": "Metrópoles",
+   "trecho": "",
+   "data": "2026-12-09T19:18-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou a fixação de uma alíquota de 10,5% para um novo tributo inserido no contexto da reforma tributária. A medida representa um avanço importante nas discussões legislativas sobre a reestruturação do sistema de arrecadação nacional.",
+   "pratica": "Na prática, a definição da alíquota pelo Senado sinaliza o avanço das novas regras fiscais, exigindo que empresas e profissionais acompanhem os desdobramentos legislativos para mensurar o impacto na carga tributária.",
+   "termos": [
+    {
+     "termo": "Alíquota",
+     "explicacao": "Percentual aplicado sobre a base de cálculo para determinar o valor do tributo devido."
+    },
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Processo de alteração profunda das leis e regras que regem a arrecadação de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "916be204f32d1db2",
+   "titulo": "Senado aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeGpzSFBRV3A3VjlhUzQ4ZXN4Uk14Y1JXRnB1NkIyRWEwY2JEMXZtZEx6eGphYTh0bldUTlhnWUJ2LTBnY3ItaC1nOXF2M05hWmdlaTlPa2ZOUUxYX3ZSY1VCdGx0ZXEtRk9Oc2JFbHpFNl9OeEtWdkdvNUtJUHhkcllVcEZoWUV0LVBOb1hRYzVYWElXMTRHbGVwU2ZQU3RoTGdXcjdvUEMwNk55OFpXS0lzZUxtOHp1MGI1UHlCcEFWNThIU1lLRmhQR2dUNUZIMklZdTVFeFExOFJFQzlhVlZnNkjSAfMBQVVfeXFMTkJUbHo0TFhWVktJQVUyVGg3S3FZcVhnTkNNUTZyYUNxMTU3VlpsV3djVVBHSi1IeHYyc1gwMXZ1OFRnSkd5Tk5iOWRqYXRvbGFNZVRDdkNLYUVocDBiWlFsa0Y1eEhTUXZQcnZiQlpuSmNFLUNHLXkya1lfWW0zMnBoZ0VHVDFqbFk5NjFOcnpCRllTSUV5eEFjR0ZtMk4zSHY0a21neHlnUVo0Z3ZIUmNuQWNjWXNpQUlmVk1zN1R2Q0FEX1RIY2owMWhRdkFjelVsWko3bkpZaW1lUEhBV002eVZxSHd6UzVXeEJmeHdrem5n?oc=5",
+   "veiculo": "G1",
+   "trecho": "",
+   "data": "2026-12-09T19:17-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou uma alíquota de 10,5% para o novo tributo do governo incidente sobre o consumo, com vigência prevista para 2027. A medida representa um avanço importante na implementação das novas regras de tributação do consumo no país.",
+   "pratica": "Na prática, a definição da alíquota orienta empresas e profissionais a iniciarem os cálculos de impacto financeiro e o planejamento tributário para a adaptação ao novo modelo que entrará em vigor em 2027.",
+   "termos": [
+    {
+     "termo": "tributo sobre consumo",
+     "explicacao": "Imposto cobrado sobre a venda de mercadorias e prestação de serviços, cujo encargo financeiro é suportado pelo consumidor final."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5fa187bb9f32c5b3",
+   "titulo": "Piauí é autorizado a reduzir ICMS para obras de transmissão de energia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmhlNmdDWGVjR2UzQVNpRjBzTXdjTk1SZGh2WVp3UVdKZlNJR3JISTBhRkQ1TEpEMEhZaVVzd19zYktfbnpxRXR6ZXhBdHA2UU1RRUhxei1OWDA1akJTaVlpNFB5Y1ZEOEdkdHk2MzloUTQ3SFdCWFBiS2Y3VFE5UzdJQVh5WTRTTnQ4SlpSV09NVGptM285b3BZejJPckM3MktQd3NkVkJkU2kxRUE?oc=5",
+   "veiculo": "CidadeVerde.com",
+   "trecho": "",
+   "data": "2026-12-09T19:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o estado do Piauí recebeu autorização para reduzir a alíquota do ICMS aplicável a obras de transmissão de energia elétrica. A medida envolve incentivos fiscais voltados ao setor de infraestrutura e energia no âmbito estadual.",
+   "pratica": "Na prática, a autorização pode atrair investimentos para o setor de energia no estado e reduzir os custos tributários associados a novas obras de transmissão.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual queincide sobre a circulação de mercadorias e serviços de transporte interestadual, intermunicipal e de comunicação."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e2e8e1adc69939d6",
+   "titulo": "Freio a pautas-bomba deve ser ajuda do STF a Lula 4",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakxjRkhLWXh5NktJbXV6bTUxNlFNRE8xUG1RcFRJR0tHbkdkTk1NSjZOQjZHMG1tbmVKQTllc0hsemhnTXJTVUc4aGR2MnJXYXdpNGNNUXRZbmRWTmNIQm5hZWwtSlM3SFhDRVJHUUVOdHZJeEQ0cVhLdEVZY3VIWDRtQ2gyTkUtd1ZfS3FMWU8yRkg3?oc=5",
+   "veiculo": "CNN Brasil",
+   "trecho": "",
+   "data": "2026-12-09T18:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, discute-se um possível freio a pautas-bomba como uma ajuda do STF ao governo federal. A análise envolve questões de finanças públicas e impacto orçamentário.",
+   "pratica": "Na prática, o monitoramento de pautas fiscais no STF e no Congresso é essencial para antecipar impactos nas contas públicas e no planejamento estratégico dos contribuintes.",
+   "termos": [
+    {
+     "termo": "pautas-bomba",
+     "explicacao": "Projetos legislativos que geram grande impacto negativo nas contas públicas."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "991c003739e0ace6",
+   "titulo": "Estado terá de restituir R$ 45,6 milhões em ICMS a indústria de Bataguassu",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWNfYWEwWXc4X05LM0pTdXcyR1J0ZWdfM2pMbUQwemNIRmo0SG1WRmQ1cWZPb3dNWWxLN21YaW50QUlLQThXWDY1dkl1TXlIZm1ZQk9tbWZ2cmh1VUtRel85SnpmQi1ZdHduYmhCcnpnUkwxcmlxT2lBWGpWVTRGLWVuYVpWZnhGTGdpeVFzMHVKVldScFpONVVPREJ5TWIwRWhSYldfQ0RmSzVSWDl3NTQ2Rzd4TE1nZGVCM2V5cUlPeHU2ODV5UktHeThybUd3clE?oc=5",
+   "veiculo": "Capital News",
+   "trecho": "",
+   "data": "2026-12-09T18:25-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Estado foi condenado a restituir a quantia de R$ 45,6 milhões em ICMS a uma indústria localizada em Bataguassu. A notícia aborda uma importante movimentação financeira e tributária envolvendo o imposto estadual. Como o trecho original não foi fornecido, os detalhes específicos do fundamento jurídico não constam na análise.",
+   "pratica": "Na prática, a decisão reforça a possibilidade de o contribuinte pleitear a devolução de valores de ICMS pagos indevidamente ao Estado. Para advogados e contadores, ilustra o impacto financeiro expressivo que teses tributárias favoráveis podem gerar para o setor industrial.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre a Circulação de Mercadorias e Serviços, de competência estadual."
+    },
+    {
+     "termo": "Restituição",
+     "explicacao": "Devolução de valores pagos indevidamente aos cofres públicos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4dc802fc23ff2162",
+   "titulo": "ADVOGADO SANTARENO LANÇA LIVRO SOBRE REFORMA TRIBUTÁRIA EM SÃO PAULO",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmx4dF9JSWtuN3Y2RGsycVJyNzJZNk5OWkJWYTEzLXIycEE1OTh5Nnc4QlIyM0xSVUxUUl9zRFR6aDhxSmFnZG9MeC02MEdpcDBCZDVVOGpqZ2RxeUhjWXhMa1IxR2ZUQ3N3MU1lcXVJbEFBczdJZnZoWGNwaXdwSW5PQ0x4OExLYlJSbWpXTEZJYXhGZnlmVVpJb3poSHo1OVlB?oc=5",
+   "veiculo": "O Impacto",
+   "trecho": "",
+   "data": "2026-12-09T18:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um advogado de Santarém lançou um livro em São Paulo com foco no tema da reforma tributária. A obra debate as mudanças e os impactos trazidos pelo novo cenário fiscal brasileiro.",
+   "pratica": "A obra serve como ferramenta de estudo e consulta para profissionais que buscam compreender as novidades e os desdobramentos práticos da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações legislativas na estrutura de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "70c65281af43b7e4",
+   "titulo": "Concurso SEFAZ RS: secretário defende adiar edital para 2027",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95bEFaczg2WWk4NDYxT3M5bDFwVGwyNmVkWXNjbkZGTllHOVk3bUtlOE9La3ZmOXMyZTFaRG52Nk9CQWF1dTZWT0t0RE8zd1J5LXowTTJoRXNaelBSMmxrOW5HcTM?oc=5",
+   "veiculo": "Magistrar",
+   "trecho": "",
+   "data": "2026-12-09T18:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "SEFAZ RS",
+   "resumo": "Segundo a manchete, o secretário da SEFAZ RS defendeu o adiamento da publicação do edital do concurso público da Secretaria da Fazenda do Estado para o ano de 2027. A discussão envolve o planejamento administrativo e de pessoal do órgão fiscal estadual.",
+   "pratica": "Para profissionais e concurseiros, a notícia sinaliza uma possível dilação no cronograma de provimento de vagas na administração fazendária gaúcha, exigindo cautela no planejamento de estudos e projeções de reforço no fisco estadual.",
+   "termos": [
+    {
+     "termo": "Edital",
+     "explicacao": "Documento oficial que torna público o concurso e suas regras."
+    },
+    {
+     "termo": "SEFAZ",
+     "explicacao": "Secretaria da Fazenda, órgão estadual responsável pela gestão tributária e fiscal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b8b81dd6cf46f6ef",
+   "titulo": "CBS em 2027: quanto vai custar comprar e vender no Brasil?",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XWDB4QlhGYTY1TDYzeWRaMG90VXBTS3ptRmNHcEgxSjA2aXhUbHZxU0RnV1NSbEZ3YTkxaF9RdmxSUVFQbGU0U2ljN3ZPTVl2T3VxcFZGd1BqWnBkTmFIRXBJblpGSVNNSGNCYkxBUVdYeFZrTTBwOVZpYV8?oc=5",
+   "veiculo": "Economic News Brasil",
+   "trecho": "",
+   "data": "2026-12-09T18:17-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se o impacto financeiro e o custo da CBS nas operações de compra e venda no Brasil a partir de 2027. O tema antecipa as discussões práticas trazidas pela implementação do novo tributo federal sobre consumo.",
+   "pratica": "Na prática, operadores do direito e da contabilidade devem começar a projetar os reflexos da CBS na precificação e nos contratos empresariais previstos para vigorar em 2027.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d31f1e092fe86c30",
+   "titulo": "Adiar Reforma Tributária por um ano custaria mais de R$ 65,5 bilhões à União, diz Receita Federal",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTNJN3VyV2dUVXFRN0xVOXZhOWY2eWd6MlRHaUZ6aVF5V0lFd1BmRDByblQ0OElVU3F5dFM5Y1U0NEoySng5MGdoc2xqNGZGN3dRcDNvejE1R3h1VnVWVWVKdFFCZm9iZ1oxY3hPbzZJVWpYanFnVURmakNDM2dHZ2FiTjFPS0NZak1ING9ycjhPMWpobEVPNzRUQmZ2TDdtZHZHNXVDTTJPYkt6VHA4TWpyWjJZNEpLaEdOMEgxZTPSAcABQVVfeXFMTVkzSTd1cldnVFVxUTdMVTl2YTlmNnlnejJUR2lGemlReVdJRXdQZkQwcm5UNDhJVVNxeXRTOWNVNDRKMkp4OTBnaHNsajRmRjd3UXAzb3oxNUd4dVZ1VlVlSnRRQmZvYmdaMWN4T282SVVqWGpxZ1VEZmpDQzNnR2dhYk4xT0tDWWpNSDRvcnI4TzFqaGxFTzc0VEJmdkw3bWR2RzV1Q00yT2JLelRwOE1qcloyWTRKS2hHTjBIMWUz?oc=5",
+   "veiculo": "Jornal O Sul",
+   "trecho": "",
+   "data": "2026-12-09T18:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, um estudo da Receita Federal aponta que o adiamento da Reforma Tributária por um ano geraria um custo superior a R$ 65,5 bilhões para a União. A informação destaca o impacto financeiro de um possível atraso na implementação das novas regras tributárias.",
+   "pratica": "Para advogados, contadores e empresas, a notícia evidencia a pressão fiscal e econômica para que o cronograma da Reforma Tributária seja mantido, influenciando o planejamento estratégico frente a possíveis alterações na arrecadação federal.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais destinadas a modificar o sistema de tributação do país."
+    },
+    {
+     "termo": "União",
+     "explicacao": "Ente federativo central responsável pela arrecadação de tributos federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "989b0279e42ee328",
+   "titulo": "Entre o solo e o imposto: os desafios que vão definir a competitividade do agronegócio em 2027",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdi03Q0FwVnpDQWlvRkhfdkhkQjNEZzktUU40UTFjR3Z5Y0dlYjdhVzZzMFJhTGZFXzdpYnlSMjl1cUZ4WlBZUmdKalhwUnBfUFljT0ItRU5JZlJwR0ZiSS1vMFg1cnREWWJVWWNiZHFySDV5U2pNcDBqZ2c5RTVXMmJqV3pzUUFxOS0zNTNYaDZKcEFVYVBpX24yTjE1Ukh3QmkwMW5zNjhTRHF6Ui1fT3EyREVGNWp0Y2N2UQ?oc=5",
+   "veiculo": "Comex do Brasil",
+   "trecho": "",
+   "data": "2026-12-09T18:06-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o debate sobre a relação entre a posse do solo e a tributação aponta para os desafios que definirão a competitividade do agronegócio em 2027. O tema envolve discussões econômicas e fiscais cruciais para o setor produtivo rural nos próximos anos.",
+   "pratica": "Na prática, profissionais e empresas do setor devem monitorar as discussões fiscais e tributárias voltadas ao agronegócio para antecipar impactos na carga tributária e na competitividade a partir de 2027.",
+   "termos": [
+    {
+     "termo": "agronegócio",
+     "explicacao": "Setor econômico voltado à produção agropecuária, cuja carga tributária afeta diretamente sua competitividade."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1b3127b9f33fbcb7",
+   "titulo": "CBS de 10,5% avança no Senado; entenda impactos no Turismo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1FLUDV0SDB0R1Rfb0V5UlRoUUZ1c1hBN0ptaE5xcFJsU3dsU0FHU3RmaVlGRkJsS2MwUmJoOVliem42UHhSdDRoOWpvbnZMYXUxcXlKOWFTZW1yUkNNRmdqRi1BOFZzZUdSekw0NjVzUXZWamduLWVNZmJIMTBUekx0MnF0U3RfdHRkanpLTjFpVWx6R0Q0Mjh3?oc=5",
+   "veiculo": "Brasilturis",
+   "trecho": "",
+   "data": "2026-12-09T18:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, uma alíquota da CBS de 10,5% está avançando nas discussões do Senado Federal. A notícia destaca que a proposta gera impactos diretos para o setor de Turismo.",
+   "pratica": "Empresas e profissionais do setor de turismo devem acompanhar a tramitação legislativa para mensurar os reflexos dessa carga tributária em seus custos e planejamento financeiro.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços discutida no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "dcb0f6501b81e4c3",
+   "titulo": "IRPJ e CSLL incidem após habilitação de crédito tributário, decide STJ",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM24yUjE5dUVESXlCU2drZzZrUHVWMF9nSldFYlc5MWtBX0VZbmZITURtZ0tmUW9ua3pNQ2dxbHRHYUhOV3RTSWFlVm5hc1Z3b3MxQXB2b0N3cEhrTmlRb3hGLW8zMzVFbjJxTERoX3ZBY0YzSFBaUld5VVhFdzltRmh2NmJNa3JYbFBHdWtKMEFPUHVuNWpMdmJxTXZPNDJqeFI5UHVnTkMtUzF2UDZPMEpR?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-09T17:51-03:00",
+   "tipo": "Julgamento",
+   "tema": "Imposto de Renda",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça decidiu que o IRPJ e a CSLL incidem após a habilitação de crédito tributário. Como não há trecho detalhado disponível, a análise baseia-se exclusivamente nesta premissa estabelecida pelo tribunal.",
+   "pratica": "Na prática, a decisão orienta contribuintes e advogados sobre o momento correto da incidência desses tributos federais em casos envolvendo habilitação de crédito.",
+   "termos": [
+    {
+     "termo": "IRPJ",
+     "explicacao": "Imposto de Renda da Pessoa Jurídica, incidente sobre os lucros das empresas."
+    },
+    {
+     "termo": "CSLL",
+     "explicacao": "Contribuição Social sobre o Lucro Líquido, devida pelas pessoas jurídicas."
+    },
+    {
+     "termo": "Crédito tributário",
+     "explicacao": "O valor que o Estado tem o direito de cobrar do contribuinte."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a8c9671ce35e35ab",
+   "titulo": "Senado aprova alíquota de referência de 10,5% para novo imposto da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQmh1Z2xaUnA1dkJlcFRtOUdyYXYzeTdfaHJGdTVoS3JNek9zSV9ZclNFZWxueFh4d2s1TEl1eFJqX1oyVkZ5RXdKM0hsNXJZSFFFbHhIYWJyV0UwLUswMjlsMlFRM0V6b3lJMVdLcmhiYXdhNlFLSXowVm04NlRTSUtCcEdxdzBYQ3ZqMlZ3bkQ2aFZmUG1RRXU4MFRtWGlHVGlsZHNOMDVZekIwSEk4TG96Ny1kbzF3blVpTUdtbmdTLUpySmh6NVYxS0hMbDJROXcwd1pWb0VPSjJoeDAtaUMwanNRcHdqXzRrOTl30gHuAUFVX3lxTE5CaHVnbFpScDV2QmVwVG05R3JhdjN5N19ockZ1NWhLck16T3NJX1lyU0VlbG54WHh3azVMSXV4UmpfWjJWRnlFd0ozSGw1cllIUUVseEhhYnJXRTAtSzAyOWwyUVEzRXpveUkxV0tyaGJhd2E2UUtJejBWbTg2VFNJS0JwR3F3MFhDdmoyVnduRDZoVmZQbVFFdTgwVG1YaUdUaWxkc04wNVl6QjBISThMb3o3LWRvMXduVWlNR21uZ1MtSnJKaHo1VjFLSExsMlE5dzB3WlZvRU9KMmh4MC1pQzBqc1Fwd2pfNGs5OXc?oc=5",
+   "veiculo": "CBN",
+   "trecho": "",
+   "data": "2026-12-09T17:49-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota de referência de 10,5% para o novo imposto decorrente da reforma tributária. A medida representa um avanço importante na regulamentação e na definição das novas regras de tributação no país.",
+   "pratica": "Na prática, a definição dessa alíquota permite que empresas e profissionais comecem a projetar os impactos financeiros e a se adaptar às novas exigências do sistema tributário reformulado.",
+   "termos": [
+    {
+     "termo": "Alíquota de referência",
+     "explicacao": "Percentual padrão estabelecido para calcular o valor do novo imposto da reforma tributária."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6184b99dfad1785c",
+   "titulo": "Senado aprova CBS de 10,5% para 2027 durante transição tributária",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zOWZGcVl2bVhpRG9Qa0tGY3B2NUE3Y1gyY3BpeVRPM1h1b1hzWXhTR1lpdllZR191Nlk2eUtZQUxIa0JmN0dXdUZTNXpPWVJYTjd2b2RQUmh1bng1RzllWVFQOFdwdThxUERwdS1qRQ?oc=5",
+   "veiculo": "Jornal GGN",
+   "trecho": "",
+   "data": "2026-12-09T17:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado aprovou a alíquota da CBS de 10,5% para o ano de 2027. A medida ocorre no contexto da transição tributária em curso no país.",
+   "pratica": "Na prática, a definição da alíquota orienta empresas e profissionais na projeção de custos e no planejamento fiscal para o período de transição.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c0c25f8e1d33f394",
+   "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas e reduz tributação",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbXFYbEV1Z0hySTA0bGhWU1A1U0wwY2dNOV8yc0YyLTRSRlJodHl3LVNpX3NYbDBpdkhLcnVvazFtWkF6bU5pa3lFMERDYU5NcnFEcEFQdmtodHBfSm5TaHpmMVE4TURQaDN4bzJsNjhnTV9qU0diYzFHZjdWNTA4OE00aEp5ODlmMWtBVjV4WFRZZjFi?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-09T17:31-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça reconheceu a natureza hospitalar de cirurgias odontológicas. Com esse entendimento, houve a redução da tributação aplicável a esses procedimentos.",
+   "pratica": "Na prática, segundo a manchete, a decisão pode abrir caminho para clínicas e profissionais da odontologia aplicarem um regime de tributação mais favorável em cirurgias que se equiparam a procedimentos hospitalares.",
+   "termos": [
+    {
+     "termo": "Natureza hospitalar",
+     "explicacao": "Classificação de serviços de saúde que podem atrair tratamentos tributários diferenciados."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3c3c0e0c9ad2fc58",
+   "titulo": "O ISS saiu da conta, mas o dinheiro ainda não voltou",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVdJQ1M0bkhRYmxuQWNOZXZvTjRHNDlZQThROU4yYngwM1pPNU1EN3JYbXVDOTRmRUE1eEJ5bHpNSm5jdUN3QnpwQXVQV2czWEszamtoelEwOGEyb2psb1dxMUxSQmJ0TGdpQjdBdEotSjZCQ0NtbXNZSW8xTU9BMFljXzhpLWNmTDZ4Vg?oc=5",
+   "veiculo": "Monitor Mercantil",
+   "trecho": "",
+   "data": "2026-12-09T17:18-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ISS",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Monitor Mercantil de dezembro de 2026, embora o ISS tenha saído da conta, o dinheiro ainda não retornou aos contribuintes. A discussão indica impasses práticos na restituição ou ajuste de valores referentes ao Imposto Sobre Serviços.",
+   "pratica": "Na prática, profissionais e empresas devem monitorar os desdobramentos sobre a restituição dos valores de ISS para evitar prejuízos financeiros no fluxo de caixa.",
+   "termos": [
+    {
+     "termo": "ISS",
+     "explicacao": "Imposto sobre Serviços de Qualquer Natureza, de competência municipal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0d0ee1f6c6fd6f7b",
+   "titulo": "Receita padroniza pedidos digitais e dá prazo de até 60 dias para benefícios fiscais",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZGRyUERFak1kQnhDVFVod3pTamZOdXlWNXVJYkNmdklCaEYyVW91X2pSTHEwQ3pnZF9ZLU9lbFBoNjR0d181aGRzY1htRy01QW9LaVV0cGVjVFNCVWY0aDRxLTlfVGdqZHZHRUVZbkk0ZmtXcjJMY3U1MGZEeUpkWkUxeGdtWW1uWnhZQ1B1aXFHM2Rkbm9FYTBxMUF2dzR2dzUtZ0VWaG9PR2Y1ZVVjTHJBX24yeHc?oc=5",
+   "veiculo": "Por Dentro de Tudo",
+   "trecho": "",
+   "data": "2026-12-09T17:00-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal padronizou os pedidos digitais para concessão de benefícios fiscais. Além disso, foi estabelecido um prazo de até 60 dias para a análise desses pleitos.",
+   "pratica": "Na prática, os contribuintes passam a contar com um procedimento digital padronizado e um limite temporal previsível para a resposta da administração tributária.",
+   "termos": [
+    {
+     "termo": "benefícios fiscais",
+     "explicacao": "Vantagens legais que reduzem ou eliminam o pagamento de tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "23a2f1dd4ffd511e",
    "titulo": "ALERJ APROVA MUDANÇAS NO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA DO ICMS",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xbWF1cUoxcXl6U3BfUnhYVTBsM3BpSFI4T0pXUDMwbDNvVTF2cHUyWUwtZzFnRzQ3elFQU3o3ekpZZzJHVWowNVlDcHJ0QmE5RmpkaFl4aTdsbXZvZXJCVg?oc=5",
@@ -32067,7 +32791,8 @@
   "2026-12-05": "O boletim de hoje destaca, em primeiro lugar, a publicação pelo governo de alterações nos regulamentos do IBS e da CBS, medida que impacta diretamente a estrutura dos novos tributos da Reforma Tributária e exige adaptação urgente das empresas diante da iminência de 2027. Outro ponto relevante foi a decisão do Supremo Tribunal Federal que invalidou regras do Espírito Santo restritivas a benefícios de ICMS a produtos locais, reforçando princípios constitucionais como a não-discriminação tributária. Por fim, a Receita Federal definiu novas regras para pedidos de habilitação em regimes especiais, benefícios fiscais e créditos financeiros, atualizando importantes diretrizes procedimentais para a conformidade fiscal dos contribuintes.",
   "2026-12-06": "O boletim de hoje destaca os principais desdobramentos da reforma tributária, com o Senado iniciando uma semana decisiva para definir a alíquota da CBS e discussões sobre a ampliação do período de testes em até nove meses, temas fundamentais para a regulamentação e mitigação de riscos ao fluxo de caixa e capital de giro empresarial em 2027. No âmbito estadual, destacam-se medidas de regularização fiscal e transação, como a aprovação de Santa Catarina para reduzir multas tributárias e a entrada em vigor no Rio de Janeiro de um plano de regularização de ICMS com perdão parcial para o setor de petróleo e gás natural. Por fim, o STJ deu aval à tributação menor para obras de concessionárias de energia elétrica.",
   "2026-12-07": "Nesta edição, destacam-se três assuntos centrais para o direito tributário brasileiro. Primeiramente, o avanço da regulamentação da Reforma Tributária e a discussão sobre a alíquota da CBS no Senado geram forte apreensão nas empresas e em entidades como o Sescon-SP diante dos impactos no caixa e nos prazos de 2027. Em segundo lugar, o Superior Tribunal de Justiça decidiu favoravelmente aos contribuintes em matéria de Stock Options, trazendo um desfecho positivo na jurisprudência sobre a natureza jurídica dessa remuneração. Por fim, o governo federal propôs um pacote de ajuste fiscal com aumento da alíquota do imposto de bancos de 20% para 25%, além de novas taxas para big techs e super-ricos do agronegócio, refletindo diretamente nas finanças públicas e na tributação setorial.",
-  "2026-12-08": "Nesta edição, destacamos três temas fundamentais do direito tributário brasileiro. Primeiramente, a Assembleia Legislativa do Rio de Janeiro aprovou um pacote de leis que altera as regras de substituição tributária e o regime de multas do ICMS estadual. No âmbito federal e jurisprudencial, o Superior Tribunal de Justiça firmou o entendimento de que a prefeitura não pode cobrar o ITBI com base em um valor de referência superior ao preço efetivamente pago pelo comprador. Por fim, no contexto da Reforma Tributária, os condomínios foram oficialmente desobrigados de emitir a nota fiscal inicialmente prevista, o que traz um importante alívio operacional para a gestão condominial diante das novas exigências normativas."
+  "2026-12-08": "Nesta edição, destacamos três temas fundamentais do direito tributário brasileiro. Primeiramente, a Assembleia Legislativa do Rio de Janeiro aprovou um pacote de leis que altera as regras de substituição tributária e o regime de multas do ICMS estadual. No âmbito federal e jurisprudencial, o Superior Tribunal de Justiça firmou o entendimento de que a prefeitura não pode cobrar o ITBI com base em um valor de referência superior ao preço efetivamente pago pelo comprador. Por fim, no contexto da Reforma Tributária, os condomínios foram oficialmente desobrigados de emitir a nota fiscal inicialmente prevista, o que traz um importante alívio operacional para a gestão condominial diante das novas exigências normativas.",
+  "2026-12-09": "Nesta edição, destacam-se os recentes desdobramentos da reforma tributária no âmbito legislativo, com destaque para a aprovação pelo Senado da alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS) para o ano de 2027, patamar definido abaixo do cálculo do TCU e que integra o processo de transição e regulamentação do novo imposto federal sobre o consumo. Além disso, a Receita Federal padronizou os pedidos digitais para concessão de benefícios fiscais, estabelecendo um prazo de até 60 dias para a análise. Por fim, o Superior Tribunal de Justiça decidiu que o IRPJ e a CSLL incidem após a habilitação de crédito tributário e reconheceu a natureza hospitalar de cirurgias odontológicas, reduzindo a tributação aplicável."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -32808,9 +33533,18 @@
   "Incentivo fiscal": "Redução ou eliminação de tributos concedida pelo Estado para estimular determinado setor econômico.",
   "VGBL": "Vida Gerador de Benefício Livre, um plano de previdência privada complementar voltado para acumulação de recursos.",
   "teto salarial": "Limite máximo que pode ser pago como remuneração a agentes públicos.",
-  "auditores tributários": "Servidores responsáveis pela fiscalização e arrecadação de tributos."
+  "auditores tributários": "Servidores responsáveis pela fiscalização e arrecadação de tributos.",
+  "imposto federal sobre consumo": "Tributo de competência da União incidindo sobre operações com bens e serviços.",
+  "Energia compartilhada": "Modelo de geração distribuída em que múltiplos consumidores dividem créditos de energia.",
+  "tributo sobre consumo": "Imposto cobrado sobre a venda de mercadorias e prestação de serviços, cujo encargo financeiro é suportado pelo consumidor final.",
+  "pautas-bomba": "Projetos legislativos que geram grande impacto negativo nas contas públicas.",
+  "Restituição": "Devolução de valores pagos indevidamente aos cofres públicos.",
+  "SEFAZ": "Secretaria da Fazenda, órgão estadual responsável pela gestão tributária e fiscal.",
+  "União": "Ente federativo central responsável pela arrecadação de tributos federais.",
+  "agronegócio": "Setor econômico voltado à produção agropecuária, cuja carga tributária afeta diretamente sua competitividade.",
+  "Natureza hospitalar": "Classificação de serviços de saúde que podem atrair tratamentos tributários diferenciados."
  },
- "atualizado_em": "2026-12-08T18:09-03:00",
+ "atualizado_em": "2026-12-09T20:48-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
