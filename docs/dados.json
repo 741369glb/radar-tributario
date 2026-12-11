@@ -1,6 +1,650 @@
 {
  "itens": [
   {
+   "id": "9f8c08fd46c8f35d",
+   "titulo": "Cashback de IBS e CBS: uma análise à luz do federalismo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWDhhLWtDM0MxdHdNalBXZi1pcTZNN0taVlV5WTREVlZMYTV0TVhQV1lpTVRVUDhGTVpqRXBKQk9lR3BMLXc1S0ZRY2xCZDJMaHU0bmFBcnYzQkZiUWMxdHpaS2lFZGxscUpvejZGdVZRcURtQk4wcXIwOXdkUko2eGFuaURZVHVqZWpLb3gtOUhqYjg?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-10T21:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Consultor Jurídico, foi realizada uma análise sobre o instituto do cashback referente ao IBS e à CBS sob a perspectiva do federalismo brasileiro. O tema envolve a devolução parcial de tributos previstos na reforma dos impostos sobre o consumo.",
+   "pratica": "Profissionais da área tributária devem acompanhar os debates sobre o cashback para entender como a medida afetará a carga tributária e a dinâmica federativa na prática.",
+   "termos": [
+    {
+     "termo": "Cashback de IBS e CBS",
+     "explicacao": "Mecanismo de devolução de parte dos novos tributos sobre consumo criados pela reforma tributária."
+    },
+    {
+     "termo": "Federalismo",
+     "explicacao": "Princípio de divisão de competências e autonomia entre União, Estados e Municípios."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "728d4694d89941b4",
+   "titulo": "Tereza Cristina negocia, e PEC mantém uso de créditos de PIS e Cofins para pagar a CBS",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmxPSGczcTN3Tzc1cUNFdHdOSXRfci1TZ2FBMHlEdXNuUGl0bnVwR0Y2Q1p1czFKN3FtQnJ6cEZuOVhZaVBWdTJQd005NG5NQ3JMZnJ6anZmSl9JZlc4TGhNYWxlemFBU1VKWlhMSTAwRmxTWEpBMVM0RmJ3QVRZSEJwdmc4QjNLVlpiNQ?oc=5",
+   "veiculo": "A Crítica de Campo Grande",
+   "trecho": "",
+   "data": "2026-12-10T20:53-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a senadora Tereza Cristina conduziu negociações para que a PEC garanta a manutenção do uso de créditos de PIS e Cofins no pagamento da nova CBS. A medida busca preservar direitos creditórios dos contribuintes diante das alterações promovidas pela Reforma Tributária.",
+   "pratica": "Na prática, a decisão assegura que as empresas possam aproveitar seus saldos de créditos antigos de PIS e Cofins para quitar o novo tributo, evitando perdas financeiras significativas.",
+   "termos": [
+    {
+     "termo": "PIS e Cofins",
+     "explicacao": "Contribuições federais incidentes sobre o faturamento das empresas."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada para unificar tributos federais no âmbito da reforma."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0ae936422420f837",
+   "titulo": "Trabuco manterá Robinson Barreirinhas na Receita e Anelize Ruas na PGFN",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRXJOaUMtalF5M09uRmJiWGViWFlDX05KMmRRRG8yczctRTVPTU54RmNoRjVDY2xfZzZ1VkozZ0tHSGVkcGxDVzRtRFZGSlZTSGZUWk41Rm9TY3ZIOVNpbFBkdV92SXNLNW1qYzV2YzNFQ2Y1SW5UNTgxNFYzdW54cy1IdDlGM2tzWjdHWklSRnlXaWh4VzNzUXJnTVRzYmpoLWFvX1dPRk83cXp6TGVLd3NvckxCR25FU3NtRw?oc=5",
+   "veiculo": "Francês News",
+   "trecho": "",
+   "data": "2026-12-10T20:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, Trabuco manterá Robinson Barreirinhas no cargo da Receita Federal e Anelize Ruas na PGFN. A notícia indica a manutenção da liderança nos principais órgãos de arrecadação e representação fiscal do país.",
+   "pratica": "Na prática, a permanência dos dirigentes sinaliza continuidade na condução da administração tributária e na gestão da dívida ativa.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, que representa a União em matéria fiscal e gerencia a dívida ativa."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c3ecf80f717ba1ec",
+   "titulo": "Trabuco manterá chefes da Receita Federal e da PGFN, diz Fazenda",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeXZoWUU3M0RyTi14ZTdUdm1ydDIwdmZvRGREd3VscGR4clJYeVVkYTJiZ2I3UGRFN2dzU1dldG5vNkxJR2ZIdG9lUlpTM29SMWFGdHBCTmtwMXQ0c1RVdnVEQU5VVlNNNDNFTWszeGFub1p4SWRSZ2VqX01kUk5WNUUxdkl0MmVpV25WcjRxNk45UmlwS1doWGhRc2FTVzQ2RDFpZ3pKZ2s?oc=5",
+   "veiculo": "CartaCapital",
+   "trecho": "",
+   "data": "2026-12-10T20:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete da CartaCapital publicada em 10 de dezembro de 2026, o Ministério da Fazenda informou que Trabuco manterá os atuais chefes da Receita Federal e da PGFN. A notícia aborda a manutenção dos dirigentes dos principais órgãos de arrecadação e representação fiscal do país.",
+   "pratica": "Na prática, a decisão indica continuidade na gestão e na condução das diretrizes dos órgãos de administração tributária e da dívida ativa, o que pode influenciar a estabilidade nas relações com contribuintes.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, órgão que representa a União em matéria fiscal e de dívida ativa."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "22a1a1ed9417d700",
+   "titulo": "Projeto do ajuste fiscal que taxa big techs e aumenta tributo de bancos volta à Câmara",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDVKZnpzX2dNVXAzbUhXM2RHa2ZCUmtjNTV3YjVoaXhvS0dLZlEwUU1Ub2V4c2lPaWpRQ3pidzJQYVhCZ3JoeTNfazVkYUl5cTdwR3BfWUtLRjI1R3pzdWJ5NzdrTzNnNkcyLWhlMUYtenQ3MzNwVDJ4eURXWVl1VjNoc3U2ZThsWnZPdzNfVE9XOS1tcE01SUoteTJjWWsySnBEcWktQ0owQWt5QnNPbGRXeFFyelFjbWNkWFA5clRSSWdDaWhoV3I3OFdUbkxUVHRXZw?oc=5",
+   "veiculo": "Jornal Ponta Grossa",
+   "trecho": "",
+   "data": "2026-12-10T20:18-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, um projeto do ajuste fiscal que prevê a taxação de big techs e o aumento de tributos para bancos retornou para análise na Câmara dos Deputados. A proposta insere-se no contexto de debates legislativos sobre a arrecadação federal e a revisão de alíquotas setoriais. Trata-se de uma movimentação política em torno de medidas de ajuste nas contas públicas.",
+   "pratica": "Na prática, a tramitação desse projeto exige que instituições financeiras e empresas de tecnologia monitorem os debates legislativos, pois eventual aprovação alterará a carga tributária desses setores.",
+   "termos": [
+    {
+     "termo": "ajuste fiscal",
+     "explicacao": "Conjunto de medidas adotadas pelo governo para equilibrar as contas públicas, muitas vezes envolvendo alterações em tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0c09e283b9955fa2",
+   "titulo": "Barreirinhas segue na Receita Federal e Anelize Almeida na PGFN na Fazenda de Trabuco",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQ0tYNUFUWXNlZ0hTOWtWWFpPU3lKaTZ1d3hOTVBoLUluOFVLU0dOVGk5WGxjdlB0V2F0SE9GV3lyU0tCYkdNbGdTRTB5amp0VFBKaGsweC1ZRUFMdDdsbW9admRCYUF3NjhoZVRYZ0k3V1JkcWxTUGszQ0ZXV2dmekJtbzZuXzVrVnQtV0RHZ25qcDRjWVFkekJ2dWhyam03dl9qcTBGOW1OTFN1RDNJY1pNRTRTUEhuYXQ2NXlabVNaRHRyX0Y2bTdnVTNTMmVpS0kzdXlkZ1pEM29lbFRkUUlSU0dtSnR3N19qeTBCVmlLZ3BjQkZULQ?oc=5",
+   "veiculo": "Terra",
+   "trecho": "",
+   "data": "2026-12-10T20:09-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, Barreirinhas permanece na Receita Federal e Anelize Almeida continua na PGFN no âmbito da Fazenda de Trabuco. A informação indica a manutenção de nomes nos principais órgãos de arrecadação e representação fiscal do governo.",
+   "pratica": "Na prática, a manutenção dos gestores indica estabilidade na condução dos órgãos fiscais, mantendo a interlocução atual para advogados e contribuintes.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, responsável por representar a União em matéria fiscal e cobrar a dívida ativa."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f49c4676f907ef38",
+   "titulo": "Fazenda: Luiz Carlos Trabuco manterá chefes da Receita Federal e da PGFN",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmo5MGM2clQxZm5abjZ2djRNVzEtaDZ6VTJfYk1vQ3dTS2taMF9mSVlHRVozSFVzRERzV2drUVlJOEpjcWtWMVd2dkR3dXcwVWlsUzRPM08yOTZUSzB0MnNrWU4zX1BNMDBKTVVBV2RxRTc4TWYyLXBUYXhSVWdDMWc1Sk9TUWVFYTBfU3UtY0xEOFg3NGx2RHRwVUIyZw?oc=5",
+   "veiculo": "SB24Horas",
+   "trecho": "",
+   "data": "2026-12-10T19:50-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Fazenda definiu que Luiz Carlos Trabuco manterá os chefes da Receita Federal e da PGFN. A manutenção da cúpula indica a continuidade da gestão nos principais órgãos de arrecadação e representação fiscal do país.",
+   "pratica": "Na prática, a permanência dos chefes sugere previsibilidade e manutenção das diretrizes atuais na condução da fiscalização e da cobrança da dívida ativa.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, órgão que representa a União em matéria fiscal e cobra a dívida ativa da União."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "10828cd44eb9c0c6",
+   "titulo": "Trabuco confirma permanência dos dirigentes da Receita Federal e da PGFN",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHNab3FXNUF3Uk5ucnZ2YXJqNE1NdXByUThuNVpfN2JtOW83dEFFaks5b0ZwOEtFYk16Ym9oLUtvcDRJa1ctZTJBZndBa3BDMEV5SmZxU04yR1BBb3EyaEtlQlZtZ0s4U0NpTXN0RlAxbDFwR3k0dmRfaEJJeUppZnF0QWtsTFJidWU4OFYxa3QwMjF0Tm5ScXhUeWY?oc=5",
+   "veiculo": "83 Agora",
+   "trecho": "",
+   "data": "2026-12-10T19:44-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, Trabuco confirmou a permanência dos dirigentes da Receita Federal e da PGFN. A notícia indica a manutenção da alta cúpula dos órgãos essenciais à administração tributária e à cobrança da dívida ativa.",
+   "pratica": "Na prática, a permanência dos dirigentes traz previsibilidade para a relação entre os contribuintes e os órgãos fiscais, mantendo a continuidade das diretrizes administrativas em curso.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, responsável por representar a União em matéria fiscal e cobrar a dívida ativa."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5204057abc80bd06",
+   "titulo": "Senado publica resolução que fixa alíquota de 10,5% da CBS",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUGllbURTRzRHTEdvTE9qYS0wRk0xVVFQT1pLcE1rSzNBMnRxWEhNSzdiU3A3eEhMZ0FoYW1PaEVtT3NSd1Y3VVVmdUxMcFF4VDI5eFRkS28yMld0NkxhTWFad3ViRmVib1A4RE0xOVFURWNDcmQ4cFg4UXVsZ2JZVnVOMlBjZGdsYUFoakNCOEM2WVEzb1pwTjJMazM3eUdELXN0azgzMjhIeHlyWnExa1hlbnJPUlU2QzBsT21wWGVWNkI5dGpNTzVFR3fSAdsBQVVfeXFMTUtBOXRvdU4tUlp1MmtHRnpHbENJYm1hazBsT2U4S0JIN0MtZXdvZ2NCbmlsZXZxYU1vd1lOZ3QxaUlJU0hocVU0WEhzaWJhaDMycnRHcnRxdjdRTEVreGlkbkJlR2kyamFlWDZ0aHpOdHhuRWw3enB6b2VGVDNuWE8tSmROWlVVNmRTS01lMUc5TDgwWGVtNDZTb0lYd1NOYnBOMkYtT1Z4bFI3V2NRR2N0ZWktNk9NcURBYTFzWDBkMFVqQmJVTmFXTG1IODJOQXViOXBNS0lFMzVR?oc=5",
+   "veiculo": "Valor Econômico",
+   "trecho": "",
+   "data": "2026-12-10T19:41-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado publicou uma resolução que fixa a alíquota da CBS em 10,5%. Como não há um trecho detalhado, o resumo limita-se à informação veiculada no título sobre a nova definição normativa.",
+   "pratica": "Na prática, a fixação dessa alíquota exige que advogados, contadores e empresas acompanhem os impactos nos cálculos e na adaptação ao novo tributo instituído pela reforma.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária."
+    },
+    {
+     "termo": "Resolução",
+     "explicacao": "Ato normativo editado pelo Senado Federal para estabelecer regras ou fixar parâmetros."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "45164b5f94fc0759",
+   "titulo": "TJMA e TRF1 promovem seminário sobre os desafios da reforma tributária brasileira em São Luís",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTldxUjBLeTRwSVJmdmlnZkZPMUJyX0pTM1hYUE1ZZXZscEtRTnNPOWdSZ09Xa2RkRFBQZzNOSzJoaTA1MFBlSzB4RENtYUpJUjFJRU9Xc1VwX2VuRUR0cGI4U2tCVklUck1CMlJiWDI0VjB6bUtKanFSOWRhSFNsSGwwWF9mcnItV2J0dWp2UUZrYjRDeTUyQVNMMWdEWkV0Wm9hNkcwY2t3emlDUDhuZ2NjWlNQY1lkVDFkVTNyRklCSllOci1VY1ptZWFVQ0NPZXhkNDRjS0I?oc=5",
+   "veiculo": "Tribunal de Justiça do Maranhão (TJMA)",
+   "trecho": "",
+   "data": "2026-12-10T19:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "TJMA",
+   "resumo": "Segundo a manchete, o Tribunal de Justiça do Maranhão e o Tribunal Regional Federal da 1ª Região promoveram um seminário em São Luís para debater os desafios da reforma tributária brasileira. O evento reuniu operadores do direito para discutir as novidades e os impactos do novo modelo de tributação no país.",
+   "pratica": "Na prática, a participação em eventos e debates institucionais ajuda advogados e contadores a anteciparem entendimentos e prepararem suas empresas e clientes para a transição do sistema tributário.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam a estrutura de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "967c50e8eaabb791",
+   "titulo": "Estado e entidades empresariais debatem reforma tributária, combate à informalidade e fortalecimento da economia do RS",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONmUzNWJNVzhJRV9QaElRbnNIdmtFaHBYaGVtUnBWVzBJT1plaEZTQ2FUd1BTQlpld1E1ZGYybUE4ajZuUklIcWZjaDQ4S2JQNDZ0UGlFc1hCR19QdDYyOVdadG1QQVZ4X0dZMFJyOUtFRVo0d2UzdFlaeU01Z3VVRUxyZ0hDSUlEcWxKOWhqMjhsRzB5dnhBdGZDM3o3YkhkVWtidHVpclNKME0zc0pQS3dHd05qQlRObC1Nell0bUVYTFBtbjAzOXRKQThfemh0R1ZwVC1wUjFUX2V1TEtr?oc=5",
+   "veiculo": "Portal do Estado do Rio Grande do Sul",
+   "trecho": "",
+   "data": "2026-12-10T19:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Estado do Rio Grande do Sul",
+   "resumo": "Segundo a manchete, o Estado do Rio Grande do Sul e entidades empresariais realizaram debates centrados na reforma tributária. A pauta também incluiu o combate à informalidade e o fortalecimento da economia regional.",
+   "pratica": "Na prática, o alinhamento entre o governo estadual e o setor empresarial sinaliza articulações locais em torno dos impactos da reforma tributária e da competitividade econômica.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural nas regras de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b01ce9d818de8b2a",
+   "titulo": "STJ promove debate internacional sobre crédito público e crise empresarial",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWmVpbUlSeTZ6ay1SQlV2SVEwRlllWnU0dlZoU09reXR3UThkZFhKQXR6ZXpzM0s1REJyRDktSUxNWnhFMFk4V0cxSTB4V1Z6MDkwQjFuZ3BPMnFFaFBGYkQ4a3VWVnRCZXRrVWhLck40NjVUTE9rVS1BemJVZ05wVVd6a1NyYi1mN1hVWlNlOWJQSHVzcGpKYWJ2Nm1OOUlJcXNIeDZfcm5fNXY5U3ZwMUF2a1JYSFhTNVcxaHVUWlhRQkdPN0RQZTBxYUhnckp4QUlkSmN5d1Ezdl9fMXJ5ckV6YUpSRXNlWWgyWDRMNlg?oc=5",
+   "veiculo": "Superior Tribunal de Justiça",
+   "trecho": "",
+   "data": "2026-12-10T19:16-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça promoveu um debate internacional abordando os temas de crédito público e crise empresarial. A iniciativa visa discutir questões relevantes sobre a recuperação de créditos do Estado em cenários de dificuldade financeira das empresas.",
+   "pratica": "Na prática, o evento sinaliza a atenção do Judiciário para os impactos da crise empresarial na cobrança e gestão de créditos públicos, o que pode influenciar futuras diretrizes na área.",
+   "termos": [
+    {
+     "termo": "Crédito público",
+     "explicacao": "Recursos financeiros devidos ao Estado, incluindo os créditos de natureza tributária."
+    },
+    {
+     "termo": "Crise empresarial",
+     "explicacao": "Situação de dificuldade financeira ou insolvência enfrentada por empresas."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0ed8dcace59e0e8b",
+   "titulo": "Toffoli aceita atualização da ação da CNI contra zerar imposto de importação em compras de até US$ 50",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTlSd0VkNWJzRDFsaXdEQzdEbHF2UnNveGdTc0ZpdGtOQ2JfbG1laUpOUFVhaktCalVVOTRCcG43YWs2RXZmUjR2eUhNdGFmekphWWRVQjcwQWJuT1lldWdvOUR0Tm1lTE9TQXgtekRhRVA4TG5fVjJlVTJ6Yms1aFVrbURCZTJQbG9lSVVFNmpCNU04NHBYRXpTZFVqaHpXQlR2Uw?oc=5",
+   "veiculo": "atlaspublico.com.br",
+   "trecho": "",
+   "data": "2026-12-10T19:08-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli aceitou a atualização de uma ação proposta pela CNI. O processo questiona a zeragem do imposto de importação incidente sobre compras de até US$ 50.",
+   "pratica": "Na prática, a movimentação processual sinaliza o andamento da discussão judicial sobre a tributação de pequenas importações, exigindo acompanhamento por empresas e profissionais da área.",
+   "termos": [
+    {
+     "termo": "Imposto de importação",
+     "explicacao": "Tributo federal incidente sobre a entrada de produtos estrangeiros no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5477673580ee92bd",
+   "titulo": "MS adapta Constituição à reforma tributária e define repasse do novo imposto às cidades",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1pUcVl4N0dEZWtybTBpM1VlVEd3V0ZVczN0S0FpRWpRTml4d0xtamZwRnhYdlBKQ0UwRDRFWE84U0lVWGhHeDZuMHR6bW41QVpSQ0UxSlFoeWNBSUdQTHhzVWtvOUlBTUpUSzk4S0syb1l6cEtpSWEzMnhOOWRvN2hNa21EakFPSTJMaktaVDFqRlhaTVQ2YUtiU2w4LTZRRnc?oc=5",
+   "veiculo": "A Crítica de Campo Grande",
+   "trecho": "",
+   "data": "2026-12-10T19:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o estado de Mato Grosso do Sul (MS) adaptou sua Constituição às regras da reforma tributária. A medida definiu o repasse do novo imposto para os municípios da região.",
+   "pratica": "Na prática, a alteração constitucional estadual impacta a gestão financeira e o planejamento orçamentário dos municípios quanto à arrecadação do novo tributo.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "15c5967580775489",
+   "titulo": "STJ anula julgamento e Ceron terá embargos julgados de novo",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTy1sdGF1MWlpVUJCZHJVTGhfMl81UTg4ZHZMMU56SXYwdTRBdjVNai1JMjFEal9iTDdDRTV2T1FuTGt6dWpUQ0paTVpRUl9HdWNxV1dXcjdNVE5pUjAwWHFPTHRheU9OZXZxeHFYZEEzV0M1dUFiYnM4cVdWWmRndWFpTUJrOXVkcXItWFV4NnZKSlBfOVladHUzLUdPUlcwYzdDS1U3cW1aQ3RO?oc=5",
+   "veiculo": "Milton Barão",
+   "trecho": "",
+   "data": "2026-12-10T18:54-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça (STJ) anulou um julgamento anterior e determinou que novos embargos da Ceron sejam julgados novamente. A decisão obriga a reabertura da análise processual conforme a determinação da corte superior.",
+   "pratica": "Na prática, a decisão abre uma nova oportunidade de defesa para o contribuinte no âmbito dos embargos, exigindo atenção dos profissionais quanto aos novos desdobramentos do caso.",
+   "termos": [
+    {
+     "termo": "Embargos",
+     "explicacao": "Recurso utilizado no processo para esclarecer dúvidas, omissões ou contradições em uma decisão judicial."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "62ca5ede57a7e673",
+   "titulo": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTVlZaTMwMjZJaEw2UF9RRGJFZ20wNUdhNEZLQUtVZUtuM281M1RIcVhKa3gyeVNHbzU3dDVFM3pOcmFqamFGbk1LU1Y4a3RycXNLM0VPdmYtekZIdm9qcFhWU05ScWRwa2pFY3Q1NlNjS2YwWHFPaldmQXpILW5LdTR0X3VGYUNQRVRHaVFWTmViejc4THJOODF0anE4dzA2TzFoYm9nVlhvaWl0RE1mYzY4T0tCcWlt?oc=5",
+   "veiculo": "Agência Brasil",
+   "trecho": "",
+   "data": "2026-12-10T18:53-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Fazenda informa que Trabuco manterá os chefes da Receita Federal e da PGFN. A notícia indica a manutenção da liderança nos principais órgãos de arrecadação e representação fiscal do país.",
+   "pratica": "Na prática, a permanência dos dirigentes sinaliza continuidade na condução administrativa da fiscalização e da gestão da dívida ativa federal.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, que representa a União em matéria fiscal e cuida da dívida ativa."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "863e8bf1334a25a3",
+   "titulo": "Trabuco manterá chefes da Receita e da PGFN, confirma Fazenda",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkUtUGFUeS1iTDRsN0Y5WThLQmpZdEVBUEVVUE9VaGd4R0FTeFltZ2FxM2hkSXdHa09kUGNTU1pxZENQSkNnbTVHbi1MakNMVGpNSGRLM2hxYzJZNzJHWmcyUXdodXBiS3RKUGVLeUpITGJUaXhaNEdzdUxURXp4Rkw2OFNWWE1icHlIRGV1Zk1hUXVwSVJKaHVwQ1Y4bno5elZXaTltSQ?oc=5",
+   "veiculo": "Poder360",
+   "trecho": "",
+   "data": "2026-12-10T18:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, o Ministério da Fazenda confirmou que Trabuco manterá os chefes da Receita Federal e da PGFN. A notícia aborda a continuidade da liderança nos principais órgãos de administração tributária e fiscalização do país.",
+   "pratica": "Na prática, a manutenção dos chefes dos órgãos sinaliza previsibilidade e continuidade na condução da administração tributária e da cobrança da dívida ativa para os contribuintes.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, órgão que representa a União em matéria fiscal e cobra a dívida ativa da União."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "aad40a642b056a3a",
+   "titulo": "Trabuco mantém cúpula da Receita e PGFN para garantir continuidade na Fazenda",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVmloTk5jMDk5SENBdS1ETllhb2tIRzc1cTdFVU9xV3NCOTJDUGhCRGxjQnFINUc1bzIzVDBKY1lrYms5MEZPeGJFS0lzRm1ZX2c0c3JjN0NVZG04Y1ZfMnBsb2FIYnpLV09NN2JzM2RWaUViLWxUMkd5TDlHczcwdWlaMVI0Y2lxaWRUYVdFVVNQTlRSSk11dEhBczJwZzNGOG9HamRXdUJFTFpGV1BBRFlyVXAtUk9sdm1qdjZ6U04?oc=5",
+   "veiculo": "www.plantaobrasil.net",
+   "trecho": "",
+   "data": "2026-12-10T18:46-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, Trabuco decidiu manter a cúpula da Receita Federal e da PGFN com o objetivo de assegurar a continuidade na área da Fazenda. A medida preserva a liderança dos órgãos responsáveis pela arrecadação e representação fiscal do Estado.",
+   "pratica": "Na prática, a manutenção da cúpula sinaliza previsibilidade e estabilidade na condução dos órgãos fiscais para advogados, contadores e contribuintes.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, órgão que representa a União em matéria fiscal e tributária."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cef5638a73e7f899",
+   "titulo": "Bahia simplifica regras do ICMS do cacau e medida pode beneficiar municípios produtores",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0htamtOMDB0T0Q2MW9LdW8yUTJSR0hBdnNiWmdMRFFOeUx6b1QxNGZla2QtU1dDbHRGM0tUaTg5V0NOUTlaT2tWT3cyeWwzVXA4UXFYbXZSNEE0cUVKclFjazRsamZwNWFsTGc0VGFxZjNQaWh0NmlfOUcyNjVXbFhoX1dva1dVLUZaNDJSbzFaQ2VQZzZOUDlwTzhKRzNqNjNzT0g2SWRrQjJnUE5CM2dBbkNucnNwaS1hQzg2R1JReEtDRXc?oc=5",
+   "veiculo": "Giro Ipiaú",
+   "trecho": "",
+   "data": "2026-12-10T18:38-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Sefaz-BA",
+   "resumo": "Segundo a manchete, o Estado da Bahia simplificou as regras do ICMS incidente sobre o cacau. A medida normativa tem o potencial de trazer benefícios diretos para os municípios produtores da região.",
+   "pratica": "Na prática, a mudança nas regras do ICMS exige que os contribuintes do setor de cacau na Bahia revisem seus procedimentos de apuração e cumprimento de obrigações acessórias.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e prestação de serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a9ecbc51ea1d5dc7",
+   "titulo": "Confederações empresariais recorrem ao STF para ampliar prazo da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaHFBZnpkZlBVZmlfT3hTNUdlUndBVXAyTWx5amc0c2M2bDVPTHZTaUlkY0dRdTZ1em1OMHBJTjM0Ym9Ra1pSSWN0Z3RqX1Roc0tVOXVQOEJnTEdNdXhNMzFxNVg5SlhZQy1CeFR3RXVLejlldnhxaFZRd3Bpbk43MFQ0NTZYQl9UV1ZqUERmeW91TGJyTk00WWZhWWdudXEzMEI1UFNTQ3V3NHo2aFZMNE9NeV85N3pGNWpxdENCWG9jaGNHWWFnb0xpZHUybnVZOW4wb2hjVEw5akdWdXJQY3pXVUlmQUZjb2pMWjhsWlRoTGI2N1pz?oc=5",
+   "veiculo": "O GLOBO",
+   "trecho": "",
+   "data": "2026-12-10T18:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, confederações empresariais recorreram ao Supremo Tribunal Federal com o objetivo de ampliar o prazo da reforma tributária. A movimentação jurídica busca alterar o cronograma estabelecido para as mudanças no sistema de tributos do país.",
+   "pratica": "Na prática, a iniciativa pode abrir espaço para uma discussão judicial sobre os prazos de transição da reforma, exigindo atenção de advogados e empresas quanto a eventuais alterações no calendário normativo.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam a cobrança de tributos no Brasil."
+    },
+    {
+     "termo": "STF",
+     "explicacao": "Supremo Tribunal Federal, órgão máximo do Poder Judiciário brasileiro."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3937ab601bb8d99d",
+   "titulo": "Reforma tributária: CBS e sucessão em pauta",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemNfQ3I5OHdJNy1pWVVzSXNLcEt6SlBfcGxkY2ozMElEZFRhRTZ4NnBkSEVISEdxSFdYejNpWFRMd19BTVh4VmEtWHBGd2JINkU4RGt5TFdUc2V3WGMtZS1WeTRma3FVdklvNy1UNlMtbk5ub1YtY3pFZ0M4ZS1TbV9aeERfN1lQejRpSnJEX1YzWlE?oc=5",
+   "veiculo": "ativovirtual.com.br",
+   "trecho": "",
+   "data": "2026-12-10T18:17-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do portal Ativo Virtual, a reforma tributária está em pauta com discussões envolvendo a CBS e questões de sucessão. O debate reflete o andamento das regulamentações e adaptações do novo sistema de tributação sobre o consumo.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar os debates para antecipar impactos operacionais e sucessórios trazidos pelas novas regras da CBS.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0b5c9021083c3edb",
+   "titulo": "Adiar reforma tributária causaria perda de R$ 65,5 bi, estima Receita",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajJVOW5HS1FVUzJucFhKcjZ5Qy1sNXAxX3ZlVG1mMFdTeHQxNk5VN1V3ZVp5QUx2Nmw5QXJidFpUbExuRExnRVNOTEZhZWViVzZTdnJpYTIwV0dnUm44UHA1Y19qakxkOWo4OUEtYlJhSkpxR2FXdUpFTUMwM3EyREdRNDJkeUtFVjY0dlNsNUlySnI1X1l3QXY1WjBaTUNLZDVmdVVyWS0yZ2RhUHJr?oc=5",
+   "veiculo": "Farol da Bahia",
+   "trecho": "",
+   "data": "2026-12-10T18:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal estima que um eventual adiamento da reforma tributária provocaria uma perda de R$ 65,5 bilhões. A análise destaca o impacto financeiro decorrente de postergar as alterações no sistema tributário.",
+   "pratica": "Na prática, a discussão sobre os custos de um adiamento serve de termômetro para os profissionais acompanharem o ritmo das mudanças e o planejamento estratégico das empresas em relação ao novo cenário fiscal.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações legislativas que modificam a estrutura de cobrança de impostos no país."
+    },
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e pelo controle aduaneiro no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e93519b03d6986a0",
+   "titulo": "Confederação Nacional de Serviços aciona STF contra cobrança da CBS em janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VQ01vMkw3V0lScE1hOVdlbXRHNjRiNC1VTEpBbWQtVll5N1VURGdHczJINzVQV3ZsSldkd2p1MjlhZmRaVHlWdW1OREFhbXl3cnlrYmJSTDBnVnd4ZDJ4dzhDLVdhZXIycFZsQWVOY2NYTXBERlN2UTI5Z1gxZw?oc=5",
+   "veiculo": "YacoNews",
+   "trecho": "",
+   "data": "2026-12-10T17:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a Confederação Nacional de Serviços acionou o STF para questionar a cobrança da CBS a partir de janeiro de 2027. A ação movida no Supremo Tribunal Federal busca impedir a aplicação da nova contribuição no prazo previsto.",
+   "pratica": "Na prática, a movimentação indica que o setor de serviços busca na Justiça travar o calendário de implementação da nova exação, exigindo atenção de empresas e advogados quanto à futura exigibilidade.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ed1f2b7ca67f4f74",
+   "titulo": "CNS aciona STF contra cobrança da CBS em janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUFUNmNXMWs0WXpDdUNibi1LZDk5NXZqOWowQUZkSjRuZ3A1SzhQbi1zMkJYbUV1d3QtRW1ReDNBZnV1Z3JkZm9GNEFPa1hvWWRvUnFvZmtvTXNxWG5mektsWUM3NDZlek9mUTZhbnFuQ3FMeDlSSm5vMzAzWW93LXhjQThrbkNFYVAzRWRnQ3U3WjRNakFtWGJFTWd0T3Fsb0VRTUlKSkZ5c0hORUd4WVlnbHZmdw?oc=5",
+   "veiculo": "CNN Brasil",
+   "trecho": "",
+   "data": "2026-12-10T17:45-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a Confederação Nacional de Saúde (CNS) acionou o Supremo Tribunal Federal (STF) contra a cobrança da Contribuição sobre Bens e Serviços (CBS) prevista para janeiro de 2027. A ação questiona pontos centrais da implementação do novo tributo federal criado pela Reforma Tributária.",
+   "pratica": "Na prática, a movimentação sinaliza a judicialização antecipada da Reforma Tributária por setores econômicos, o que pode gerar discussões sobre a constitucionalidade e o cronograma de implementação da nova exação.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela Reforma Tributária para substituir tributos federais como o PIS e a Cofins."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7b2b42727b517a74",
+   "titulo": "Imposto Seletivo: especialistas alertam para risco de avanço do mercado ilegal e impacto sobre famílias de baixa renda",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQmV5Y2xGdVFhbzhYRFRiZXctTXpCVWhJZ09QZVB1N0w4UzA3djNmcFAwQlNwTmROMVluZVp6a2lnQ0EwVDFFM3RWYW52d0pQaGxBT2JVd1dYaVdMQm5jSjJOSzVUVWRvZWNjZTR3cENncTNBbExIRkhoZWwtWGE3dFg0SEVUS2QtcFlfaGdtbU5lQXNlY0RYR2U0bFUxRFVaNXFrRk1fQ0ZITjVpME1uZkROQTd2NjZNRXFXMTlUbV93S0tjZ3RORUxiTFhYZmRYQVRBTGlCX09HZlRqZ29aN3o3RE0tQUI5VjhrVUxVcGljNmZMOTE2TF9UbHFjNGVoZ1BBei0tVdIBlgJBVV95cUxQQnpyNEpaT1E3LTdENkVFeEc4cDNCc1JVQTVmWXRfdnJUcEZ6eWpmTUkydG1femp2MkRhcTFWaU5zTl9tSmdLTjNkemtCNVhEeDR6dUZxRGtVQWhFZVBYbHRJZmNxbGdpTk53MC1uVk4xMFlVM0Ftbjd2aUJydzRQSzZMZ3hEeTZmaWU4WGNOQmxMYWo4bm1PWkZfR1pEbmMwbFY3eDNaOUpWTFFFTWVBbkhieU41UmRjTXFubTRmUUJFdzJqUjRtbHVncDZMUnFxLVVyb0pVajc2MG1lcDhPMFNqTXpPMTB4eDc0aHhoS0lTdHBxS2R5eHZBLV82RW1qNE8wM3Vmd0NZeVM0ajQ0czFxanNsdw?oc=5",
+   "veiculo": "O GLOBO",
+   "trecho": "",
+   "data": "2026-12-10T17:38-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, especialistas alertam para o risco de avanço do mercado ilegal decorrente do Imposto Seletivo. O debate aponta ainda para um potencial impacto negativo sobre as famílias de baixa renda.",
+   "pratica": "Na prática, operadores do direito e da contabilidade devem monitorar os desdobramentos normativos do Imposto Seletivo para antecipar reflexos de conformidade e riscos concorrenciais aos clientes.",
+   "termos": [
+    {
+     "termo": "Imposto Seletivo",
+     "termo_explicacao": "Tributo previsto na reforma tributária incidente sobre produtos prejudiciais à saúde e ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cefa3f7a56108866",
+   "titulo": "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTndCT21Rc3lSakxRMjFvaDJBZFFMZnUtQ2o1d1dhZUdfb090ZS1VTTNNcF9WQVNDSVJMdkl6LUdKam4tcVFlWlJWSkNtbmZDSFpZeWpxV2pJTC1UYVhiOHZPOWtBZnNrUVNrcGpnc3d6VlpxWWkyRzFBR1Z5U2VCM1BSNlZpdGYzRTc3M09GUFNXTUlLMTRwT2Fhc3VaaWFMS01SbG9XNm1CVUNzYmJ0Nk4zVzZVc1UxZzh1S3JvZDAzUlk?oc=5",
+   "veiculo": "Agência Brasil",
+   "trecho": "",
+   "data": "2026-12-10T17:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete da Agência Brasil, o Senado alterou o projeto de lei que prevê a tributação das plataformas digitais. Com as modificações introduzidas pelos senadores, a matéria retornará para nova análise na Câmara dos Deputados.",
+   "pratica": "Na prática, a tramitação legislativa ainda está em curso e as novas regras de tributação digital dependem de um acordo final entre as duas Casas do Congresso antes de virarem lei.",
+   "termos": [
+    {
+     "termo": "PL",
+     "explicacao": "Sigla para projeto de lei, proposta em discussão no Poder Legislativo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0effdcf858a510f0",
+   "titulo": "Emenda que adequa Constituição de MS à Reforma Tributária é promulgada",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT01IRERRbmRmZVB3c1hvdEJqVDNic1hGSEw5WElSYWpQQk1YSnhNLXZNbGhIVmR5X2RleUFub2UxdW9sYk9vaE9aLVZIOVUwS2g0bm9MLVRHNmQ3RXVMSnRFLVpVNERBUEwyenVQWUJoNDM0V1BmZEVsVWpoSS0wV2xBRnhfUUxMejdrSmJ5OFpQaUtqaE5QUFRGaDZlb3ZMdGJBTzJCQW1mVmZoeUVRSGVn0gGyAUFVX3lxTFBIc0xRUEpUSkRxempjcndjZl9UcjVuMV9nZUI2aHJaRUZfdVhnSXNtcGgtdkg0eDVWR3drVUVLdEdDOW1oaUhOT2ZXdWZVUElZb3FyaVA2YUgwbEJUQVpDOHd0R1BvdmRwRGVBUEhKT0dtWXNmazZyZjRyM0NVY28zRlhWSXVUWnd0STBDR3N3QVRmeG1NOGF6SjlYS1ZfU3R5WTRHY2UtOXlYVlFDUUdpOHc?oc=5",
+   "veiculo": "diariodigital.com.br",
+   "trecho": "",
+   "data": "2026-12-10T17:32-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Assembleia Legislativa de MS",
+   "resumo": "Segundo a manchete, foi promulgada uma emenda que adequa a Constituição do Estado de Mato Grosso do Sul às novas diretrizes da Reforma Tributária. A medida demonstra o movimento dos estados na harmonização de suas legislações locais com o novo sistema nacional.",
+   "pratica": "Na prática, a alteração constitucional estadual sinaliza o início das adaptações normativas locais que impactarão a rotina fiscal de contribuintes e empresas no estado.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que remodelam o sistema de tributos sobre o consumo no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9ab131d1b7616bfe",
+   "titulo": "Valor do salário mínimo 2027 pode surpreender. Veja a nova previsão",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSllUdEt6OUVMWldoZUFpaGFfa3VzZTMwUnRzTG1uTnc2b3dMckNoTjh5TVVZMlBBbW40TVNldEdoaG5VR1VSMmsxUzZhSWd1RWt1UXp3QTBDVGR1aUN5NDNUWF9Mc2R3WkFrOUx5ZnlqZnlMMmROa0RHdjcxcjQ0QnVoR2U0MDZhNi13dE9PM2ZSSnNnV01RLXpMeGFGcHF3WGfSAaIBQVVfeXFMUEpZVHRLejlFTFpXaGVBaWhhX2t1c2UzMFJ0c0xtbk53Nm93THJDaE44eU1VWTJQQW1uNE1TZXRHaGhuVUdVUjJrMVM2YUlndUVrdVF6d0EwQ1RkdWlDeTQzVFhfTHNkd1pBazlMeWZ5amZ5TDJkTmtER3Y3MXI0NEJ1aEdlNDA2YTYtd3RPTzNmUkpzZ1dNUS16THhhRnBxd1hn?oc=5",
+   "veiculo": "Jornal Contábil",
+   "trecho": "",
+   "data": "2026-12-10T17:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, há uma nova previsão indicando que o valor do salário mínimo para o ano de 2027 poderá surpreender. A notícia aborda projeções futuras sobre o piso salarial nacional, tema relevante para a dinâmica das finanças públicas.",
+   "pratica": "Profissionais e empresas devem acompanhar as projeções do salário mínimo, pois ele serve de base para cálculos de obrigações trabalhistas, previdenciárias e parâmetros econômicos.",
+   "termos": [
+    {
+     "termo": "Salário mínimo",
+     "explicacao": "Menor valor que os empregadores podem legalmente pagar aos seus trabalhadores."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
    "id": "057de954b7e9ddf9",
    "titulo": "Senado fixa alíquota da CBS em 10,5% para 2027",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXB6Tkhhb19xWDlEMmFWc0FmNTZ2YWF0VXBsNUsyR1hPZVVMQV9XLXR5QTVXRG9Gd2JvRFhieVA0WkxKWlpER3JJRV94SWJCVmtUZzAySy04VmYtVWZVRUZNUkVZM1B0bnhoeWN6ZnFvUEpwVHV2dklwenZHMUxVaGlzWTZoUVJUekR2Q1VfZjM?oc=5",
@@ -32792,7 +33436,8 @@
   "2026-12-06": "O boletim de hoje destaca os principais desdobramentos da reforma tributária, com o Senado iniciando uma semana decisiva para definir a alíquota da CBS e discussões sobre a ampliação do período de testes em até nove meses, temas fundamentais para a regulamentação e mitigação de riscos ao fluxo de caixa e capital de giro empresarial em 2027. No âmbito estadual, destacam-se medidas de regularização fiscal e transação, como a aprovação de Santa Catarina para reduzir multas tributárias e a entrada em vigor no Rio de Janeiro de um plano de regularização de ICMS com perdão parcial para o setor de petróleo e gás natural. Por fim, o STJ deu aval à tributação menor para obras de concessionárias de energia elétrica.",
   "2026-12-07": "Nesta edição, destacam-se três assuntos centrais para o direito tributário brasileiro. Primeiramente, o avanço da regulamentação da Reforma Tributária e a discussão sobre a alíquota da CBS no Senado geram forte apreensão nas empresas e em entidades como o Sescon-SP diante dos impactos no caixa e nos prazos de 2027. Em segundo lugar, o Superior Tribunal de Justiça decidiu favoravelmente aos contribuintes em matéria de Stock Options, trazendo um desfecho positivo na jurisprudência sobre a natureza jurídica dessa remuneração. Por fim, o governo federal propôs um pacote de ajuste fiscal com aumento da alíquota do imposto de bancos de 20% para 25%, além de novas taxas para big techs e super-ricos do agronegócio, refletindo diretamente nas finanças públicas e na tributação setorial.",
   "2026-12-08": "Nesta edição, destacamos três temas fundamentais do direito tributário brasileiro. Primeiramente, a Assembleia Legislativa do Rio de Janeiro aprovou um pacote de leis que altera as regras de substituição tributária e o regime de multas do ICMS estadual. No âmbito federal e jurisprudencial, o Superior Tribunal de Justiça firmou o entendimento de que a prefeitura não pode cobrar o ITBI com base em um valor de referência superior ao preço efetivamente pago pelo comprador. Por fim, no contexto da Reforma Tributária, os condomínios foram oficialmente desobrigados de emitir a nota fiscal inicialmente prevista, o que traz um importante alívio operacional para a gestão condominial diante das novas exigências normativas.",
-  "2026-12-09": "Nesta edição, destacam-se os recentes desdobramentos da reforma tributária no âmbito legislativo, com destaque para a aprovação pelo Senado da alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS) para o ano de 2027, patamar definido abaixo do cálculo do TCU e que integra o processo de transição e regulamentação do novo imposto federal sobre o consumo. Além disso, a Receita Federal padronizou os pedidos digitais para concessão de benefícios fiscais, estabelecendo um prazo de até 60 dias para a análise. Por fim, o Superior Tribunal de Justiça decidiu que o IRPJ e a CSLL incidem após a habilitação de crédito tributário e reconheceu a natureza hospitalar de cirurgias odontológicas, reduzindo a tributação aplicável."
+  "2026-12-09": "Nesta edição, destacam-se os recentes desdobramentos da reforma tributária no âmbito legislativo, com destaque para a aprovação pelo Senado da alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS) para o ano de 2027, patamar definido abaixo do cálculo do TCU e que integra o processo de transição e regulamentação do novo imposto federal sobre o consumo. Além disso, a Receita Federal padronizou os pedidos digitais para concessão de benefícios fiscais, estabelecendo um prazo de até 60 dias para a análise. Por fim, o Superior Tribunal de Justiça decidiu que o IRPJ e a CSLL incidem após a habilitação de crédito tributário e reconheceu a natureza hospitalar de cirurgias odontológicas, reduzindo a tributação aplicável.",
+  "2026-12-10": "O boletim de hoje destaca, em primeiro lugar, a publicação da resolução pelo Senado que fixa a alíquota da CBS em 10,5%, marco essencial na implementação do novo tributo da Reforma Tributária. Outro ponto central envolve as movimentações no Supremo Tribunal Federal, onde confederações empresariais e de serviços acionaram a Corte contra a cobrança da CBS em janeiro de 2027 e para tentar ampliar prazos da reforma, tema sensível visto que a Receita Federal estima uma perda de R$ 65,5 bilhões em caso de adiamento. Por fim, na esfera política e legislativa, o projeto de ajuste fiscal que taxa big techs e aumenta tributos de bancos retornou à Câmara dos Deputados."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -33542,9 +34187,17 @@
   "SEFAZ": "Secretaria da Fazenda, órgão estadual responsável pela gestão tributária e fiscal.",
   "União": "Ente federativo central responsável pela arrecadação de tributos federais.",
   "agronegócio": "Setor econômico voltado à produção agropecuária, cuja carga tributária afeta diretamente sua competitividade.",
-  "Natureza hospitalar": "Classificação de serviços de saúde que podem atrair tratamentos tributários diferenciados."
+  "Natureza hospitalar": "Classificação de serviços de saúde que podem atrair tratamentos tributários diferenciados.",
+  "Cashback de IBS e CBS": "Mecanismo de devolução de parte dos novos tributos sobre consumo criados pela reforma tributária.",
+  "Federalismo": "Princípio de divisão de competências e autonomia entre União, Estados e Municípios.",
+  "Resolução": "Ato normativo editado pelo Senado Federal para estabelecer regras ou fixar parâmetros.",
+  "Crédito público": "Recursos financeiros devidos ao Estado, incluindo os créditos de natureza tributária.",
+  "Crise empresarial": "Situação de dificuldade financeira ou insolvência enfrentada por empresas.",
+  "Imposto de importação": "Tributo federal incidente sobre a entrada de produtos estrangeiros no país.",
+  "Embargos": "Recurso utilizado no processo para esclarecer dúvidas, omissões ou contradições em uma decisão judicial.",
+  "PL": "Sigla para projeto de lei, proposta em discussão no Poder Legislativo."
  },
- "atualizado_em": "2026-12-09T20:48-03:00",
+ "atualizado_em": "2026-12-10T23:11-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
