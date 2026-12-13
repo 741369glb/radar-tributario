@@ -1,6 +1,679 @@
 {
  "itens": [
   {
+   "id": "99e35998356b111f",
+   "titulo": "ENQUANTO O BRASILEIRO PAGA IMPOSTO, PENDURICALHOS EXPLODEM E JUDICIÁRIO TORRA R$ 3 BILHÕES ACIMA DO TETO",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSTR4d05jN0VJVFFVS2s0WGRjU0l6WTUxZ1dnMDB2SENpaXZKZVE2TExpeXdIX1c5OHphZkdzVVpkNWFHaEUxTHhFaUFCY2VpTHRyajdIdXZqNzFJaWx6bktnSjhNQmNZUkZfTUlnT3RzXzRYbU40WkZGY2UwZ3FiSFBJX0E0S3ZfODRNdEFFZ25IbkV2TGZjRVNBdUZmWGRESFo0NHpES2VRWkt1dFBId1ByQXFTWjNDVzF5emxXS1QySWRTdE52RWc3NWFsRDFYYzUxVlp3?oc=5",
+   "veiculo": "Diário 360",
+   "trecho": "",
+   "data": "2026-12-12T20:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Judiciário",
+   "resumo": "Segundo a manchete, enquanto a população arca com o pagamento de impostos, o Poder Judiciário teria incorrido em gastos superiores ao teto estabelecido em R$ 3 bilhões, impulsionado pelo crescimento de penduricalhos. Trata-se de uma discussão sobre a gestão e alocação de recursos públicos e finanças públicas tributárias.",
+   "pratica": "Na prática, o tema alimenta o debate político e jurídico sobre a eficiência dos gastos públicos e a necessidade de maior rigor fiscal na utilização da arrecadação tributária.",
+   "termos": [
+    {
+     "termo": "teto",
+     "explicacao": "Limite máximo de gastos públicos permitido pela legislação orçamentária."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "968ab69b14412946",
+   "titulo": "Comissão do Senado aprova alíquota de 10,5% para a CBS, contribuição criada pela reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS3hhbW1SbHVZZ19pWWJ1cl9KdVBBNEk5ZjNxQUdZZnpIcmRlN1VXd1V6YzYyenk2UUpXTDk3Z2VRbHEycnNieGNON2ZvY3ZWWGhncTIzSlFCYi1ER1FCT2RRdDBibkgyVXlZc1pCSHNGdkYyNktLNkN6N0FVQWpoazZieE5YX1hDa2k2RXhybzFpRXNNMktGaDE1bTlJNFpGTF95SlBJTkpUalBKcXgxMGNhSU4zd2ZuVGE2RTBtTkR1bzdmV29NTFRR?oc=5",
+   "veiculo": "Expressão Rondônia",
+   "trecho": "",
+   "data": "2026-12-12T20:37-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, uma comissão do Senado aprovou a alíquota de 10,5% para a CBS, que é a contribuição criada no âmbito da reforma tributária. A medida representa um avanço na definição das novas regras de tributação sobre consumo no país.",
+   "pratica": "Para profissionais e empresas, a movimentação legislativa indica o patamar de alíquota que vem sendo debatido para a nova contribuição, exigindo monitoramento dos impactos na carga tributária setorial.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada pela reforma tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f2ead38f2d9f909f",
+   "titulo": "Reforma tributária pode encarecer serviços em 2027, diz economista do Itaú",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF9CMmFPMWhhUUphYmNCRW8zNWRsVGgybVRiUjl6V1JBYkItTkstVXZzazlkbVFaS0VvQUxwNFRPQWFTUFcwSFF0bUFOQ2Nlanl5WEtEWF9HX0hYal9DaXFjWXZvSGRybWpObTNtbnBKd3R3ZzZqZ1BpLTB1UVFlUnM2N3lTRWF0Qm9PajRTSk5mUU1ZQ2xuTHF2ODdLdi1pM1F2WGhfZ0lSN2xtZUcxWVJn0gG3AUFVX3lxTE5PM09RYk55MmJraElmcEVmUy1jTHVMSG5LY0h0V3E2R1duaWQ5ZUhQZ19FYlVJRlBPTXhWeWRXT2RyNGVVMU5PZXRLN20zS0FZQms1SnczN3h1aWgwRkt6Y3kyb1hPeHdHaWtmX2s4eldJR0hPQzFzb2NuSlVidkY1NndSTUFpYVlzNnIyUkRjaHFlVUVLallzR2ZWVFR2YWN3bHRtWDdLOXl5UDQyUW56UWtfTmNRNA?oc=5",
+   "veiculo": "O Cafezinho",
+   "trecho": "",
+   "data": "2026-12-12T19:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, economista do Itaú aponta que a reforma tributária pode causar o encarecimento dos serviços no ano de 2027. O debate envolve as projeções econômicas sobre os reflexos das novas regras tributárias no setor de serviços.",
+   "pratica": "Profissionais e empresários do setor de serviços devem monitorar as projeções econômicas e redobrar o planejamento financeiro para antecipar eventuais impactos na carga tributária a partir de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ee4656c5ebff281c",
+   "titulo": "Água mineral sai de imposto zero para tributação de 10,5% em 2027",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSUNyWDZrOGxlbDA3OWVscV9KNFhNTEtJVnQzbkM1bnRFY2dmVERoc3lsNVlUckpjdnlIU3Q4dEZHVjlsQWVHeUxtQzZNSWNUd0JFY055aVZmRHpRRFA3TGpSdHVYTXVrbS1XVmo3Y3BFQkZKQVVMSm43YlQydTVPSmphWUdpYTJKRE1GbVdhZzNpSl9GUi1NZUkwN2pDQ0pyalgxX2xB?oc=5",
+   "veiculo": "HC Notícias",
+   "trecho": "",
+   "data": "2026-12-12T18:56-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o setor de água mineral passará por uma mudança drástica na tributação, saindo da alíquota zero para uma carga tributária de 10,5% a partir de 2027. A informação aponta para uma alteração significativa nas regras fiscais aplicadas a esse produto específico.",
+   "pratica": "Na prática, empresas e contribuintes do setor precisarão replanejar seus custos e preços, pois o fim da desoneração impactará diretamente a margem de lucro e a precificação da água mineral em 2027.",
+   "termos": [
+    {
+     "termo": "imposto zero",
+     "explicacao": "Alíquota de tributo reduzida a zero, o que desonera o produto de encargos fiscais."
+    },
+    {
+     "termo": "tributação de 10,5%",
+     "explicacao": "Percentual de imposto que passará a incidir sobre a comercialização do produto."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "74944d282f7b19a1",
+   "titulo": "Ministro do Supremo Dias Toffoli dá prazo de cinco dias para governo e Congresso se manifestarem sobre o adiamento da reforma tributária – Radio Liberdade",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOUhmTElWQUVHRHJLb1VGN2I1WldxUklFdkF1cjVuSjFJNXBkRkpYLUd1cDB6VWpmNUNMMlowSWtTUGZSUGpsVDktWlY2VkJ5aDJMUnhZSTI0ZW1fLTJMaFFtR1VUMGdzMzNhOWcycnQ3QVZwSFpwc0FMMVY1ajlVSkhtVzR0MmR6TURBRy1YMXNBLUo3cnJvYU1iQjE2VUFJbmhTTWl1aENYZUZvRktjNVFrdUJ6M2VfemVHeTdpUmg5V2Y4b3I5UWhjUUdfai1qRVBLeTZydlB0OXNsM183S3J6VHBycDdZbGJwZzItdU1TZmNPajlJVXJfeU8?oc=5",
+   "veiculo": "www.rdliberdade.com.br",
+   "trecho": "",
+   "data": "2026-12-12T18:48-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro do Supremo Tribunal Federal Dias Toffoli determinou o prazo de cinco dias para que o governo e o Congresso se manifestem sobre o adiamento da reforma tributária. A decisão cobra um posicionamento oficial dos Poderes Executivo e Legislativo acerca do cronograma de transição do novo sistema de tributação.",
+   "pratica": "Na prática, a movimentação processual exige atenção dos profissionais da área para eventuais alterações no cronograma de implementação das novas regras tributárias.",
+   "termos": [
+    {
+     "termo": "Supremo Tribunal Federal",
+     "explicacao": "Órgão máximo do Poder Judiciário brasileiro responsável por garantir a guarda da Constituição."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural na legislação de impostos e contribuições do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "aea7cd05574c1981",
+   "titulo": "Papel higiênico passará a ter tributação da CBS a partir de 2027",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3pWTkNRS0JvdEZfeEpZS0h5bXRTdmZpeEJhMUJySzNBdUVhQjhTajNSbHgzbXRhNWFtaGpaNm9rOGdiZjM0MXZQNl9DNmR2eEJNc1pBY3dTczl0MkU1R2ZBYzBzdXVqYzllaklQT0cxYVhJcjQyVUxJUV8zNE51SFlQM01KZGszZkJad2VVc1hDb2FMc0NwcVlOSk9fb19sSmtKU25R?oc=5",
+   "veiculo": "Portal VV8",
+   "trecho": "",
+   "data": "2026-12-12T18:45-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o papel higiênico passará a ser tributado pela Contribuição sobre Bens e Serviços (CBS) a partir de 2027. A alteração insere o item no novo modelo de tributação sobre o consumo decorrente da reforma tributária. Como não há trecho detalhado, a informação restringe-se ao marco temporal e ao tributo mencionados no título.",
+   "pratica": "Na prática, empresas e contribuintes devem se preparar para a incidência da CBS sobre este produto específico a partir de 2027, exigindo adaptações nos cálculos e sistemas de conformidade fiscal.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, tributo federal criado no âmbito da reforma tributária para incidir sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b205fddf1252b532",
+   "titulo": "Reforma tributária pode elevar IPCA em 0,55 ponto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VQW5WVWxQX2JWdlFDTGxhcTFpUElzZEZMUHRjOHA4QUhUR2JNakNubFcwWERPZTkwSEExYUlGZVBxM1pxYlNCWmpleE5OTUl1SmJFMVUtdlRqQ2VoWGU5WWJ1ZmtFVlpYNElCYnFUQQ?oc=5",
+   "veiculo": "Claudio Dantas",
+   "trecho": "",
+   "data": "2026-12-12T18:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do veículo Claudio Dantas, a reforma tributária pode elevar o IPCA em 0,55 ponto. Trata-se de uma projeção de impacto inflacionário associada às mudanças propostas na legislação tributária.",
+   "pratica": "Na prática, profissionais e empresas devem monitorar projeções macroeconômicas ao planejar preços e custos diante de possíveis reflexos inflacionários da reforma.",
+   "termos": [
+    {
+     "termo": "IPCA",
+     "explicacao": "Índice oficial de inflação do país que mede a variação de preços para o consumidor."
+    },
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Mudança ampla nas regras de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "65bb7007eba2072c",
+   "titulo": "Reforma tributária: água mineral terá tributação de 10,5% a partir de janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVFUREItVFJaem13Umh4VkQ1QmVZSWc3ckVBRW1oUHRrbGpHSWV6S3BJTXlmd2lIZkNaUUdJckZOdjR6NlhUcmlCRWdHTTdla3FJQ3I3UHRIb2RPNk1tbTYwTnNfM3ZKazNkZ0F6MWwzbXBMMkdMNkJIWlJCS1g2Z082S3N6UVJxWkxaQV9kTkNmb3dGdGYxNWVFRmJrSmp0UmlWT2Y5U0ZCYVpqRUtIZUhmdkdpUzl3M2pkRkw2cw?oc=5",
+   "veiculo": "WH3",
+   "trecho": "",
+   "data": "2026-12-12T18:04-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a reforma tributária estabelecerá uma tributação de 10,5% sobre a água mineral a partir de janeiro de 2027. A informação aponta os reflexos da nova regulamentação no setor de bebidas.",
+   "pratica": "Na prática, empresas e profissionais da área devem se preparar para a adaptação das alíquotas e revisão do planejamento tributário aplicável a esses produtos a partir da data informada.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    },
+    {
+     "termo": "Tributação",
+     "explicacao": "Ação ou efeito de tributar, incidindo impostos sobre produtos ou serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ab0b55b2b2831d76",
+   "titulo": "Reforma tributária: água mineral terá tributação de 10,5% em 2027 e pode ficar mais cara",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWDBfYk1CZndXaDlvcjJrYmNUbjdNWi1PUU5QS3p6WlljQTA4MGd4TUZwTnFrZllCOXNmR1ZfWkcxSFlJZFBObWZrV2drVUo4X3QxY1R2R256eDhDZnZlTk8xelBYTm1KWllIemg0UTBUdEx1V09TN3gtVkpNN29PSjdQMXhDa0tnT2x1VV8wNnRKNGU1ME5RSGNGNnMyMWYzOTRoWWZ1OTNPXzVIWEI4NjhZcnVjWVBjbTBJQg?oc=5",
+   "veiculo": "Tecle Mídia",
+   "trecho": "",
+   "data": "2026-12-12T16:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a Reforma Tributária prevê que a água mineral terá uma tributação de 10,5% no ano de 2027. A notícia aponta que, com essa alíquota, o produto poderá ficar mais caro para os consumidores.",
+   "pratica": "Empresas do setor de bebidas devem se preparar para a nova carga tributária prevista para 2027, o que exigirá revisão na formação de preços.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança nas regras de cobrança de impostos no país."
+    },
+    {
+     "termo": "Tributação",
+     "explicacao": "Incidência de impostos sobre produtos ou serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f98c3ce8372455db",
+   "titulo": "Água mineral pode ficar mais cara em 2027; veja quanto",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52WElVbUhMN3RZVWlRTHNsdW1wNWlKNWVfMHFwbXl6eFlOWDJURFdhdUdjZFY4UkxyVG1hQm5VRlM5X2trVUVGNzdDMFBaeDhlemQtOXNtVnByVW4zNkk3Tkg2TjlzZk5BbWt2ZFpETVBkUFNRV0NyalhqdTE2Zw?oc=5",
+   "veiculo": "NCNews",
+   "trecho": "",
+   "data": "2026-12-12T15:49-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, há uma projeção de que o preço da água mineral poderá sofrer aumento no ano de 2027. Como não há trecho detalhado, a análise baseia-se exclusivamente na expectativa de impacto financeiro informada no título.",
+   "pratica": "Na prática, profissionais e empresas do setor devem monitorar futuras propostas legislativas ou econômicas que possam afetar a formação de preço e a carga tributária do produto. Sem maiores detalhes no trecho, a cautela é recomendada no planejamento para 2027.",
+   "termos": [],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9339e138b3c04f25",
+   "titulo": "Diretor de área estratégica da Fazenda de SP recebeu propina do ‘fura-fila’ do ICMS, aponta delação",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPekpHWS1zME1LSFk3TE8xMWE5dlZmb0dPRFNsakdycmpRNUwzRkU3azFLTERPUjREYW9qcTBaUkUydk5lakFNZzdYbEVFUHJ2eHo4VlNNUlJUTFN6eWRXTGwyejFUUGUyTkIyTUpONlBHcUctSW1UbzRiVmllZVowbVlrOEFNcmhySDFfRmFGM0Iyb2hrdkw1OW1JZ1JoWW55dUNWNTMzNjhxNmQtbkl0Q3BybEN4TkZMT1dpa2l6V195MV9UWmNsZ29DUkJBUGEtemNjZTJtWVdBQ0VFZ1NxbmFkSXBvQWE2cGQzX0s5dFExQlVYc3c?oc=5",
+   "veiculo": "Estadão",
+   "trecho": "",
+   "data": "2026-12-12T15:46-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Sefaz-SP",
+   "resumo": "Segundo a manchete, uma delação aponta que um diretor de área estratégica da Fazenda de SP recebeu propina do esquema conhecido como 'fura-fila' do ICMS. O caso envolve acusações graves de corrupção na administração tributária estadual.",
+   "pratica": "Na prática, o caso reforça a necessidade de rigor em programas de compliance e governança corporativa na relação com órgãos fiscalizadores. Também evidencia riscos de irregularidades no tratamento de demandas fiscais.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência estadual."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0131f37ea562f055",
+   "titulo": "Advogada explica 'Taxa do Sol' após questionada sobre arrecadção",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXZreUxkdkd4Ty1QNFdxTExyeFF3Qmh5cXFGT2hOdURBUE1zbUFnNEh4eDNHNlBreFR6UUJMdnhBcVl4T2FReDA1bmF4M2F0TXB1UTRWY3d1OGpiVDJoQmJkU25kQk9GX1lGQ2U3b2FPdHM3UVBlYmdBMWpHaTgxRXhXdmFsN1RaVGV2Tml0NVBhbEZ1X2xUNENBejNObU9fa3BFSmR3by1iNzBVNi1LMHZmOXhlbXFndHpIeNIBvAFBVV95cUxNcXZreUxkdkd4Ty1QNFdxTExyeFF3Qmh5cXFGT2hOdURBUE1zbUFnNEh4eDNHNlBreFR6UUJMdnhBcVl4T2FReDA1bmF4M2F0TXB1UTRWY3d1OGpiVDJoQmJkU25kQk9GX1lGQ2U3b2FPdHM3UVBlYmdBMWpHaTgxRXhXdmFsN1RaVGV2Tml0NVBhbEZ1X2xUNENBejNObU9fa3BFSmR3by1iNzBVNi1LMHZmOXhlbXFndHpIeA?oc=5",
+   "veiculo": "Farol de Notícias",
+   "trecho": "",
+   "data": "2026-12-12T14:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, uma advogada prestou esclarecimentos sobre a chamada 'Taxa do Sol' após ser questionada acerca da arrecadação. O tema envolve a tributação e os encargos aplicados sobre a geração própria de energia solar.",
+   "pratica": "Na prática, o debate exige que profissionais acompanhem as discussões jurídicas sobre os custos e possíveis tributos incidentes na energia solar para melhor orientar os clientes.",
+   "termos": [
+    {
+     "termo": "Taxa do Sol",
+     "explicacao": "Termo popular utilizado para se referir a encargos e regras aplicadas à geração distribuída de energia solar."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5ace125e204cf859",
+   "titulo": "Governador Elmano de Freitas renova decreto que isenta ICMS de derivados de leite produzidos no estado",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMUptQWdrNTE0VU1DR1JxUnRacHp5djNXRHhMR3FYc1VNODRVVU9KUUtMUWJSM1lPMVg2TnRvMG9OM0NkZHUyRXBiSlYxajIxRFZMZGo1c3dQbFFZMWZUaXhKaGRTVTdpSWRTVlpMN3J4OUJGYm4xdHM5MC1JNWZrV0M1WU9Sb3pjVTc4?oc=5",
+   "veiculo": "Flavio Pinto News",
+   "trecho": "",
+   "data": "2026-12-12T14:32-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Governo do Estado",
+   "resumo": "Segundo a manchete, o governador Elmano de Freitas renovou o decreto que concede isenção de ICMS para derivados de leite produzidos no estado. A medida mantém o benefício fiscal voltado a esse setor produtivo local.",
+   "pratica": "Na prática, a renovação do decreto garante a continuidade da desoneração tributária para as empresas fabricantes de derivados de leite no estado, assegurando a manutenção do benefício nas operações comerciais.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e prestação de serviços."
+    },
+    {
+     "termo": "Isenção",
+     "explicacao": "Dispensa legal do pagamento de um tributo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "08cd5e323892ca2f",
+   "titulo": "Sefaz mantém até 2028 a arrecadação da contribuição da pecuária para o INPEC",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUW5fUVVma0prQmMzUGk5RnpOc1BPVWdxNDVnZlNaNXJOZWJJRllINTFPWEk1ZFJpN0xha1VKaXlvZ295bHpOV0oyYW9TQ3pUUXB1X2ZVYjJHVS1FYi1JTUZ2NGVTZ0ZUVXZvRGo0MDNLdndGV0NBTlcyY1Rpby1PZ29rZzEwRjNTQ1lGbTdJWkg3allfc2x0Tk43TFpwaVhX?oc=5",
+   "veiculo": "JBNEWS",
+   "trecho": "",
+   "data": "2026-12-12T14:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Sefaz",
+   "resumo": "Segundo a manchete, a Sefaz manteve até o ano de 2028 a arrecadação da contribuição da pecuária destinada ao INPEC. A medida prorroga a cobrança desse tributo vinculado ao setor pecuário.",
+   "pratica": "Na prática, produtores e empresas do setor pecuário devem continuar recolhendo a referida contribuição até o prazo limite fixado de 2028.",
+   "termos": [
+    {
+     "termo": "Contribuição",
+     "explicacao": "Espécie tributária destinada a financiar atividades específicas de interesse de determinadas categorias."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e8ac483db43ac93f",
+   "titulo": "Profissionais de beleza vão ao STF para ter mesma redução de impostos prevista para serviços de saúde",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTjNPVk54NktZRlZzRWVaTE4tNmd3REppTzF6Qmc5SkxLODhZVW15eGxEZkItdEtmVmU1X0g1VHgxZG1KblVCMWlhOHljdEpyMG00b1R4SmNkUk56VDlmWDFsb1o4SDNLc3ZDQldkY2hkMmo0UWJwcmU5eGpTUzhXaU5TWkc0emlMcW5OY01Zendjb3l0Q3BXb2Zmc2tnUUM1QlBmTXBvWHVOYmVKWkNLSm1OSUlpNUttbnJfUklzRnNuN2xHOU9PeXpVekxZdUNsNkNadDhWdmxMSFZEZTVj?oc=5",
+   "veiculo": "GYN Noticias",
+   "trecho": "",
+   "data": "2026-12-12T14:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, profissionais do setor de beleza acionaram o STF para pleitear a mesma redução de impostos atualmente concedida aos serviços de saúde. A discussão envolve o tratamento tributário diferenciado entre setores econômicos perante a Suprema Corte.",
+   "pratica": "Na prática, a iniciativa pode abrir espaço para que o STF avalie a extensão de benefícios fiscais a novas categorias, o que impactaria a carga tributária dos salões e profissionais de beleza caso a equiparação seja aceita.",
+   "termos": [
+    {
+     "termo": "STF",
+     "explicacao": "Supremo Tribunal Federal, corte máxima do Poder Judiciário brasileiro responsável por garantir a guarda da Constituição."
+    },
+    {
+     "termo": "Redução de impostos",
+     "explicacao": "Diminuição da carga tributária aplicável a uma atividade econômica específica."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1952dc08389b9437",
+   "titulo": "Reforma tributária no Agro: barter é financiamento ou operação comercial?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWkkxRlFVdFVobFBZcklpZ3ZtcTlraHJ2dV9Xblk1Y1FUckJrb2tyY2tOVkMzaEtkRnFTMlVnNGtKQm1PQ2huQnh6Z1Mwb0FQXzlaMUhRX2Y0TUJLdm1xWHBLTG9sbGZBY1JDUUNXSm95ekNnVzJQMi1jc1N3WTFPNVlSbmRKZUltSVl4UUx1VmpTRjBVRkJ6aDJYMkZQVWVnNHJnX0tLVWQ1MmM?oc=5",
+   "veiculo": "AgroRevenda",
+   "trecho": "",
+   "data": "2026-12-12T13:50-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o debate sobre a reforma tributária no setor do agronegócio discute se a operação de barter deve ser classificada como financiamento ou como uma operação comercial. A indefinição traz dúvidas sobre a incidência dos novos tributos previstos pela reforma nas negociações típicas do campo.",
+   "pratica": "Na prática, advogados e contadores do agronegócio devem acompanhar atentamente a definição jurídica do barter para mitigar riscos de bitributação ou inadequação no novo sistema tributário.",
+   "termos": [
+    {
+     "termo": "barter",
+     "explicacao": "Operação de troca em que o produtor rural fornece parte da safra futura em pagamento por insumos agrícolas recebidos antecipadamente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7f2c0bb73326f301",
+   "titulo": "Reforma de Lula trata água mineral como item não essencial e tributa em 10,5% a partir de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRzlDMjF4RU1rYjd5RmUtS3Z4TjlaVERrallvcDhTN1JjZVJ6YjAwNEs0bkpRUmVlUEFEa29aQ1E4U0NJQ1Z5ejJ5eFVqN0lSNGZUZ21xaWw4ZEM1OU1wUXhvYzlmZTliRWV6UUxpdW1IeU1Pc2tERnRrLWt5ZE8teHNvYmpINk1HVG0wWkc3MmUyR0hiS1Bkdk1FcGo5U0ZsMHFQeEt2dnJkZV8xdU0yRy1BLXdmeGUyWjRZSmZtV2RXUEM2cTFkUjBxRWtjWlozVDBHSDhDWDd6dw?oc=5",
+   "veiculo": "Repórter MT",
+   "trecho": "",
+   "data": "2026-12-12T13:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a proposta de reforma tributária do governo federal trata a água mineral como item não essencial. Com isso, o produto passará a ser tributado em 10,5% a partir de janeiro de 2026.",
+   "pratica": "Na prática, empresas e comerciantes do setor de águas minerais devem se preparar para a nova alíquota aplicável ao produto a partir do início do ano.",
+   "termos": [
+    {
+     "termo": "Água mineral",
+     "explicacao": "Produto que, conforme a manchete, passa a ser tratado como item não essencial na tributação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d537047269efd8a4",
+   "titulo": "Receita aplica retenção de 10% do IR a lucros do Simples Nacional, e a isenção da LC 123 é questionada",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU05BZkltRnNkd3lybDVjS2JFLWxQekFLU0VWTkk2VGlleTZPWC1OOWNsTU42SDFHblZCb1dZNENOUEJBQ1M3LUdVc3F3QVBTR3JUX1ZFdnJDR0FXSXZxTlJQQTRKNmFRc1M5RWRXM09tNXlzbmJrSjFnMHpxQWtYSkNvWElxLW9EQUZuSE9KRUVsYzZ4U3c1TWp5cERFUHN2UjBycVVUMA?oc=5",
+   "veiculo": "Folha Vitória",
+   "trecho": "",
+   "data": "2026-12-12T13:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal passou a aplicar a retenção de 10% do Imposto de Renda sobre lucros distribuídos de empresas do Simples Nacional. Com essa medida, a isenção prevista na Lei Complementar nº 123 passa a ser questionada no debate tributário. A situação gera incertezas para os contribuintes enquadrados nesse regime simplificado.",
+   "pratica": "Na prática, empresas e profissionais devem ficar atentos à retenção na fonte sobre a distribuição de lucros e avaliar eventuais medidas para contestar a cobrança à luz da Lei Complementar 123. É recomendável revisar o planejamento de distribuição de rendimentos para evitar bitributação ou contingências fiscais.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    },
+    {
+     "termo": "Retenção de IR",
+     "explicacao": "Desconto do Imposto de Renda realizado na fonte pagadora antes de o valor ser efetivamente entregue ao beneficiário."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1adf741a24a8ce89",
+   "titulo": "ICMS sobe para 19% em MS; combustíveis terão alta em fevereiro - BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWkJaYzBoR2pJd2VjVGlJM2VJR05aU2NLT1RkX3lSUHlOMWstUVBIbk1YbnB4Yk1Za0Z3a3JSclZTYXZzZmkyR2FZV3ZrUEh5MnRmMEpabUdUREtXS3BoNUZIdnhsXzdFMnpUeXJ5VjNoaGhJcDFHMnFvSldFY3p6OXZ6NkNrMWtlUFJxbmg3RQ?oc=5",
+   "veiculo": "BNT - Boca no Trombone",
+   "trecho": "",
+   "data": "2026-12-12T12:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o ICMS em Mato Grosso do Sul subirá para 19%. Além disso, a publicação indica que haverá alta nos preços dos combustíveis a partir de fevereiro.",
+   "pratica": "Na prática, empresas e consumidores do estado devem se preparar para um aumento na carga tributária e nos custos dos combustíveis, exigindo revisão de planejamento financeiro e de preços.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8c51341610fc53d0",
+   "titulo": "ICMS rises to 19% in MS; fuels will see increase in February",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeExRQnV5dkhQeVVGVkpNR2ZRbXAyTmpod01RS0ZYZEhTQjBjT1lPaWJYWVc0TExGZTlXQ19LX1JKUTRqdk1aVktJdHBhelFyMjhDb3h0SVNEamRLRDUweC1WWk1UeV9mcG9JNXRhWE9YY2pSSkJXRlpTQmpBMjNTeFZldy1idXllNlh4S2JRV1FOdGluaXA4c2hn?oc=5",
+   "veiculo": "bntonline.com.br",
+   "trecho": "",
+   "data": "2026-12-12T12:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o ICMS no Mato Grosso do Sul subirá para 19%. Além disso, a notícia indica que os combustíveis sofrerão aumento no mês de fevereiro.",
+   "pratica": "Na prática, empresas e contribuintes do estado devem se preparar para a majoração da carga tributária sobre mercadorias e, especificamente, sobre o setor de combustíveis a partir de fevereiro.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência estadual."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "aaaac0ae210c0cd7",
+   "titulo": "Reforma tributária pode adicionar 1 ponto ao IPCA em 2027",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWdtM1NqQnhiakxxMmhyc3pmRmMtYWtVcmZtQXJQekFmWlA2bG5vX3R0bkJGY2FRMTIxYmMtamI5V1BHZ1ZzLU9EMEFaYUdZNl9HTkhCaEhxYldFaHlUZWluM3NLVXhJenMtcmJVZkt4NFBkdVh0SlYwQ0JLMVVEb0h6bDI5Tk1iN0JDMA?oc=5",
+   "veiculo": "BlockTrends",
+   "trecho": "",
+   "data": "2026-12-12T12:36-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a reforma tributária pode adicionar 1 ponto percentual ao IPCA no ano de 2027. A informação levanta debates sobre os reflexos inflacionários das novas regras tributárias previstas para o período.",
+   "pratica": "Na prática, profissionais e empresas devem monitorar os possíveis impactos inflacionários da reforma para aprimorar o planejamento financeiro e de preços. Como o trecho é ausente, cautela é necessária para avaliar projeções macroeconômicas.",
+   "termos": [
+    {
+     "termo": "IPCA",
+     "explicacao": "Índice oficial de inflação do país calculado pelo IBGE."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "369a5cd7a78b6261",
+   "titulo": "Reforma tributária pode pressionar preços dos serviços e inflação em 2027, diz economista",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1hYY08wZ0FmOXZjeDNTclpaZ1N1VXJyN0pwMHliM2QwOVJzZXdobVJleUlhdzg0TUVwd0lEWWNFbk9MWDU0M3FURDBGQUdFRnhfSGFqdm9uQmllTU02WkJSbFRMeDF5Q1NHRmJhMjRPcUdnSXJrcU9xR01sQm1JTU92RXhyX0VpektpT3VmQ1ZoR05oVDRyTFo2bmZERk83ZnlOcDNRa3p3Y3NHbFA2RDNiaGVESHB6ZEhId2lFLVRob1ZVUU13M1dzNGxONGdiUFZZ?oc=5",
+   "veiculo": "News Rondônia",
+   "trecho": "",
+   "data": "2026-12-12T12:03-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, análise econômica aponta que a reforma tributária poderá gerar pressão sobre os preços dos serviços e sobre a inflação no ano de 2027. O debate envolve as projeções de reflexos macroeconômicos decorrentes das novas regras de tributação.",
+   "pratica": "Empresas e profissionais da área devem redobrar a atenção no planejamento financeiro e no repasse de custos, antecipando-se aos potenciais impactos inflacionários previstos para 2027.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no país."
+    },
+    {
+     "termo": "Inflação",
+     "explicacao": "Aumento generalizado e contínuo dos preços de bens e serviços na economia."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6daeb42a4a28c5ca",
+   "titulo": "Carf mantém PIS/Cofins-Importação sobre combustíveis na Zona Franca",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM2l6NEVFc2lnWHpNeXc2Z2dITE5jeTBKNmZ1ZVJqZXp1d3hRczdYYUZWcHBsQ0ZXT2RZY0Nlcmw0cGJnMVd3cGRDNXA4VGg5WDNoNDk1TTRrSkRJZWthN1gxQmEyNGtUQ3FxU3NYV1J1cFIzY0wwSlZZMFJZX1VOdS1DUFJJd0RRckNlOVhGZXh3a1pFaGc?oc=5",
+   "veiculo": "Portal Você Online",
+   "trecho": "",
+   "data": "2026-12-12T11:33-03:00",
+   "tipo": "Julgamento",
+   "tema": "PIS/Cofins",
+   "orgao": "CARF",
+   "resumo": "Segundo a manchete, o Conselho Administrativo de Recursos Fiscais manteve a cobrança de PIS/Cofins-Importação sobre combustíveis na Zona Franca de Manaus. A decisão reafirma a posição do órgão fiscal em relação à incidência dessas contribuições na região incentivada.",
+   "pratica": "Na prática, a decisão sinaliza que empresas do setor devem continuar enfrentando resistências administrativas para afastar o PIS/Cofins-Importação sobre combustíveis na Zona Franca, exigindo atenção ao contencioso fiscal.",
+   "termos": [
+    {
+     "termo": "PIS/Cofins-Importação",
+     "explicacao": "Contribuições federais incidentes sobre a importação de bens e serviços estrangeiros."
+    },
+    {
+     "termo": "Zona Franca",
+     "explicacao": "Área de livre comércio de exportação e importação, com incentivos fiscais especiais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fc37db5e823329f3",
+   "titulo": "Túnel Santos-Guarujá: por que uma obra pode receber benefício tributário?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3lxVFIxZkpVSlpUcVQ1LWVONnhVbncySjVseV95LU5FSGpyOUJyUjhRTnBRdFRZS29NNTJhbXhZenpUZk9ZZWFXVTBUMnZ5THgxNnQ0aW0ybWdCUGFRQmNUZktWOFJ2cjVHQXN5dUdaQzVVbmEyeUw1ZkJFRFR2MDdtUVVvLTFVTjk4NWE0aGZSNEhCZ0s0R2Vrc3JPcWJPZXVxUTF0ckE?oc=5",
+   "veiculo": "Jornal A Estância de Guarujá",
+   "trecho": "",
+   "data": "2026-12-12T11:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Jornal A Estância de Guarujá, o projeto do túnel Santos-Guarujá levanta o debate sobre os motivos pelos quais uma obra de infraestrutura pode ser contemplada com benefícios tributários. A discussão envolve a análise das condições e incentivos fiscais aplicáveis a empreendimentos de grande porte.",
+   "pratica": "Na prática, a discussão acende o alerta para profissionais e empresas acompanharem eventuais regimes fiscais diferenciados aplicados a grandes obras de infraestrutura.",
+   "termos": [
+    {
+     "termo": "benefício tributário",
+     "explicacao": "Vantagem fiscal concedida por lei que reduz ou elimina o pagamento de tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "947a33ea1628ec23",
+   "titulo": "Tema 816 do STF: da razão determinante ao ISS da construção civil",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeHRTYkNpS053S2MtMnM4anFhMDJESG5OU2M2dEtOOFB1bHI0ZzV3czlsNXc4LTNFa2xmVncwMVZvek5RQUZObWNjTHU2em44WWxzaG1wc0JtQWZNaGlUU1ZCS1V2R21TdEpaOVZ1WXpxdndLS2l2RVZTMzlCbklKdy1PQzVydy1fNFVjejhKa3ROSFlkYjNEaGhqempkZ2R1?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-12T11:21-03:00",
+   "tipo": "Julgamento",
+   "tema": "ISS",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal discute o Tema 816, que aborda a eficácia da razão determinante e sua aplicação sobre a incidência do ISS na construção civil. O debate envolve a delimitação de competências e regras tributárias aplicáveis ao setor de obras e edificações.",
+   "pratica": "Acompanhar a tese do Tema 816 é fundamental para advogados e construtoras definirem o correto recolhimento do ISS e evitarem autuações fiscais sobre serviços de construção civil. O desfecho da discussão poderá pacificar o entendimento jurídico sobre a matéria nos tribunais.",
+   "termos": [
+    {
+     "termo": "Tema 816 do STF",
+     "explicacao": "Assunto de repercussão geral analisado pelo Supremo Tribunal Federal para uniformizar a jurisprudência sobre o tema."
+    },
+    {
+     "termo": "ISS da construção civil",
+     "explicacao": "Imposto sobre Serviços incidente sobre a execução de obras de engenharia e construção civil."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b28981f3f17cdc14",
+   "titulo": "Reforma tributária entra em fase de execução em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGRNS2tVQllTRUhqNFNXWkxXUUpiM1FjbnNmX3dqYnVHUGh6eGdMRVFRNHpISWJVRWpZQ1NLQ052ajZIYllLY3dYSWhaRTBHNXpRVk93NGo4SjJMdkhNZ0VDcHI4NTB0S2pzSk4wNGYxeHVBUWFmMnc4N1BtWnNhTFZBZGV1WWsxc1ZNbjdXSUhoTWpmX1lldmgzVEU1czU2NjlvTWZHTVNhZ0RmMkFWOFln?oc=5",
+   "veiculo": "SpaceMoney",
+   "trecho": "",
+   "data": "2026-12-12T11:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a reforma tributária entrará em fase de execução a partir do mês de janeiro. A notícia aponta para o avanço das etapas práticas de implementação das novas regras tributárias no país.",
+   "pratica": "Empresas e profissionais da área devem intensificar os preparativos e ajustes operacionais para a nova fase de execução da reforma.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural no sistema de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0b4d976365134590",
+   "titulo": "Congresso promulga emenda do ajuste fiscal com gatilhos para cortes de gastos",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVi1sMnB4VXc5eVJadUpyeGlSS2g5bkU1dmV2UVdjQ0djSzBpQldXMXV0YlFQbXFhZzdGMnJOMU4xeWJGWVYyNlVwZTZ5R281X0NlQ0NlUFNSVFl0aThCblVNNWY2NTI5cXdkQlRCRDJGbTdva3lzeWtvd0lENzdDejRWcjNtbTl1bjVOZkU4ZlVTUQ?oc=5",
+   "veiculo": "Jornal GGN",
+   "trecho": "",
+   "data": "2026-12-12T11:18-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Congresso promulgou uma emenda constitucional voltada ao ajuste fiscal que institui gatilhos para a realização de cortes de gastos públicos. A medida impacta diretamente a gestão das finanças públicas federais e o cumprimento de metas fiscais.",
+   "pratica": "Na prática, a alteração constitucional obriga a adoção de mecanismos automáticos de contenção de despesas pelo poder público, o que pode influenciar o planejamento orçamentário e a execução de políticas econômicas.",
+   "termos": [
+    {
+     "termo": "ajuste fiscal",
+     "explicacao": "Conjunto de medidas adotadas pelo governo para equilibrar as contas públicas entre receitas e despesas."
+    },
+    {
+     "termo": "cortes de gastos",
+     "explicacao": "Redução planejada das despesas públicas para cumprir limites fiscais."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0edbec6f8bd7855b",
+   "titulo": "Reforma tributária: quem não está desesperado, está mal informado, diz advogado",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmY1R0FvdXk2VXVKTlpmclk5Z01kdmlYdGRibTh0d2tfZEhIYVlXVy1SWjdwZ2pMdDh4dFVlVHZRZ09TVGxCVlI2czU3dWJweVlnUG9aU0loazEzbjE0RzctRFJPejYzblo3WEdnNkFDVlM3cVlYV1RkNS1UaEtMYmNKc3RCS2M3dTFYU3FaUHc3cWp0UFVSazNqYVlSN1E0QVpBUzVzSUVRYnM2MHR1SmpCOTFYZw?oc=5",
+   "veiculo": "InfoMoney",
+   "trecho": "",
+   "data": "2026-12-12T10:57-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um advogado afirmou que quem não está desesperado com a reforma tributária está mal informado. A declaração reflete o clima de apreensão e a complexidade das mudanças em curso no sistema tributário brasileiro.",
+   "pratica": "Na prática, a declaração reforça a necessidade de advogados, contadores e empresas redobrarem a atenção e os estudos sobre as novas regras da reforma tributária. A adaptação exige planejamento urgente para mitigar riscos e evitar impactos negativos nos negócios.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que reescrevem as regras de tributação no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f09da30776f21d58",
+   "titulo": "São Gonçalo é premiada no ICMS Ecológico e fica em 4º no ranking estadual",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYlM1WGtHNHdKeHVsckIzRmpDbi1pQ0JUMTR0MmVGMkRTNkpqNmZiOW1sd2pnR2ljU0NvN2x1YmFmRllRVmN4bVNGRXBJaGE3REdleGk5Q28yeXA2Rnoxc1FVSjV0VW1Uc1I5bWJMa3dLS2FRWTVUWHY3SmhXbmJ3S2FjWXF6ejVKYlc5T3RrNUh4SldFY0pGa0xFUnZMR0ZuMFhZVkhPcUN0bmNjeHJvbE9rS0xrUnBDR21vRERvN0VCZmk4Q1N2dEdYR3DSAcwBQVVfeXFMTmJTNVhrRzR3Snh1bHJCM0ZqQ24taUNCVDE0dDJlRjJEUzZKajZmYjltbHdqZ0dpY1NDbzdsdWJhZkZZUVZjeG1TRkVwSWhhN0RHZXhpOUNvMnlwNkZ6MXNRVUo1dFVtVHNSOW1iTGt3S0thUVk1VFh2N0poV25id0thY1lxeno1SmJXOU90azVIeEpXRWNKRmtMRVJ2TEdGbjBYWVZIT3FDdG5jY3hyb2xPa0tMa1JwQ0dtb0REbzdFQmZpOENTdnRHWEdw?oc=5",
+   "veiculo": "O Dia",
+   "trecho": "",
+   "data": "2026-12-12T10:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o município de São Gonçalo foi premiado no ICMS Ecológico e alcançou a quarta colocação no ranking estadual. O ICMS Ecológico é um mecanismo que premia os municípios com critérios ambientais na distribuição de recursos.",
+   "pratica": "Na prática, evidencia como políticas municipais de preservação ambiental podem impactar positivamente a arrecadação e a distribuição de receitas públicas tributárias.",
+   "termos": [
+    {
+     "termo": "ICMS Ecológico",
+     "explicacao": "Mecanismo que destina recursos do ICMS aos municípios que cumprem normas de proteção ambiental."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ad0e409bc4c2cde4",
+   "titulo": "Dino quer ampliar exigência de impacto fiscal no setor público",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM28wT0FxUGhvZXUyb2lReDdnRldYeHBULUlldmtja0gwVXc1eTR3OE1kTEFGX0Y2VDljcjJhZkVFT3J4REJFZEJzWmxVYmRFc2ZReGFfTThFMDgtM0hFajYwdW16Zjk5U2ZlRmxEMGxrZnMyNDZMU1pGdFhXVUhTWVVKdEhfTDJYLWZHSkppczY3eEtadkFOTC1scXVVdjcwMV9ZdzFGSFA5ZmM1OXl1TmlxMlU?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-12T10:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete da Consultor Jurídico, o ministro Dino manifestou o intento de ampliar a exigência de análise de impacto fiscal no âmbito do setor público. A discussão envolve o controle e a transparência sobre os efeitos financeiros de medidas governamentais.",
+   "pratica": "Na prática, a movimentação sinaliza maior rigor na justificativa econômica e orçamentária de atos e normas que gerem despesas ou renúncias de receita, afetando o planejamento de órgãos públicos.",
+   "termos": [
+    {
+     "termo": "impacto fiscal",
+     "explicacao": "Avaliação dos efeitos financeiros e orçamentários que uma medida gera nas contas públicas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "d7816d93b1829adb",
    "titulo": "TRF3 confirma especialidade do trabalho de coletor de lixo e assegura concessão de aposentadoria a segurado",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZldtYU1KLW93QXhSc3lsdF90OUFZUVVydHhsYlJaWnExczZoN05KUUpOY0h3V1Z5R05GdFV5Nm1QTGJKb3RPTVBXXzNWVFhMaFBrTWpYZm9uVVlBYnctZ3Mya1BwQ0ZRR3d2alJNaTRlcXhmTzR5NTV4NG42ZktwZVBYUnJ0ekZSS1VxTUFNT1dRNTd6RFhGN3J2cGtXQTBGck1yVE1TM3k3Nmh3Vmlsd0ZCZEFRQWotMk5aeXpZeEhIRjVRZEJzSGhvS2NkUVRZZ1dNYUFpMUM5UQ?oc=5",
@@ -34241,7 +34914,8 @@
   "2026-12-08": "Nesta edição, destacamos três temas fundamentais do direito tributário brasileiro. Primeiramente, a Assembleia Legislativa do Rio de Janeiro aprovou um pacote de leis que altera as regras de substituição tributária e o regime de multas do ICMS estadual. No âmbito federal e jurisprudencial, o Superior Tribunal de Justiça firmou o entendimento de que a prefeitura não pode cobrar o ITBI com base em um valor de referência superior ao preço efetivamente pago pelo comprador. Por fim, no contexto da Reforma Tributária, os condomínios foram oficialmente desobrigados de emitir a nota fiscal inicialmente prevista, o que traz um importante alívio operacional para a gestão condominial diante das novas exigências normativas.",
   "2026-12-09": "Nesta edição, destacam-se os recentes desdobramentos da reforma tributária no âmbito legislativo, com destaque para a aprovação pelo Senado da alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS) para o ano de 2027, patamar definido abaixo do cálculo do TCU e que integra o processo de transição e regulamentação do novo imposto federal sobre o consumo. Além disso, a Receita Federal padronizou os pedidos digitais para concessão de benefícios fiscais, estabelecendo um prazo de até 60 dias para a análise. Por fim, o Superior Tribunal de Justiça decidiu que o IRPJ e a CSLL incidem após a habilitação de crédito tributário e reconheceu a natureza hospitalar de cirurgias odontológicas, reduzindo a tributação aplicável.",
   "2026-12-10": "O boletim de hoje destaca, em primeiro lugar, a publicação da resolução pelo Senado que fixa a alíquota da CBS em 10,5%, marco essencial na implementação do novo tributo da Reforma Tributária. Outro ponto central envolve as movimentações no Supremo Tribunal Federal, onde confederações empresariais e de serviços acionaram a Corte contra a cobrança da CBS em janeiro de 2027 e para tentar ampliar prazos da reforma, tema sensível visto que a Receita Federal estima uma perda de R$ 65,5 bilhões em caso de adiamento. Por fim, na esfera política e legislativa, o projeto de ajuste fiscal que taxa big techs e aumenta tributos de bancos retornou à Câmara dos Deputados.",
-  "2026-12-11": "Nesta edição, destacam-se três temas centrais para o direito tributário brasileiro. Primeiramente, o Senado aprovou a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5% para 2027, inaugurando uma nova etapa do planejamento tributário e da reforma do consumo. Em paralelo, a Câmara dos Deputados aprovou o projeto que prevê a taxação de big techs e bancos, seguindo para a sanção presidencial. Por fim, o setor produtivo e entidades seguem movimentando o debate, com a CNI apontando que 77% das indústrias desejam o adiamento da reforma tributária, enquanto setores como serviços, agricultura familiar e povos tradicionais também articulam pedidos de revisão e ajustes nas novas regras."
+  "2026-12-11": "Nesta edição, destacam-se três temas centrais para o direito tributário brasileiro. Primeiramente, o Senado aprovou a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5% para 2027, inaugurando uma nova etapa do planejamento tributário e da reforma do consumo. Em paralelo, a Câmara dos Deputados aprovou o projeto que prevê a taxação de big techs e bancos, seguindo para a sanção presidencial. Por fim, o setor produtivo e entidades seguem movimentando o debate, com a CNI apontando que 77% das indústrias desejam o adiamento da reforma tributária, enquanto setores como serviços, agricultura familiar e povos tradicionais também articulam pedidos de revisão e ajustes nas novas regras.",
+  "2026-12-12": "Nesta edição, destacam-se três importantes movimentações no cenário tributário e fiscal. Primeiramente, o avanço da regulamentação da reforma tributária trouxe a definição da comissão do Senado pela alíquota de 10,5% para a CBS, alteração que impacta o consumo e projeta reflexos inflacionários. Em segundo lugar, a Receita Federal passou a aplicar a retenção de 10% do Imposto de Renda sobre lucros distribuídos de empresas do Simples Nacional, gerando questionamentos sobre a isenção da Lei Complementar nº 123 e incertezas para os contribuintes. Por fim, no âmbito normativo federal, o Congresso promulgou uma emenda constitucional voltada ao ajuste fiscal, instituindo gatilhos para cortes de gastos públicos com impacto direto na gestão das finanças federais."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -35018,9 +35692,25 @@
   "contribuição patronal": "Encargo previdenciário devido pelo empregador sobre a folha de salários.",
   "ITCD": "Imposto estadual incidente sobre a transmissão causa mortis e doação de bens e direitos.",
   "Valor de mercado": "Preço estimado pelo qual um bem pode ser negociado entre as partes no mercado.",
-  "Redutor de ajuste": "Mecanismo de correção ou redução previsto na legislação tributária aplicável a bens imóveis."
+  "Redutor de ajuste": "Mecanismo de correção ou redução previsto na legislação tributária aplicável a bens imóveis.",
+  "imposto zero": "Alíquota de tributo reduzida a zero, o que desonera o produto de encargos fiscais.",
+  "tributação de 10,5%": "Percentual de imposto que passará a incidir sobre a comercialização do produto.",
+  "Supremo Tribunal Federal": "Órgão máximo do Poder Judiciário brasileiro responsável por garantir a guarda da Constituição.",
+  "IPCA": "Índice oficial de inflação do país que mede a variação de preços para o consumidor.",
+  "Taxa do Sol": "Termo popular utilizado para se referir a encargos e regras aplicadas à geração distribuída de energia solar.",
+  "Redução de impostos": "Diminuição da carga tributária aplicável a uma atividade econômica específica.",
+  "barter": "Operação de troca em que o produtor rural fornece parte da safra futura em pagamento por insumos agrícolas recebidos antecipadamente.",
+  "Água mineral": "Produto que, conforme a manchete, passa a ser tratado como item não essencial na tributação.",
+  "Retenção de IR": "Desconto do Imposto de Renda realizado na fonte pagadora antes de o valor ser efetivamente entregue ao beneficiário.",
+  "PIS/Cofins-Importação": "Contribuições federais incidentes sobre a importação de bens e serviços estrangeiros.",
+  "benefício tributário": "Vantagem fiscal concedida por lei que reduz ou elimina o pagamento de tributos.",
+  "Tema 816 do STF": "Assunto de repercussão geral analisado pelo Supremo Tribunal Federal para uniformizar a jurisprudência sobre o tema.",
+  "ISS da construção civil": "Imposto sobre Serviços incidente sobre a execução de obras de engenharia e construção civil.",
+  "cortes de gastos": "Redução planejada das despesas públicas para cumprir limites fiscais.",
+  "ICMS Ecológico": "Mecanismo que destina recursos do ICMS aos municípios que cumprem normas de proteção ambiental.",
+  "impacto fiscal": "Avaliação dos efeitos financeiros e orçamentários que uma medida gera nas contas públicas."
  },
- "atualizado_em": "2026-12-11T23:01-03:00",
+ "atualizado_em": "2026-12-12T21:45-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
