@@ -1,6 +1,676 @@
 {
  "itens": [
   {
+   "id": "bcc147c90c57faeb",
+   "titulo": "O infinito fato gerador do IBS",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsTjJPSlo0VWpPUm9Tc19OVS1ZeElORTcyV21YOVJiZk5hRzg5aHVJVFczS2taQ1JKR0F4R0ZTbGpIX0ZXNHEwQnQ2c3F2b0xfV0dnczNtbkRGX0VVNDJqZTRibVZOMEZZS2JITWh3X2lBUHFHd1JmUGpn?oc=5",
+   "veiculo": "Foco Cidade",
+   "trecho": "",
+   "data": "2026-12-13T21:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Foco Cidade de 13 de dezembro de 2026, o debate gira em torno do conceito e da ocorrência do fato gerador do IBS. Trata-se de uma discussão doutrinária e de repercussão prática trazida pelas novas regras de tributação do consumo advindas da Reforma Tributária.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar as discussões sobre a materialização do imposto para evitar distorções no cálculo e no recolhimento da nova exação.",
+   "termos": [
+    {
+     "termo": "Fato gerador",
+     "explicacao": "Situação prevista em lei que, quando ocorre, faz nascer a obrigação de pagar um tributo."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços instituído pela Reforma Tributária para substituir tributos atuais sobre o consumo."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4e1eb0f5b43958ed",
+   "titulo": "Isenção de impostos na compra de carro por pessoa com deficiência: o que muda em 2027",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkZ3cHhkbV9uUmh2NEdMU0dYSGdGcXhGQ1pjQW9haVpVeWp3cHA1UWhyVmNJTlE1S1RZemZBV2NndzFPaGdUMXd0ODRLaUtwWHREWmxuLVU0eUJiREFITElFU2J0N3NoMW9HSEhoNkVTV0tEOUwtQTdudkVPUFJuRC1yRk5Gbk9UTmhYbVFuZ0Fpdi1BSzdHVThndkJNQWRUWXBHOTQwTTBLdmRxU3BQZ0pmaU9pdw?oc=5",
+   "veiculo": "Quatro Rodas",
+   "trecho": "",
+   "data": "2026-12-13T21:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Quatro Rodas, há alterações previstas para o ano de 2027 referentes à isenção de impostos na aquisição de veículos por pessoas com deficiência. O título indica uma mudança normativa futura no tratamento tributário aplicável a esse público.",
+   "pratica": "Na prática, contribuintes e profissionais devem acompanhar as futuras regulamentações para entender os novos requisitos e o alcance das isenções veiculares a partir de 2027. Como o trecho não traz detalhes, é prudente aguardar a publicação oficial das regras.",
+   "termos": [
+    {
+     "termo": "Isenção de impostos",
+     "explicacao": "Dispensa legal do pagamento de determinados tributos incidente sobre uma operação."
+    },
+    {
+     "termo": "Pessoa com deficiência",
+     "explicacao": "Beneficiária legal de políticas públicas e incentivos fiscais específicos na compra de veículos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9a62569650e8d86d",
+   "titulo": "Nikolas anuncia projeto para zerar imposto da água mineral, que entra na regra geral em 2027",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDFITF9EVzBHYXRxWGpVN2gwV2tQcUIxSVV3QUlhSFhTSFVFMTZONVNjdHlEZHlmb3RKWUtmX2xQMFNUWWdfeWsxUXZiZ19hSXFLSkJtWWMtQ3ZqNVM1dXFRVjdraFEyQjBVeVhnbDJOR0JoNDgzTW5MSlhxVS1peXZMZ1psdDI2TDd3SUVVTTl4UEZIMlFZTWgxaw?oc=5",
+   "veiculo": "A Crítica de Campo Grande",
+   "trecho": "",
+   "data": "2026-12-13T20:48-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, foi anunciado um projeto de lei com o objetivo de zerar a tributação incidente sobre a água mineral. A publicação aponta que o produto atualmente está previsto para entrar na regra geral de tributação a partir do ano de 2027.",
+   "pratica": "Acompanhar a tramitação legislativa é fundamental para advogados e contadores, pois a aprovação do projeto poderá alterar drasticamente a carga tributária incidente sobre o setor de bebidas.",
+   "termos": [
+    {
+     "termo": "Regra geral",
+     "explicacao": "Padrão de tributação aplicável à maioria dos produtos e serviços, sem alíquotas diferenciadas ou isenções."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "566531850c606d76",
+   "titulo": "Setor de serviços aciona STF para adiar cobrança da CBS",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaG42MlhielREX2lSMEt4MHR2cU55UmJLcFBKdXExR3BOeHpxTldrbFJBQ3VyTGEzMjE5a0pNVUhscTZ4Qjg1Y2R4Vzc2LXVhcEN5MjAzLXYyM0dxajlhUllSTXVYVzBBNFBhdTI1OHFnSjEyU3NoM1pUbkVucTRCRnl4UGNjOU5wMHpiSkhjQnZ4ZWM4dVBuRFg0TV9wTDJSZmc?oc=5",
+   "veiculo": "GYN Noticias",
+   "trecho": "",
+   "data": "2026-12-13T19:14-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o setor de serviços acionou o Supremo Tribunal Federal com o objetivo de adiar a cobrança da CBS. A movimentação reflete a preocupação dos contribuintes com o cronograma de implementação do novo tributo federal.",
+   "pratica": "Na prática, a iniciativa sinaliza a resistência do setor de serviços frente ao cronograma da nova exação, podendo gerar debates judiciais sobre os prazos de transição.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5abaa25b1491db00",
+   "titulo": "STF modula efeitos e permite cobrança da Cosip em Catanduva a partir de 5 de março de 2026",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnVkWVVma1cwTENsRF9RdldWaTdRWWhrSFRWSlI3QjBmT0JBdllrRWZCbEVYeEdra3pBTk41cHR2OGhjS2tObHE1WDliVTVZWmhycWIyOXJTSkNyQy0ybnpVcmplWkp2cHpUZEVjUnZ0Vm5ta29rT3hpR1gxbG5UUnQzWXpoX2JTTW9kakpjVnQyZUJ2clJrRlhoNVFNdkVkWFdPVU5SLUg4N3c?oc=5",
+   "veiculo": "atlaspublico.com.br",
+   "trecho": "",
+   "data": "2026-12-13T19:07-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal modulou os efeitos de uma decisão e permitiu a cobrança da Cosip no município de Catanduva. A exigência do tributo municipal foi autorizada a valer a partir de 5 de março de 2026.",
+   "pratica": "Na prática, contribuintes e profissionais da região devem se preparar para a exigência da contribuição municipal a partir da data estipulada pela Suprema Corte.",
+   "termos": [
+    {
+     "termo": "Cosip",
+     "explicacao": "Contribuição para Custeio do Serviço de Iluminação Pública."
+    },
+    {
+     "termo": "Modulação de efeitos",
+     "explicacao": "Técnica utilizada pelo STF para definir o marco temporal a partir do qual uma decisão passa a valer."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "22cf1ba2f8dfaa65",
+   "titulo": "Aposentadoria pelo INSS terá novas exigências a partir de janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFhKLVhLLU04Tkg0R08xNi05YmtVbTFSSG9EbmlaWldTSHdXcGlseHFfNkFOYVVBX1pjeG9HaHJIQUJxWHU4UkxhaGlXel8teUZfZHgyOTlnajNmdUlRQ2J0VG5iZDhIQ2l4Z2Z4azFqY09HcGZPbktYUTh4RkUxQTQ4VnVVWWY2d250c1RIeEY5Y3RtUFZabk1HOERTSE9Ic0hRSzl3?oc=5",
+   "veiculo": "Enfoque MS",
+   "trecho": "",
+   "data": "2026-12-13T19:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "INSS",
+   "resumo": "Segundo a manchete, a aposentadoria pelo INSS terá novas exigências a partir de janeiro de 2027. A publicação indica que haverá mudanças nos requisitos para a concessão do benefício previdenciário no futuro.",
+   "pratica": "Na prática, profissionais e contribuintes devem acompanhar a regulamentação para se adequarem às futuras regras de transição e concessão de benefícios.",
+   "termos": [
+    {
+     "termo": "INSS",
+     "explicacao": "Autarquia federal responsável pela gestão e pagamento dos benefícios previdenciários no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "106ea9196a2940da",
+   "titulo": "Reforma tributária revela falta de contadores no mercado de trabalho",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX1pIRnIwd1BPVDhoRVUtVk9GWWJjMVdCTXdhaGtvRkFJTTJEdkpERWJMMEFZY3FYbkgzUnh6N3hFQ3RlU0FHOGVSQl9kSmtTakY0VXhaOHlIc0QzQk8yaU1CTl96ZWF0aHI1b3pCdVl2LWNEWGlCM2lBa1plZTY1R1ZUV2doYWhKWi1Fa3ZzMTBOcVlJZ3c?oc=5",
+   "veiculo": "Acia Araçatuba",
+   "trecho": "",
+   "data": "2026-12-13T17:08-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Acia Araçatuba de 13 de dezembro de 2026, a implementação da Reforma Tributária tem escancarado a escassez de profissionais da contabilidade no mercado de trabalho atual. A nova dinâmica do sistema tributário exige competências específicas que o mercado não está conseguindo suprir prontamente.",
+   "pratica": "Na prática, o cenário acende um alerta para empresas e escritórios sobre a urgência de capacitação profissional e a valorização de contadores especializados para lidar com a transição do novo modelo tributário.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais que alteram a estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "020ce177245a3cbf",
+   "titulo": "Imposto é igual em todo o país, mas o diesel passa de R$ 8 no Acre: por que o preço muda tanto entre os estados",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVg4N2s5STVyMERqbW9rOV9IRXYzdHhnODhoQ2dpUkVNdTBfTE1VVWUxRloxazZrNWp3QXpBQjViR2ZBRWFzaVJUVTN0MjFJaHRjMEpWNVJMaU9RaW9GMUdQQUllYmc3a0txUElUQzZvLWVaV0R5cUdKdnhRMm5NN1BDVENDel9yYmNiU0ZoZ0VEWUZCZnA0a3RRRXdtNzgwallvdFJlUlVoV1Z2NWZFU0pLdVl5MmNvQVJLVERhZlVEcUQzamZwWXYxQjlCQ1c4MFdCODNidFY5SzFodUNxal9R?oc=5",
+   "veiculo": "Blog do Caminhoneiro",
+   "trecho": "",
+   "data": "2026-12-13T17:04-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o imposto sobre o diesel é igual em todo o país, mas o preço final ao consumidor varia bastante entre os estados, chegando a passar de R$ 8 no Acre. A publicação debate os motivos que fazem o preço do combustível mudar tanto de um estado para o outro.",
+   "pratica": "Na prática, a variação regional de preços exige que empresas de transporte e logística considerem os custos locais de abastecimento em seu planejamento financeiro e operacional.",
+   "termos": [
+    {
+     "termo": "Imposto",
+     "explicacao": "Tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "45f54e406a7a7034",
+   "titulo": "Ceará prorroga isenção de ICMS para laticínios com estímulo a produtores locais",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkaGc4VzZXYnpjMXpCaERUbkFNLWk1SUdOWXhWWWcxbkY2aWJfbjlpVThKUHhXaGw0UjhwTWhmSVR6aVdlMUhjOWd5cS1BWUp2bVBDeUlCd01UUzh4Yy1lRWluUW9ERFhzRUloaE1XbC02YmhvVWc?oc=5",
+   "veiculo": "boca.com.br",
+   "trecho": "",
+   "data": "2026-12-13T16:47-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Ceará",
+   "resumo": "Segundo a manchete, o Estado do Ceará prorrogou a isenção de ICMS aplicável ao setor de laticínios. A medida também tem como foco o estímulo aos produtores locais.",
+   "pratica": "Na prática, a decisão garante a manutenção do benefício fiscal para empresas e produtores do setor de laticínios no estado, impactando o planejamento tributário dessas atividades.",
+   "termos": [
+    {
+     "termo": "isenção de ICMS",
+     "explicacao": "Dispensa legal do pagamento do imposto estadual sobre circulação de mercadorias e serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d60257b2151b7ecf",
+   "titulo": "Tributação de altas rendas: consulta termina neste domingo",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZlVmTm5xcW5UdzJjVlkxWFIyN3dMSEhTeW8zMzFXc1Y3SFBSTExwV1A4ekhNUnJkZHNnWndGWE9wUXl2UEtFYTRTZllmelItX0Q1RjRhN2h5TkNWV05LbzNMYkxwbzNVZm1HWnBkam9SR0dFQjBIU1NDQ0N0dGF6Rw?oc=5",
+   "veiculo": "40graus.com.br",
+   "trecho": "",
+   "data": "2026-12-13T16:27-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o prazo da consulta pública relacionada à tributação de altas rendas encerra-se neste domingo. A discussão envolve possíveis alterações na forma como contribuintes de maior poder aquisitivo são tributados.",
+   "pratica": "Profissionais da área devem acompanhar o encerramento do prazo para avaliar eventuais impactos da futura regulamentação sobre o planejamento patrimonial de clientes de alta renda.",
+   "termos": [
+    {
+     "termo": "Tributação de altas rendas",
+     "explicacao": "Debate legislativo ou fiscal voltado a aumentar a carga tributária sobre contribuintes com maior capacidade contributiva."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7c4ed41c90c9c6ff",
+   "titulo": "TCE nega pedido de Tefé para suspender novo cálculo do ICMS de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UbVlfOGMzZF9walFqVlV2cy1fbVRlbkk3VDk1Qkl2S0tQWTRmajNLdXFLTEY0U0Y0ZlJveWcxUnZUeXpHck9iOFVnWDdwb0tzTXpnN2VFa1RTdDZta2dVNjcwalRBdw?oc=5",
+   "veiculo": "Amazonas1",
+   "trecho": "",
+   "data": "2026-12-13T15:32-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "ICMS",
+   "orgao": "TCE",
+   "resumo": "Segundo a manchete, o Tribunal de Contas do Estado (TCE) negou um pedido feito pelo município de Tefé para suspender o novo cálculo do ICMS previsto para o ano de 2027. Com essa negativa, a discussão sobre a metodologia de apuração do imposto permanece inalterada na esfera analisada.",
+   "pratica": "Na prática, a decisão sinaliza que os municípios devem continuar se preparando para as novas regras de cálculo do ICMS programadas para 2027, sem a suspensão pretendida pela municipalidade.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre a Circulação de Mercadorias e Serviços, de competência estadual."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d70a533d5f55e630",
+   "titulo": "Fim de isenção na reforma tributária pode encarecer água mineral em 2027",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd05PeXZ4cFY4TGdBX0RNUUxiTmF0YnNaS05lR082a3c2U3NJMTJrT0sxRlMtY004X2paQzdlLUZ1NjM5S2ZfV00zWW5vTlhlcHpVelg2X2FrZERsNUxGMHNrSks1TW9ReWx2THEzMF9BT1hHeGxNU01pSW5rVEpvbUFjRzR0WFZXUWJSQlExeDBNNHhFWXVPVmFXenlhT2RhbU5Bd1ZMNl83ajNtZTRJNTZCZUdnWVk?oc=5",
+   "veiculo": "ContilNet",
+   "trecho": "",
+   "data": "2026-12-13T15:31-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do veículo ContilNet de dezembro de 2026, o fim de uma isenção previsto na reforma tributária poderá encarecer a água mineral a partir do ano de 2027. A notícia aponta os reflexos das novas regras de tributação sobre produtos específicos.",
+   "pratica": "Na prática, empresas do setor de bebidas e contribuintes devem se preparar para possíveis reajustes de preços e repactuação de contratos diante da perda do benefício fiscal.",
+   "termos": [
+    {
+     "termo": "isenção",
+     "explicacao": "Dispensa legal do pagamento de um tributo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "197665fc35965eee",
+   "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPREwzYnJocDduZ2gtTHFaME9YTmNRaWIzU3dsS0dNazhMdl9GUXhuSXUxSWViQXNsWHN5WmdrNmtUbG9KMFJuU3B1NFUzMWZseEpGN3JGbm5ROThsUktkVGxYTGtRYmtqaGc5UzRBVnJHM29zRlJSYlB0aUVwNThQUmdEWmJSLWpCNlZTNHo1bU82aXJiZGpjdHNyeVFhR2EyLUZLVFYzcjM4NDVfVWdr?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-13T15:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Consultor Jurídico de 13 de dezembro de 2026, há discussões em torno da reforma tributária envolvendo debates sobre fúria arrecadatória e legitimidade democrática. Como o trecho original não foi fornecido, o resumo baseia-se estritamente nas reflexões trazidas pelo título da publicação.",
+   "pratica": "Na prática, o tema sinaliza aos profissionais a necessidade de acompanhar os debates institucionais e políticos sobre a condução da reforma tributária e sua voracidade fiscal.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Modificação estrutural nas regras de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ae79a83630385d91",
+   "titulo": "Oito em cada dez indústrias querem adiar a reforma tributária, aponta CNI",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGQwa2J5aE9lb1c4YWE4ZkVwcUVSNFdndVhLOUFtV0tuVzZZTXNSZEZ0ZV9RR3hzRUZYc0FJU0RxMXBGSFpBSmN6ZmJudEpSbEU0eXNMVFBMY014b0gwclNiRXhXSU9qMHlORU01LXJvZGtzWExpX2JKN2l1dEVpX1U2WHFrZ2dUSnRLZjllNDdkeVVRbzBHRFRZb0lPOXVPSGN3?oc=5",
+   "veiculo": "CompreRural",
+   "trecho": "",
+   "data": "2026-12-13T14:27-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "CNI",
+   "resumo": "Segundo a manchete do CompreRural de 13/12/2026, uma pesquisa da CNI aponta que oito em cada dez indústrias desejam o adiamento da reforma tributária. O levantamento reflete a preocupação do setor produtivo com o cronograma e a transição das novas regras.",
+   "pratica": "Na prática, a movimentação indica que profissionais da área tributária devem se preparar para possíveis debates legislativos sobre prazos e para orientar clientes industriais diante da insegurança quanto ao cronograma de implementação.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "26382670b7a8f06d",
+   "titulo": "Nikolas propõe zerar imposto sobre água mineral após produto ficar fora da cesta básica",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbW5VRjh2S1ZiTjVMd2J6UnFVblZkaURGSHhscDRHcjZEUTR4OG5KUmpoUnc0NGFONE5KMTZzU29vRUprMHdJQkdUOHVsZ0QzcnZMYmgzRWJvMXpyS2VlWF9ZRVpWRjFwcmY2aXBxRHlWVkRtb2I0UU5PR3NIYldZMnZsTHd6elpFOUU3akRsZ1VjeEVVX1dvaTk0SzgtWDNuZFBEaVBTRzFGNmVHYTZqWlF1ajFqTU5CczFEQlFVT1dmaGtPQ01lNy1FWWg3aW8tU3o4?oc=5",
+   "veiculo": "O Tempo",
+   "trecho": "",
+   "data": "2026-12-13T14:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, foi proposta a zeragem de imposto sobre a água mineral. A iniciativa ocorre após o produto ficar de fora da cesta básica.",
+   "pratica": "A medida, se avançar, pode alterar a carga tributária incidente sobre a comercialização de água mineral, impactando o planejamento de empresas do setor.",
+   "termos": [
+    {
+     "termo": "cesta básica",
+     "explicacao": "Conjunto de produtos essenciais que podem contar com benefícios ou isenções tributárias."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "368eb948c1fe79e8",
+   "titulo": "Água mineral será tributada em 10,5% a partir de janeiro com a reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTlVSlgwNzdINjNaNm54SzFaV2JMcFJGaXVFcjZUVU5KVUZ3cnIxR0VoRFRTWVJlYjNWUGtsa25OR2dyUkJWOFlta1ZKa1podnMxSmhSREpHUGl5WXo2LUgyd2czdXFLLUt1Umo1XzdwZWxWaXF6UWdoQTdueWl2dW5jUVFVU0otcTFBMHZfOG1KOUNFRXV2TXdKTlFXS0tZUTJkUTZZM1loRXZrcGE5UHRKaXVfUQ?oc=5",
+   "veiculo": "Página 1 MT",
+   "trecho": "",
+   "data": "2026-12-13T14:12-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a água mineral passará a ser tributada em 10,5% a partir de janeiro em decorrência da reforma tributária. A informação aponta uma nova alíquota aplicável ao produto a partir do próximo mês.",
+   "pratica": "Na prática, empresas e contribuintes do setor de água mineral devem revisar seus cálculos e o planejamento de preços e compliance para adequação à nova carga tributária a partir de janeiro.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que mudam as regras de taxação no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "316a508d5a9e4696",
+   "titulo": "Regras da Reforma Tributária ameaçam benefícios de 10 milhões de produtores",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlYxVnVyQnJMNWtVZmhQbmdPQUpXNFNBM3VoMmhBdlNkTUNSS0FEdURpZXd0T3A3aWF5UjNsb2hZc2tlQ3lsbUtPQ0ZRRE9zdTJVdlp2VnpERmJIS1BZRU1FSjNPcEhlM0d5Z0ZaT3o1U0FVNERjZGtzSmtZVzd0bnNyS19pRHFKU0lfVnlhdHN1WlBnOTYtdS1pRk1zR19XTEhYUi04bjU2Qmk3TVVF?oc=5",
+   "veiculo": "A Crítica",
+   "trecho": "",
+   "data": "2026-12-13T14:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do jornal A Crítica de 13 de dezembro de 2026, as novas regras da Reforma Tributária trazem uma ameaça aos benefícios fiscais de cerca de 10 milhões de produtores rurais. A discussão envolve o impacto potencial das mudanças legislativas na carga tributária desse expressivo contingente do setor produtivo.",
+   "pratica": "Na prática, profissionais da área contábil e jurídica que atendem o agronegócio devem redobrar a atenção às discussões legislativas para antecipar possíveis perdas de incentivos fiscais para seus clientes.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenha o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d311922961005190",
+   "titulo": "Transparência salarial e salário-maternidade na pauta virtual do STF",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZVJ2V2h3OVhTT2RNTlV6UlZYbjhsdF9ScmlYc2lRZm5TNjFjb2c4eThBZDJVRkEyeG95V21qeEF5dURhZ01qRk01N3hTZEpmTXA0QkJPRDZDNjhiQUdYLURtMVpjWEFSWlAwdFZUTDFYRXJMM1dlSjZQNDVsR3RLemM1TkhEME54R3dSTjBTdjhTM2d6RkxVMVc1Zw?oc=5",
+   "veiculo": "Painel Político",
+   "trecho": "",
+   "data": "2026-12-13T13:42-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal incluiu em sua pauta virtual o tema da transparência salarial e do salário-maternidade. A discussão envolve matérias que geram reflexos nas obrigações trabalhistas e previdenciárias das empresas.",
+   "pratica": "Profissionais e empresas devem acompanhar o desdobramento da pauta virtual, pois a definição da Corte sobre o salário-maternidade e a transparência salarial pode impactar custos trabalhistas e encargos previdenciários.",
+   "termos": [
+    {
+     "termo": "Salário-maternidade",
+     "explicacao": "Benefício pago pela Previdência Social à segurada durante o afastamento por motivo de nascimento de filho, aborto não criminoso, adoção ou guarda judicial."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a981f0743facbc79",
+   "titulo": "Novo imposto sobre o consumo terá alíquota de referência de 10,5% no próximo ano",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXVzVlZETDBDeTBiSnJxeU1DYnk1cC1yQnNkbWhNYXZBd1VQWnFqSEkwLVRrc2N1cWFGSmdPc0ZsU0pOUzVVeUVUSHpFMkZHclJnREw0ZG52QkRlOHhFZ0RhaWloLW83UDNPSDlXY3lxNHlxX0I4VjBQaDdLNEhlNDJpY1dvTTJRcVB4V0pOWk9nMWlHOFBfWDlVOV8zcHBiOC0xT2JScXBIcWtNTmZvMXhmRQ?oc=5",
+   "veiculo": "Agência GBC",
+   "trecho": "",
+   "data": "2026-12-13T13:36-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Agência GBC de 2026-12-13, o novo imposto sobre o consumo terá uma alíquota de referência fixada em 10,5% no próximo ano. A informação antecipa parâmetros econômicos importantes para a adaptação tributária futura.",
+   "pratica": "Na prática, a definição da alíquota de referência serve de parâmetro para que empresas e profissionais comecem a simular o impacto financeiro da nova exação sobre o consumo no planejamento do próximo ano.",
+   "termos": [
+    {
+     "termo": "imposto sobre o consumo",
+     "termo_explicacao": "Tributo incidente sobre a cadeia de circulação de bens e serviços, comumente debatido no contexto da reforma tributária."
+    },
+    {
+     "termo": "alíquota de referência",
+     "termo_explicacao": "Percentual padrão estimado para calibrar a arrecadação do novo tributo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1cca01a9e556f99c",
+   "titulo": "Reforma tributária deve encarecer serviços e baratear alimentos em 2027, estima Itaú BBA",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbmVkVmxoVGRDM3Q4YmJSQUwtekdzUWU0Q2Q0UmpSVFFvaTh3VC1DTzROSXlra2xVMk9GUTJSRGdNdzZNUXozZFZ0Ml9aWVU3SU9qeVNRY1dlLTNsb2dhTjY4TXk4NWlFRnlLTGNfRkwxV2MxVlB6R08tSllCc0ppWjhVS2NZb0U3b09PSy01Z0NUVUlOSzAzWTVpa0ZSdzJDMlZ6LUczc1RycG1yclFFaWhtSFY5QQ?oc=5",
+   "veiculo": "Exame",
+   "trecho": "",
+   "data": "2026-12-13T13:18-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, uma estimativa do Itaú BBA aponta que a reforma tributária deverá encarecer os serviços e baratear os alimentos a partir do ano de 2027. A projeção reflete as expectativas do mercado financeiro quanto aos impactos das novas regras de tributação sobre o consumo.",
+   "pratica": "Empresas dos setores de serviços e de alimentação devem monitorar essas projeções para planejar suas estratégias de precificação e adaptação ao novo sistema tributário.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam a estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "72d314717c0f40bc",
+   "titulo": "Água mineral pode ficar mais cara a partir de janeiro de 2027 com a reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamRwSWJrVTRTMGpQNGVyZGZxaWJRSDJmeUtCMDJhbWdSOTlNN041MkNzc2YwRjRQMGpvaFB6ZmRER1dpVWVuRVZ0UFczTGFTRTAtWjVTNnJ2N21Ja0dFN0JRRHd5WU1IbjMxLVhiSm1EU01PTmk3b0pGc2xmX3Y5M2pMcTFQM3VzR2hWLVJTYXlUYnVqdWNYV2JzMnNSdTh4M3hlQ0NQS2Z3aEFQeExfamhEZ1p4eE5hYzNPbjNB0gHDAUFVX3lxTE1LNVpCQ1UxVDhzVFQ3c0w1ckhORlpjZFhITGJFUjkyTkpyWDhqQmU1aTlDVU1sYU4yU3hiSV9WYlljRnVTVXB5VWJ5RUhLQzlxNUQ1WDZKcUdHMzZoVmhVTF9rUFQ1MWFQOWhEdS1ER213WDVXNE5kYzZOM1hvV2dVeWctZnJVUWRKRFJYZ0tZRkpoaFlaaTM5WWtkc3p1aHVOcGFKV2ZyVkQ3blZXNWY4eG1fa1VJZi1PRFhEMVkxUGZGYw?oc=5",
+   "veiculo": "Pernambuco Notícias",
+   "trecho": "",
+   "data": "2026-12-13T13:06-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a água mineral poderá sofrer aumento de preço a partir de janeiro de 2027. A alteração decorre dos impactos previstos com a implementação da reforma tributária.",
+   "pratica": "Profissionais e empresas do setor devem monitorar as discussões e regulamentações da reforma tributária para antecipar impactos na formação de preços e no planejamento de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais que alteram a cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a49d53b0c05bceb4",
+   "titulo": "Nikolas apresenta projeto para evitar imposto sobre água mineral",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFJRd1NjWDk0RDRsVG04SWp0WXJFYUdPdW5TVmp3eXhFREFCY1QxMmtRMVpCUWVjLTFHMHlTUkpiY0xtUlAzRmxDSDRNSHlIMDN3cEwyX1NBTTdGOHo3TVI2RzdSTE1QMy1BQjhXVE5DRlpKbkRCcE1zU2o3dktDdHVuRlE0aUxmM0l0R0JXcXUtMkRzZF9fN05jRTZGZXBGeEE?oc=5",
+   "veiculo": "VEJA",
+   "trecho": "",
+   "data": "2026-12-13T12:42-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, foi apresentado pelo deputado Nikolas um projeto de lei com o objetivo de evitar a incidência de imposto sobre a água mineral. Como o trecho original não foi fornecido, restam limitadas as informações sobre os detalhes da proposta e sua tramitação.",
+   "pratica": "Na prática, caso a proposta avance nas discussões legislativas, poderá impactar a carga tributária incidente sobre o setor de bebidas e o preço final ao consumidor.",
+   "termos": [
+    {
+     "termo": "projeto",
+     "explicacao": "Proposição legislativa apresentada para análise e votação no Congresso Nacional."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5539c3a526483ce9",
+   "titulo": "Gestão Lula tira água mineral da cesta básica; imposto vai a 10,5%",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS01LWXJ2WkgtWl82RUhnRmJ3U0JvOHBQUi1ZQUdOcHotOWFpUXRUdGpHU1ZfLWNyTmtLeGNMWkxmTXp4bnotMDNXMjJSVlFqLWQ5dHlmbWdWQVpfQjNGb1Q5OHo1bGtpSTNxWEFWVTN1Y0FWdUdBeEJMWnh3V05ORVRJeEZ6dFhSVUlyVjV0WW1WUzVwU0lRQnNNTFJyLWk4NldPUWpSUTdJdFAxV0loMTF3?oc=5",
+   "veiculo": "Pleno.News",
+   "trecho": "",
+   "data": "2026-12-13T12:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo Federal",
+   "resumo": "Segundo a manchete, a gestão Lula retirou a água mineral da cesta básica, fazendo com que a tributação do produto suba para 10,5%. A medida altera o tratamento fiscal dado a esse item essencial de consumo.",
+   "pratica": "Na prática, empresas e consumidores devem se preparar para o encarecimento da água mineral, exigindo reajuste na precificação e revisão de custos.",
+   "termos": [
+    {
+     "termo": "Cesta básica",
+     "explicacao": "Conjunto de produtos essenciais que frequentemente recebem alíquotas reduzidas ou isenção de tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cb01bdd34b9dd249",
+   "titulo": "Entidades do Amazonas acionam STF sobre reforma tributária na ZFM",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcks1Vmd1R0hNZ1dCZi1pN25OaUpYNk9vWW9nT0JFSFMxWHRxTVBxOU5yUkQ3MUN3cTFGdTIzRWpmVXRCY0tTY2R0cjVUODRjT2VRczQ2c1NFZTBFa0pTUEozZDJnVllwTTk3UTBWa2lyZTZwQ1QxLUs2TTZ3OXhjX3I5Qjl0QkVHR3hZZ3FZVGRMT01OUEpPNXNDT3NUempE?oc=5",
+   "veiculo": "BNC Amazonas",
+   "trecho": "",
+   "data": "2026-12-13T12:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, entidades do Amazonas acionaram o Supremo Tribunal Federal (STF) para discutir questões relacionadas à reforma tributária e seus reflexos na Zona Franca de Manaus (ZFM). A movimentação reflete os debates jurídicos e institucionais em torno da preservação dos incentivos da região no novo sistema tributário.",
+   "pratica": "Na prática, a iniciativa indica que os impactos da reforma tributária sobre a ZFM continuam sendo contestados judicialmente por atores locais, o que exige atenção de empresas e profissionais quanto a eventuais desdobramentos nas regras de tributação da região.",
+   "termos": [
+    {
+     "termo": "Zona Franca de Manaus (ZFM)",
+     "explicacao": "Modelo de desenvolvimento econômico que oferece incentivos fiscais para atrair empresas para a região."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural na legislação de impostos que altera a dinâmica de tributos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e12884c212f2c1be",
+   "titulo": "Água mineral pode ficar mais cara a partir de janeiro de 2027 com nova etapa da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRExNSGNyN2FqMUhMVE5OYjd4OGZNSFFSWnUxbVBCTHJxRF9WNUc0R3JpSWl4ZkVYMWVxMVRoT3FSejVHUW82T0VidC1aZ0pSVi1CUDc2RUV2Q05tbUppSkZxV2gxV2VkTVdXYVhnV2E0SWRfZWw0T3dvUkhueUMwM3h0aHZRN3V3ak5KazgzZjlZcFRTVWVSM1NnenhGWHJNVE0yS2VYZndxZ3hVUWdVWnYtMmxFbk1YWVVFZDhEY2hOOTFxM0k1VDZ3?oc=5",
+   "veiculo": "Por Dentro de Tudo",
+   "trecho": "",
+   "data": "2026-12-13T11:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a água mineral poderá sofrer aumento de preço a partir de janeiro de 2027. O reflexo decorre da implementação de uma nova etapa da reforma tributária.",
+   "pratica": "Empresas do setor e consumidores devem monitorar os desdobramentos da reforma para ajustar o planejamento financeiro e a precificação antes de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7ad03ff8c4526dd1",
+   "titulo": "Governo inclui água mineral na regra geral de tributação da reforma tributária e deputado anuncia projeto para reverter medida",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeUxTZmZ4bjZ0bVByeXVYbjJzcm1sNXAtOHdTRFFfcl9LSlU5WGdwZmlFSTBLbHNoYUJJUC1LS3Q3eHdmNGRmMWk5QnhMV0stQWI1S1BoZUYxWjE5TzNoMDd1d19lS0d5cG9XUktpU0Zha29sQW1wQnVlSHppLWVYSFRQQlUya2c0U2kxRFA3VkpTS3NYRThvMlRBYS1VLWprUjZLMWJ3ODV5b3pndWdmZ3lHa1FpdkdDMGs0SVk3Qjg0Xy16ODY0N0U2QUN3LXZZcGdvN0xHU3V4X2hHbjhXU21BUkRZbzlWMnAxeHoxZXcyajh1OGdlSg?oc=5",
+   "veiculo": "Portal VV8",
+   "trecho": "",
+   "data": "2026-12-13T11:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o governo incluiu a água mineral na regra geral de tributação da reforma tributária. Em resposta, um deputado anunciou a apresentação de um projeto de lei para tentar reverter essa medida.",
+   "pratica": "A movimentação indica instabilidade na carga tributária do setor, exigindo que profissionais e empresas acompanhem a tramitação do projeto no Congresso para antecipar possíveis mudanças de alíquota.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que reescrevem o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e74696920ce3cf90",
+   "titulo": "LULA VAI AUMENTAR IMPOSTO SOBRE A ÁGUA E NIKOLAS ANUNCIA PROJETO PARA IMPEDIR NOVA TRIBUTAÇÃO",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSy1sb1psV2dGWDFjSzZUOGI5SzZ0MnBUeW9QMWVzQ0tUNnphNVFiOEc5ZkNMSFVZM3VINS1SNFZvU05xSGYwUGxES1ZVMGF1Y1hjUVFuSXBfVHZvSVlwVC1vazlHR2pYUVFEa2JEWVZWczJnRmlRVkpwUmdCcjhyd0dCZkJHaU5FRGJUdWpsazBpcU5rdldfYmdMaWR1S2FFSXY5MXRVc3l2empZcXZrZjV2R0JMX0NacHlrWE9fYzVBYU4zMmQyOFpn?oc=5",
+   "veiculo": "Diário 360 Notícias",
+   "trecho": "",
+   "data": "2026-12-13T11:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, há um anúncio de aumento de imposto sobre a água por parte do governo de Lula e uma reação do deputado Nikolas com a apresentação de projeto para impedir a nova tributação. Trata-se de um debate legislativo envolvendo a possível criação ou majoração de tributo sobre o recurso hídrico.",
+   "pratica": "Na prática, a movimentação indica que o tema poderá ser debatido no âmbito legislativo, gerando expectativa nos contribuintes e setores afetados quanto à efetiva instituição da medida.",
+   "termos": [
+    {
+     "termo": "tributação",
+     "explicacao": "Cobrança de impostos ou taxas pelo Estado sobre bens, serviços ou atividades."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "31606f2e062cf074",
+   "titulo": "Reforma Tributária exige atenção de autônomos e pequenos empreendedores em 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOHNFa2NxOVQtYzdKalBfOU0wdW96cWJIZ3BXLU1rY3hNTkZuZjVvUzhkS0ZtRkVpdTdsZnBraS01MHpUbjdqNXRqbUtmTGRJbTZIcGZZY09MVmJFY0JvOWZuRTljMlV6N21ndVJDVVVkVDMxV1NMWW91ZmlId0tqWllucHkwTmtXRk5jMkxycG8tU29LZDkxRGZOT2VqcmNma3d3dTlqSE5sRGlXQ2lfbGtCalZxR01tejZ5a0lpY3RvdFpncXfSAcYBQVVfeXFMTjhzRWtjcTlULWM3SmpQXzlNMHVvenFiSGdwVy1Na2N4TU5GbmY1b1M4ZEtGbUZFaXU3bGZwa2ktNTB6VG43ajV0am1LZkxkSW02SHBmWWNPTFZiRWNCbzlmbkU5YzJVejdtZ3VSQ1VVZFQzMVdTTFlvdWZpSHdLalpZbnB5ME5rV0ZOYzJMcnBvLVNvS2Q5MURmTk9lanJjZmt3d3U5akhObERpV0NpX2xrQmpWcUdNbXo2eWtJaWN0b3RaZ3F3?oc=5",
+   "veiculo": "Lê Notícias",
+   "trecho": "",
+   "data": "2026-12-13T11:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária exige atenção específica de profissionais autônomos e pequenos empreendedores a partir do ano de 2027. O aviso destaca a necessidade de preparação por parte desses contribuintes diante das novidades normativas que se aproximam.",
+   "pratica": "Na prática, autônomos e pequenos empreendedores devem começar a acompanhar as mudanças da reforma para adaptar suas atividades e evitar surpresas com as novas regras fiscais em 2027.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações legislativas que modificam a estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8ad21a153c0af8df",
+   "titulo": "Empresa não doa: investe",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ueWVMUXRaTURWTlBNU0JUaDZqYWxvYUNKZmp4WG5BS3dhcGZmdGRibnJaZ0hNYzJwNm5aa09VRjhLTTRnMlgwaFlHejBWV0EtMVRxd082cUdGU1lVbnpR?oc=5",
+   "veiculo": "Assiscity",
+   "trecho": "",
+   "data": "2026-12-13T11:07-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o debate gira em torno da diferenciação jurídica entre doação e investimento realizado por empresas. A discussão envolve a correta qualificação contábil e fiscal de aportes corporativos.",
+   "pratica": "Na prática, a distinção entre doar e investir afeta o tratamento tributário dado às saídas de recursos da empresa, impactando a apuração de tributos.",
+   "termos": [],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d2af642215ec8759",
+   "titulo": "Uber diz que Cide-Digital e reforma tributária podem elevar impostos da empresa em 95% e alerta para repasse nas corridas",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbUFoOE1SaEwwbG8zSTh4QTRnSkdkM2ZQMWJoNFJlemZlWk9uSC1OT2J3aGgzajl3aXp5N1VJd2NkSUtFOC1abldnbkppQXJQaDE4THVLeDhkem1YMHkxd2tnYTRNQVBReFUtT0NfNnpONVZQVEJUcUtZSlpiUXZMMw?oc=5",
+   "veiculo": "Seletronic",
+   "trecho": "",
+   "data": "2026-12-13T11:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Uber alertou que a Cide-Digital e a reforma tributária podem elevar os impostos da empresa em até 95%. A companhia também indicou que esse aumento na carga tributária pode resultar no repasse de custos para o valor das corridas.",
+   "pratica": "Na prática, a movimentação sinaliza que empresas do setor de tecnologia e transporte devem se preparar para potenciais impactos financeiros e ajustes nos modelos de precificação de serviços.",
+   "termos": [
+    {
+     "termo": "Cide-Digital",
+     "explicacao": "Contribuição de intervenção no domínio econômico incidente sobre serviços digitais."
+    },
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1c979a4a7efeaf09",
+   "titulo": "Reforma tributária do Lula trata água mineral como item não essencial e eleva imposto a 10,5%",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONVNaajVpb0ZBVjBGdUUzM0VNY1N4Mzdhc0JIdEZKeXlObXF2dzlBS2pmTGp3T0k5U3NKX2gwTm5ydjFrMzlaeGhLbThFRjJQZFdzTFF3T0x0XzFYMURUX0dmdmhLeHFnNmJvUmhXWHVSWDB4SVhaY2V2LUM3ZzVVT2NLVlhKQUNUYTYzNTVWcllhd1JlaVlWbFUybzR2cDFpYVRtZTNnN0x0ZU5udENKNEhHaHBJdDd1QXdYZ0laQkYxYnVyZ2dEUk04Y3dqX2s?oc=5",
+   "veiculo": "Única News",
+   "trecho": "",
+   "data": "2026-12-13T10:48-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a proposta de reforma tributária do governo trata a água mineral como item não essencial, o que resulta na elevação da carga tributária para 10,5%. A medida impacta diretamente o setor de bebidas e a composição de preços ao consumidor final.",
+   "pratica": "Na prática, empresas e distribuidores de água mineral devem recalcular sua carga tributária com a nova alíquota prevista de 10,5%, exigindo revisão nos planejamentos de precificação e compliance.",
+   "termos": [
+    {
+     "termo": "água mineral",
+     "explicacao": "Produto classificado na proposta da reforma tributária como item não essencial, sujeito a uma alíquota de 10,5%."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "99e35998356b111f",
    "titulo": "ENQUANTO O BRASILEIRO PAGA IMPOSTO, PENDURICALHOS EXPLODEM E JUDICIÁRIO TORRA R$ 3 BILHÕES ACIMA DO TETO",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSTR4d05jN0VJVFFVS2s0WGRjU0l6WTUxZ1dnMDB2SENpaXZKZVE2TExpeXdIX1c5OHphZkdzVVpkNWFHaEUxTHhFaUFCY2VpTHRyajdIdXZqNzFJaWx6bktnSjhNQmNZUkZfTUlnT3RzXzRYbU40WkZGY2UwZ3FiSFBJX0E0S3ZfODRNdEFFZ25IbkV2TGZjRVNBdUZmWGRESFo0NHpES2VRWkt1dFBId1ByQXFTWjNDVzF5emxXS1QySWRTdE52RWc3NWFsRDFYYzUxVlp3?oc=5",
@@ -34915,7 +35585,8 @@
   "2026-12-09": "Nesta edição, destacam-se os recentes desdobramentos da reforma tributária no âmbito legislativo, com destaque para a aprovação pelo Senado da alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS) para o ano de 2027, patamar definido abaixo do cálculo do TCU e que integra o processo de transição e regulamentação do novo imposto federal sobre o consumo. Além disso, a Receita Federal padronizou os pedidos digitais para concessão de benefícios fiscais, estabelecendo um prazo de até 60 dias para a análise. Por fim, o Superior Tribunal de Justiça decidiu que o IRPJ e a CSLL incidem após a habilitação de crédito tributário e reconheceu a natureza hospitalar de cirurgias odontológicas, reduzindo a tributação aplicável.",
   "2026-12-10": "O boletim de hoje destaca, em primeiro lugar, a publicação da resolução pelo Senado que fixa a alíquota da CBS em 10,5%, marco essencial na implementação do novo tributo da Reforma Tributária. Outro ponto central envolve as movimentações no Supremo Tribunal Federal, onde confederações empresariais e de serviços acionaram a Corte contra a cobrança da CBS em janeiro de 2027 e para tentar ampliar prazos da reforma, tema sensível visto que a Receita Federal estima uma perda de R$ 65,5 bilhões em caso de adiamento. Por fim, na esfera política e legislativa, o projeto de ajuste fiscal que taxa big techs e aumenta tributos de bancos retornou à Câmara dos Deputados.",
   "2026-12-11": "Nesta edição, destacam-se três temas centrais para o direito tributário brasileiro. Primeiramente, o Senado aprovou a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5% para 2027, inaugurando uma nova etapa do planejamento tributário e da reforma do consumo. Em paralelo, a Câmara dos Deputados aprovou o projeto que prevê a taxação de big techs e bancos, seguindo para a sanção presidencial. Por fim, o setor produtivo e entidades seguem movimentando o debate, com a CNI apontando que 77% das indústrias desejam o adiamento da reforma tributária, enquanto setores como serviços, agricultura familiar e povos tradicionais também articulam pedidos de revisão e ajustes nas novas regras.",
-  "2026-12-12": "Nesta edição, destacam-se três importantes movimentações no cenário tributário e fiscal. Primeiramente, o avanço da regulamentação da reforma tributária trouxe a definição da comissão do Senado pela alíquota de 10,5% para a CBS, alteração que impacta o consumo e projeta reflexos inflacionários. Em segundo lugar, a Receita Federal passou a aplicar a retenção de 10% do Imposto de Renda sobre lucros distribuídos de empresas do Simples Nacional, gerando questionamentos sobre a isenção da Lei Complementar nº 123 e incertezas para os contribuintes. Por fim, no âmbito normativo federal, o Congresso promulgou uma emenda constitucional voltada ao ajuste fiscal, instituindo gatilhos para cortes de gastos públicos com impacto direto na gestão das finanças federais."
+  "2026-12-12": "Nesta edição, destacam-se três importantes movimentações no cenário tributário e fiscal. Primeiramente, o avanço da regulamentação da reforma tributária trouxe a definição da comissão do Senado pela alíquota de 10,5% para a CBS, alteração que impacta o consumo e projeta reflexos inflacionários. Em segundo lugar, a Receita Federal passou a aplicar a retenção de 10% do Imposto de Renda sobre lucros distribuídos de empresas do Simples Nacional, gerando questionamentos sobre a isenção da Lei Complementar nº 123 e incertezas para os contribuintes. Por fim, no âmbito normativo federal, o Congresso promulgou uma emenda constitucional voltada ao ajuste fiscal, instituindo gatilhos para cortes de gastos públicos com impacto direto na gestão das finanças federais.",
+  "2026-12-13": "Nesta edição, destacam-se os impactos da Reforma Tributária, com destaque para a inclusão da água mineral na regra geral de tributação e a fixação de sua alíquota em 10,5%, o que gerou reação política com anúncio de projeto para tentar reverter a medida e debates sobre o encarecimento do produto. Outro ponto central envolve as movimentações jurídicas no Supremo Tribunal Federal, onde o setor de serviços acionou a Corte para adiar a cobrança da CBS, refletindo a grande preocupação dos contribuintes com o cronograma de implementação das novas exações federais. Por fim, registra-se a discussão sobre a escassez de profissionais da contabilidade no mercado para suprir as exigências do novo sistema."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -35708,9 +36379,26 @@
   "ISS da construção civil": "Imposto sobre Serviços incidente sobre a execução de obras de engenharia e construção civil.",
   "cortes de gastos": "Redução planejada das despesas públicas para cumprir limites fiscais.",
   "ICMS Ecológico": "Mecanismo que destina recursos do ICMS aos municípios que cumprem normas de proteção ambiental.",
-  "impacto fiscal": "Avaliação dos efeitos financeiros e orçamentários que uma medida gera nas contas públicas."
+  "impacto fiscal": "Avaliação dos efeitos financeiros e orçamentários que uma medida gera nas contas públicas.",
+  "Fato gerador": "Situação prevista em lei que, quando ocorre, faz nascer a obrigação de pagar um tributo.",
+  "Isenção de impostos": "Dispensa legal do pagamento de determinados tributos incidente sobre uma operação.",
+  "Pessoa com deficiência": "Beneficiária legal de políticas públicas e incentivos fiscais específicos na compra de veículos.",
+  "Regra geral": "Padrão de tributação aplicável à maioria dos produtos e serviços, sem alíquotas diferenciadas ou isenções.",
+  "Cosip": "Contribuição para Custeio do Serviço de Iluminação Pública.",
+  "Imposto": "Tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica.",
+  "isenção de ICMS": "Dispensa legal do pagamento do imposto estadual sobre circulação de mercadorias e serviços.",
+  "Tributação de altas rendas": "Debate legislativo ou fiscal voltado a aumentar a carga tributária sobre contribuintes com maior capacidade contributiva.",
+  "cesta básica": "Conjunto de produtos essenciais que podem contar com benefícios ou isenções tributárias.",
+  "Salário-maternidade": "Benefício pago pela Previdência Social à segurada durante o afastamento por motivo de nascimento de filho, aborto não criminoso, adoção ou guarda judicial.",
+  "imposto sobre o consumo": "",
+  "alíquota de referência": "",
+  "projeto": "Proposição legislativa apresentada para análise e votação no Congresso Nacional.",
+  "Zona Franca de Manaus (ZFM)": "Modelo de desenvolvimento econômico que oferece incentivos fiscais para atrair empresas para a região.",
+  "tributação": "Cobrança de impostos ou taxas pelo Estado sobre bens, serviços ou atividades.",
+  "Cide-Digital": "Contribuição de intervenção no domínio econômico incidente sobre serviços digitais.",
+  "água mineral": "Produto classificado na proposta da reforma tributária como item não essencial, sujeito a uma alíquota de 10,5%."
  },
- "atualizado_em": "2026-12-12T21:45-03:00",
+ "atualizado_em": "2026-12-13T21:20-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
