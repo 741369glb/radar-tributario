@@ -1,6 +1,624 @@
 {
  "itens": [
   {
+   "id": "5cb52cc58e4b5a23",
+   "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORnppN2dUbkVEUGFzYUhnZF9FX0VWNkhnMGhzWVpVbloyaEVod1owandXNHd4SkJseDFpZkVXZDJWYUduZjltbkJYLURJMzBwSWdSV2FKeFpaMG5TZjR3SEpUWXZXTnNqZGNDTlRVaWpMbktpZW1Da0lQcjY1WWJWTlM4UXlBRFdUSkl4ZUxpc2hiWVZTYld1M1FqaHc5LUFlbEo5N0ExNDVTQ0Q2cDBKNkZZMDd0X3Q5NkFYZGhJd1d5Mk50RUdz?oc=5",
+   "veiculo": "Sistema FENACON",
+   "trecho": "",
+   "data": "2026-12-15T02:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Sistema FENACON de 2026-12-15, as novas regras do IBS e da CBS representam uma ameaça ao avanço das pequenas empresas no comércio exterior. A publicação destaca o impacto potencial das mudanças tributárias sobre a competitividade internacional desse setor.",
+   "pratica": "Na prática, profissionais e empresas devem monitorar com cautela a regulamentação dos novos tributos para avaliar os reflexos nas operações de exportação e importação. Como o trecho não traz detalhes normativos, recomenda-se acompanhar os desdobramentos legislativos e institucionais.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços instituído pela Reforma Tributária."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada para substituir tributos federais no âmbito da reforma."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1e628b8be0037bd0",
+   "titulo": "Imposto seletivo: quais produtos vão ficar mais caros com a reforma tributária?",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM2FaUjhkUVVsR0poZVZURjFPelVCRFY3Y2EwV3J3NHhRcXlnMUJhS0I3dm1PUHBTdkhvMzJDeWhYaHhyUGh1Tkc2Vl80N2g3dFRjSVlGZFlZR2JtcGZZOEFXOWlza0FSU0Z4RldoU1BSMWF0OW9wWjUyb3JZTEM5dS1HcDlvNmNkNm1lUFdsbFR3cnBNLVlQSzJKWTJ2bWx5LTU4Z1BwbE5wbzBLX1p2STVfTHJDYmpvRG9KVkwyczJuVWRBb0k4ekc1cEs4QWdVWWJVMFI4MHlhdFU?oc=5",
+   "veiculo": "R7 Entretenimento",
+   "trecho": "",
+   "data": "2026-12-15T00:51-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, discute-se no contexto da reforma tributária quais produtos ficarão mais caros com a incidência do imposto seletivo. A publicação aborda os impactos dessa nova exação sobre o consumo de determinados bens.",
+   "pratica": "Na prática, a medida exige que empresas e profissionais acompanhem as definições legais para prever aumentos de custos e repasses de preços em seus setores.",
+   "termos": [
+    {
+     "termo": "Imposto seletivo",
+     "explicacao": "Tributo previsto na reforma tributária incidente sobre produtos prejudiciais à saúde e ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "574c54a8d3d8e6a8",
+   "titulo": "CBS coloca sistemas de gestão das empresas à prova na nova fase da Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHE5d3UwVlVQQTQ1TnBVSEd0RHJSZGtqc0puaG1LVjVFZzdOaTk0UVpEb1ZVUlp0ZFctc2Y2WHJqMEJTTk80Z293eDhWMGtuYW5vRlBMX3BPdkloUjRXbWxITW1sYXlKU2N0MHl5ZHh6OFlBSFdYbnVieFJwb0N0YjNycUZjS1E3dWZkbmNpaGNfY2JrSU1wajBBTkJBN2I5dDZIb2o3X3FtX3dMcTBFLUUwYkxVWmN0NTlDSUk1cEpzcE9OTkhSbUd3?oc=5",
+   "veiculo": "Portal Revista Kdea 360",
+   "trecho": "",
+   "data": "2026-12-15T00:45-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a implementação da CBS coloca os sistemas de gestão das empresas à prova na nova fase da Reforma Tributária. A exigência operacional desafia as companhias a adaptarem suas rotinas e tecnologias para atender às novas regras do tributo.",
+   "pratica": "Na prática, as empresas precisam revisar e atualizar seus softwares e controles internos para garantir a conformidade com as exigências da CBS.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "611a6c021e0bc156",
+   "titulo": "Água mineral terá CBS de 10,4% em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTUtybTIwMjlpMnYyMmFYQ2hHVmhvU0tHMUx0VjMyUDBaSk5xRVdsVF9XVHpJNF9SUUFKZXBtdS1LRWp6NEdGOGVoZnQycE9qX3BWakJfSW9JQTZoLUVNN3k4SThfLWQ2LW5xYzg0RG0weEE0WksyVnpBc2JYakJJTVJB?oc=5",
+   "veiculo": "Real News",
+   "trecho": "",
+   "data": "2026-12-14T23:07-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a água mineral passará a ter alíquota de 10,4% da Contribuição sobre Bens e Serviços (CBS) a partir do ano de 2027. A informação indica projeções ou definições relativas à nova tributação federal sobre o consumo no âmbito da reforma.",
+   "pratica": "Na prática, empresas do setor de bebidas devem começar a revisar suas projeções de carga tributária e precificação para o ano de 2027 com base nessa alíquota da CBS.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela Reforma Tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "41e5b12252e4baf5",
+   "titulo": "Receita permite usar créditos de PIS/Pasep e Cofins para compensar débitos da CBS",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDdlOWZmanVOVU81cDRoS2ptRWk4Y1VhV0EwZzA3b0tHNHVxd09kOXBKZEc4eDZyb19Lb29mM0s5aDVoMUt3ME05cmtHOHpRSUNJa21BRlZRM1pyNTBLXzdkVUpYM0NUZWc0Z2lLeTg2S1NLM2tfVlBxOFZRbS1Qc2pKcGpVVllpSlhYekN3VktXbjMzX1R3bTRFRml3T19Bd0FMT1dXa05hN1RpTkt5bEZDbw?oc=5",
+   "veiculo": "A Crítica de Campo Grande",
+   "trecho": "",
+   "data": "2026-12-14T22:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal permitiu a utilização de créditos de PIS/Pasep e Cofins para a compensação de débitos relativos à CBS. A medida conecta tributos antigos que estão sendo substituídos aos novos encargos decorrentes da reforma.",
+   "pratica": "Na prática, a orientação traz maior flexibilidade para os contribuintes gerenciarem seus saldos credores acumulados na transição para o novo modelo de tributação do consumo.",
+   "termos": [
+    {
+     "termo": "PIS/Pasep e Cofins",
+     "explicacao": "Contribuições federais incidentes sobre a receita ou faturamento das empresas."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária para substituir o PIS e a Cofins."
+    },
+    {
+     "termo": "Compensación",
+     "explicacao": "Forma de extinção de obrigação tributária em que o contribuinte utiliza créditos líquidos e certos contra o Fisco para quitar débitos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "241c8ac76749e975",
+   "titulo": "Quatro Rodas destaca isenção de impostos na compra de carro por pessoa com deficiência: o que muda em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVmNUTWw5UzM2WUg5TEFOVWtlb2hvbi1NeGxKbDh2NWg0eVE5b3J1Tk9QMlM2LWhoSTFCY2RIemJDelRFN1I3c2locG9kUEVHMTkyc3ItNjMtNkw2WXdEcVkydE0xdF9rTWt6ZGxDeURINlZqeXcwaUJpVjJNTjZkaHl5X01DNXp5SFRVUjBsbDh6SkNSMjY1NVV1YktCenVMU1RXeFZ0NVdndmMxX0dvQWFYQUhwTF9UTkt0TmxNd0RpY0xHQldDeXItUQ?oc=5",
+   "veiculo": "Diário PcD",
+   "trecho": "",
+   "data": "2026-12-14T22:01-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete da publicação, a revista Quatro Rodas destacou as regras de isenção de impostos na aquisição de veículos por pessoas com deficiência. O material aborda especificamente as mudanças previstas para o ano de 2027 nesse benefício fiscal.",
+   "pratica": "Profissionais e contribuintes devem acompanhar as futuras alterações normativas para orientar adequadamente sobre os requisitos e procedimentos das isenções veiculares em 2027.",
+   "termos": [
+    {
+     "termo": "isenção de impostos",
+     "explicacao": "Dispensa legal do pagamento de tributos em situações específicas previstas na legislação."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3298c1ed2305be02",
+   "titulo": "Receita Federal: Recursos Culturais Não Contam no Simples Nacional",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDgxTGQwbnZIRy05ZUNTUUpfdWRpVGtLMVVsMmU5TFI4U2lRZG5oWElsQVFyY0hPbVBBQ0poMmd4TzZrbmh2TmRMSmN4U1d5cnA0M1djaHB5TmZpMG5ZRTJJZS1ZMEVTdGdXU2swSm1yaS0tTnlMWXVTeVJGT0YtakRLUThFeVpzVVBQTlpJbjNfY3JjQXVF?oc=5",
+   "veiculo": "Jornal Brasília Capital",
+   "trecho": "",
+   "data": "2026-12-14T21:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete do Jornal Brasília Capital, a Receita Federal definiu que recursos culturais não entram no cômputo do Simples Nacional. A informação restringe-se ao título divulgado pelo veículo de imprensa em 14 de dezembro de 2026.",
+   "pratica": "Na prática, conforme indica o enunciado, empresas e profissionais devem ficar atentos ao tratamento dado a esses recursos no regime simplificado, embora mais detalhes exijam o teor completo da norma ou decisão.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "faf6dd99d65acf81",
+   "titulo": "Servidores aprendem sobre Reforma Tributária nas compras municipais",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHlZRGt6SFVSTGV1NUlna082M1J4Y1E2OUxJN3lfOGVfVTBMaE9kQnhIN3FjR2pVdHYyRzFqbDdsUjh1MGl5cnFzMHZ4am9wR3AySzdSVkhoUFFaeWdDOUxSNlV0VEc5MDJnMWtvTm4xS3RFM1FuXzlJSzNFWGpsRjdSZVFfSURocHY1YVNMN0VHbTBkZ00xVzlEYjBqZS1UVFp3?oc=5",
+   "veiculo": "REDE BRASIL DE TELEVISÃO",
+   "trecho": "",
+   "data": "2026-12-14T21:03-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Rede Brasil de Televisão, servidores públicos participaram de capacitação voltada a compreender os impactos da Reforma Tributária nas compras municipais. A iniciativa busca preparar a administração local para as novas regras fiscais aplicadas às aquisições públicas.",
+   "pratica": "Na prática, a capacitação dos servidores municipais exige que fornecedores e prestadores de serviços dos municípios também se adaptem aos novos procedimentos e exigências decorrentes da Reforma Tributária nas licitações e compras públicas.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de tributação sobre o consumo e a renda no Brasil."
+    },
+    {
+     "termo": "Compras municipais",
+     "explicacao": "Processos de aquisição de bens e contratação de serviços realizados pelos municípios."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f6443e42646493bc",
+   "titulo": "Reforma Tributária: crédito da CBS sobre estoques",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmVwRE5XNHlJV0dHNjFXbXh4M2djczRZX3BrVDhGdDZlYUZkQnFUX2VwRHQwd3lhX1RhelV3NUpiSC1kZ2JzbThnZF9JMGg2NFpTbjRwemZXLU9ndndvcWVWYWRUenZxTC1ZYlFTdGRfaEVfRFdnOGpyaGNSV0ZoTGczZ0R4ckQ1VkVwNmlGNWlVb2ZBU3A4?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-12-14T21:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Portal Contábeis de dezembro de 2026, há discussões em andamento sobre a Reforma Tributária com foco no aproveitamento de crédito da CBS sobre estoques. Trata-se de um tema central para a transição do novo modelo de tributação do consumo no Brasil.",
+   "pratica": "Na prática, a definição sobre os créditos da CBS em estoques impacta diretamente o planejamento tributário e a formação de preços das empresas durante a transição do sistema antigo para o novo.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela Reforma Tributária para substituir o PIS e a Cofins."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1b81e2968efdc1e6",
+   "titulo": "Mendonça vê risco de ‘enxurrada de processos’ com a reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3oxLU8xUXhaelY0Q0tyMFlIQUZ2R0J1cUpRWWNQandPbW80OTREdTMxVFdMTnZYN3ByYmJKMUxWTzhrTlU1TmNTa1NhNlhnQnFKWVByQlZBQUw3d2hyNUhVdXByUU5Ed205czF1Y0VZemhqaW9pd3lDNGNJaDAwcmxFR1YtWEZHQVpxaFBUaGJXNnQ4b0t0cUtiV3RBdm91a1NwdDhsajM0LXRC?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-14T20:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Mendonça manifestou preocupação com um possível risco de enxurrada de processos judiciais decorrentes da reforma tributária. O debate envolve a estabilidade jurídica e o volume de litígios que podem surgir com as novas regras.",
+   "pratica": "Advogados e contadores devem redobrar a atenção na análise preventiva de contratos e operações para mitigar riscos de contencioso decorrentes da transição normativa.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais no sistema de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c8524061bd0f4cc7",
+   "titulo": "Receita unifica regras de 18 documentos fiscais",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcXJQTERSTXk2dEgybG04VlFqcS1qdnYwRDM0dE8tckVieC1mLWdJMmV6SGxwYmEzVGd4MHN0Tk9BTElSaW81NmpITTgzS1BTQnBncG1fU0ktcmt6QkViTjkzRE9PXzZqa3NfWEFmblU1cDFJVVVPZWRNX0JFNzA?oc=5",
+   "veiculo": "Real News",
+   "trecho": "",
+   "data": "2026-12-14T20:37-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal unificou as regras referentes a 18 documentos fiscais. A medida impacta a rotina de conformidade e obrigações acessórias das empresas.",
+   "pratica": "Na prática, a unificação tende a simplificar o cumprimento das obrigações fiscais pelos contribuintes e profissionais contábeis, exigindo atenção às novas normas consolidadas.",
+   "termos": [
+    {
+     "termo": "Documentos fiscais",
+     "explicacao": "Registros exigidos pelo fisco para comprovar operações comerciais e o pagamento de tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a5cc17fbecb580d9",
+   "titulo": "Receita detalha cashback de até R$ 37 nas contas de serviços essenciais",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0hRMUVEOFNSUWtIOEFRSHJ2RV9hcjczWmlkZjVSNzA3YWluZS1rX3ZiV3gzWEJCb3hpTU5pMHduWUdQdUZWZkE2VVpnNGZzWnU2bXFObGhpUmthMngtdjAyaWI3bzlnZTRGRFNjcUpNT2ppejQyUkQwREpOV1Fvc1ZRYW14NDV1aFc5TGdNZzQ1UGdWUFllWFhoQVR5WkFBdWZXeWl3Y0o?oc=5",
+   "veiculo": "A Crítica de Campo Grande",
+   "trecho": "",
+   "data": "2026-12-14T20:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete do jornal A Crítica de Campo Grande, a Receita Federal detalhou o funcionamento do mecanismo de cashback de até R$ 37 aplicável às contas de serviços essenciais. A medida integra as discussões sobre o novo sistema de tributação e devolução de tributos à população.",
+   "pratica": "Na prática, a novidade orienta contribuintes e profissionais sobre as regras de restituição parcial de valores pagos em serviços essenciais. É importante acompanhar a regulamentação para entender quem tem direito ao benefício.",
+   "termos": [
+    {
+     "termo": "Cashback",
+     "explicacao": "Mecanismo de devolução de parte do valor pago em tributos ou compras."
+    },
+    {
+     "termo": "Serviços essenciais",
+     "explicacao": "Serviços básicos como água, luz e gás que podem ser abrangidos por regras especiais de tributação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "34777a04af87f949",
+   "titulo": "Ferramentas de IA ampliam planejamento tributário",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0xSdmJoby1RTzl1ekNXamYyb090UDl3Ynd4UWc0dmpNUUJyUHBYMDR6WXJNMnd6bWJORDJrcU9JLVZ2NjktaVlGMlZtN2M2OUlDbmcwclhmcHhaUmtvSGRLekNZVHV3RWgzMkNiaGVNQTFhcjFSTllyTmVXS2JnWlkybVlFV1NMRTdXZDZDLXhwUQ?oc=5",
+   "veiculo": "Portal VV8",
+   "trecho": "",
+   "data": "2026-12-14T19:29-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Portal VV8 de 14/12/2026, ferramentas de inteligência artificial estão sendo utilizadas para ampliar as possibilidades de planejamento tributário. A notícia indica que a tecnologia passa a desempenhar um papel relevante na análise e na otimização da carga fiscal.",
+   "pratica": "Na prática, profissionais da área e empresas podem contar com novas tecnologias para estruturar estratégias de planejamento tributário de forma mais ágil e abrangente. No entanto, é fundamental manter a cautela para assegurar a conformidade legal das operações.",
+   "termos": [
+    {
+     "termo": "planejamento tributário",
+     "explicacao": "Conjunto de ações legais para reduzir ou otimizar o pagamento de tributos por uma empresa."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d244bef807a19931",
+   "titulo": "Imposto da água: entenda o projeto de Nikolas Ferreira que propõe zerar a cobrança sobre a água mineral",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kQjBXN3UtSV9rbTRyN3gzZDd1RENWZURPSGx2YUF5aWxtS3pTNjJNczZJSjFySFlWRWRtd1RLZEFLbXZyRzlscWpXZU9NQ2hCMElONG1aV0ZtZUhiM3lDWTdlcVJKc1loZ2IzbjJIaw?oc=5",
+   "veiculo": "Ranking dos Políticos",
+   "trecho": "",
+   "data": "2026-12-14T19:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, há um projeto de autoria de Nikolas Ferreira que propõe zerar a cobrança de impostos sobre a água mineral, sendo apelidado de imposto da água. A iniciativa em pauta busca discutir a desoneração tributária desse produto essencial.",
+   "pratica": "Na prática, se aprovado futuramente, o projeto poderá reduzir a carga tributária incidente sobre a comercialização de água mineral. No entanto, por se tratar de mera proposta em debate, ainda não produz efeitos práticos imediatos para os contribuintes.",
+   "termos": [
+    {
+     "termo": "Imposto da água",
+     "explicacao": "Expressão utilizada na notícia para se referir à tributação incidente sobre a água mineral."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c578a1eee347c7ec",
+   "titulo": "Tema 1.348 definiu quem é imune ao ITBI, mas não quanto",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd05BMXItN3FnTU5iSFQ1a0plaVFSQ1F0UHFCTTZOUFR1YjRycGg1WHFYeHhZZ1JZc09XVm45dEhtOFNzeDAyY2VRMlBjRVpKd096M2IxVXRXbzVIbUhxeVJRbkRKRHlOaE9hLWc2T1JiM05yWThJQi1HMG5YZk9CRkR1N0hQZUdRQWNMTmZ2WGNKa1k?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-14T19:23-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "",
+   "pratica": "",
+   "termos": [],
+   "importancia": 1,
+   "analisado_por_ia": false
+  },
+  {
+   "id": "9f2ca95c298820d2",
+   "titulo": "CMO eleva em mais R$ 15,1 bilhões previsão de receita para 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHdUNUsyRF85OGlFdFJoRmxzRFVBY0d1Z2o1eElCdUYxZmU1Rm43YUlqM3BzUENVRHZpSHhBMC1xOHZHMTNWenZFSVdraFJVSWk2WktvLVkzVFd0WU03ejAwV0NLQkZkT1ZBMlNmbFNKNUg1OG43ajRITWMwOC1iV1dEVG1rM2Ft?oc=5",
+   "veiculo": "ES1",
+   "trecho": "",
+   "data": "2026-12-14T19:12-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a Comissão Mista de Orçamento (CMO) elevou em mais R$ 15,1 bilhões a previsão de receita para o ano de 2027. A alteração impacta diretamente as projeções das contas públicas e o planejamento fiscal do governo para o período.",
+   "pratica": "Na prática, a revisão para cima nas previsões de arrecadação pode influenciar a discussão de metas fiscais e o planejamento estratégico de empresas que acompanham as diretrizes orçamentárias da União.",
+   "termos": [
+    {
+     "termo": "CMO",
+     "explicacao": "Comissão Mista de Orçamento, órgão do Congresso responsável por examinar o projeto de lei orçamentária."
+    },
+    {
+     "termo": "Previsión de receita",
+     "explicacao": "Estimativa oficial de quanto o governo espera arrecadar com tributos e outras fontes."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "58c380720bb39974",
+   "titulo": "Reforma Tributária: prorrogado o IPI sobre bens sujeitos ao Imposto Seletivo até que o novo imposto comece a ser cobrado",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHRQM19IWEdWMEtKaEtPdVFwZXV0QjJ0RXJNNF9SOUtoeDJxWmpxcDJYTDNUczY0YmduYno1MWx0YlFiVGdBTWNFZVVtNmxNN1IzcXREVlBLVURYWW5WSzdCNEo1OXNXQ09ZNllGcUFveEtNWXM2X1NpZGU5LVFGNlc5bw?oc=5",
+   "veiculo": "Mattos Filho",
+   "trecho": "",
+   "data": "2026-12-14T18:49-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, houve a prorrogação da cobrança do IPI sobre bens que estarão sujeitos ao novo Imposto Seletivo. A medida vigora até que o novo tributo comece efetivamente a ser cobrado.",
+   "pratica": "Na prática, a medida evita a bitributação ou sobreposição imediata de tributos sobre os mesmos produtos durante a transição da Reforma Tributária. Contribuintes devem acompanhar a regulamentação para ajustar seus calendários de conformidade fiscal.",
+   "termos": [
+    {
+     "termo": "IPI",
+     "explicacao": "Imposto sobre Produtos Industrializados, tributo federal incidente sobre bens de origem industrial."
+    },
+    {
+     "termo": "Imposto Seletivo",
+     "explicacao": "Novo tributo criado pela Reforma Tributária para desestimular o consumo de produtos prejudiciais à saúde ou ao meio ambiente."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "703861adbd104697",
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS disciplinam a emissão dos documentos fiscais eletrônicos",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLW1zVVJNNmRQcnFOWVk4cC03b0NPclVBcEt6OEwwQWVueGVEd3lka1MyWUo3QXdjNEx2R21jMHdUb01TQWViV3liQ1pvbEF5Y2ZzRnl6cm5MSkdWVFZCeTN2SWV0YW95NVVBbGl0enkyR3lNLW45dHFScU5zTzh5Qmp3?oc=5",
+   "veiculo": "Mattos Filho",
+   "trecho": "",
+   "data": "2026-12-14T18:49-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal e o Comitê Gestor do IBS passaram a disciplinar a emissão de documentos fiscais eletrônicos no contexto da Reforma Tributária. A medida envolve regras para a nova arquitetura de emissão documental digital exigida pelo novo sistema de tributação sobre o consumo.",
+   "pratica": "Na prática, empresas e profissionais da contabilidade devem acompanhar as novas diretrizes normativas para adaptar seus softwares e rotinas de emissão de notas fiscais ao padrão exigido pelos órgãos reguladores.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado no âmbito da Reforma Tributária para substituir tributos atuais como o ICMS e o ISS."
+    },
+    {
+     "termo": "Documentos fiscais eletrônicos",
+     "explicacao": "Registros digitais de operações comerciais exigidos pelo Fisco para controle e apuração de tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d35b143e23e3e4e8",
+   "titulo": "Convênio da OABRJ facilita acesso a ferramenta de inteligência artificial especializada em Direito Tributário",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnhzZE5rVHlNd3BNcW9TWTdCdkU1ZjVRZkxGQ1RNNENLaDV3T1FmY0s4RkdCLWxEUmY2MXNQM2tqSkhLNXBUam1QaTB5RkZFYmJpaXpzMzhxN0w3aGc2VVhjd3paaEZPNmtIMTNLUG5GT3pNOFVFRGdnY0gxdkxTOERhVXFZOGVrNEVZaTZJQlV1bThRUEZ5UE9EZmRBYjVMRG9wUzYwcmIzUEhSaGI5Ym9IOFR6cXU2?oc=5",
+   "veiculo": "OABRJ",
+   "trecho": "",
+   "data": "2026-12-14T18:34-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "OABRJ",
+   "resumo": "Segundo a manchete, foi firmado um convênio pela OABRJ para facilitar o acesso a uma ferramenta de inteligência artificial especializada em Direito Tributário. A iniciativa busca integrar tecnologia de ponta na rotina dos profissionais da área.",
+   "pratica": "Na prática, a medida pode otimizar as pesquisas e a atuação de advogados e contadores em questões tributárias por meio do uso de inteligência artificial.",
+   "termos": [
+    {
+     "termo": "Direito Tributário",
+     "explicacao": "Ramo do direito que regulamenta a arrecadação e a cobrança dos tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a95eff06b2268749",
+   "titulo": "Reforma Tributária: Receita Federal regulamenta o uso de créditos de PIS e Cofins para compensação com a CBS",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wd1g4WnU2RGFKUC1HN01fWTJZd2Z2RWhPem9NWHVRNUpQZFhhT2VGTUo2Tmh4VlpxV3pjWVUxTGl0N1BVMklZRENmZFJPNVgwR2JDeDJPUGpiZG5Xd0NwY3RKRXJjQlhVdlJOV01n?oc=5",
+   "veiculo": "Mattos Filho",
+   "trecho": "",
+   "data": "2026-12-14T18:28-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal regulamentou o uso de créditos de PIS e Cofins para compensação com a CBS. A medida faz parte do contexto da Reforma Tributária e estabelece as regras para essa transição de tributos.",
+   "pratica": "Na prática, a regulamentação orienta empresas e profissionais sobre como proceder com a utilização dos créditos acumulados de PIS e Cofins frente ao novo tributo.",
+   "termos": [
+    {
+     "termo": "PIS e Cofins",
+     "explicacao": "Contribuições federais incidentes sobre a receita das empresas."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da Reforma Tributária."
+    },
+    {
+     "termo": "Compensação",
+     "explicacao": "Forma de extinção de obrigação tributária utilizando créditos que o contribuinte possui perante o Fisco."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8cf3aab063c545de",
+   "titulo": "Reforma Tributária pode elevar custos do diagnóstico",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUW8wUmlCZEJCLUJRTU1OM3BjbVFaUDg5N1FZbktpSzFZWWNtQndKQ0VRcF9xeV9TY2NFT3FtR0RPaHg0aU5IMTYwbjU1cE95SlM2Z0VTWkNpTER3bDhUUXZwWUViOXhUZExRc1V2YTA3OVhhdC03SGtCLWhkVGw0dVVPOWZxZjB4eDJGSnlSRVNER1B0UlQ5c2x2V2s?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-12-14T18:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, há discussões sobre o impacto da Reforma Tributária nos custos do setor de diagnósticos. O tema aponta preocupações quanto à possível elevação de despesas decorrentes das novas regras fiscais.",
+   "pratica": "Profissionais e empresas do setor de saúde e diagnósticos devem monitorar os desdobramentos da Reforma Tributária para avaliar eventuais impactos na formação de preços e na carga tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "688444639f1a0784",
+   "titulo": "Reforma Tributária exige modernização dos sistemas",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzRjSWJTaDBYSk1idS15aDByY0xCTXBKcW5HSXlMemdFS0pqNDI4Yl9kb1JVdENTdDZfTWM4VG5uYkROUG1XOW5JZW1iVjhBbXFzZW5FMk5HSmhrNmNCWkthWXNqN3FSakxzWTF4elFPMUNPS2wyQm8zMzR5emdoU003Q3BwbE1WWEJ1ei1zdEw3R1N2dHhmMnFVTQ?oc=5",
+   "veiculo": "Portal Contabeis",
+   "trecho": "",
+   "data": "2026-12-14T18:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Portal Contabeis, a Reforma Tributária exige a modernização dos sistemas das empresas e órgãos públicos. A implementação das novas regras do sistema tributário demanda atualizações tecnológicas urgentes.",
+   "pratica": "Na prática, empresas e profissionais da área contábil e jurídica precisam revisar e atualizar seus softwares de gestão fiscal para se adequarem às exigências da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b00c2c7fe620fbb0",
+   "titulo": "Isenção do IR até R$ 5 mil: o que muda na declaração de 2027?",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3F5QXA2VXI5cUJVeWRSSVJDbUU1WTZkWV9EcUdZazNLNzQwQ056UzBfMWVZaFBZaXdKbFpsLUIzbXNSX2UyTHN2eFBHN0twZ3FFYnBuNzJvQ2U1Y2hHVmtPMS1DQm5SM1VsY1FRVWRoU1ljNEJYVXFGRExpdTBrdWJaMS1LenYzaWVfZXhYN1JxQm5EM3J4OUtySjhzdEliMDg0Tw?oc=5",
+   "veiculo": "Administradores",
+   "trecho": "",
+   "data": "2026-12-14T17:58-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se a proposta de isenção do Imposto de Renda para quem ganha até R$ 5 mil e quais serão os impactos dessa alteração na declaração. Trata-se de um debate relevante sobre os limites de tributação da renda das pessoas físicas.",
+   "pratica": "Na prática, a medida pode alterar o cálculo e a obrigatoriedade de entrega da declaração de ajuste anual para os contribuintes a partir do ano mencionado. Profissionais da área contábil devem acompanhar os desdobramentos legislativos para orientar seus clientes.",
+   "termos": [
+    {
+     "termo": "Isenção do IR",
+     "explicacao": "Dispensa legal do pagamento do Imposto de Renda para determinadas faixas de renda."
+    },
+    {
+     "termo": "Declaração",
+     "explicacao": "Prestação de contas anual feita pelo contribuinte à Receita Federal sobre seus rendimentos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6c29ed9ecefe2f50",
+   "titulo": "Reforma Tributária: ato regulamenta a emissão de documentos fiscais eletrônicos do IBS e da CBS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVmoxRFRfUHBNSEhLRmxiM0ZOUGgzSmNYeUExcnRYN2I1S3AwUm5td2FqVUltd2ZSQ1poTDhmSzR1aDlKd25OSXQ5NkhuRmI3QTlaaEF0RW5UeWRObDhiZEs1ZXhJczVtS3ZZbmJ5TDI0bzhGaVhJaTVVWWw4QlZpRmN4YlNWR0hjc1BLWHpoWndDLTd0cWNFZWtTWGYxWHFod3Z1STloemQ0Zkh4V3pOUGJFa2hBNjdwVFhOVHN2a1J2anBUMTFPb1FpRERXbVU?oc=5",
+   "veiculo": "Confederação Nacional de Municípios (CNM)",
+   "trecho": "",
+   "data": "2026-12-14T17:57-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "CNM",
+   "resumo": "Segundo a manchete da Confederação Nacional de Municípios (CNM), foi editado um ato que regulamenta a emissão de documentos fiscais eletrônicos referentes ao IBS e à CBS. A medida integra o processo de implementação das novas regras trazidas pela Reforma Tributária.",
+   "pratica": "Na prática, a regulamentação orienta contribuintes e profissionais da área contábil e jurídica sobre os procedimentos formais para a emissão dos novos documentos fiscais exigidos para os tributos da reforma.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado pela Reforma Tributária para substituir tributos como ICMS e ISS."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída para unificar tributos federais como o PIS e a Cofins."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0d15cec8d4fe9eaf",
+   "titulo": "Notas do IBS e da CBS terão regras de transição para o produtor rural até 2028",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVlIYnFkV1lGeDlNWXg2eWVhX005QWlJUlRRM0o1UVlhMUpTdDhyMnpVOVN2YU9XWGotTXJSSmdvZG1sVzdEN3NDSUJ3STd3eDUtNWM2LUdkRDk1anVla1RwN203aFYzNlhadHVmVU5IR2tvVVF4Y2s1aDNyMlp2UDVQSnJqN21lTXBfYkNvMG0wSzFSSGJOU2NOTlI2VXVuN1N0d0g5bzAwdVBMQUtPYlh4djhxME1ER0ltQXdHU1p4TkhD?oc=5",
+   "veiculo": "Fatos de Mato Grosso",
+   "trecho": "",
+   "data": "2026-12-14T17:51-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, as notas fiscais relativas ao IBS e à CBS contarão com regras de transição específicas aplicáveis ao produtor rural. A previsão normativa estende-se até o ano de 2028, conforme divulgado.",
+   "pratica": "Na prática, os produtores rurais e profissionais da área devem acompanhar a regulamentação dessas regras de transição para adequar a emissão de notas e a conformidade fiscal até 2028.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços instituído pela Reforma Tributária."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada para substituir tributos federais como o PIS e a Cofins."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "46fc96e05d7a2ff2",
+   "titulo": "Novo Imposto Seletivo define quem paga mais e menos por carro em 2027",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeEdFckdlOW1QaVd2aHZoZ24ySUJSUDdzcVUxTmxkYXluSjNjTEpWUXRRRmFVLUtfS2xBeU53SXRnMXc0NjVhV09TN3JnMk44M0Q2ZWw3Wjh6a3RiMTljOU5aQ2N3cmI5QWktNWRScGQwdE82X3ltQW9hazk5Z0UtMlctZHFrb2xKNHgwVldSVkVjM3drbWNlT0RnQ1N1OXk4U3JIVGtfeW5rSVBf0gGyAUFVX3lxTE56ZnFzZkk1QzJKNkRrNnVRbFp4REFRMDFCQlhGX0FTZVg4VjJvWFhpTkZHMXdYN0ZIZXRkbHlsVjRhV0FfbXV2Y1l6WlByU0o0aXBENjR0WlhyNTM0ZVR2WnJza0g5b3E5cHFuLUZ0QXlxd3I3dDNTOWFCXzFYUkFLSmpTUTkwYVUyZjdtS1lxOU5ja25jdmxRb0tTM3NreEk5V2o5b1MzNmxSMWpaVFBGdUE?oc=5",
+   "veiculo": "O Cafezinho",
+   "trecho": "",
+   "data": "2026-12-14T17:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o novo Imposto Seletivo definirá a diferenciação de alíquotas e a carga tributária para automóveis no ano de 2027. O tema discute a definição de quem pagará mais e menos tributos na aquisição de veículos sob o novo formato de taxação.",
+   "pratica": "Na prática, a definição do Imposto Seletivo exigirá que montadoras, concessionárias e compradores recalculem o impacto fiscal e o planejamento financeiro para a precificação de veículos a partir de 2027.",
+   "termos": [
+    {
+     "termo": "Imposto Seletivo",
+     "explicacao": "Tributo previsto na Reforma Tributária incidente sobre a produção, comercialização ou importação de bens e serviços prejudiciais à saúde e ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0fdb2d7984ee6a0b",
+   "titulo": "Laticínios perdem incentivo de R$ 2 bi por ano com a reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb08xNVp4enVLMExDRlg4WUYzaUF2NFcxcUtxS3R1S1h6dUlwTTg1YnNjRV9fcXpYR0JyU3hPQ1VPMkFLODc1MmJzQjhsOFowcjFOTk1pN2h6RUYwTWlzZ09KeG92M2txTWJqZDl0UUFfMUpuR19ldU4xZmJRNHFnelBvaFJEdENLOHdMQi01WkdxRzlTVU1ERGZtb1FPVW5RUDRic1I1Y3BDaVp0WlVIbkJfYkZ6WTkx?oc=5",
+   "veiculo": "The AgriBiz",
+   "trecho": "",
+   "data": "2026-12-14T17:31-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o setor de laticínios perderá um incentivo fiscal estimado em R$ 2 bilhões por ano em decorrência da reforma tributária. A notícia aponta o impacto financeiro direto que a mudança legislativa trará para essa cadeia produtiva.",
+   "pratica": "Na prática, empresas e profissionais do setor de laticínios devem redobrar o planejamento tributário e financeiro para absorver o fim desse incentivo bilionário. É prudente revisar projeções de custos e margens de lucro diante do novo cenário normativo.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que remodela o sistema de cobrança de impostos no país."
+    },
+    {
+     "termo": "incentivo fiscal",
+     "explicacao": "Benefício concedido pelo Estado que reduz ou elimina a carga tributária de determinados setores."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "bcc147c90c57faeb",
    "titulo": "O infinito fato gerador do IBS",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsTjJPSlo0VWpPUm9Tc19OVS1ZeElORTcyV21YOVJiZk5hRzg5aHVJVFczS2taQ1JKR0F4R0ZTbGpIX0ZXNHEwQnQ2c3F2b0xfV0dnczNtbkRGX0VVNDJqZTRibVZOMEZZS2JITWh3X2lBUHFHd1JmUGpn?oc=5",
@@ -35586,7 +36204,8 @@
   "2026-12-10": "O boletim de hoje destaca, em primeiro lugar, a publicação da resolução pelo Senado que fixa a alíquota da CBS em 10,5%, marco essencial na implementação do novo tributo da Reforma Tributária. Outro ponto central envolve as movimentações no Supremo Tribunal Federal, onde confederações empresariais e de serviços acionaram a Corte contra a cobrança da CBS em janeiro de 2027 e para tentar ampliar prazos da reforma, tema sensível visto que a Receita Federal estima uma perda de R$ 65,5 bilhões em caso de adiamento. Por fim, na esfera política e legislativa, o projeto de ajuste fiscal que taxa big techs e aumenta tributos de bancos retornou à Câmara dos Deputados.",
   "2026-12-11": "Nesta edição, destacam-se três temas centrais para o direito tributário brasileiro. Primeiramente, o Senado aprovou a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5% para 2027, inaugurando uma nova etapa do planejamento tributário e da reforma do consumo. Em paralelo, a Câmara dos Deputados aprovou o projeto que prevê a taxação de big techs e bancos, seguindo para a sanção presidencial. Por fim, o setor produtivo e entidades seguem movimentando o debate, com a CNI apontando que 77% das indústrias desejam o adiamento da reforma tributária, enquanto setores como serviços, agricultura familiar e povos tradicionais também articulam pedidos de revisão e ajustes nas novas regras.",
   "2026-12-12": "Nesta edição, destacam-se três importantes movimentações no cenário tributário e fiscal. Primeiramente, o avanço da regulamentação da reforma tributária trouxe a definição da comissão do Senado pela alíquota de 10,5% para a CBS, alteração que impacta o consumo e projeta reflexos inflacionários. Em segundo lugar, a Receita Federal passou a aplicar a retenção de 10% do Imposto de Renda sobre lucros distribuídos de empresas do Simples Nacional, gerando questionamentos sobre a isenção da Lei Complementar nº 123 e incertezas para os contribuintes. Por fim, no âmbito normativo federal, o Congresso promulgou uma emenda constitucional voltada ao ajuste fiscal, instituindo gatilhos para cortes de gastos públicos com impacto direto na gestão das finanças federais.",
-  "2026-12-13": "Nesta edição, destacam-se os impactos da Reforma Tributária, com destaque para a inclusão da água mineral na regra geral de tributação e a fixação de sua alíquota em 10,5%, o que gerou reação política com anúncio de projeto para tentar reverter a medida e debates sobre o encarecimento do produto. Outro ponto central envolve as movimentações jurídicas no Supremo Tribunal Federal, onde o setor de serviços acionou a Corte para adiar a cobrança da CBS, refletindo a grande preocupação dos contribuintes com o cronograma de implementação das novas exações federais. Por fim, registra-se a discussão sobre a escassez de profissionais da contabilidade no mercado para suprir as exigências do novo sistema."
+  "2026-12-13": "Nesta edição, destacam-se os impactos da Reforma Tributária, com destaque para a inclusão da água mineral na regra geral de tributação e a fixação de sua alíquota em 10,5%, o que gerou reação política com anúncio de projeto para tentar reverter a medida e debates sobre o encarecimento do produto. Outro ponto central envolve as movimentações jurídicas no Supremo Tribunal Federal, onde o setor de serviços acionou a Corte para adiar a cobrança da CBS, refletindo a grande preocupação dos contribuintes com o cronograma de implementação das novas exações federais. Por fim, registra-se a discussão sobre a escassez de profissionais da contabilidade no mercado para suprir as exigências do novo sistema.",
+  "2026-12-15": "Nesta edição, destacam-se as movimentações em torno da regulamentação da Reforma Tributária, com ênfase na prorrogação do IPI sobre bens sujeitos ao Imposto Seletivo até a cobrança do novo tributo, e na autorização da Receita Federal para utilizar créditos de PIS/Pasep e Cofins na compensação de débitos da CBS. Esses assuntos importam porque marcam a transição operacional e normativa dos tributos sobre o consumo no país. Outro ponto relevante envolve a unificação das regras de dezoito documentos fiscais pela Receita Federal, medida que impacta diretamente a conformidade e as obrigações acessórias das empresas."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -36396,9 +37015,24 @@
   "Zona Franca de Manaus (ZFM)": "Modelo de desenvolvimento econômico que oferece incentivos fiscais para atrair empresas para a região.",
   "tributação": "Cobrança de impostos ou taxas pelo Estado sobre bens, serviços ou atividades.",
   "Cide-Digital": "Contribuição de intervenção no domínio econômico incidente sobre serviços digitais.",
-  "água mineral": "Produto classificado na proposta da reforma tributária como item não essencial, sujeito a uma alíquota de 10,5%."
+  "água mineral": "Produto classificado na proposta da reforma tributária como item não essencial, sujeito a uma alíquota de 10,5%.",
+  "Imposto seletivo": "Tributo previsto na reforma tributária incidente sobre produtos prejudiciais à saúde e ao meio ambiente.",
+  "PIS/Pasep e Cofins": "Contribuições federais incidentes sobre a receita ou faturamento das empresas.",
+  "Compensación": "Forma de extinção de obrigação tributária em que o contribuinte utiliza créditos líquidos e certos contra o Fisco para quitar débitos.",
+  "isenção de impostos": "Dispensa legal do pagamento de tributos em situações específicas previstas na legislação.",
+  "Compras municipais": "Processos de aquisição de bens e contratação de serviços realizados pelos municípios.",
+  "Documentos fiscais": "Registros exigidos pelo fisco para comprovar operações comerciais e o pagamento de tributos.",
+  "Serviços essenciais": "Serviços básicos como água, luz e gás que podem ser abrangidos por regras especiais de tributação.",
+  "Imposto da água": "Expressão utilizada na notícia para se referir à tributação incidente sobre a água mineral.",
+  "CMO": "Comissão Mista de Orçamento, órgão do Congresso responsável por examinar o projeto de lei orçamentária.",
+  "Previsión de receita": "Estimativa oficial de quanto o governo espera arrecadar com tributos e outras fontes.",
+  "Documentos fiscais eletrônicos": "Registros digitais de operações comerciais exigidos pelo Fisco para controle e apuração de tributos.",
+  "Compensação": "Forma de extinção de obrigação tributária utilizando créditos que o contribuinte possui perante o Fisco.",
+  "Isenção do IR": "Dispensa legal do pagamento do Imposto de Renda para determinadas faixas de renda.",
+  "Declaração": "Prestação de contas anual feita pelo contribuinte à Receita Federal sobre seus rendimentos.",
+  "incentivo fiscal": "Benefício concedido pelo Estado que reduz ou elimina a carga tributária de determinados setores."
  },
- "atualizado_em": "2026-12-13T21:20-03:00",
+ "atualizado_em": "2026-12-15T02:50-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
