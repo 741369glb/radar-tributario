@@ -1,6 +1,802 @@
 {
  "itens": [
   {
+   "id": "46e41256e64366b3",
+   "titulo": "Simples Nacional: Receita diferencia financiamento de projetos culturais de receitas comerciais",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM2lHekZPZlY3bWgtWU9XSHk1LTN5bzhSUGx2SVRsc0tXM250RVhPSndfOVRhbzBKdXpjZzBvMkhSV3hKN1RUbHVzZzBnYTNxVUJJSm43WUxBMms3eU1OTzItZDhnelU4cVVIb3pCMm9fVXd5SkZUc3lvTzN6VFpNQTFHc0tscUpjZ1pPdDBVWmxGSW9IVFdkZkI0RzhfZTNiOHBmX3Y2QjlsUjVqZXdNb2lpVjRWZlc5WWFrZE04Qmk?oc=5",
+   "veiculo": "Âncora 1",
+   "trecho": "",
+   "data": "2026-12-16T16:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal estabeleceu uma diferenciação no âmbito do Simples Nacional entre o financiamento de projetos culturais e as receitas comerciais tradicionais. Essa distinção visa esclarecer o tratamento tributário aplicável a essas modalidades de entrada de recursos para as empresas optantes pelo regime simplificado.",
+   "pratica": "Na prática, a medida exige que advogados, contadores e empresas redobrem a atenção na classificação contábil e fiscal de valores recebidos para projetos culturais, evitando confusão com faturamento comercial comum.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "df6958c10470f465",
+   "titulo": "Pró-labore na advocacia: O que a nova exigência do PGDAS-D revela à Receita Federal",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHVyN0tFR1c1bVRnb3JhTkNOVzhWQlVWSTZnZEJYWXEtQUw4bFRJT1JERXZ1a3FHQmI2bHFyODBXdV9EZS1jUjd2d2Ffcm5NNjNYZ0NialpIeEJaWW9iWldkcE9DemV5VEV0UjJENTR1UnNJVGp5aTRpM0ktUlVKZF9iYlNKSkJ6SWNCemt0OTF5bTF1NnFtNTFNUFA5TEdZN2JmdnBYZEs2QQ?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-16T16:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, uma nova exigência no PGDAS-D relacionada ao pró-labore na advocacia revela novos aspectos para a fiscalização da Receita Federal. O tema envolve o cruzamento de dados e o cumprimento de obrigações acessórias por sociedades de advogados e profissionais autônomos.",
+   "pratica": "Na prática, advogados e escritórios devem redobrar a atenção ao preenchimento do PGDAS-D para evitar inconsistências e possíveis autuações fiscais.",
+   "termos": [
+    {
+     "termo": "Pró-labore",
+     "explicacao": "Remuneração paga aos sócios ou diretores pelo trabalho prestado à empresa."
+    },
+    {
+     "termo": "PGDAS-D",
+     "explicacao": "Programa Gerador do Documento de Arrecadação do Simples Nacional."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "82d8b6354a1e6bf8",
+   "titulo": "Agronegócio e reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5dm50dEZfRXdHT2tsaU9CcHF6TEFCdGVwVXVSSVJDUEhuVlYzVTQtSncwR3FyX1U2M0Z5WEJuSTA0MkJRQW01R29YczladUJza0F5WHdzT0dRQkU1Zks2VHBZWXBvdThRZ1RhMHF2dWQ4QTM3cTI0cTViRVJXRVE?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-16T15:50-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o agronegócio está em pauta no contexto da reforma tributária. O tema envolve debates relevantes sobre os impactos das novas regras de tributação para o setor produtivo.",
+   "pratica": "Na prática, profissionais e empresas do setor devem acompanhar os desdobramentos legislativos e regulatórios da reforma. A movimentação exige atenção redobrada ao planejamento tributário e à adaptação às futuras normas.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8bc2d0f30a6ff986",
+   "titulo": "Cashback da CBS: estabelecido limite de R$ 37 nas contas de serviços",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2Rrc0pucDlzOFBSQmZMdVJHNkpoNFBSVXVldjVJWUZsWUJPa1N3d0NyNmt0ZlNIbVdGWGlNUzhIajRhME9OZkxKNk05NVA3ZzItU1hmeVZnQXhwZlRfQ3M4cS1mUnAtcUdjT29JdFFSalo0TlFLbnZsdFpNOXJSYThEalk3ZzVCbEJLOEQyZ3Z4TFdwU0RmcXU3bjZwNVNsT1lJV0V0ZkrSAa4BQVVfeXFMTzBNYXJfUDFBX0g2NnV3cjR2MnBwLVNIMFRTWUp6SUE4eTRkUG1GdllTQmZvRDVhMGlPeU1naF9CWll4NW10ZXdDTHJKVUs2XzJiZXNSR3FHY1R4RG1tMlpWSU5nckR1Y3VKWTk1ZTFRSkFoNUtXR1pGbW9jYkxvODVzWlBZcHc1T3UwUW54VHhiaUV0TFFUYXV2bnFVcXRnQ1h5bGNYUXlhUWVLOHBn?oc=5",
+   "veiculo": "Jornal Contábil",
+   "trecho": "",
+   "data": "2026-12-16T15:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, foi estabelecido um limite de R$ 37 para o cashback da CBS nas contas de serviços. Como não há texto detalhado disponível, a informação restringe-se a essa definição de teto para o mecanismo de devolução do tributo.",
+   "pratica": "Na prática, profissionais e empresas que lidam com a apuração da CBS devem atentar para esse teto de R$ 37 nas contas de serviços, aguardando maiores detalhamentos normativos.",
+   "termos": [
+    {
+     "termo": "Cashback da CBS",
+     "explicacao": "Mecanismo de devolução parcial da Contribuição sobre Bens e Serviços instituído no contexto da Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "eb826e6bbda5d703",
+   "titulo": "Fatura da Saneouro terá novo formato com a Reforma Tributária a partir de janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1hXdnB6Mk9qWTdfTFZnbW9MZk15ZDU3MV96QW16UWhXenB3YjdPckJnVFlPNFpFSmdqcXJUd2ZsWHNrbHVCV1Y3eExDdEVYWUdvOE44T0VXSDlMaFZ5RjgtekJZXy1PdEd2RHRTaVNXdmZDQldHVE5tQ1ZSR1hZQjhvQVIyX0ZFU0J5X1RVb0VkZmhram9WQzRITWw2Wm0tQ3c?oc=5",
+   "veiculo": "Jornal Voz Ativa",
+   "trecho": "",
+   "data": "2026-12-16T15:38-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a fatura da Saneouro passará a adotar um novo formato em decorrência da Reforma Tributária. A mudança nas cobranças está prevista para começar a valer a partir de janeiro de 2027.",
+   "pratica": "Na prática, os contribuintes e consumidores deverão observar alterações na composição e na apresentação dos valores cobrados na fatura de serviços de saneamento. Profissionais da área devem acompanhar as adaptações operacionais exigidas pelas novas regras tributárias.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de tributação sobre o consumo no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "33c705bd1768736a",
+   "titulo": "O que a reforma tributária muda para empresas e investidores",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkFzSVQwZU0tUXUtcF9fam9BYzZlYUpNR3NWczQ5UHZ3MmJmOWljaVBVaGs3LXFuSFRiUFk0UEl5djdOZDVMUGNRUDY4UXA0QnBSN1RCeVB6REJacGNvbWZqNXQ4bWdKeHotVUdJUDBDNEJWaW5RbEVIa1hRQ1k1dnp5al9jdw?oc=5",
+   "veiculo": "Safra",
+   "trecho": "",
+   "data": "2026-12-16T15:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete veiculada pelo Safra, a reforma tributária traz alterações significativas voltadas para empresas e investidores. Trata-se de uma análise sobre os impactos das novas regras constitucionais e legais no ambiente de negócios.",
+   "pratica": "Na prática, exige que companhias e investidores reavaliem suas estratégias financeiras e tributárias para se adequarem ao novo cenário normativo.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "07bf43040b41f856",
+   "titulo": "Toffoli marca para dia 17 o julgamento de decisão que manteve cronograma da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWmtOY1hOS01INlJlTE9uR2VaUl9nQVFjNlVjbTVnaDVqRVQtcmtPcHBadjVCMk5TTy1yQndKTFY2NEdVWkZyOXdrS24tSzA2WlRraGJzUGxfcmdpQXhLejZaM2xEejlrdG9mcVNXUXhYa1dtNFRpTHlBYllBY05kcU5BSndvRmVzd0E3eVBlVFNoZHNySVdyeWFlaHVpVFVHODhIVEY4Z2wwMUtvbzJJR1gtbkRROTJmYkxRRnhrUVpuQ08xWXVsRHJzRW1faVBaRUdiOF91NTdHek04eHZCZ2hyeUxIUUUzRkF5NUw4cDRSVEtpYXc?oc=5",
+   "veiculo": "UOL Economia",
+   "trecho": "",
+   "data": "2026-12-16T15:24-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete do UOL Economia, o ministro Dias Toffoli marcou para o dia 17 o julgamento de uma decisão que havia mantido o cronograma da reforma tributária. A pauta envolve diretamente a evolução temporal das mudanças trazidas pelo novo sistema de tributação no país.",
+   "pratica": "Advogados, contadores e empresas devem acompanhar o julgamento, pois a manutenção ou alteração do cronograma afeta diretamente o planejamento para a adaptação às novas regras da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que remodela o sistema de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "Cronograma",
+     "explicacao": "Calendário que define as datas e prazos para a entrada em vigor das novas regras tributárias."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "47c7edfd30b3fc37",
+   "titulo": "Governo (Alckmin) sanciona lei que cria Cide-Digital para big techs",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjB5UFBQNTk3S2lQNTB3ZldJeDNoSFFoejdNM0M3T28xNldZV1lEMVhwX1o2WFp4M0xWcXJKbzBIVnVDU09qV25KdmQ5VW1PTzk2c0FiaDNoZk1nU0o3dW5ZeXNreThGdkh6akNwTjNRa0ZPd1dIclJnT2REQlY5RWlJS2JfUGpsQXlDV1RtMlQ0TWNUMDVPZXdSb0FOcjIteTNIa3lLX2JnU0NEcHp5cG0zTWpSQnfSAbwBQVVfeXFMTUd3eV9rTDZnLXZ4VzB6QlR5YXBSclNlYTV2bS1mcklFMmdmdGRfR3NmeFhOc3FWWE9mbmJGZHBjek5LLUtTQWI3ckh1Y2NSa2UyekVKdXhteWJzWmMwbUxSc05xZjlIVVBJWlJCbko1QTIxcmhSQ0RwMEdkQ1FNMHkzZXM1bl9aX1FyMlZpT0FSRFhkYmQ0bVdua2tGN1VwZnoyUmROa0tEQWtaRWcyLUc3MnBvSTk2MDBTQ1c?oc=5",
+   "veiculo": "Jornal do Brasil",
+   "trecho": "",
+   "data": "2026-12-16T15:14-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo sancionou lei que cria a Cide-Digital para big techs. A nova legislação institui uma contribuição específica voltada para grandes empresas de tecnologia.",
+   "pratica": "Na prática, a medida impõe uma nova obrigação tributária para as chamadas big techs. Profissionais e empresas do setor devem acompanhar os detalhes da nova exação para adequação ao compliance.",
+   "termos": [
+    {
+     "termo": "Cide-Digital",
+     "explicacao": "Contribuição de Intervenção no Domínio Econômico incidente sobre serviços digitais prestados por grandes empresas de tecnologia."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8f458f5cccd850bb",
+   "titulo": "CBS: o que é e como funciona o novo tributo federal",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tMTUzMWJaSHpfVlc2dGRDa21zUUwxbjU2UTNuTmlhRFZTckNnTGNBMFgwa1N4b1hKMUNFY010YmFwbXJBUFFfM1BFbndxRVJnMmlkV0xxLUJheDE1cWJPS2RYYU95c0tKTWwzcDlR?oc=5",
+   "veiculo": "Safra",
+   "trecho": "",
+   "data": "2026-12-16T15:08-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o veículo Safra abordou o tema da CBS (Contribuição sobre Bens e Serviços), explicando o que é e como funciona esse novo tributo federal. A publicação busca esclarecer os fundamentos e o funcionamento dessa exação dentro do cenário tributário atual.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar as orientações sobre o novo tributo para entender suas regras de incidência e adequar seus procedimentos de conformidade.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, que integra o novo modelo de tributação federal sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "27a6a4aaf34269b8",
+   "titulo": "Toffoli nega pedido para adiar reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUF93eTVVeWVCUjNTNFdBZ0VfMkFwX2lTVzBtUUlmQ1JvRW9sT0laUWJXaHZ0Z3l2SzRKQS1Ebkx3M0RVQmt2NnNjSEhvZE5TWGRtOWUteEFoWnNJcnV3THh0TlNLSGt5UTUtSlluSTJiNzRFWGQ1M0ZRTUpocEpTcnQwOUZOLW5YMjhLQkdidC1wM2dvekpRMlRpZV90WVUxWVpB0gGoAUFVX3lxTE1PQ3E2b1hvMmc1VU1mOFJvZ2hLOWN1UVdmc2R0NjhZVERZbTh3SUxSM1FEai1PQVJGVUJDMngzN1N3VmxKUXZvYWhYbmlBOWl2QkxrNFlVaUZRRFJoejhUNmJVTXR4U1BrMkZXQUREX0o4SWQ2Yy1YaGtBa2FqZ043Rk1DN05zTXdsVGRqU2M5SGdBdnROUFBUa1dTUlBoa3FJUktIMlBnWA?oc=5",
+   "veiculo": "Diário de São Paulo",
+   "trecho": "",
+   "data": "2026-12-16T15:05-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete do Diário de São Paulo de 16 de dezembro de 2026, o ministro Dias Toffoli negou um pedido para adiar a implementação da reforma tributária. A decisão mantém o cronograma previsto para as mudanças no sistema de tributos nacional.",
+   "pratica": "A decisão sinaliza a manutenção do cronograma oficial, exigindo que empresas, advogados e contadores continuem focados na adaptação às novas regras dentro dos prazos estabelecidos.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham a estrutura dos impostos no Brasil."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5c77cb31703a30b9",
+   "titulo": "Receita explica CNPJ técnico, obrigatório em 2027 para parte dos autônomos",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa2NEU2JSWlRPQUt5Sm83aHR1OFFBVHpxWk91QmhNRGZKa0c2RU44WTc1WC1DaldHd3hJQ2IxZnNPaGV4d0hndGtBZ040RU43TmllNmtENno3d3ZjVTh3a1ZtMnRaNVlUaWl2aU5iUFhoVFVZeFVDMFQ3RDlMTTNqZWJBN0hiZzY5TFBISWhiclc2dDl2S2ZnbTlYRExNbXdNN2hWQ2J0WlI?oc=5",
+   "veiculo": "Paraíba Business",
+   "trecho": "",
+   "data": "2026-12-16T15:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal prestou esclarecimentos sobre o chamado CNPJ técnico, que passará a ser obrigatório no ano de 2027 para uma parcela dos profissionais autônomos. A medida indica novas exigências de formalização e identificação fiscal para esses trabalhadores perante o Fisco.",
+   "pratica": "Na prática, os autônomos atingidos pela exigência deverão se preparar para a adoção do novo registro até 2027, exigindo atenção redobrada de advogados e contadores na adequação cadastral de seus clientes.",
+   "termos": [
+    {
+     "termo": "CNPJ",
+     "explicacao": "Cadastro Nacional da Pessoa Jurídica utilizado para identificar contribuintes e empresas perante a Receita Federal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ccf3559f389d67e2",
+   "titulo": "STF mantém CBS em janeiro; Receita promete isenção de multa no primeiro ano",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyM1BXSDNEdENRRWpOOGxlWWhyaS1DS3d0S2l3dEdKbFFEY05BblhOaWgyUGxxWjkwWGp5WVlFeVZlRm1XbHFWVXdXazM0aTJpZ3FiUlNNQ1FoTjI2T1lPTzVJVjBUd3RX?oc=5",
+   "veiculo": "Agronews",
+   "trecho": "",
+   "data": "2026-12-16T14:59-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal manteve a cobrança da CBS (Contribuição sobre Bens e Serviços) a partir de janeiro. Em resposta, a Receita Federal prometeu conceder isenção de multa durante o primeiro ano de vigência.",
+   "pratica": "Na prática, as empresas devem se preparar para a entrada em vigor da CBS em janeiro, contando com a promessa de dispensa de penalidades no primeiro ano para adequação operacional.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária sobre o consumo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "606f29c4804ef165",
+   "titulo": "Carro PCD em 2027: veja quais impostos terão isenção e os novos limites de preço",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONURLY2JON2JmLVJiWG5DeTJHcXdjTVhvdmNhek9GUGVFVHNfdU56TTZMSnpQdV94ZFB0QXpUek1QM1dRSkpfVlhKZ2pCSVZtRWkycUgyYTR5dnFyYVdkS3pHSzBuZ2RwOHNrSGJHdWEwRDhQbnJRR2M2QTE0bmZhMHJYZ2JfU2lXelBjMmZmTEVxVWFDUG9KbkwtS01taW10WUpLeUdBT0NUdnp2ZkpORWxPOA?oc=5",
+   "veiculo": "Rádio Itatiaia",
+   "trecho": "",
+   "data": "2026-12-16T14:50-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, foram divulgadas informações sobre as regras de isenção de impostos para a aquisição de carros destinados a pessoas com deficiência (PCD) com vigência prevista para 2027. O conteúdo também aborda a definição de novos limites de preço para esses veículos.",
+   "pratica": "Na prática, a notícia serve de alerta para profissionais e contribuintes acompanharem as futuras regras e limites financeiros que impactarão o planejamento na compra de veículos PCD.",
+   "termos": [
+    {
+     "termo": "isenção",
+     "explicacao": "Dispensa legal do pagamento de determinado tributo."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "645d4797375d8b18",
+   "titulo": "Carro para PcD em 2027 terá alíquota zero em até R$ 100 mil do valor",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX3NoUHZickp6OGFhYjFwMVBqVzFoQk84OTBwV29xWFNTTERlRmdlUXlQUkhEVVluNTFxOW1RbUM1aDY0cEFmRlU0dkc5WEQ3ampRdDZ2TVFGY0tnMFNJQ2FMODduZEswXzNpYVV0S0N6dkdRWFI3QU84SDNfdTNYbm1tcWJ4eVcy?oc=5",
+   "veiculo": "A Crítica de Campo Grande",
+   "trecho": "",
+   "data": "2026-12-16T14:44-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do jornal A Crítica de Campo Grande, em 2027 os veículos adquiridos por pessoas com deficiência (PcD) contarão com alíquota zero de tributos para a faixa de valor de até R$ 100 mil. A medida impacta diretamente a carga tributária incidente sobre essas aquisições a partir do ano mencionado.",
+   "pratica": "Na prática, contribuintes PcD e profissionais da área devem se planejar para a isenção tributária parcial até o limite de R$ 100 mil nas compras de automóveis previstas para 2027.",
+   "termos": [
+    {
+     "termo": "alíquota zero",
+     "explicacao": "Percentual de tributo fixado em zero, que desonera a operação da cobrança do imposto."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "818cbef63e91fcae",
+   "titulo": "Toffoli nega adiamento de etapa da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUQ1ajYzN2d1WnZQbS14ZEdNSnJ6bU9CNmdnUnRNb3BwNzVuQlpzOWtpUjlKWlZZTUc2amRJNnpKMU05MEQzcGlZUFlDck9penF3eUpNYWZDLWxYQjVsVnpFc1k2TW9JZnEyazlKM3phN0VrNVNXTEc3aF9aLXVndlpobkZRNUV2aUFqd2Y3S1FVSlFjc2VJQ2V5WGV4c3hNX2REdzUteGI?oc=5",
+   "veiculo": "Jornal Ponta Grossa",
+   "trecho": "",
+   "data": "2026-12-16T14:33-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete do Jornal Ponta Grossa, o ministro Dias Toffoli negou o pedido de adiamento de uma etapa da reforma tributária. A decisão monocrática impacta diretamente o cronograma de implementação das novas regras fiscais no país.",
+   "pratica": "Na prática, as empresas e os profissionais da área devem manter o planejamento atual e não contar com a dilação de prazos para a etapa em questão, exigindo atenção redobrada aos cronogramas de conformidade.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que reestruturam o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "635d99fe5da5962f",
+   "titulo": "Toffoli rejeita pedido para adiar início da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzc4NlpNYW9nQ2dsMFhnWDcxWVA2Y1N6SHI0M1hPX0d6VU1LM2U2eDlENHN0WHBsZTlmLW5VUHhrdlplczZjRXpWbk5YYTZ6OVh4bTZYdVRDaHNSTkphcXNzWVNxOWRxcUVDY2hlVEpTWm9Rb3kwNW1qejdNS2VMelREVDVsdlJaa3FFWW9EbmNCajk2X1Rv?oc=5",
+   "veiculo": "Portal NN1",
+   "trecho": "",
+   "data": "2026-12-16T14:30-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete do Portal NN1 de 16/12/2026, o ministro Toffoli rejeitou um pedido para adiar o início da reforma tributária. A decisão monocrática afeta o cronograma de transição do novo modelo de tributação do consumo no país.",
+   "pratica": "Na prática, as empresas e os profissionais da área devem manter o foco no planejamento e na adaptação às novas regras, pois o calendário oficial de implementação permanece inalterado.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de tributação sobre o consumo no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4e7101eb1b7a8970",
+   "titulo": "OEA e SASSMAQ: o que as certificações mudam para quem embarca no Mercosul",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZWJTZTFuRTdESmZaejBSR3diZkNQVE55LXFqRnZkMmVFWExQa3VIc2xxSlhzN29SSWlBMjJVQkV1aTBOcG8yOHVvX2hGSzYyZTZKX2lTZDVwc1FYeklsN1pEaHFiODhHbjNfd0ZtU2gtR3pZZV9LUkgyaFNYQVJFV2hMNmRTa2RmR3IxM2JPQ2R2UzVLUkpYQU5zdGNoQXFmRzVKNUh0SF9Uai1wYU44QV9nNkFBN1ZPUk0xOHRIRlRyQVVORGJrUXpBUVN0RjNoT2xrcEZTbG55Y0pncnJNcdIB7wFBVV95cUxPaDhWOTFBbncyd0daU3UzbmJkNy05NlNtbXVuSktoMkhrOXF5LU9yZnlsNnhOaDRCRUtKWWR0cVM4QXNzZHBOS1VpRGszZXl1bV9ta3djSFpEVmk5ZWp3bVNYU1hGVDV0U0R6SVg1R25ULU9hemkzT2JZYk5lcDNUY0FzaWx6SjJKSzM0dDEzeUtxTFVHd0lTR3d1MkxBOU9fNTVCN0g2Mm5BRDBCSURSTlZod3dFc0JJX2RIYUhjUkxsM013UVZKMVRrWHZQRWJNd0dzSUZSdDR0U0pBRjhwLUlzY2NfXzVSQklvZjNiTQ?oc=5",
+   "veiculo": "Valor Econômico",
+   "trecho": "",
+   "data": "2026-12-16T14:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Valor Econômico de 16 de dezembro de 2026, as certificações OEA e SASSMAQ trazem mudanças para as empresas que realizam operações de embarque no Mercosul. O debate aborda o impacto dessas exigências e validações no comércio exterior e na conformidade aduaneira e tributária.",
+   "pratica": "Na prática, operadores que buscam otimizar o fluxo de mercadorias no Mercosul devem avaliar como essas certificações influenciam seus processos logísticos e de compliance aduaneiro.",
+   "termos": [
+    {
+     "termo": "OEA",
+     "explicacao": "Certificação de Operador Econômico Autorizado que confere facilidades aduaneiras a empresas consideradas seguras."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e91ddafc801f702e",
+   "titulo": "Governo propõe mudanças nas multas de ICMS e incentivos à regularização tributária",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV1hFV0s4cW1qUzBwMk56c1FzTkZzd1hCRzAxRzNOZDJ1T25GalpOZ3JwWGpXdEdQQzdXeXoxd0lJY3RZWjVVZlUxMm83QjZLYXNudFV1Ump0Q2FGOXh3Wkk2Q1VVNU5wZ3QyY1cwLWFRZUNncjJOTGdVZlFwVXJEU01McTc?oc=5",
+   "veiculo": "Noroeste News",
+   "trecho": "",
+   "data": "2026-12-16T14:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo propôs alterações nas multas relativas ao ICMS e medidas voltadas para incentivar a regularização tributária. A iniciativa aborda pontos sensíveis da relação entre o Fisco e os contribuintes desse imposto estadual.",
+   "pratica": "Na prática, a medida pode abrir novas oportunidades para que empresas e contribuintes regularizem pendências fiscais ligadas ao ICMS sob condições potencialmente mais vantajosas.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência dos Estados e do Distrito Federal."
+    },
+    {
+     "termo": "Regularização tributária",
+     "explicacao": "Processo para que contribuintes acertem suas contas com o Fisco e regularizem débitos em aberto."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "10f6c5d85c37e68b",
+   "titulo": "Entenda o que muda no Simples Nacional com a reforma tributária em 2027",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblBEMFZhcHZBLUJ0dkFyR3BJV2lPM0hKbkxjNFV2U2FObWlNTm5CZkJUX1Nnd3NMQVpwSTVzTnlzc01ZcFZNLWR0UUcyVjlzZS1FSFFHWFRZZDNEa0NaeVFfci1KQUM2SFo5Q0Q3Y2pKS0xVYzlFLU5aVkxOdkQxV2ZJS0llOW5pODJxT2lYaWI5amVTNHpqWTRDWWVPeG1MYUNSb2NETlo5YmpVUWc?oc=5",
+   "veiculo": "Brasil 247",
+   "trecho": "",
+   "data": "2026-12-16T14:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a reforma tributária trará mudanças para o regime do Simples Nacional a partir do ano de 2027. O tema desperta grande interesse de advogados, contadores e empresários que precisam se planejar para o novo cenário normativo.",
+   "pratica": "Na prática, os profissionais da área tributária devem acompanhar as regulamentações e preparar as empresas optantes pelo Simples para as adaptações exigidas pelas novas regras da reforma.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de tributação sobre o consumo no Brasil."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7b178326e44426c8",
+   "titulo": "Reforma tributária: o que muda na sua vida em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUxKYXRtUUR0czk0aUoyTUJPQnBXZU1LcldUR3d2ckg2enpzaVZodE4waUV3X0FUUWNSdktlenJ4bnltaFprc183X1o0a01KWlE1cWYyNDVTcm9ZNWlWeXlTLTBzTTd4bXNkNDZsMzVwUklrRHJpMnZUVHRSVzdEY0ZKOVRXVzJf?oc=5",
+   "veiculo": "iBom",
+   "trecho": "",
+   "data": "2026-12-16T13:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, matéria veiculada pelo iBom discute as mudanças que a reforma tributária trará para a vida dos contribuintes a partir de 2027. O conteúdo baseia-se exclusivamente no título divulgado, apontando a proximidade temporal dos novos impactos normativos.",
+   "pratica": "Na prática, a notícia serve de alerta para advogados, contadores e estudantes acompanharem o cronograma de transição da reforma tributária para o ano de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Alteração profunda no sistema de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4440786eee14f399",
+   "titulo": "Empresário perde imóvel pessoal por dívida da empresa e tenta anular contrato alegando desespero",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd2FHN0x2VFVheFZBaEdvZzFmR1E3VVhuaExvaXVvNG4wYjZkdTI1NktpdFBQWnh3Q1RCNW5QQUprendvSjdRNmEwOTdIcDJ5MjhiOGl1UFh3TXVqeGw2M2NKcEFQREN1bFQ0VEpuT0pvalBWdEpqTllzemphZTZOYVlPUERiVGJZME5HeTAtRGJFckdEY3E3ZzBVZmhOd1BFSTF0eEotTVFyZzNiY3pvWXN6RUdKaGdFc1RMNGNzRWtrbzl1Z3c4VG5HRTUxQk80NkE?oc=5",
+   "veiculo": "Diário de Justiça",
+   "trecho": "",
+   "data": "2026-12-16T13:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um empresário perdeu seu imóvel pessoal devido a uma dívida da empresa e tentou anular o contrato alegando desespero. O caso aborda a responsabilização patrimonial do sócio por obrigações empresariais.",
+   "pratica": "Na prática, ilustra o risco de constrição do patrimônio pessoal de empresários para a quitação de débitos corporativos, exigindo atenção redobrada na gestão de garantias e contratos.",
+   "termos": [
+    {
+     "termo": "Dívida da empresa",
+     "explicacao": "Obrigações financeiras assumidas pela pessoa jurídica que podem, em certas circunstâncias, atingir o patrimônio pessoal dos sócios."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6907ae9a9baa05e0",
+   "titulo": "Concurso Receita Federal: o que estudar para Analista-Tributário?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmVsUXJOVFE4Rm1kRFRSd2tsam9nZ0RTUkhIS0tSRmd2UGJobGhremNkRFNNM0k5bG1VcTdLTzJfbE53NDJKZFlJbXR4R3dOUkt1dFVNY2dKbHo1bXRfZzNnbUZYTlBrZjBCSUhpNVpGcXByWVNZcFFoSGt5S3hvbVRTbTRvelBLc3QzV1Q4R3VMRy1FRFFnUWx2N01hTnQyN0E?oc=5",
+   "veiculo": "Magistrar",
+   "trecho": "",
+   "data": "2026-12-16T13:51-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, foi publicado um guia sobre o que estudar para o cargo de Analista-Tributário no concurso da Receita Federal. O material orienta candidatos sobre os conteúdos necessários para a preparação na área de tributação e finanças públicas.",
+   "pratica": "Ajuda candidatos a direcionarem seus estudos para as exigências do fisco federal.",
+   "termos": [
+    {
+     "termo": "Analista-Tributário",
+     "explicacao": "Cargo da carreira da Receita Federal com atribuições voltadas à administração tributária e aduaneira."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "498c7cae955a378c",
+   "titulo": "Reforma Tributária/ES: Sefaz alerta emissores de NF-e e NFC-e para o preenchimento dos campos de IBS e CBS",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FMWxaemJhaWY4VDlPOVRzcS04TzZ0SDl0RFYxaXVCUkNIcDJtZ2g5UWxpU2tjOXZQblNQOTlOTm5rUy0zUFN3VVBlSTdaOEp0bC1HZW1fWnk?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-16T13:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Sefaz-ES",
+   "resumo": "Segundo a manchete, a Secretaria da Fazenda do Espírito Santo emitiu um alerta para os emissores de Notas Fiscais Eletrônicas e Notas Fiscais de Consumidor Eletrônicas. O aviso refere-se especificamente ao preenchimento dos novos campos referentes aos tributos da Reforma Tributária.",
+   "pratica": "Na prática, os contribuintes e profissionais contábeis do estado precisam redobrar a atenção para adaptar seus sistemas e rotinas de emissão de documentos fiscais às exigências dos novos tributos.",
+   "termos": [
+    {
+     "termo": "NF-e",
+     "explicacao": "Documento digital utilizado para registrar operações de circulação de mercadorias."
+    },
+    {
+     "termo": "IBS e CBS",
+     "explicacao": "Novos tributos introduzidos pela Reforma Tributária incidente sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1f1ba3e62734719d",
+   "titulo": "Toffoli rejeita adiar reforma tributária e mantém cobrança da CBS em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUF82YlpERXE4V1U2S2tnM3V4RFBnUDlhb09Xb1F3enV3Nk9VSHFOclc1bEs3bzNuZm8xZ0RDR0hnb2NtaFR1TDVjQ09BMV90N2NhVGhSc1dCYS1LU24welZsR2JuNkRGNGFGdU9feE9NdWdnR3RIcmJjX2VPVG05YlFCTE94UE9aUUItTHJyZUlNamhCMDZ3dVlLbG9ZQUw5eG1wNjZVUy1DYm40SDloSHlzUG1pTWVjaWlKZW90TEtPNFYzNVJqUw?oc=5",
+   "veiculo": "Goiás 246",
+   "trecho": "",
+   "data": "2026-12-16T13:46-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli rejeitou o pedido de adiamento da reforma tributária. Com isso, fica mantida a previsão de cobrança da CBS a partir do ano de 2027.",
+   "pratica": "Na prática, as empresas e profissionais devem manter o planejamento para a entrada em vigor da nova tributação em 2027, sem expectativa de prorrogação com base nessa decisão.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "35790d83fd8ef84d",
+   "titulo": "LC 239/26 e a compensação tributária: Onde estão as balizas?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTVneFJ2QUx2N3lvdll3Nk9ZSXIzNnhaNjNlS2pQTzJjbWdhQUdxclFwV0xHRnA4T2lYN3BueUNpTGh6em1iWmQyWjRwSTRRRFNLOEtCblJ5YTVkSGhYSjlGMXFxZFhnaEU5MjlMVjJHSGNtLUVGMW9nem5YLTZjQk1sTGwzR3FneFlDRmpLanl6R0VEZnlLNFdmRkZ5ZjA5aWc?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-16T13:45-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do portal Migalhas publicada em 16 de dezembro de 2026, a Lei Complementar 239/26 traz discussões relevantes sobre a compensação tributária. O debate gira em torno da definição das balizas aplicáveis a esse instituto.",
+   "pratica": "Na prática, a nova legislação exige que advogados e contadores acompanhem atentamente as regras e limites estabelecidos para a compensação de tributos.",
+   "termos": [
+    {
+     "termo": "compensação tributária",
+     "explicacao": "Forma de extinção do crédito tributário em que o contribuinte utiliza créditos líquidos e certos contra a Fazenda Pública para quitar tributos devidos."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7182412343634c3f",
+   "titulo": "Toffoli nega liminar para adiar reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWRPOHNGWFhYT1E0Wm1XUEZrSEJwbmVPa2VRSzF2TFNjWElCNEwwZENFYllKQ0RSeFdqRVFub2phSVJhT0V4bko0dHZOb0ZVVkxuUlpZSnNEdndHUDJHQjBlSFZQSnpzOUVUbEFDWXgxX3hnU2JiR1hzUjdrdFFVYTBjRWtuVWlNV3NHS1R6emE2Y3A1N2dxXzhBZ3FvczdhaXY0aDhoTHVnY3M?oc=5",
+   "veiculo": "TV Guararapes",
+   "trecho": "",
+   "data": "2026-12-16T13:44-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete da TV Guararapes publicada em 16 de dezembro de 2026, o ministro Dias Toffoli negou um pedido de liminar que buscava o adiamento da reforma tributária. A decisão afeta o cronograma de implementação das novas regras constitucionais e infraconstitucionais do sistema tributário brasileiro.",
+   "pratica": "Na prática, a manutenção do cronograma reforça que empresas e profissionais devem continuar se preparando para as mudanças trazidas pela reforma tributária, sem expectativa de dilação de prazos por via judicial nesta fase.",
+   "termos": [
+    {
+     "termo": "liminar",
+     "explicacao": "Decisão provisória de urgência concedida por um juiz ou tribunal antes do julgamento final do caso."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3959559c855c0078",
+   "titulo": "Toffoli rejeita pedido de adiamento e mantém reforma tributária para janeiro",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2hySXpJZklMVHEzZ3lqVmpNSmlrRG1YWnFaZ1pCWkFpeDdvX2M4eUpLSHEzblpXak9GaXpoS0NOaHF2SUNyNTBZd0xSemZkNHliSDVzZ3QtOFotMlR6b0FXR2czYkJHcjBuM2ozSmFyZEozbVFqM0ZYNkpJWHZCcE5IV01OZlZzeG5ib0FRRkpFVUNjb0o3THRwT0t6YnFkVy1GM05CX3JZMEhwUVJyQTlHS21INnhFTnFSbjRIdw?oc=5",
+   "veiculo": "CartaCapital",
+   "trecho": "",
+   "data": "2026-12-16T13:36-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli rejeitou um pedido de adiamento e manteve o cronograma da reforma tributária para janeiro. A decisão afeta diretamente a implementação das novas regras tributárias no país.",
+   "pratica": "Na prática, empresas e profissionais devem manter os preparativos para a entrada em vigor da reforma tributária em janeiro, pois o calendário oficial foi mantido pelo Supremo Tribunal Federal.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de tributação sobre consumo e renda no Brasil."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a00d6de7d7d36236",
+   "titulo": "Toffoli mantêm início de cobrança de novos tributos da reforma tributária para janeiro de 2027, rejeitando pedidos de adiamento de entidades do setor.",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHdSdjZGTWgxM21nUEl6SnZTYVgxSGVfdkpGZmUtS2dDdTNLSm5FVTVDU3Iwc1BfY0YwWlRabmNoa2tBVHhBZGp4SW5SR0dfODFfWm9XcnBqR1NFSWRVNFlRZGR0bnhTTlotSUEyWlVYMmdOSE9BUmhub3hISlIwWUI5ckV1SmxSNkw4R2dGcXhRYWFjTnBLNzRvMGw2a1k1ZHdKY1RoZWFIUFoyT0JSb1BoMnNCNmFzcDByamJOM20wSl94bGhYV1oydS1hOTh6QjZuZFJweGh4ZXJLRHB5WTVocHhHQkx2R2Yxb2gweVRDSlZsYUREVU9xblJpX2hBbUlrZnRnTXpNVUU?oc=5",
+   "veiculo": "Repórter Maceió",
+   "trecho": "",
+   "data": "2026-12-16T13:17-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli manteve para janeiro de 2027 o início da cobrança dos novos tributos previstos na reforma tributária. A decisão rejeitou os pedidos de adiamento protocolados por entidades do setor.",
+   "pratica": "Na prática, as empresas e profissionais devem manter o cronograma de adaptação interna e compliance para a chegada dos novos tributos, pois o calendário oficial permanece inalterado.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que mudam o sistema de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "novos tributos",
+     "explicacao": "Tributos instituídos pelas novas regras da reforma tributária com início de cobrança programado."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "29374bd918bf6a87",
+   "titulo": "Efeitos e limites da inscrição da pessoa física no CNPJ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUlTaUsyd2FaQmxCSml4dDBXV0JYVUc3c3N2NG9FalVuSWo5d2hSdkJDUEZ2NE55aVRZZ0pzREl5NV84M29RLVRtVEpEMF92ZWNJdWVXQndvSUpxcU5wZ2xWNGo4OTNTZDh3T1I4aXFLNVB2dVBzdDVTNEdaajJlbzJEbFByOTI1OEFFNi1aNUo5NjFYMEhlajFkYnF0Zw?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-16T13:16-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete do portal Migalhas, foram discutidos os efeitos e os limites decorrentes da inscrição da pessoa física no Cadastro Nacional da Pessoa Jurídica (CNPJ). O debate aborda questões práticas e jurídicas ligadas a essa vinculação cadastral.",
+   "pratica": "Na prática, a discussão alerta profissionais sobre os cuidados necessários na utilização e nos reflexos tributários decorrentes da inscrição de pessoas físicas no CNPJ.",
+   "termos": [
+    {
+     "termo": "CNPJ",
+     "explicacao": "Cadastro Nacional da Pessoa Jurídica administrado pela Receita Federal."
+    },
+    {
+     "termo": "Pessoa física",
+     "explicacao": "Indivíduo sujeito a direitos e obrigações, distinto da pessoa jurídica."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b8f795374c67066d",
+   "titulo": "Toffoli nega pedido para adiar cobrança de novos tributos da reforma tributária em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd21mVUpiOWU0UnVwN3ZvaUp0UUZRaDBUNVA0akluZ0NiZDVvdjc3a3p3VURTU01qZ3BkQktMNXV0U2dUMVZBY1ZSd0pXbTY4bEdKM3BwZ0ZPSDI3b0NuT09FZ193ODkzNUNOQ3BMN21nMVBxVS0xRmk3Sllqc1lJTlFvQ1R2WkJxVzZZNXlYb2puR0djaEk5dnFzUnNTS1lCZjFKSUozUG5oLWpMa1kxeHE1UkdocHd6WjdJYm9yb3pEelQxRi1VX3RmdGNCZ3llRjlvRGxOWXQ0THZNREpTNFR1TkI?oc=5",
+   "veiculo": "Tribuna do Sertão",
+   "trecho": "",
+   "data": "2026-12-16T13:14-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli negou um pedido para adiar a cobrança dos novos tributos previstos pela reforma tributária para o ano de 2027. Com essa negativa, mantém-se, pelo menos por ora, o cronograma original de implementação das novas exações fiscais.",
+   "pratica": "Na prática, as empresas e os profissionais da área devem manter o planejamento estratégico focado na adaptação às novas regras e obrigações fiscais com vigência prevista para 2027, sem contar com uma dilação de prazo por via judicial com base nesse pedido.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3ffe04389aaa7205",
+   "titulo": "Reforma tributária: STF mantém início da CBS em janeiro; veja o que muda para as empresas",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLXFyYmpQTGJfLTVsa0JOSG10RHYyclc5aTlhcnF0VWZTTm1KYzE3QXhwTURtUUVOMFA2Ri0yeDFwYk44RDNWMDUtSjhBYXlqWDZlV3JYeG1GYmFreFh4cnFXeWQyTnlTSmd1X25iOXA1RmJ4YTZyaEFicjJpNlZUdEtENWxTbEttNV9XcjhsQ002WVJZM0dZ?oc=5",
+   "veiculo": "Economic News Brasil",
+   "trecho": "",
+   "data": "2026-12-16T13:08-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal manteve o início da cobrança da CBS para o mês de janeiro. A decisão impacta diretamente o calendário de implementação das novas regras tributárias para as empresas.",
+   "pratica": "Na prática, as empresas devem manter os preparativos e a adaptação de seus sistemas para cumprir a exigência da CBS a partir de janeiro, conforme a manutenção do cronograma pelo STF.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0d1e0f0a55095531",
+   "titulo": "Toffoli nega adiamento da reforma tributária e mantém início da CBS…",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUpPeFdXelJTTC02TDNCejhyVG5jWTIwTzhTU1M0ZEdZOFdRb0p5cXlKaGF3b3RoNC1vcjFpYUVScmNUQTJRTVJrckN6LU5ad245WVQyRXlKbGRoU0VybkdoVVNxbEdBMGlxSkhzWmdRVlZHa053LTJYdTlrYVdUVFpMZGJyb1dudDZoRW45TDRibHdTN1JNQ3N1MWliSHE5UWNOb1h3?oc=5",
+   "veiculo": "Gazeta News Guarulhos",
+   "trecho": "",
+   "data": "2026-12-16T13:03-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli negou o pedido de adiamento da reforma tributária. Com isso, a decisão mantém o cronograma previsto para o início da cobrança da nova contribuição.",
+   "pratica": "Na prática, as empresas e profissionais devem manter a preparação e o cumprimento dos prazos para a adaptação ao novo tributo, sem expectativa de prorrogação com base nessa decisão.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela reforma tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "43cd17ea5a7811d9",
+   "titulo": "Ministro do Supremo Dias Toffoli nega liminar para adiar a implementação da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcnZQeGFLYU1MSFhiWmZmSnRrVDBpRjFWbXdJZjZUMnN5TXNnQjZtZVdYQldNaHhzek9mYUNZam9VTHp5UndhMUhMU29qdldUS2lySmtrY2pFRTU0WHVPMGE0OURIRXJzaDZFckpfM3h4Z09Kd2FHVlNTWEdSeXRmVE9Da29hbC1tSlJkT3YyemtBZk9oS2VVLXMxdnd1MkZPaVZFUjlreFgydFVGMWJCaFcwaGhudzRzV1hV0gHAAUFVX3lxTFA4RXh2My0xeXpTcENZZXhJUjdNNDdWY3RwdEtGdG5iOXFyYWw2VVk3YVFRYnc3by1yb0pQMzh6U2tKaHpVWVBjNDQ5V2tkU1prZngyeDVXUlhaYVVaYW12b2Zwa0QzNkluNVltMDNaYmlaZFpEQVRGNWJjLUlfNTVRSDd0bWl1anMyYlFJNVAxYmNKNDZpSVdFTC10VC1JOTdYdmJHODIzYlhVMW14OXRtb25Ea1lMV1hKSThDbUdQNg?oc=5",
+   "veiculo": "Jornal O Sul",
+   "trecho": "",
+   "data": "2026-12-16T13:00-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli, do Supremo Tribunal Federal, negou um pedido de liminar que buscava adiar a implementação da reforma tributária. A decisão monocrática mantém o cronograma previsto para a execução das mudanças no sistema de tributos do país.",
+   "pratica": "Na prática, as empresas e profissionais devem manter os preparativos e o cumprimento dos prazos estabelecidos, pois o cronograma da reforma tributária segue em vigor sem alterações por ordem judicial.",
+   "termos": [
+    {
+     "termo": "liminar",
+     "explicacao": "Decisão provisória de urgência emitida por um juiz ou tribunal antes do julgamento final do caso."
+    },
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ef015e7296f5b8e2",
+   "titulo": "CBS e IBS terão novos prazos de pagamento em 2027; veja o que muda",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTy1TejdVNmdoOEdYZVpNVWVncWtjcXVrTGtjZjhLUkRsVXNKTXVQbDZVUHVvaDdvUlVIb1gteU5sbHFkLUtWTVVJRVcyS3hVZ1o5M0ZRTjRqSUQ1QlBWa2FJQ1Zielgzbk9RUDk2WXNud0hhUWhoMU5pNFBZN2ltTEpQal9abWk2VjJOM0o2aTJRT24tWXFBenR1bG94WUdwVDNrM2l6XzBwNElibE1LVkVYWTA0M2w5ajhwbVJzejZoSF9QMHRSQlUyaVlYc1dlYUk4TGZabEZTV2_SAeoBQVVfeXFMUFo0SEZPaFNJU1l0b1VMb1FRWFNzMk8wMkhKMFoyblVWTnFWVGp6Mzg1dGlSdzVFM1lTSnowbmw5TXFxRWxPa1lhTGYtUy0tVm9MWVU1QWpQTGhYajRmNXAwSHA0NkxUR2U1U3VpYVJ2VDNiVlFiX0xBRkl6U1JHTmRnSndlWWVwN0U5VWpoNHg3M3p3N1hZZkRqZ1JnWE1JOFc5bmNQLS1xTE02eVFYYmJKUVBmRHhGV0ktMTB5RU5WUjhUblVSMzJFaHB2UE9UNWNReVEwempjU0dkTFZCNENBc3ZsOGJrVXBn?oc=5",
+   "veiculo": "Pequenas Empresas & Grandes Negócios",
+   "trecho": "",
+   "data": "2026-12-16T12:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Pequenas Empresas & Grandes Negócios de 16 de dezembro de 2026, a CBS e o IBS terão novos prazos de pagamento a partir de 2027. A publicação indica que haverá mudanças nas datas de recolhimento desses novos tributos criados pela reforma tributária.",
+   "pratica": "Na prática, advogados, contadores e empresas devem se atentar ao novo cronograma de recolhimento para evitar atrasos e adaptar seus fluxos de caixa e rotinas de compliance fiscal.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, tributo federal planejado na reforma tributária."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços, tributo subnacional (estados e municípios) da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "34c85bb983ba87e9",
+   "titulo": "Concurso Receita Federal: o que estudar para Auditor-Fiscal?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOW15elA4RXcxdlNVbDR4VkFPQ2JWTW55SmFpSVlFMkhaakNlMG1OeWRFV1FMOGZWaE9xSVJLYXl4bHc2OGwtd3VTaWNJNWxCekdmcF9EdkI3QmxKWVZmeU1sYTc4MFJjZVpjMEo2eklLRFZMdEFnbk5pRXdmQzdGZjBjellWN2FuRnF3bEZDUklRMXktYUY2UnZiNA?oc=5",
+   "veiculo": "Magistrar",
+   "trecho": "",
+   "data": "2026-12-16T12:34-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, foi publicado um guia sobre o que estudar para o concurso de Auditor-Fiscal da Receita Federal. A publicação orienta candidatos interessados na carreira do Fisco federal.",
+   "pratica": "Na prática, a notícia serve de orientação para profissionais e estudantes que se preparam para o próximo concurso da Receita Federal.",
+   "termos": [
+    {
+     "termo": "Auditor-Fiscal",
+     "explicacao": "Cargo da carreira da Receita Federal responsável pela fiscalização e arrecadação de tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ec384c9e444b8a97",
+   "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc29jS3ZTelo0b1Y2bHRzcjVjb2JtNmZUNmhuUXBvMHlBanQwcTVPVkNUTHFSLWJvUWFkMi1pbkFDWm9TM0hMSW5pSUZaeXNETkNkZEYxV0RQSlg2ckxlMEk2aUxVMXN3WUMycjZ5Ymt3cm1nZTNveUJ2TVZDOVNGc2kwZnNMX080elI5T2ZHRWVxNjR1M2k4MVBxdGRlc3JKOW56SWJmdXdLUTZuZTA3bmpCMVFqaGFyNHhR?oc=5",
+   "veiculo": "A Gazeta do Acre",
+   "trecho": "",
+   "data": "2026-12-16T12:34-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do veículo A Gazeta do Acre, foram atualizadas as regras aplicáveis ao Simples Nacional no contexto da Reforma Tributária. A notícia destaca a necessidade de compreender as novas diretrizes voltadas a esse regime de tributação simplificada.",
+   "pratica": "Na prática, contadores e advogados devem ficar atentos às novas exigências e impactos da Reforma Tributária sobre as empresas optantes pelo Simples Nacional.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações legislativas promovidas para modificar o sistema de arrecadação de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "21d3001300a4c0d9",
    "titulo": "Lei de SC mantém até 2031 redução de ICMS na cesta básica e carga de 3,2% para bares e restaurantes",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUJqbERmYTdQQTM1enI4SWJHQjdnQWtIZkZ1eno1LTdDMlF6VzM4TWIwbTBSeVEzcjdjNWVoaU1zTmVDUVpPeE5vN1NiVnQxNWNNYUt0ZWVLWWdyRHI2THZTVHc3NUx6WHljbDJLMkJ6TG5RUHYweHJLNkJzVGppUHhvaU4tSjlmcE9xYU96OEl4enZUZGdMSDVYQ3pscTFSUU42X3dRTVJBZVFwMnNhYl9FZFI?oc=5",
@@ -36770,7 +37566,7 @@
   "2026-12-12": "Nesta edição, destacam-se três importantes movimentações no cenário tributário e fiscal. Primeiramente, o avanço da regulamentação da reforma tributária trouxe a definição da comissão do Senado pela alíquota de 10,5% para a CBS, alteração que impacta o consumo e projeta reflexos inflacionários. Em segundo lugar, a Receita Federal passou a aplicar a retenção de 10% do Imposto de Renda sobre lucros distribuídos de empresas do Simples Nacional, gerando questionamentos sobre a isenção da Lei Complementar nº 123 e incertezas para os contribuintes. Por fim, no âmbito normativo federal, o Congresso promulgou uma emenda constitucional voltada ao ajuste fiscal, instituindo gatilhos para cortes de gastos públicos com impacto direto na gestão das finanças federais.",
   "2026-12-13": "Nesta edição, destacam-se os impactos da Reforma Tributária, com destaque para a inclusão da água mineral na regra geral de tributação e a fixação de sua alíquota em 10,5%, o que gerou reação política com anúncio de projeto para tentar reverter a medida e debates sobre o encarecimento do produto. Outro ponto central envolve as movimentações jurídicas no Supremo Tribunal Federal, onde o setor de serviços acionou a Corte para adiar a cobrança da CBS, refletindo a grande preocupação dos contribuintes com o cronograma de implementação das novas exações federais. Por fim, registra-se a discussão sobre a escassez de profissionais da contabilidade no mercado para suprir as exigências do novo sistema.",
   "2026-12-15": "Nesta edição, destacam-se as movimentações em torno da regulamentação da Reforma Tributária, com ênfase na prorrogação do IPI sobre bens sujeitos ao Imposto Seletivo até a cobrança do novo tributo, e na autorização da Receita Federal para utilizar créditos de PIS/Pasep e Cofins na compensação de débitos da CBS. Esses assuntos importam porque marcam a transição operacional e normativa dos tributos sobre o consumo no país. Outro ponto relevante envolve a unificação das regras de dezoito documentos fiscais pela Receita Federal, medida que impacta diretamente a conformidade e as obrigações acessórias das empresas.",
-  "2026-12-16": "No boletim de hoje, destacam-se três importantes movimentações no cenário tributário. Inicialmente, a Receita Federal regulamentou o uso de créditos de PIS e Cofins para abater a CBS, conectando a transição entre os tributos atuais e o novo modelo da Reforma Tributária, cuja regulamentação e debates seguem intensos na Câmara dos Deputados, incluindo discussões sobre o cronograma e o Imposto Seletivo. No âmbito jurisprudencial, o STJ definiu que a alíquota zero de PIS e Cofins alcança o óleo de soja utilizado na fabricação de biodiesel, impactando diretamente o setor sucroenergético e de biocombustíveis. Por fim, no tocante aos impostos federais, a Corte também admitiu a dedução da remuneração variável de administradores na apuração do IRPJ."
+  "2026-12-16": "Nesta edição, destacam-se as decisões do Supremo Tribunal Federal, capitaneadas pelo ministro Dias Toffoli, que negaram pedidos de adiamento e mantiveram inalterado o cronograma da reforma tributária, preservando o início da cobrança da CBS e dos novos tributos a partir de janeiro. O tema é central porque impacta diretamente as empresas, o calendário de transição do sistema de tributos e as obrigações acessórias, como o preenchimento de campos de IBS e CBS em notas fiscais. Além disso, ganha relevância a sanção da lei que institui a Cide-Digital para big techs, criando uma contribuição específica voltada para grandes empresas de tecnologia no panorama fiscal brasileiro."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -37603,9 +38399,17 @@
   "Remuneração variável": "Pagamentos atrelados ao atingimento de metas ou desempenho, comuns a executivos e administradores.",
   "Alíquota zero": "Configuração em que o fato gerador do tributo ocorre, mas a carga tributária aplicável é de 0%.",
   "Dívida Ativa": "Conjunto de créditos da Fazenda Pública que foram formalizados e aguardam cobrança judicial ou administrativa.",
-  "DET": "Domicílio Eletrônico Trabalhista, ferramenta digital utilizada para a comunicação oficial de atos e notificações aos empregadores."
+  "DET": "Domicílio Eletrônico Trabalhista, ferramenta digital utilizada para a comunicação oficial de atos e notificações aos empregadores.",
+  "Pró-labore": "Remuneração paga aos sócios ou diretores pelo trabalho prestado à empresa.",
+  "PGDAS-D": "Programa Gerador do Documento de Arrecadação do Simples Nacional.",
+  "Cashback da CBS": "Mecanismo de devolução parcial da Contribuição sobre Bens e Serviços instituído no contexto da Reforma Tributária.",
+  "Cronograma": "Calendário que define as datas e prazos para a entrada em vigor das novas regras tributárias.",
+  "alíquota zero": "Percentual de tributo fixado em zero, que desonera a operação da cobrança do imposto.",
+  "OEA": "Certificação de Operador Econômico Autorizado que confere facilidades aduaneiras a empresas consideradas seguras.",
+  "Regularização tributária": "Processo para que contribuintes acertem suas contas com o Fisco e regularizem débitos em aberto.",
+  "Dívida da empresa": "Obrigações financeiras assumidas pela pessoa jurídica que podem, em certas circunstâncias, atingir o patrimônio pessoal dos sócios."
  },
- "atualizado_em": "2026-12-16T01:04-03:00",
+ "atualizado_em": "2026-12-16T16:17-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
