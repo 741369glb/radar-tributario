@@ -1,6 +1,570 @@
 {
  "itens": [
   {
+   "id": "21d3001300a4c0d9",
+   "titulo": "Lei de SC mantém até 2031 redução de ICMS na cesta básica e carga de 3,2% para bares e restaurantes",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUJqbERmYTdQQTM1enI4SWJHQjdnQWtIZkZ1eno1LTdDMlF6VzM4TWIwbTBSeVEzcjdjNWVoaU1zTmVDUVpPeE5vN1NiVnQxNWNNYUt0ZWVLWWdyRHI2THZTVHc3NUx6WHljbDJLMkJ6TG5RUHYweHJLNkJzVGppUHhvaU4tSjlmcE9xYU96OEl4enZUZGdMSDVYQ3pscTFSUU42X3dRTVJBZVFwMnNhYl9FZFI?oc=5",
+   "veiculo": "atlaspublico.com.br",
+   "trecho": "",
+   "data": "2026-12-16T00:00-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Santa Catarina",
+   "resumo": "Segundo a manchete, uma lei do estado de Santa Catarina prorrogou até 2031 a redução de ICMS aplicável à cesta básica. A norma também manteve a carga tributária de 3,2% destinada a bares e restaurantes.",
+   "pratica": "Na prática, a medida garante previsibilidade fiscal e manutenção de benefícios para o setor de alimentação e para a comercialização de itens essenciais no estado até o final da década.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação."
+    },
+    {
+     "termo": "Carga tributária",
+     "explicacao": "Percentual efetivo de imposto incidente sobre as operações do setor."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bea2bc4ce596073b",
+   "titulo": "Câmara aprova incentivos para compra de recicláveis e para setores como cultura, saúde e transporte aéreo",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb25YQW1fc0hPX0NXeUdud0tNbEVXb0pNSVE1Z2dJQ05GWDJ4MnpfMVpyNnZSSjA3ek5QNEE4QW1CTHItMkc5SW1tdUJEOEcyeTliSS12cnVKMm93aFZxM0plVmFsTDdGRmJNQWR6Sk5SWk84WHJiS0llX2N2MkViXzVmMWYtV25FbnhQcE44RlY5MkMxOE9qLW5yMVRhdGhqRHo3alBTd2J3eXU2aU1TT0NGazdqeHA2c3F5eGRyQi1mOVZfYXVwRERKV0NELXNBTmlIdUZHVXFLSGtD?oc=5",
+   "veiculo": "Coluna do Meio",
+   "trecho": "",
+   "data": "2026-12-15T22:38-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a Câmara aprovou novos incentivos voltados para a compra de recicláveis e para setores estratégicos, incluindo cultura, saúde e transporte aéreo. A medida introduz benefícios fiscais e econômicos para as áreas contempladas.",
+   "pratica": "Na prática, a decisão legislativa abre perspectivas de desoneração e planejamento para empresas e contribuintes que atuam nos setores beneficiados e no ramo de reciclagem, aguardando os desdobramentos da tramitação para aplicação.",
+   "termos": [
+    {
+     "termo": "Incentivos",
+     "explicacao": "Medidas de benefício fiscal ou financeiro destinadas a estimular setores econômicos específicos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a93d760e0b05b790",
+   "titulo": "Ceará aprova PEC da Reforma Tributária e garante fatia às cidades",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSlB0b2Jwcm1TSU05MmNrRXk1bFo4ellZOGhHSm4xM1NPcHFWd1VmYnVwZ2I2LUhHYWl5aDZrNEwzTzdDa2hmT1NsUEtlWGdLWXkzWlRHNHA4SFMyWV9wUGtuWnAycEVVdjJ4Uk9JV2dYZ0w4dXZxRGxySktFSWZYVUtfVFZ6LTZkb3F2NFlwVHZoa0pyYmhPU256VDU3cDVBUkw4eURSUdIBrAFBVV95cUxNSHZoRXptTk5fcHdBWUY2NDgzQmdlcFlrc1MxaGtZUDY1c3NvTmJJZmQ3ay1GNngyYU5vRW8wTXpnMFl6NkFBZlg5Z1lIVWROMDZCZkhhcGlNdGpkeWdYaXFWSUV3TlBMVWVKcDZNLVpTSk5KaXVRbENCc0xSbVczQUp0a1lYUFRNU01KeVBtalFfbV8wSlFYTjRsRkstWGphQV92OHB1cHljalVV?oc=5",
+   "veiculo": "O Cafezinho",
+   "trecho": "",
+   "data": "2026-12-15T22:18-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Assembleia Legislativa do Ceará",
+   "resumo": "Segundo a manchete, o Ceará aprovou a PEC da Reforma Tributária. A medida garante a participação dos municípios na fatia dos recursos arrecadados.",
+   "pratica": "Na prática, a decisão assegura previsibilidade e segurança jurídica para a repartição das receitas tributárias entre o estado e as cidades cearenses no novo contexto da reforma.",
+   "termos": [
+    {
+     "termo": "PEC",
+     "explicacao": "Proposta de Emenda à Constituição utilizada para alterar o texto constitucional."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças estruturais nas regras de tributação do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "772566921c5e5f09",
+   "titulo": "Receita Federal regulamenta uso de créditos de PIS e Cofins para abater a CBS",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMjRvU0p4T2lmOURsYWdZQUI5VFItaENYMjVpaVE5aFF2RERscThrNkZsRXBqRGZaeWdnZ3lIRGxzbU5oaXFzTnd1YklHdk9oMEFROWxHRlkyZG1zQjhlQ0xYQnVkb084bnV1UVdHMWQtVFlUeEhidVdSa002MnJhTHgwSU9uLTVUR3lZTHAtWlQ1YmRiT0xjV1pvR1RNVkREa1VvTnNtM1k1YmlKWU1UNWZvd0I1QQ?oc=5",
+   "veiculo": "DComercio",
+   "trecho": "",
+   "data": "2026-12-15T20:15-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal regulamentou o uso de créditos de PIS e Cofins para abater a CBS. A medida conecta a transição entre os tributos atuais e o novo modelo da Reforma Tributária.",
+   "pratica": "Na prática, a regulamentação orienta advogados e contadores sobre os procedimentos para aproveitamento desses créditos na apuração da nova contribuição.",
+   "termos": [
+    {
+     "termo": "PIS e Cofins",
+     "explicacao": "Contribuições federais atualmente incidentes sobre a receita das empresas."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada no contexto da Reforma Tributária."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c8a352dd22cf371b",
+   "titulo": "Início da reforma tributária pode ficar para abril de 2027",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1BHT2xjcFZFQ3N3N0YyQ3FSVGxkMjAwQlktLUQ2MzA0ZlFNWEY5QnQ0TW80bkpMZGZFV002amowZTd0U3lTYlBFQXB0eVJyR3I2UWIwa0VtR2FwOE9QU29xamxJLWRRVkl3bnVILXNQblFPV0w0UmJWdkZHYkpjSHdyUVpSYnVPWXRqUmVzNVZEbFVDZTE2eUVxTXdqWGNhQ1FoNQ?oc=5",
+   "veiculo": "Poder360",
+   "trecho": "",
+   "data": "2026-12-15T19:39-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do Poder360, o início da reforma tributária pode vir a ficar para abril de 2027. A informação aponta para uma possível alteração no cronograma de implementação das novas regras tributárias previstas.",
+   "pratica": "Na prática, a eventual mudança no cronograma exige que empresas e profissionais redobrem a atenção no planejamento e no monitoramento do calendário oficial para a transição dos tributos.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Alteração estrutural nas regras de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1c45892eef6e897f",
+   "titulo": "Câmara dos Deputados debate a regulamentação da reforma tributária nesta quarta",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVEtdXlvcEszUV91b2tWMmg4TVc3a1RRV1o2ZkpwdHJZVlNQcW5LWVFTVHdiMTBZR1hkSklMZVVYMk9kNGJXMC1GZjhwT0dqYXRqYUJ1ajlrUlFQSnpiclltTGpMbDNFbEpLNm5Ha2Q2NllHckdQUEVPQXdHbkJvSHI2ZXlVaDZJSWthVjlLN2hhdzdwOV9qSXptb29GWG5TT3o5V3lvbDZnSkdfcHQxYUpMbGg0OG5PWWVxTDNUUFc?oc=5",
+   "veiculo": "Diário Goianiense",
+   "trecho": "",
+   "data": "2026-12-15T19:34-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a Câmara dos Deputados debate nesta quarta-feira a regulamentação da reforma tributária. A discussão legislativa é o passo essencial para definir como as novas regras do sistema de tributos serão aplicadas no país.",
+   "pratica": "Na prática, acompanhar esses debates é fundamental para que empresas e profissionais antecipem as diretrizes que vão moldar o novo cenário tributário brasileiro.",
+   "termos": [
+    {
+     "termo": "Regulamentação da reforma tributária",
+     "explicacao": "Processo de edição de leis complementares e normas para detalhar a aplicação da nova estrutura de tributos aprovada."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a7099c6c48a08563",
+   "titulo": "Cashback da Reforma Tributária: famílias goianas poderão ter descontos nas contas de água, luz e telefone em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeFNIQm53RU1tcGxGM2xmVGpFT3ZEM0FsRi01WnJUeDlhcmZ2Z21VYlZHWnd3OHZCaVJfd05UcHpYbEZmX1N2T283VzVsUHNOVUk2S2g0Zi1SejZoaWxNeG9BRXF0UnNDa2hFTTVPbE5TdzIxOVlkYnZxdFhYTXBYUTZTVkEwU0MwQjA3Z1hTbVBtQUxXRGVfRjZVaUgxQy1CWXZvOTdzQ253MjhwWWxzUzMyRkFLcTlrQzVQc3RBaDJPdWpueGNlblBBcDNTb184eTVrNFltX01UUnBOMGZLSlB4SERCcHVvTWFXT2NQdC1hak9EXzFvY1Rncw?oc=5",
+   "veiculo": "Jornal Opção",
+   "trecho": "",
+   "data": "2026-12-15T19:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o mecanismo de cashback da Reforma Tributária permitirá que famílias goianas tenham descontos nas contas de água, luz e telefone em 2027. A medida integra as inovações previstas na nova arquitetura tributária do país voltadas para a devolução de tributos.",
+   "pratica": "Na prática, a novidade sinaliza a futura implementação operacional dos mecanismos de devolução de impostos ao consumidor final previstos na Reforma Tributária, exigindo acompanhamento por parte dos profissionais da área.",
+   "termos": [
+    {
+     "termo": "Cashback",
+     "explicacao": "Mecanismo de devolução de parte do valor pago em tributos aos consumidores."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3201d3db35b56d78",
+   "titulo": "Câmara debate CBS e Imposto Seletivo nesta quarta",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN3NkeHZIVlJrZmpMdFRvNTJfcU5XX2NvbWQ5NzBtd2tZeWdVbGxDeHY5UTNXa0FyQmhubEFXSS1KRWtmbmFuUVRuRklDY2NOZUV4V1IweVd4OFk3UmVSZnEyTkk4b1RRZUp3REhxcHQtY1oxOHlSQXJ2V0tkN2ZFWER1d2FtN3ZjZlR5aS1udFVXbEVkblRSSFJKQlBlb0NPQWlj?oc=5",
+   "veiculo": "Jornal Ponta Grossa",
+   "trecho": "",
+   "data": "2026-12-15T19:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a Câmara dos Deputados debate nesta quarta-feira a instituição da CBS e do Imposto Seletivo. A discussão legislativa envolve importantes pilares da nova arquitetura tributária em tramitação no país.",
+   "pratica": "Acompanhar os debates no Congresso é essencial para que advogados e contadores antecipem as regras operacionais da nova tributação para as empresas.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista no contexto da reforma tributária sobre o consumo."
+    },
+    {
+     "termo": "Imposto Seletivo",
+     "explicacao": "Tributo extrafiscal destinado a desestimular o consumo de produtos prejudiciais à saúde ou ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fcc92d9f8b13bcaf",
+   "titulo": "STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY1NUNHlfWmRBUERicElhcmdsSVRfNEU3UWhyVlRSUXlmUTRQWFo1aDROdlFhQ3A1dVhlSm5aRk5BZDkxbFFFYm9rQjJxZXlzZkcyU2ZoUDY3cXVBUERhejlERFlERHkzMm5XTXpHbGFkeGRkVHBLbFJNRDZNQ1JmcDZZWHlyN2JiU3BTbFA5bTZWZHBrdVRmLXF3UENEOXg4WFBOQ3FvNFU4SWtXT2lsVnlOWXhfaDAxeDVPeHVUcWpoc1BJWnNidGNTb0ZJdnR1ZjhwLVBYSVo5dTA?oc=5",
+   "veiculo": "Grupo Portal de Notícias",
+   "trecho": "",
+   "data": "2026-12-15T19:31-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça sediará em março o lançamento da obra Código Tributário Nacional Comentado em sua Moldura Constitucional. O evento destaca a discussão acadêmica e doutrinária sobre a aplicação das normas tributárias à luz da Constituição Federal.",
+   "pratica": "Na prática, o lançamento de obras especializadas serve como referência doutrinária para fundamentar teses jurídicas e peças processuais de advogados e contadores.",
+   "termos": [
+    {
+     "termo": "Código Tributário Nacional",
+     "explicacao": "Lei nacional que rege o sistema tributário brasileiro e as normas gerais de direito tributário."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6e66bf646bca2786",
+   "titulo": "Minuto Tributário – Semana 02 A 06 De Novembro De 2026",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXloSURISU5lNllNcFFyYjdLM2taWEJJWGJiZEQwaHp3cllEMDgyUTlrUEdhSWpTT01lY2t6Yzd6YlpzamRQbVFzWFRJaEZaY3hBQ3V1bm5ZS0JDaG5Kd0JoQzg2clVqVkFVQ2xZNWdOT3l6R0FJYUpUM0ZEUHVEX3NpLV9hRExQa2NUaEVtekdUdldldFVLUmFDM3NCQkFVWkU1akdVenEwUQ?oc=5",
+   "veiculo": "Legal 500",
+   "trecho": "",
+   "data": "2026-12-15T19:29-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Legal 500, o Minuto Tributário traz um panorama dos principais acontecimentos fiscais ocorridos na primeira semana de novembro de 2026. A publicação resume os debates e notícias de interesse para a comunidade jurídica e contábil do período.",
+   "pratica": "Serve como revisão rápida para advogados e contadores acompanharem as novidades fiscais daquela semana de novembro de 2026.",
+   "termos": [],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "78a5f7fc1435452c",
+   "titulo": "Comissão de Finanças e Tributação debate a reforma tributária nesta quarta-feira",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa0M3YlVHVGJRZ25UVVo2TFdNX0ZuSjFvQ3V0dzhoM2xfN1BNaGNwc1duMm1ZVnFoMGRCUnB3NlhZb1RhZ24yUkxmaGdMeXlOanJYRmtKUjVHa1l0OXBMU3diQzcwY3Zwa1h6cGJUcFpKeWpYSlJWeldCYzJWRG5wSmtwSVJZZ0Nudkxjb0o0bGYtQUNidWdCdXh4Skd5dldBRUVrNVpIakFHT0J1ci1XZjJ6VUtKd0ZQ?oc=5",
+   "veiculo": "conexaoes.com.br",
+   "trecho": "",
+   "data": "2026-12-15T19:28-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Comissão de Finanças e Tributação",
+   "resumo": "Segundo a manchete, a Comissão de Finanças e Tributação realiza um debate nesta quarta-feira sobre a reforma tributária. O evento reúne autoridades e especialistas para discutir os rumos e os impactos das mudanças no sistema tributário nacional.",
+   "pratica": "Fique atento aos debates legislativos, pois eles antecipam tendências e possíveis alterações nas regras fiscais que afetarão o planejamento tributário das empresas.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações legislativas destinadas a modificar o sistema de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d995b2b3fae33260",
+   "titulo": "Flamengo perde no STJ disputa sobre imposto ligada à volta de Gerson ao clube",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeW9NeTJHd29GMnUycVZFcU45a1UySGV5QVVtVHljWVV5WlU5VUdnZXVoQThVQzQ3TDJfdENIYnRsTDZpN2tsZHBGUmJXUEZZVUVkZndzdVM0OWtxV1VBU2pkZDJ1Zm1YNjRjd0JNNFNBNkNyYzFZeEFhbDFTSXoyT3M3bEpOMU9MZWxXSlpuUk1icUx1QWNyNzlJQm5kWFVFY3RKM2czY2d1MnMw?oc=5",
+   "veiculo": "Netfla",
+   "trecho": "",
+   "data": "2026-12-15T19:16-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Flamengo sofreu uma derrota no STJ em uma disputa judicial de natureza tributária relacionada à volta do jogador Gerson ao clube. Como o trecho detalhado não foi fornecido, o resumo baseia-se estritamente nas informações do título da notícia.",
+   "pratica": "Na prática, a decisão sinaliza um revés para o clube na esfera judicial tributária, mas detalhes operacionais para outros contribuintes dependem da publicação integral do acórdão.",
+   "termos": [
+    {
+     "termo": "STJ",
+     "explicacao": "Superior Tribunal de Justiça, órgão responsável por uniformizar a interpretação da lei federal no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c1db2ebedb4fb407",
+   "titulo": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONld4akRKUHFXdzJpWkxYaFlNU2ItVWIxTU9rVnZfUGZaSEpQT2RhUlpKWnpJaUZxRlRIbkY1Z1NzZzJnT0xOVTNBUE5WV0lJNjVfdUpPZmpzSU9nakM4dTVHemRNRE5RNDhGSXE2YUcwbEhTSkhTQ2NWREM0VTY4ZDdTQWlIRTB1NUs5emdEdEZRX3BvRWtsb3NveXBRbXRHM3ctdXFQdTF5ck9iMnYzVWF2YURLeDYx?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-15T19:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Imposto Seletivo pode favorecer o equilíbrio fiscal entre diferentes setores econômicos. Trata-se de uma discussão em torno dos reflexos dessa nova exação nas contas públicas e na competitividade setorial.",
+   "pratica": "Na prática, empresas e profissionais devem monitorar os debates sobre a regulamentação e a incidência do Imposto Seletivo para antecipar impactos na carga tributária e no planejamento estratégico setorial.",
+   "termos": [
+    {
+     "termo": "Imposto Seletivo",
+     "explicacao": "Tributo previsto na reforma tributária com foco em desestimular o consumo de determinados bens e serviços."
+    },
+    {
+     "termo": "Equilíbrio fiscal",
+     "explicacao": "Estado de ajuste nas contas públicas em que as receitas se equivalem ou superam as despesas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "56eb653946cdebda",
+   "titulo": "Comissão debate a regulamentação da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa1hkYnFKWFIxRlFSa05wMnk0MjF6Q1RtU3UxNFUxYUt1TzBPV0dGY2k5UXhjV1F5cEhraXdnanZfRF9ialJUM3JDbTFlMFVpVlQ1WlNOZlhBZ0FHZVVNYUR0LUY2UkpyU1dfWGVpMmgtMVUtbEhWNURQbDZPT0dEaDh6MFRlSWc4MG9PVWw5U3llU0F2Y2ppczY5am5LQQ?oc=5",
+   "veiculo": "Portal da Câmara dos Deputados",
+   "trecho": "",
+   "data": "2026-12-15T19:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, uma comissão está debatendo a regulamentação da reforma tributária. O assunto indica discussões legislativas em andamento sobre as novas regras do sistema de tributos no país.",
+   "pratica": "Na prática, o tema exige que advogados, contadores e empresas acompanhem os debates legislativos para antecipar as mudanças estruturais que serão impostas aos contribuintes.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "regulamentação",
+     "explicacao": "Processo de detalhamento das leis por meio de normas complementares para permitir sua aplicação prática."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "217f82479ba578f6",
+   "titulo": "Flamengo deve recolher IRRF pela contratação de Gerson de clube francês, decide STJ",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejU0MmRYX0dULWVBZWdQYVo4THNkSmVjeFlicUJQZ0tFUFFDQnFEeERlWUpKV09ESmxhWU52bWcyak5ua0Q3dTVXUkdEVG56RlJIZ0pCazczMGpoN1F4eXVQLTZOYVp3MWMzaWtpd3JhWEgyNDNYSlQydkdFUkk3M1VTeXJBM2lWcThDN0N6UDZLV3QwNFdKeDZXUTA2azZTelpSYUdJcTZzRTJL?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-15T18:56-03:00",
+   "tipo": "Julgamento",
+   "tema": "Imposto de Renda",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça decidiu que o Flamengo deve recolher o Imposto de Renda Retido na Fonte (IRRF) decorrente da contratação do jogador Gerson junto a um clube francês. A notícia aborda a obrigação tributária na remessa de valores ao exterior em transações esportivas internacionais.",
+   "pratica": "Na prática, a decisão reforça a exigência de retenção e recolhimento de IRRF por clubes de futebol e entidades esportivas em contratações internacionais de atletas.",
+   "termos": [
+    {
+     "termo": "IRRF",
+     "explicacao": "Imposto de Renda Retido na Fonte, tributo descontado no momento do pagamento."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f48aaa1af45e18cc",
+   "titulo": "Reforma Tributária: cinco passos para preparar o condomínio | SEGS Portal Nacional de Seguros, Saúde,...",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTW1MaGI4Q2FaSVhDSFB3T1V6eXVQdktZT3JKS1hnZ3dZbmdFamVpQzlQOUVBVy1ESUVUazIzdkRIU2VGUkdPSUVqbEJKVklLLVVvRXJ3c3d4b1UtcTQyRjhFal9qSmJoWUxRMVJJeWZUb21aTGI5eWN2eDl0cDRUdHpyaVlOUGx3RTdOWWtELVJ5TlNqWmVpX1dhbWczaGk1d1ItUVRn0gGrAUFVX3lxTE1wLVFGanpwbWRpQVIzQ2hzeS1vZUl0SWVVYXhJbnBzc0VXWXhkckFxdXV4T3duTGx2T054anBIVXM0NkFGdnVmZDlEMTYxSUpwXzhaRmJDTWZjQmRTdUlidjZucWh3NVg4aWZqT0dqb0hvak8tanliMGlsc0ZPdXd0QTJxcWJFNDJXMEw3bHJqN0hxR19vTU9mNzRRTU9vVDI1N2FoOTRNNjRhTQ?oc=5",
+   "veiculo": "SEGS Portal Nacional",
+   "trecho": "",
+   "data": "2026-12-15T18:31-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do portal SEGS, foram divulgados cinco passos para preparar os condomínios para a Reforma Tributária. A orientação busca antecipar os impactos das novas regras fiscais para esse setor específico.",
+   "pratica": "Na prática, auxilia administradores e síndicos a mapearem as mudanças tributárias que afetarão a gestão condominial. Permite uma adaptação preventiva ao novo cenário fiscal.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0eac570ad286223c",
+   "titulo": "PEC da Reforma Tributária no Ceará: veja o que muda - Portal IN - Pompeu Vasconcelos",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYWdhWUZ6cDZqbFdGNnBqUGdBaDFRaGtyN1BtbFpCbnB0aVl6TjFTUTFQS2wwX19yb21iU05EbFVjZ2lqbXJldEd4akFHcTdxbVdIXzRvQWp3Tm04SXJmMWhsTFNHSlZnMVlJVVZwLWd0emh5ZThDOFZHTl83dzJsb1hWUFM4NTVwcjlpVUQ3bC1NTmlKWTBXeTd6c0ZLVDFjU01BeEg0SVYwaHIyMF9IRDN1MFo1dVc3S1AwNUNCVnFzTFRld3c?oc=5",
+   "veiculo": "Portal IN - Pompeu Vasconcelos",
+   "trecho": "",
+   "data": "2026-12-15T18:27-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, houve uma Proposta de Emenda à Constituição relacionada à Reforma Tributária com impactos no estado do Ceará. A notícia aborda as mudanças trazidas por essa PEC para o cenário tributário local.",
+   "pratica": "Na prática, a medida exige que empresas e profissionais acompanhem as adaptações normativas estaduais decorrentes das novas regras da reforma.",
+   "termos": [
+    {
+     "termo": "PEC",
+     "explicacao": "Proposta de Emenda à Constituição utilizada para alterar o texto constitucional."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças estruturais nas regras de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3e78c787c0256e16",
+   "titulo": "STJ mantém cobrança de ISS sobre contratos de exploração de imagem de Neymar",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGctbkY3RjgwOFI4UG4xZFNzLXVKQmd2OFZ0bHJkd2ptSzlFa3F2NzEyWmxEaWJDcVdlTkJxZklZVGtPMno1bW1KejJZdGRURDgwSldqZWt2dHBCN18wQ0hnMkgyWGZiSGJ6YjVybG1wRWJ5TWUwT0I4VHVhNXFTWjZqVXpLNF9HUVpKdzhsWkVkTV9xVTA5SmhBVnJ0eUpjMWVxZmRIOE1YTWs?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-15T18:09-03:00",
+   "tipo": "Julgamento",
+   "tema": "ISS",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça manteve a cobrança de Imposto sobre Serviços sobre contratos relacionados à exploração de imagem do jogador Neymar. A decisão valida a incidência desse tributo municipal sobre esse formato de negócio.",
+   "pratica": "Na prática, a medida reforça a segurança jurídica para os municípios manterem a arrecadação de ISS sobre contratos de exploração de imagem, exigindo atenção de atletas e empresas na estruturação desses acordos.",
+   "termos": [
+    {
+     "termo": "ISS",
+     "explicacao": "Imposto sobre Serviços, de competência municipal, incidente sobre a prestação de serviços de diversas naturezas."
+    },
+    {
+     "termo": "Exploração de imagem",
+     "explicacao": "Contratos que envolvem o uso comercial da imagem de pessoas públicas, como atletas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9e3b2bdaf1510252",
+   "titulo": "STJ admite dedução da remuneração variável de administradores na apuração do IRPJ",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMTV2TmF3Ql9FTGVsWVdoUzJxaXEzOVMtNnVGNDFSc1l6SHhCRW5yNWZiY0J1dEFjRF9kc1VBdGtNVFQ2X2FaS2ltUUZJNkpiOWRlckdyQzNxNm5zTFo5QXRtVDktNl9BRl9PUktqVXBGbk51QjJSbkNCclBIU1d5WE1pTVZuZExCZnhIai0zeHhfNkppd054aTgxY29UTzZfX2NBeFcwMTBiZzhfclNyUzZB?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-15T17:37-03:00",
+   "tipo": "Julgamento",
+   "tema": "Imposto de Renda",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça admitiu a dedução da remuneração variável de administradores na apuração do Imposto de Renda da Pessoa Jurídica (IRPJ). A decisão aborda os critérios de dedutibilidade fiscal aplicados a essa modalidade de pagamento corporativo.",
+   "pratica": "Na prática, a orientação abre caminho para que empresas reduzam a base de cálculo do IRPJ ao abater valores pagos como remuneração variável a administradores, exigindo atenção dos profissionais à forma de comprovação e enquadramento.",
+   "termos": [
+    {
+     "termo": "IRPJ",
+     "explicacao": "Imposto sobre a Renda da Pessoa Jurídica, tributo federal que incide sobre o lucro das empresas."
+    },
+    {
+     "termo": "Remuneração variável",
+     "explicacao": "Pagamentos atrelados ao atingimento de metas ou desempenho, comuns a executivos e administradores."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bd9fa7e63cfbfbf7",
+   "titulo": "Reforma Tributária: uma boa notícia para os produtores audiovisuais e demais agentes culturais",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc0ZiQ0FPN1k4a2wxME9lODVZVlpCWjZfMGNiT1FnSzNxZ1F5TlpFRTk3aFA2Y2FLOHg4RE1zaUY5MnR2RmpOSzlWazZnUlNNUEdmQzlJb2ZCbUcxdWJaZkhqMndjVVhYODhicW01WHNrQWEwV01GRmotcXNZajVUNWZRMzFsSU1tdVIwQkNWQjVKWWJVYmNfZ1ZqUmE1bmtQTm1oMWhzRXNIaU1kd0RiMUk5cUswenZKRnpJMjBQQkliRXlnX3B2WG9CczlMWXU5M2Q5Q2dqLTNOTERw?oc=5",
+   "veiculo": "Portal Exibidor -",
+   "trecho": "",
+   "data": "2026-12-15T17:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária traz uma boa notícia voltada especificamente para os produtores audiovisuais e demais agentes culturais. A publicação destaca impactos positivos das novas regras fiscais para esse setor econômico e artístico.",
+   "pratica": "Na prática, abre espaço para que profissionais e empresas da cultura acompanhem as regulamentações da reforma para identificar possíveis desonerações ou benefícios tributários previstos.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "85284a9b1caf9f8e",
+   "titulo": "Secretário, empresários e servidores: quem são os alvos da investigação na Sefaz",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDg4Nko1RW4yRWJCNHhHXzREeDRtNDdIQ0RyUjFMcloyYjFjdWsySVJjSEg0dEVSb1k3THlDQWhOLTJwOHpaUlNGVUZIMHJaeE54VDNqVmIxWlpkbjdMNDR6dXp5REg5cWJMVnBkQzY5NDgwaURwMG9LSnVnLXFpUUtXcjY5QXNyYmFNeWZqSUZLRTZrNUMtRnpWUjBQcGZuMEtkU0ZiZWN3T2tFOHFxc0FTdGg?oc=5",
+   "veiculo": "Folha BV",
+   "trecho": "",
+   "data": "2026-12-15T17:28-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Sefaz",
+   "resumo": "Segundo a manchete da Folha BV de 15 de dezembro de 2026, uma investigação policial mira um secretário, empresários e servidores públicos no âmbito da Secretaria da Fazenda. Trata-se de uma apuração envolvendo atores centrais da administração fazendária e do setor privado.",
+   "pratica": "Na prática, investigações envolvendo a Secretaria da Fazenda exigem atenção redobrada dos contribuintes quanto à conformidade fiscal e ao relacionamento com agentes públicos, podendo impactar o ambiente de negócios local.",
+   "termos": [
+    {
+     "termo": "Sefaz",
+     "explicacao": "Órgão estadual responsável pela administração tributária e fiscalização."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e0997abb39a27d4b",
+   "titulo": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlhsc3lMYTlZem50LUhKdWhrc2tzSktRSXdJaWpMX29mUml2UDZrei1HX3BrM0t1WXpUTnh1Z0VvZ29TdDktRHg0RlNwSlZRS3ZCb2psRDd5X1NmclRxYmJkT0htT1pjdkFscS1vZ3JwczFSbjdBQ0FJbFpRSFptX1hxRmI5eldUcU42bVQ0VjFoMURvSURsdGtHN3U4TUxRNGhTZ0xxLUFENVptb1FF?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-15T17:21-03:00",
+   "tipo": "Julgamento",
+   "tema": "PIS/Cofins",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete do portal Migalhas, o Superior Tribunal de Justiça definiu que a alíquota zero de PIS e Cofins alcança o óleo de soja utilizado na fabricação de biodiesel. A decisão impacta diretamente o setor sucroenergético e de biocombustíveis no âmbito da tributação federal.",
+   "pratica": "Na prática, a decisão traz segurança jurídica para empresas produtoras de biodiesel ao afastar a incidência dessas contribuições sobre o insumo, reduzindo a carga tributária da cadeia produtiva.",
+   "termos": [
+    {
+     "termo": "Alíquota zero",
+     "explicacao": "Configuração em que o fato gerador do tributo ocorre, mas a carga tributária aplicável é de 0%."
+    },
+    {
+     "termo": "PIS/Cofins",
+     "explicacao": "Contribuições sociais federais incidentes sobre a receita ou faturamento das empresas."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0dfc374795979421",
+   "titulo": "Falta de consulta ao DET faz empresa descobrir multas trabalhistas somente após inscrição em dívida ativa",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRlpDZnNrUTc1VDVWQXRyX01pWEZWcFFrLXh1cjVlczNGRFQwSWJ3RWYtLXVvUHkwSDNDY3BhYjhyX2gtcG9xQkhwcmhuS2F0YkZwZUowdXgyTnBzX3ZtR21kaVJLQXYxTW9fT2dUMmZPNlFjcHFwbmh0UXJZc3E4TGh2Y2p6WUVwemVRbEZUZTFxVVFPbHc3X2lFZ0hWM1VnZE1MdVUzM1QwNmR4NVJHXzI5TFBiaGtQT2ltX2ZTdUZZR0pSSEVfZVFDOWtlWUp1dFZJaXFoNkhvUFh2Vnc?oc=5",
+   "veiculo": "Diário de Justiça",
+   "trecho": "",
+   "data": "2026-12-15T17:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, uma empresa só descobriu a existência de multas trabalhistas após a respectiva inscrição em dívida ativa, devido à falta de consulta prévia ao Domicílio Eletrônico Trabalhista (DET). A situação evidencia falhas operacionais no acompanhamento de notificações oficiais por meio das ferramentas digitais.",
+   "pratica": "Na prática, o caso reforça a necessidade urgente de as empresas monitorarem constantemente canais digitais como o DET para evitar surpresas com cobranças já na fase de dívida ativa.",
+   "termos": [
+    {
+     "termo": "Dívida Ativa",
+     "explicacao": "Conjunto de créditos da Fazenda Pública que foram formalizados e aguardam cobrança judicial ou administrativa."
+    },
+    {
+     "termo": "DET",
+     "explicacao": "Domicílio Eletrônico Trabalhista, ferramenta digital utilizada para a comunicação oficial de atos e notificações aos empregadores."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6915907ee8bba532",
+   "titulo": "Reforma tributária e o futuro do Simples Nacional para assessores de investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3ZmTTBVbE1uWkhVRkRDOFV5V3dpcV9FSWthLVl0NFdoZkd1dzdPejNUbmdWa1Q2OGcyNWY5UFJfaUpIbjlucGRZQXVwMjlMcWxoMEUxREgyaVBtbnFSQ3ZUeE5DWmFWZXlGNHlXMkx2TENMeHpNVzBIUTNWV1ZjZE9tektBWnRFVVZGSzdzLVh5RzJyQTBIcmRWNmQzelg5c2p5Vkp1c0FpMnc?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-15T16:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o veículo Migalhas abordou os impactos da reforma tributária e o futuro do Simples Nacional voltado para assessores de investimentos. Como o trecho não foi fornecido, restam apenas os indicativos do título sobre a discussão dessa importante mudança normativa para o setor.",
+   "pratica": "Na prática, profissionais da área devem acompanhar os debates para entender como a nova estrutura tributária afetará o enquadramento e a carga de impostos dos escritórios e assessores enquadrados no regime simplificado.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2efbfa9ad009b1b8",
+   "titulo": "Reforma Tributária deixará papel higiênico mais caro em 2027",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnlqSlgtck1aUERsVHN4SU5HdmdtdTYxYUJkeGlYY1drRVoyTTNHREhvNXd3eFZSTnJ1Y3B5ZnA2alpoVVdiYXFCRkR4ellNekNpdU4yQXJKeTlTRmRZQ3VxYzgtNGdSbThsWXZoS0dwdnppcWlaRmhNMjM0SHp5aThqNGV2T09OMkVGNWRKQVNBcFd6WXF4V2NEMW4zXy14dlpIcmxEaTBqRHY3VEE?oc=5",
+   "veiculo": "Pleno.News",
+   "trecho": "",
+   "data": "2026-12-15T16:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a Reforma Tributária deixará o papel higiênico mais caro a partir de 2027. Como não há trecho detalhado, o impacto exato na tributação do produto ainda depende do desdobramento das novas regras.",
+   "pratica": "Na prática, profissionais e empresas do setor devem monitorar a regulamentação da reforma para avaliar os reflexos nos custos e na formação de preços ao consumidor.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "5cb52cc58e4b5a23",
    "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORnppN2dUbkVEUGFzYUhnZF9FX0VWNkhnMGhzWVpVbloyaEVod1owandXNHd4SkJseDFpZkVXZDJWYUduZjltbkJYLURJMzBwSWdSV2FKeFpaMG5TZjR3SEpUWXZXTnNqZGNDTlRVaWpMbktpZW1Da0lQcjY1WWJWTlM4UXlBRFdUSkl4ZUxpc2hiWVZTYld1M1FqaHc5LUFlbEo5N0ExNDVTQ0Q2cDBKNkZZMDd0X3Q5NkFYZGhJd1d5Mk50RUdz?oc=5",
@@ -36205,7 +36769,8 @@
   "2026-12-11": "Nesta edição, destacam-se três temas centrais para o direito tributário brasileiro. Primeiramente, o Senado aprovou a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5% para 2027, inaugurando uma nova etapa do planejamento tributário e da reforma do consumo. Em paralelo, a Câmara dos Deputados aprovou o projeto que prevê a taxação de big techs e bancos, seguindo para a sanção presidencial. Por fim, o setor produtivo e entidades seguem movimentando o debate, com a CNI apontando que 77% das indústrias desejam o adiamento da reforma tributária, enquanto setores como serviços, agricultura familiar e povos tradicionais também articulam pedidos de revisão e ajustes nas novas regras.",
   "2026-12-12": "Nesta edição, destacam-se três importantes movimentações no cenário tributário e fiscal. Primeiramente, o avanço da regulamentação da reforma tributária trouxe a definição da comissão do Senado pela alíquota de 10,5% para a CBS, alteração que impacta o consumo e projeta reflexos inflacionários. Em segundo lugar, a Receita Federal passou a aplicar a retenção de 10% do Imposto de Renda sobre lucros distribuídos de empresas do Simples Nacional, gerando questionamentos sobre a isenção da Lei Complementar nº 123 e incertezas para os contribuintes. Por fim, no âmbito normativo federal, o Congresso promulgou uma emenda constitucional voltada ao ajuste fiscal, instituindo gatilhos para cortes de gastos públicos com impacto direto na gestão das finanças federais.",
   "2026-12-13": "Nesta edição, destacam-se os impactos da Reforma Tributária, com destaque para a inclusão da água mineral na regra geral de tributação e a fixação de sua alíquota em 10,5%, o que gerou reação política com anúncio de projeto para tentar reverter a medida e debates sobre o encarecimento do produto. Outro ponto central envolve as movimentações jurídicas no Supremo Tribunal Federal, onde o setor de serviços acionou a Corte para adiar a cobrança da CBS, refletindo a grande preocupação dos contribuintes com o cronograma de implementação das novas exações federais. Por fim, registra-se a discussão sobre a escassez de profissionais da contabilidade no mercado para suprir as exigências do novo sistema.",
-  "2026-12-15": "Nesta edição, destacam-se as movimentações em torno da regulamentação da Reforma Tributária, com ênfase na prorrogação do IPI sobre bens sujeitos ao Imposto Seletivo até a cobrança do novo tributo, e na autorização da Receita Federal para utilizar créditos de PIS/Pasep e Cofins na compensação de débitos da CBS. Esses assuntos importam porque marcam a transição operacional e normativa dos tributos sobre o consumo no país. Outro ponto relevante envolve a unificação das regras de dezoito documentos fiscais pela Receita Federal, medida que impacta diretamente a conformidade e as obrigações acessórias das empresas."
+  "2026-12-15": "Nesta edição, destacam-se as movimentações em torno da regulamentação da Reforma Tributária, com ênfase na prorrogação do IPI sobre bens sujeitos ao Imposto Seletivo até a cobrança do novo tributo, e na autorização da Receita Federal para utilizar créditos de PIS/Pasep e Cofins na compensação de débitos da CBS. Esses assuntos importam porque marcam a transição operacional e normativa dos tributos sobre o consumo no país. Outro ponto relevante envolve a unificação das regras de dezoito documentos fiscais pela Receita Federal, medida que impacta diretamente a conformidade e as obrigações acessórias das empresas.",
+  "2026-12-16": "No boletim de hoje, destacam-se três importantes movimentações no cenário tributário. Inicialmente, a Receita Federal regulamentou o uso de créditos de PIS e Cofins para abater a CBS, conectando a transição entre os tributos atuais e o novo modelo da Reforma Tributária, cuja regulamentação e debates seguem intensos na Câmara dos Deputados, incluindo discussões sobre o cronograma e o Imposto Seletivo. No âmbito jurisprudencial, o STJ definiu que a alíquota zero de PIS e Cofins alcança o óleo de soja utilizado na fabricação de biodiesel, impactando diretamente o setor sucroenergético e de biocombustíveis. Por fim, no tocante aos impostos federais, a Corte também admitiu a dedução da remuneração variável de administradores na apuração do IRPJ."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -37030,9 +37595,17 @@
   "Compensação": "Forma de extinção de obrigação tributária utilizando créditos que o contribuinte possui perante o Fisco.",
   "Isenção do IR": "Dispensa legal do pagamento do Imposto de Renda para determinadas faixas de renda.",
   "Declaração": "Prestação de contas anual feita pelo contribuinte à Receita Federal sobre seus rendimentos.",
-  "incentivo fiscal": "Benefício concedido pelo Estado que reduz ou elimina a carga tributária de determinados setores."
+  "incentivo fiscal": "Benefício concedido pelo Estado que reduz ou elimina a carga tributária de determinados setores.",
+  "Incentivos": "Medidas de benefício fiscal ou financeiro destinadas a estimular setores econômicos específicos.",
+  "Equilíbrio fiscal": "Estado de ajuste nas contas públicas em que as receitas se equivalem ou superam as despesas.",
+  "regulamentação": "Processo de detalhamento das leis por meio de normas complementares para permitir sua aplicação prática.",
+  "Exploração de imagem": "Contratos que envolvem o uso comercial da imagem de pessoas públicas, como atletas.",
+  "Remuneração variável": "Pagamentos atrelados ao atingimento de metas ou desempenho, comuns a executivos e administradores.",
+  "Alíquota zero": "Configuração em que o fato gerador do tributo ocorre, mas a carga tributária aplicável é de 0%.",
+  "Dívida Ativa": "Conjunto de créditos da Fazenda Pública que foram formalizados e aguardam cobrança judicial ou administrativa.",
+  "DET": "Domicílio Eletrônico Trabalhista, ferramenta digital utilizada para a comunicação oficial de atos e notificações aos empregadores."
  },
- "atualizado_em": "2026-12-15T02:50-03:00",
+ "atualizado_em": "2026-12-16T01:04-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
