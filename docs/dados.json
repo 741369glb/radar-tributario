@@ -1,6 +1,736 @@
 {
  "itens": [
   {
+   "id": "20f4299193bc24f5",
+   "titulo": "Advocacia Dias de Souza tem nova sócia, doutora em Direito Tributário",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OU1JMdmJaaVAwbVFIakx5MEtTeWlzaUZVVWdRemxYSTVVZlJDT1hmR2JzelFnMzVmRjdVNk5xTm5LekFFdWZocGdkSjJjVVBBRWtJV1Y5eEFUcXMyLUJPLXUxcnZqaU8zSi1JUGE0ZmhucWJaN29HQXVFR2I3Zw?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-17T12:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o escritório Advocacia Dias de Souza passou a contar com uma nova sócia que possui o título de doutora em Direito Tributário. A notícia reflete a movimentação e a qualificação profissional no mercado da advocacia especializada na área tributária.",
+   "pratica": "Na prática, a chegada de novos especialistas com titulação acadêmica avançada reforça a capacidade técnica dos escritórios na condução de casos tributários complexos.",
+   "termos": [
+    {
+     "termo": "Direito Tributário",
+     "explicacao": "Ramo do direito que regula a arrecadação e a cobrança dos tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1a818c9971d232c6",
+   "titulo": "Senado aprova adiamento de IBS e CBS sobre produtos agropecuários",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnZYQjlQTWdHUDllaFY5VXhob1R6cDd6UG40XzZIcGxyLUNOUnB0WE1FSVRMXzFVRjlPaFNBVlk3eGk5T2htenhYZzBOWU1WLXdKU1BWbWN6bmlrVXFQZ2w5Z0t1MUlZY0I2YWpaWms4bFA4bVdDYWxEWHo5RTVZUmJxZ0JvdVVQREdLdXl0WkFzWm9TTlJxWkUyVQ?oc=5",
+   "veiculo": "BPMoney",
+   "trecho": "",
+   "data": "2026-12-17T11:59-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado aprovou o adiamento da incidência do IBS e da CBS sobre os produtos agropecuários. A medida altera o cronograma de tributação desses novos tributos para o setor do agronegócio.",
+   "pratica": "Na prática, a decisão altera o planejamento tributário e o cumprimento de obrigações acessórias de empresas e produtores rurais em relação aos novos tributos da reforma.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado pela Reforma Tributária para substituir o ICMS e o ISS."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada para substituir o PIS e a Cofins."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f56cf8405c25e8fa",
+   "titulo": "Reforma tributária em 2027: STF julga até sexta se mantém CBS em janeiro; veja o que muda",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VSDAtb0NkNUo0cW9tb2NNeWFnZ0gyV0d3M1I2NDZFY2ZMenF1WkNDYTR5ci1rOHhtWVZ5b3JETk9WT0lhUVI3Nk1vRmRpWEcwZlpZQzhNVzBIU2NCek5UNHFWZENvWDlzVFhxOXNwbzdROW9fbDVyNmhR?oc=5",
+   "veiculo": "melhorinvestimento.net",
+   "trecho": "",
+   "data": "2026-12-17T11:52-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal deve julgar até sexta-feira se mantém a implementação da CBS em janeiro, dentro do contexto da Reforma Tributária prevista para 2027. A decisão definirá os próximos passos e possíveis mudanças no cronograma da nova tributação federal.",
+   "pratica": "Na prática, a decisão orientará empresas e profissionais sobre a necessidade de adaptação imediata aos novos procedimentos da CBS logo no início do ano. Aguarda-se o posicionamento da Corte para confirmar a vigência e evitar insegurança jurídica no planejamento tributário.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, o novo tributo federal criado pela Reforma Tributária."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "82deb3856e37d88e",
+   "titulo": "IBS: o que é e como funciona o novo imposto sobre consumo",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82UHduaDJsRTY0SUFnV0ZRclhXcW5pSFJHLXZMNVdfakE4aXU0Q3Q2U0pTbDZUMERZeFZlSno5VzBDa0Z3LXhvZUF5a3k3NEpnYmZhVkZRT3k1WHI0NnQwajZSaVJpYS1hX2twOFZR?oc=5",
+   "veiculo": "Safra",
+   "trecho": "",
+   "data": "2026-12-17T11:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o veículo Safra abordou o conceito e o funcionamento do IBS, o novo imposto sobre consumo. A publicação discute os impactos e a dinâmica dessa nova exação trazida pelas discussões tributárias atuais.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar a evolução legislativa e os debates sobre o IBS para se preparem para a futura transição no sistema de tributação do consumo.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços previsto no contexto da reforma da tributação do consumo."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5ebd804149053646",
+   "titulo": "STJ discute competência para ações de IBS e CBS nesta quinta-feira",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFp0bUhnQWhlRzdmdkllMGdGY09RTVQ4MXlMTHYyV1NDR0Y1QUJWQVVKMEFteVpoamZGQVQyb0lEQlM1aTNPSjNMVVFfN29fbU10eGh5YnR3Wmw1Ty1qMHZ6bnV6ZHNkVHYtcEVnS2ktTHlSWFVmYWhzSmpEdThPazVzQjdIZEFuUXU5OWUxSnJQcHlsVXN3UHpUcXFpNUtZTW5KNklvRGQ?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-12-17T11:31-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STJ",
+   "resumo": "",
+   "pratica": "",
+   "termos": [],
+   "importancia": 1,
+   "analisado_por_ia": false
+  },
+  {
+   "id": "4ca4e68b56c34b97",
+   "titulo": "Senado aprova proposta de Izalci que evita custos extras da reforma tributária para entidades sociais",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRGlQRW9WWlFZUncwZFBhdU5CVWNJYnlDbENvcnJqSmc4RWxtLTNpeTcwc3ZqbHhvdTVLamhEUTB3YUZCanRxeWwzNWhwS0FKZ2lrVmhqS1RSWjM2cUdMT0N6TzBNbTZ0TDF4YmNQUTJIalZHc1lIcGw4T0NjaXB4YkRuQWJsdGV1SUZWNWxRX2FfLTFuSFQzODZpeEVOOXlOS2F5NjBpZGN1LUZGTENhZFhQdU1DVE5pT0NYWUpZNDRXZERUYldTSkkzYkw?oc=5",
+   "veiculo": "Blog do Amarildo",
+   "trecho": "",
+   "data": "2026-12-17T11:29-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Senado",
+   "resumo": "Segundo a manchete, o Senado aprovou uma proposta do parlamentar Izalci voltada a evitar custos extras decorrentes da reforma tributária para entidades sociais. A medida busca proteger esse setor específico dos impactos financeiros gerados pelas novas regras de tributação.",
+   "pratica": "Na prática, a iniciativa sinaliza um esforço legislativo para aliviar a carga tributária de entidades sociais no contexto da reforma, o que pode trazer maior segurança orçamentária para essas instituições caso a proposta vire norma definitiva.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    },
+    {
+     "termo": "entidades sociais",
+     "explicacao": "Organizações sem fins lucrativos que prestam serviços de relevância pública e social."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c1c24dcd87a49c67",
+   "titulo": "MEI com dívida ativa pode negociar com 50% de desconto até 29 de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUdLOGF6RFhOd0NNdEJnSktMOGZXa09kVGplTU5MVzBPdnRkMlZ5YXJSSnhLVHh1a2poVVlrd0RHVFdJc0dZM1RDR0E4aFhaT01GSjZEX0NXalYtTWtkV2xMaHRYUERadWRHSUtBLVFHTW85TGdQazhTOVljdXpWWXRIb3l6VkxDaWFQX3FCOXZXaHBQVVRBQVlidlo?oc=5",
+   "veiculo": "Site GLP4",
+   "trecho": "",
+   "data": "2026-12-17T11:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, Microempreendedores Individuais (MEI) que possuem débitos em dívida ativa têm a oportunidade de realizar negociações com desconto de 50%. A medida informada possui prazo limite para adesão fixado até o dia 29 de janeiro. Como o trecho original não foi fornecido, os detalhes específicos da modalidade decorrem exclusivamente do título veiculado.",
+   "pratica": "Na prática, profissionais e contadores devem alertar os clientes MEI inadimplentes para aproveitarem o prazo e as condições especiais de regularização fiscal até a data limite.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos empreendedores."
+    },
+    {
+     "termo": "Dívida ativa",
+     "explicacao": "Conjunto de valores devidos à Fazenda Pública que não foram pagos no prazo legal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c361f8e1cc0f1995",
+   "titulo": "STJ discute hoje (17) competência judicial para ações de IBS e CBS",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGJRaWZVZUNoU2d5WXl5U3N3eTNscnZkT3VacXlWVEhCMElWUzhnX25Jd191dDFGaEpSX2dTazF5WjNQYmljVUtZbWhXOHJ4SnVrb0xNM3A0NGJPRU0wSEVFRUN5T04yNXZLRTB0cDVXWVI0WXBqQU13N04tQ3VQUFpTdURlLWtHMjFSeURUVmM2cUZHUGh0TGlVYnRZdUp4d0JvUnFuSW5Ia290Z1E?oc=5",
+   "veiculo": "Portal Contábeis",
+   "trecho": "",
+   "data": "2026-12-17T11:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça discute nesta data a competência judicial para ações envolvendo o IBS e a CBS. Trata-se de um debate preliminar e relevante sobre a definição do foro adequado para litígios dos novos tributos da Reforma Tributária.",
+   "pratica": "Na prática, a definição do juízo competente orientará advogados e empresas sobre onde ajuizar futuras demandas relacionadas ao IBS e à CBS, trazendo maior segurança processual.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços instituído pela Reforma Tributária."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada para substituir PIS e Cofins."
+    },
+    {
+     "termo": "Competência judicial",
+     "explicacao": "Regra que define qual juízo tem o poder para julgar determinado tipo de ação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b6c1b3f5359c3034",
+   "titulo": "Estudo aponta aumento na carga tributária para comércio e serviços com a reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTZYVjBWaTR1Y2RFTUs3bDAtdEhEM3JBRllBR2NuWXM1NHczUnRJTEpUNVV3UzFNSC1LNkpFM2poNzgwbUFYamFUdmc1QmdjY2VqZUF6M1NTOVNXV1czMUFCcjlsejR4Q2ZOZDltSS0teHQzYXVRSTdSRktYa3ZFbmx6SElpNXFKR09TTlVJd3NadW9TRVJ2YVdJZEZHZ09VbTRUck1yUWZvcHZlNDB6cG9fV0E1WERPTVZiQnNpcGxieGVwb1FYbTVB?oc=5",
+   "veiculo": "Portal VV8",
+   "trecho": "",
+   "data": "2026-12-17T11:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Portal VV8 de 17 de dezembro de 2026, um estudo aponta o aumento na carga tributária para os setores de comércio e serviços em decorrência da reforma tributária. A análise destaca os impactos econômicos projetados para essas atividades específicas sob as novas regras.",
+   "pratica": "Na prática, empresas de comércio e serviços devem redobrar a atenção no planejamento financeiro e tributário para se adaptarem ao possível acréscimo de custos fiscais indicado pelo estudo.",
+   "termos": [
+    {
+     "termo": "carga tributária",
+     "explicacao": "Volume total de tributos pagos por empresas e cidadãos em relação à sua renda ou faturamento."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f3fcf338c2f0b754",
+   "titulo": "IVA dual da reforma tributária: o que muda em 2027",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Semd5akkwSUptX0ZneHFZQ2NNTzFEdHBTaTJoVmJoTGFCUTZ5Q2xkYTZkbnpfdnFxUng3OGxwWkRLMWNGbG5kMExQR0JmX2NuVkVtcVhoRXUzc0dzVDlYdkk1NjNTRktreUl2S0ZQWXFWU2ozaFkyMUZjUEtjZ3M?oc=5",
+   "veiculo": "Safra",
+   "trecho": "",
+   "data": "2026-12-17T10:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do veículo Safra, discute-se o impacto e as mudanças trazidas pelo IVA dual previsto na reforma tributária com foco no ano de 2027. Como o trecho original não foi fornecido, a análise baseia-se estritamente na temática da implantação do novo modelo de tributação sobre o consumo.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar a regulamentação e se preparar para as profundas alterações estruturais na apuração e recolhimento de tributos a partir de 2027.",
+   "termos": [
+    {
+     "termo": "IVA dual",
+     "explicacao": "Modelo de Imposto sobre o Valor Agregado dividido em duas esferas, federal e subnacional, introduzido pela reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fa8516766c45884c",
+   "titulo": "IMPOSTOS E MAIS IMPOSTOS: REFORMA TRIBUTÁRIA AMEAÇA COMÉRCIO E SERVIÇOS COM AUMENTO DE ATÉ 59% NA CARGA",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQazZjQkdpbTVFYjZXN2hfbzZrbWNfVXQ5YndtVXYydGhOVHdHT2NLdWlpM1ZVOXkwTTFVZTBiTnl2WnF1OV8yUkl6cDEtcUdsTE9yejJ1eWR1WmVHdVM5LXhGLUhETXNIRXJ1VWNVb2wxbWItUExmZ2Q3UkJONWYzM0NlVlExb3liUUFxTVI1ODlNYlpPR3pKbnpMVzE0a1p5N0tCLWNWMVBQWG5PcVpOVk1LYkcwRkF1Sm9CZG5FdmowcW1pS0NRMmIzQUZmdERDa1p6Sw?oc=5",
+   "veiculo": "Diário 360 Notícias",
+   "trecho": "",
+   "data": "2026-12-17T10:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do Diário 360 Notícias, a Reforma Tributária ameaça os setores de comércio e serviços com um aumento que pode chegar a 59% na carga de impostos. A notícia reflete os debates e preocupações em torno dos impactos econômicos das novas regras de tributação.",
+   "pratica": "Na prática, empresas de comércio e serviços devem redobrar a atenção e realizar projeções financeiras para mensurar o impacto potencial das novas alíquotas em suas operações.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural nas regras de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "Carga tributária",
+     "explicacao": "Volume total de impostos pagos por empresas e cidadãos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "199688bad9c1292c",
+   "titulo": "Flamengo deve pagar imposto sobre Gerson: cerca de R$ 11 milhões",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMW5PWkFOWGNHejRReGJTTEp4NnlhT3FDMlpUNS1WY2JNY3VnWHA4VjBiZWo1eVZpbERZNS1vOTBVOW1MMmRhN0E0aG84TVNnMk9UUVF2Xy1ROGNDZmsyRzNLMTJENTFpM1JpRE5yMXlZcHo2S1cxbHNYV2VMTzJnRGEwUUNqN0lNZGt3ZkZsS1RabF9oa2VLakpnd2Zuc0VieF80?oc=5",
+   "veiculo": "Tu Futbolero",
+   "trecho": "",
+   "data": "2026-12-17T10:46-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Flamengo deve pagar imposto sobre a operação envolvendo o jogador Gerson, com um valor estimado em cerca de R$ 11 milhões. Como não há trecho detalhado, a análise baseia-se estritamente na informação veiculada sobre a obrigação tributária do clube.",
+   "pratica": "Na prática, reforça a atenção que entidades esportivas e empresas devem ter com a incidência de tributos sobre negociações de atletas.",
+   "termos": [],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5d41c48398d2a773",
+   "titulo": "Reforma tributária: o que muda para o profissional liberal a partir de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWh1bnlPcWlLZ3NCLVJJTWNGZ3RId1NzYmRmZDQ0RkhoOGRxZFlUMDhzd25HdHhmbFRRZFBTNkN6M0JEeG5YMlNjN2pnVXhQTGo2UEdIZWNKYXgtcktDY2NOZ3dXZDhEWnF2ak9pSW5KcThzNnoyVFI2ZlRuWWRTM1F6WmJock9iNEdKeDZqREVDb3o0VDRBZ3JoLTRwbFN4ODg2NXNfeHNsM3NwUXlBd0FLNXdabHF3eUN0ZzZFRUYzaVpmYW1kcHVTWUxjT1Bk?oc=5",
+   "veiculo": "UOL Economia",
+   "trecho": "",
+   "data": "2026-12-17T10:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do UOL Economia, aborda-se o impacto da reforma tributária especificamente para o profissional liberal a partir de 2027. Como não há trecho detalhado disponível, o conteúdo restringe-se à expectativa de mudanças legislativas na tributação desses profissionais.",
+   "pratica": "Na prática, os profissionais liberais devem acompanhar a regulamentação da reforma tributária para entender como a apuração e o recolhimento de tributos serão afetados a partir de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "60af58468fb80cad",
+   "titulo": "Senado aprova mudanças na reforma tributária que beneficiam produtores rurais e adia cobrança de impostos",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT18ycXJINlVmRnVyZExieEFBRk9VQVhIOU1XYzZSVmh0Q0xobjV1SVAzT1pLbmpySkpCRGxXY1VabTNTRmlUT1pfOE82MXh5YmRhRkUyb0RyX0xBSFk0QXlhN21sUUI1U0JwN3M2LXItb2NZOVI0czVmaHdvYVhtTllQZmRxdGpOb3pMM0VlUzNpYWZBMGQ0YVdIT2d3WnRhcHZSTFprMlFCUG9NeUZHdHlRc0lDNERkUDlaeV8xa3ZrMFAt?oc=5",
+   "veiculo": "www.radio96fmns.com.br",
+   "trecho": "",
+   "data": "2026-12-17T10:16-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou alterações na reforma tributária que concedem benefícios aos produtores rurais. Além disso, a medida determina o adiamento da cobrança de impostos para o setor.",
+   "pratica": "Na prática, a decisão legislativa altera o calendário de recolhimento tributário e traz vantagens fiscais específicas para a atividade rural, exigindo atenção de advogados e contadores do setor.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8c5caff82263f532",
+   "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ2RpQTFiZFlRSGYxbkM0RWZmcUlEM3FTQWMyTlRyLXBydC10bFpjU1psSkc3S3pwZElBa25lRGNqUW1OWGFCejMwdnh0ek85ZzBMQWUtaEt0cTV2dE1nVXlrdWxLd0Z6WWlVUDI5Uk5aTFVELTRsT1NwUFdlRG1yNGJqT2Zxal9DMUczTGNJUnVDUkREc0hLQUFnV01yVk8zRUJQY1QzSWhaSWJlVFkzd2p5NW9ZektBSHh6eHVEVUFkQQ?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-17T10:13-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal está julgando uma decisão que negou o pedido de adiamento da reforma tributária. O caso envolve diretamente o cronograma de implementação das novas regras fiscais no país.",
+   "pratica": "Para os profissionais da área, a movimentação indica que o calendário da reforma segue sob escrutínio judicial, exigindo atenção contínua aos prazos de adequação.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "14b6cb155cfed2f2",
+   "titulo": "FALA, DUQUESA | O início da reforma tributária, com a cobrança da CBS em 1.º de janeiro de 2027, tem provocado uma série de boatos no mercado e criado pânico entre os brasileiros. Na coluna desta quinta, Maria Carolina Gontijo fala das três principais d",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZ3dtWVV0YTQ5VjZmclhPcmRFX2RaOS10dnM1V0t3eU93YTlvYW1BUUEwbTJ5alc5QWVaWWV2QmZVMG5FT3RlSEd0aElKYmVXYm5iREdn?oc=5",
+   "veiculo": "Instagram",
+   "trecho": "",
+   "data": "2026-12-17T10:01-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o início da reforma tributária com a cobrança da CBS em 1º de janeiro de 2027 tem gerado boatos e pânico no mercado. A coluna aborda as principais dúvidas e desinformações circulando entre os brasileiros sobre essa transição.",
+   "pratica": "Na prática, exige que advogados, contadores e empresas busquem fontes oficiais e análises técnicas para orientar os clientes com segurança diante do clima de incerteza e boatos no mercado.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f2169e1e3f100e65",
+   "titulo": "STJ decide que Flamengo deve pagar imposto pela contratação de Gerson em 2023; veja valor",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNk5uVkVqWlNTeEQ0emVqRDl2dDZJcDk3dHJZY25aNkJiV3dfNjNBc19HSE1RWXd2RWdteW52WUN6TVBERFVneEhabmlhQTdKVmhqQy04V0t3eHB2LUZjak8tSjZlS19PcVJQRVhMOXJxT0haQlR5RUk5N0lwMGJIQ29yRmtCTmVSd0luZmNWMUZIM0RySUxneTVTbFVMYTBGb3VuSmloWF9sN0NJY1Q2d0otNkZjY283WERpTUdUb0U4b0FWT21MZEtsZUZSM2VMUzAyTWhqYmZNbGlsQUM1V2hNbDRyY1NZSm1NWHB30gH8AUFVX3lxTFBLakd0WUhjbERLbkV1b0JodzdNc0xRUzdvQlRPS2xmN2xZZzVpMFRUOHJlWEFDNDJfaUl0bF8wd21oal9Nb0xrTWo2VEUxWjVrOHRFaFVjalItSmx1cEVJWV9WYndmMGZnNjJkRjdyRnU2aUREcGo1WDNJd0cxWVVoc0dDd3NxeEo1TmlqRk03Q0RhWXZpRjZZNEF5VGRiUGNHT2pQblZndi0zZUpLVU1sSnM2SC13V2EtWFNVMU1fUERxOTFYbjJscU1WdDdyZzZ0YW1LTUJxODFXVTBpNGFDYXB0U05QQWZ2V1pKVjE4VDl0bjRZdXpYZGdIdQ?oc=5",
+   "veiculo": "ge",
+   "trecho": "",
+   "data": "2026-12-17T10:00-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça decidiu que o Flamengo deve pagar imposto referente à contratação do jogador Gerson ocorrida em 2023. A notícia aponta que há um valor estipulado para a obrigação tributária em questão.",
+   "pratica": "Na prática, a decisão reforça a incidência de tributos sobre operações de contratação de atletas, exigindo atenção de clubes de futebol e entidades esportivas quanto ao cumprimento de obrigações fiscais.",
+   "termos": [
+    {
+     "termo": "STJ",
+     "explicacao": "Tribunal superior responsável por uniformizar a interpretação da lei federal no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4ac3b9449544c4da",
+   "titulo": "Receita regulamenta uso de créditos de PIS/Cofins para abater CBS",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWIxblBpVHd3c05lc2NjdzJhRERlRmJaMUc5ZjFxbXVvZGdfUXBtMU80YndaUFhjcnNVY3NRLXhCT2FvQ0VXU3RlRW5RbUpIbnl0X2ZBUU1tVHRCNWhqd1dOTWN5ZVVZYmlOUTcyeHJxQ2xfM0tmV3hubFMwaW5uc1c1SEtrdXJqRmVCX2lvbnlmT2h3M3JBOEZDSndpQW1SeWdrejk0VE1uVUVXcko4Zjc0RUx5SWZlZGJGUlBfZ1ZCQnJSS2ZLTGtJMjltdFN4UE5n?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-17T09:58-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal regulamentou a utilização de créditos de PIS/Cofins para o abatimento da Contribuição sobre Bens e Serviços (CBS). A medida estabelece as regras para essa transição tributária no âmbito do novo sistema.",
+   "pratica": "Na prática, a regulamentação orienta advogados, contadores e empresas sobre como proceder para aproveitar os créditos antigos na nova contribuição criada pela Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "PIS/Cofins",
+     "explicacao": "Contribuições federais incidentes sobre a receita das empresas."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da Reforma Tributária."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2c4e088c13a38556",
+   "titulo": "Jurídico Informa - Reforma Tributária: novas regras estabelecem prazos diferenciados para recolhimento do IBS e da CBS em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRVQ0b2haNEY2NkRnNGFyYTNMbGtXSFRueG1XTnVjd3RMcXd3NThhQmRJRldSNXRZV0l0aVNST0x0Z1pCb0Y4aHQxa0ljM2hjUHlrVFZlM0wyMk02WVFRV0VaZkY5ZDVET2Jud2tSQzVWMTA3WWRlZEFvNXppMXpKeUhfNzZvT2Y4NUtsSURMa3dNN1BmTXZIOW9fanJvTy0tY1ZkRVdkSFZVUVdLRlBEQVlIdnpPSE83UXR3U2tBQ2tRN3E5S195Um1RRjBCV0cxYWJTRDhhNG54eG5MenVhSWNQczNhOVIxODRyTnJaajVWdzg?oc=5",
+   "veiculo": "Fecomércio MG",
+   "trecho": "",
+   "data": "2026-12-17T09:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Fecomércio MG",
+   "resumo": "Segundo a manchete da Fecomércio MG, novas regras da Reforma Tributaria estabelecem prazos diferenciados para o recolhimento do IBS e da CBS em 2027. A informacao destaca a criacao de cronogramas especificos para a transicao dos novos tributos criados pela reforma.",
+   "pratica": "Na pratica, empresas e profissionais da area contabil e juridica deverao atentar-se aos novos cronogramas de recolhimento para adaptar seus fluxos de caixa e rotinas de compliance fiscal a partir de 2027.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Servicos, tributo subnacional criado pela Reforma Tributaria."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuicao sobre Bens e Servicos, tributo federal que substituira PIS e Cofins."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bb3576384827948f",
+   "titulo": "Refis de MT passa a aceitar dívidas de ICMS e IPVA até junho de 2026",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYVRVSkJQU2FocmxpQ3ZCUXVqMlB0R1BhOFRKOF9rUW9ocFN2LThZVnhmQWYzUHA2SFpEUkNQaFlTOFd3NDR1ZkkyaVVNdWxHRnRFWlFtZTZEaElsWm9pbmRWYURFNWNYWmIyOVpZc0V2Q0V1OS11dUh2NXpDVTg2TGpiWUFhNUstSTVDMm5UZjJMb3l2cU5pb2sxeEM0bWVLTGx6NmlGQW55MHAyMENWcmdjYUE3a3hYTjB1RHBtUHg?oc=5",
+   "veiculo": "Fatos de Mato Grosso",
+   "trecho": "",
+   "data": "2026-12-17T09:51-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "Sefaz-MT",
+   "resumo": "Segundo a manchete, o programa de recuperação fiscal (Refis) do Estado de Mato Grosso passou a aceitar dívidas relativas ao ICMS e ao IPVA. A medida estende a possibilidade de regularização para débitos abrangidos até junho de 2026.",
+   "pratica": "Na prática, a novidade abre uma oportunidade para contribuintes regularizarem débitos recentes de ICMS e IPVA junto ao fisco estadual em condições especiais. Profissionais da área devem acompanhar a regulamentação para orientar clientes sobre adesão e parcelamento.",
+   "termos": [
+    {
+     "termo": "Refis",
+     "explicacao": "Programa de recuperação fiscal que oferece facilidades para a quitação de débitos tributários."
+    },
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte e de comunicação."
+    },
+    {
+     "termo": "IPVA",
+     "explicacao": "Imposto sobre a propriedade de veículos automotores."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "407235d89f8cb588",
+   "titulo": "Carros para PcD em 2027: veja limites de preço e regras para isenção de impostos",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbjBLVEtGeHkwYmJqZ2I1amllZUVKd2thRmlrSzZrVFFydmo5UmRyNUF2RjJ5ZWVfT1FrYTFoUHlXLUg4cXNxaWZuYkV6a0szWGtEM1k2SjRFb1pKSHNsX1hjMm16VVB0dlhIa1BVTzNETUh4MG9xWkxxQ0pWaHhKQWZ2WUpNNVFKemNYUFNpdm80WS1wTzFhZnRjTGJrVEZNRVlQdldpQkJtb19LbTFTd0JydlNLVWJjNHfSAcIBQVVfeXFMTnVwaEppRU5fWGtDdUFuWXhWVHg4T3VjSVBETmp6cHQyVDhuVk1hYVlHcF9pTEdtbkNZZDJpcjNRNmRDVHAtd0l0VE1SQnBsM2pnU3NtSFlLR0M4Sy1sVXk4enhxVFJLaUJESVFpMFpzQk9hajlSMC1WZ3RXZ2ozekVab09yNDF1QUxHTUgxXy02UEVBV3BKQVZrRDJ4TTVlanY2ZjBreWpaTGR3aGxYQzNvUTBDZjBOX3NqemwzQWpMcGc?oc=5",
+   "veiculo": "JM Online",
+   "trecho": "",
+   "data": "2026-12-17T09:46-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, foram divulgados os limites de preço e as regras para a isenção de impostos na aquisição de carros destinados a pessoas com deficiência (PcD) em 2027. A publicação aborda os parâmetros aplicáveis a esse benefício tributário no planejamento de futuras aquisições.",
+   "pratica": "Na prática, a notícia orienta advogados, contadores e contribuintes a ficarem atentos aos novos tetos de valor e requisitos legais para planejar a compra de veículos com isenção fiscal em 2027.",
+   "termos": [
+    {
+     "termo": "isenção de impostos",
+     "explicacao": "Dispensa legal do pagamento de determinados tributos incidente sobre a aquisição de bens."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c3c53f5831012eab",
+   "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdjg5WC1rTFJEVW5kZDlQYnpBSlMxcXdTUFppVHlkb2FkLUNYcUZSOEh2SXc4dTJfX3lwMGhBTFB4UmpFQ0NKbG82MmhRTlNPWGdGVXpuZlBZa1pzbGN5c0RQQm5VWUwtOFJ1UFdxLXoxUGt1bFhsRmI4Umx3YkdDaTBESFAyVm45LU14SXBqSnpQc01Ka2dCWFVUanl3Q1dsdzN5U3ZUTWFnbUFMWlo2QjY5cG0zMzZEUTdKRmJBeXhBR0ZiMGRxbzVubDJWaHNNNVpMYmZvNHhDSkxkY1FXSVA3VUEyY0pvd2JNN1pUZW1lUkZSd04zQW5lZm1lSEJ1Yjhjc0NwVW5ZeDBLdDVaekdHRloxaDRmdVN3dFluMm1fVGtJd2FTLVNMOA?oc=5",
+   "veiculo": "Contadores.cnt.br",
+   "trecho": "",
+   "data": "2026-12-17T09:39-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Portal Tributação sobre o Consumo ficou temporariamente indisponível para os usuários. No entanto, a mesma fonte indica que o acesso ao sistema para a opção pelo regime regular permaneceu disponível.",
+   "pratica": "Na prática, profissionais e contribuintes devem ficar atentos à instabilidade do portal, mas podem seguir realizando as opções pelo regime regular no sistema que continua funcionando.",
+   "termos": [
+    {
+     "termo": "regime regular",
+     "explicacao": "Modalidade de tributação padrão disponível aos contribuintes nos sistemas fiscais."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d2c75ce032c76ada",
+   "titulo": "CBS e IBS 2027: ato adia pagamento e exige antecipação",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTRZUHdFcWx6UzZrbk9tcUhGVXNOTkVvWllvR3hjNV9NVk04aVZZRzRqQi00WmZxZVpMSVc2TU15VUFLZFR4N05nOGxsOF95NHU1RVEwblJPYzVqNUExdWN6cHU4VzIwTHp2ZGpob3ZrMUpCaFJSVW9rN1NXZnRVM3YzOEI2MFpKbmR5dGd4WG5pRlVzdlBmQzR3ZzJFcXc?oc=5",
+   "veiculo": "Portal Contábeis",
+   "trecho": "",
+   "data": "2026-12-17T09:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um ato relacionado aos novos tributos CBS e IBS com vigência prevista para 2027 promoveu o adiamento de pagamentos ao mesmo tempo em que exigiu antecipações. Como o trecho original não foi fornecido, trata-se de um resumo prudente restrito às informações contidas exclusivamente no título da notícia.",
+   "pratica": "Na prática, profissionais e empresas que lidam com a apuração de tributos devem ficar atentos às novas regras de calendário e fluxo de caixa impostas pelo ato para a transição da CBS e do IBS.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da Reforma Tributária."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado pela Reforma Tributária para substituir tributos estaduais e municipais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d351088cc4669bd7",
+   "titulo": "As três principais dúvidas dos contribuintes em relação à reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0NLckxjUmg4QnNzanR0THd5c1B4al9nVXlvLVRGc1pFeEk1MklIMEZkN0tZay1ZMUR4UG9fa3BjYnlCN09SejY5Z01ZT3dkRzV2cnFWeGdzdGhkRk16NVY0dURhZU5xWmY1N1dSVlB4eElIbkw3Y0RHZENqQ0xJSEpqbUNYSkNzdnVSdnB3alJPWWRFZjJwZklXTW5yZkozbEZ1d3Rn0gGrAUFVX3lxTE9GT3FUMTBCUzFkYXI3STdSaUhoZVZ5cm1acWV6UWo3SktKdk9SeDEwQk50Y0JBS1h5UWlfUDgyMTBzanc2ZEF3ZjF0XzZwSU5JNjc4ZWh1WVowVWItQ2t1WUFTNnBTWTU0Y1dKMEtPWWJwd1dyQmk2RzFNeE0yRVV3c19WRXd3eE80OS10NzB4U0xuLWp1NFJpdDJ6QU8wUTBfdTEzSXQyX1pGUQ?oc=5",
+   "veiculo": "Estadão",
+   "trecho": "",
+   "data": "2026-12-17T09:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do Estadão de 17/12/2026, levantamento aponta as três principais dúvidas que os contribuintes possuem em relação aos impactos e regras da reforma tributária. O tema reflete a insegurança jurídica e a necessidade de esclarecimentos para a adaptação ao novo sistema de consumo.",
+   "pratica": "Na prática, sinaliza aos profissionais a urgência de mapear as maiores incertezas dos clientes para orientá-los de forma preventiva na adaptação à reforma.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de tributação sobre o consumo no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6da44a332cf92b1f",
+   "titulo": "Receita decide que reversão de provisões técnicas de operadora de planos de saúde não pode ser excluída da base de cálculo de PIS/Pasep e Cofins",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQSERjcFdZX3owMG1DaFJNUWtodG9jcmswN1RFTGM0WjZWNGp6SWFXaWpYQmN6RmZ1d2p3WVpyX2RLckVrNm9udlBnOFFzT1lxcWtsbkkyVmh1Z24yaDJfVTBwVTZzdVB0RkxoZ2dLdG4wYzkxWjdQQUl6dkpVMEREN2xMVWsxTEVNdE94UVVvZGxQckdqMGtXTHA1eFJHU2syOGxBRlVwdnBUS1VWTGNQR0RzLUZPVldTMk9sanU5UlJ4UzhlZjlHMFlYakdmSGhwTmtXWmxET3pEdnpNOEo0aEZDc1kzcUc3ZUtwUkNGVGxRRnVlUjMyY2RtRzR1dkRUTVJCS2VaTGh1SDBYeHJKVUc1V2treFppdHdMZm5kclU3ZHhMYU5fMzVJd3FMXzNXYnc?oc=5",
+   "veiculo": "Contadores.cnt.br",
+   "trecho": "",
+   "data": "2026-12-17T09:29-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "PIS/Cofins",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal decidiu que a reversão de provisões técnicas de operadoras de planos de saúde não pode ser excluída da base de cálculo do PIS/Pasep e da Cofins. Essa orientação administrativa define a postura fiscal sobre a incidência dessas contribuições nas contas das operadoras.",
+   "pratica": "Na prática, as operadoras de planos de saúde devem revisar seus procedimentos de apuração para incluir esses valores na base de cálculo do PIS e da Cofins, sob risco de autuação.",
+   "termos": [
+    {
+     "termo": "provisões técnicas",
+     "explicacao": "Reservas financeiras que as operadoras de saúde devem manter para garantir a cobertura de eventos futuros."
+    },
+    {
+     "termo": "reversão",
+     "explicacao": "Baixa ou retorno de uma provisão para o resultado quando o risco deixa de existir."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "55123eceb64b8574",
+   "titulo": "Jurídico Informa - Reforma Tributária: ministro do STF nega pedido de adiamento da cobrança do IBS e da CBS",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR2VlU2l6T1pKU2xCZlhqTU4zU01YYjlRc3NrZU9KRHlKQ1h0RnVIeF9XNjBLYzBEbG1MS3RVX0Z3UkF0N2ZSTHFtMWR1RUhNVnFYY3J1aTNNTUlvZWtVUEFIQV9fZmFNdkZuV2FsUkRJak1jZHFlbVRyS0cwa0l6SXVqVjE3V1ZpYllyUnRzaWVHRDdvYWFlMTZaTlJfY09kSFY1ZGtfWkpMMUtzbHBvc2w2MzdGelV0eVp4NkpQaF9lWjdNX1g5T3FGcFhSU3BfUFBaOW9MNlBjdw?oc=5",
+   "veiculo": "Fecomércio MG",
+   "trecho": "",
+   "data": "2026-12-17T09:17-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, um ministro do STF negou um pedido de adiamento da cobrança do IBS e da CBS. A decisão mantém o cronograma previsto para a implementação dos novos tributos da Reforma Tributária.",
+   "pratica": "Na prática, as empresas e profissionais devem manter os preparativos para a cobrança do IBS e da CBS sem expectativa de prorrogação do prazo pela via judicial informada.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços previsto na Reforma Tributária."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cd8d772df6ae7b19",
+   "titulo": "Governo vai adiar para março a obrigação de emitir nota fiscal sobre aluguel",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcjJKRWp0YzJzcVJxTmV0Z09HdnZ1TjBkZ09JZmlWY2pRT1hCdVJKUk8yNXNzV0hXd0p1b1NQNm1naWhYN3VIcjFTSlMwUFludlNBNXhtdTg3V0szUlFXbEx0UlROMWN6VmIyRlNrdlJPLUJ2bXdFcEdrVzNDcUNCdDJfS0FickRUckRFOFVDMlpSSHJxUTF1aTBHWjJENlFJeFBIOEkyUmctLWN4WlBIa3FqRmV6QmhyQlV3WlBRRldpQV9tYUt5X294OEp4dFFYLWpmeHVrVQ?oc=5",
+   "veiculo": "Contadores.cnt.br",
+   "trecho": "",
+   "data": "2026-12-17T09:13-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo federal vai adiar para o mês de março a exigência de emissão de nota fiscal para operações de aluguel. A medida altera o cronograma inicial previsto para essa obrigação fiscal.",
+   "pratica": "Na prática, a alteração concede um prazo maior de adaptação para contribuintes, imobiliárias e profissionais da contabilidade se adequarem ao novo procedimento de emissão.",
+   "termos": [
+    {
+     "termo": "nota fiscal",
+     "explicacao": "Documento fiscal que registra operações de circulação de mercadorias ou prestação de serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "dfc4ae72c7721131",
+   "titulo": "Reforma tributária: Retenção de PIS e Cofins em 2027",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUDNRX01ISkQxYjNlN3Y5blI1eGtGMDhSOW9sc2Nqbm02LVhBZnNPOU13VjJKYmxZV3B4QUFaVVcxX2RPN01IYXlCWm94Q0RxbTEwQVhmcGNfRHA1MXc3SXdUMk1zMzlFcENqUzZCNFdyZEREOGFOcldmN0J2V0Nwa0d6VzRtRUlraVc1dG9EdkV6YUhtYzlMaVBCR3Z5emMyQ2RrbzUtTUZucjJvVlpqMkRQUkZUQQ?oc=5",
+   "veiculo": "Contadores.cnt.br",
+   "trecho": "",
+   "data": "2026-12-17T09:03-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do portal Contadores.cnt.br publicada em 17 de dezembro de 2026, discute-se a retenção de PIS e Cofins para o ano de 2027 no contexto da Reforma Tributária. Como o trecho original não foi fornecido, o resumo prudente baseia-se estritamente na temática anunciada pelo título.",
+   "pratica": "Na prática, profissionais da contabilidade e do direito devem acompanhar as normativas futuras sobre a retenção dessas contribuições sociais diante do cronograma da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "PIS e Cofins",
+     "explicacao": "Contribuições federais incidentes sobre o faturamento das empresas."
+    },
+    {
+     "termo": "Retenção",
+     "explicacao": "Desconto do tributo na fonte pagadora antes do repasse do valor ao prestador."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f07719eff1c3ffaf",
+   "titulo": "Assembleia Legislativa de MT pede que STF mantenha repasse de 2% para emendas parlamentares em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYk9xRjdHYjZzT3FfRk5xWWVSZl9VcUtCckRfbWNCbklDVnExblJWYlJRaC1pdm9jV2l2SXIyVDlPSVMzdnhtOWpaMWRlcnBWclBGaGdEMXAwc1VLU3lBN0l0elFqUV9vVi1KZHhWSFJPUWlBekNPU1ZqSTZlTHdiLURZOHdaMmNsaVdxM2RfVjZMN0EzbWlmZjZWWURGdG5DVWxYY2R4a014V2pBd1RjQzdQZ0dIWHN1N1ZpM251Q1k5dm5VbFI1RUJKUE5MRGY1VjRacVMyZTc5eHVlQ2JYVg?oc=5",
+   "veiculo": "Olhar Direto",
+   "trecho": "",
+   "data": "2026-12-17T09:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a Assembleia Legislativa de Mato Grosso solicitou ao Supremo Tribunal Federal a manutenção do repasse de 2% destinado a emendas parlamentares no ano de 2027. O pedido envolve a discussão sobre a destinação de recursos públicos no âmbito orçamentário e financeiro.",
+   "pratica": "Na prática, a movimentação acompanha o debate sobre a execução e o planejamento orçamentário dos repasses públicos estaduais, exigindo atenção de profissionais que acompanham finanças públicas.",
+   "termos": [
+    {
+     "termo": "Emendas parlamentares",
+     "explicacao": "Recursos do orçamento público cujo destino é indicado por parlamentares."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0c532e49f7f75595",
+   "titulo": "Simples Nacional terá crédito de CBS sobre estoques em 2027",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0Y1cE9XYU9oVjBmVzNvVUx1OV94eW1QRkt3QzhfSEFrc19wZHAyMDlJSWduNnh0UjJhTVlfV29hZEVZTnJ0V2drSFBJaVVLc3FtWnZPZFFzWUxUdXZQMlJ0dzVOcTRpek55Ti1mdkI0S3UwLVEtbjVHREV5dEM2UEhOYVhsT2NfTXRuU2l2VjhPaVVEUjlSbnVGSXR0U2RNdU16UE5xOA?oc=5",
+   "veiculo": "Portal Contábeis",
+   "trecho": "",
+   "data": "2026-12-17T09:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Portal Contábeis de 17 de dezembro de 2026, o Simples Nacional passará a contar com crédito de CBS sobre estoques no ano de 2027. A informação aponta uma diretriz importante para o tratamento das micro e pequenas empresas no novo sistema de tributação sobre o consumo.",
+   "pratica": "Na prática, a medida indica que empresas optantes pelo Simples Nacional devem se preparar para apurar e aproveitar créditos de CBS sobre seus estoques a partir de 2027, exigindo atenção contábil redobrada.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime tributário simplificado para micro e pequenas empresas no Brasil."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, tributo instituído no âmbito da reforma tributária para unificar a taxação federal sobre o consumo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a3ddb17c4ee9d918",
+   "titulo": "Senado aprova projeto sobre imunidade tributária de entidades filantrópicas",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHNtam9KZ240amhEMVJPZ3gyQy01N200UHd3bEdtZVpYZHlxQ3UwZ212NFRwcVVEZ3BLNGhSdTZ5RmVyMjFtcVRRWi1LbHNWMC1qNVZIMjlVRWxtMEdncTF1RjZVZVBKeTlqNXNIVGFRZGllWVRvcEpRcDEyeWttR1BjS0xFSXFyeUhQc2t4YWYxSnQyZThsZnBidGlheDVJMlNkUXpQQlhCUVQ4eHVpYkhXRFR5RzJ2aFBUNnlrTGU2VEE4YlJSbC03SGtlVWF5RFVIXw?oc=5",
+   "veiculo": "Tribuna do Sertão",
+   "trecho": "",
+   "data": "2026-12-17T08:58-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Senado aprovou um projeto de lei que aborda a imunidade tributária de entidades filantrópicas. A medida passa a tramitar com foco na desoneração fiscal dessas instituições beneficentes.",
+   "pratica": "Na prática, a novidade pode alterar o planejamento tributário e o reconhecimento da imunidade para entidades beneficentes, exigindo acompanhamento da sanção e publicação da norma.",
+   "termos": [
+    {
+     "termo": "Imunidade tributária",
+     "explicacao": "<div>&Eacute; a garantia prevista na Constitui&ccedil;&atilde;o que pro&iacute;be a cobran&ccedil;a de determinados tributos de certas entidades.</div>"
+    },
+    {
+     "termo": "Entidades filantrópicas",
+     "explicacao": "<div>Institui&ccedil;&otilde;es sem fins lucrativos voltadas a atividades de interesse social, como sa&uacute;de e educa&ccedil;&atilde;o.</div>"
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2aff07d2144ca1e6",
+   "titulo": "Contribuição previdenciária incide em horas extras do setor privado",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVpEc3VLLUkxR3MyN1dHN09tRngzdjVxWWpncVVreEFrSTIzR1VjQWJrUm9KSlp0YjJlMEZMX3lNS3R4ZVRuZ2hmR3EyS2hMaWdUWHN1NzJ5TE1ubUtEekp0WW12ME1QYjNzdlhLODJ3WHRDUmM3VXVrLVZLaHhsMmNYSV8tTVRMVlBBeDRlYkNzSm9xdTE0Zmlld0Zwa0U2TUNjX29WaUdkcEVJQk4yQ0FRU1otODRS?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-17T08:54-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Consultor Jurídico, a contribuição previdenciária incide sobre as horas extras no setor privado. O tema aborda a tributação aplicada a essa verba trabalhista paga aos empregados.",
+   "pratica": "Na prática, empresas do setor privado devem continuar recolhendo a contribuição previdenciária sobre os valores pagos a título de horas extras aos seus funcionários.",
+   "termos": [
+    {
+     "termo": "Contribuição previdenciária",
+     "explicacao": "Tributo destinado ao custeio da seguridade social."
+    },
+    {
+     "termo": "Horas extras",
+     "explicacao": "Valores pagos ao trabalhador pelas horas laboradas além da jornada normal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "46e41256e64366b3",
    "titulo": "Simples Nacional: Receita diferencia financiamento de projetos culturais de receitas comerciais",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM2lHekZPZlY3bWgtWU9XSHk1LTN5bzhSUGx2SVRsc0tXM250RVhPSndfOVRhbzBKdXpjZzBvMkhSV3hKN1RUbHVzZzBnYTNxVUJJSm43WUxBMms3eU1OTzItZDhnelU4cVVIb3pCMm9fVXd5SkZUc3lvTzN6VFpNQTFHc0tscUpjZ1pPdDBVWmxGSW9IVFdkZkI0RzhfZTNiOHBmX3Y2QjlsUjVqZXdNb2lpVjRWZlc5WWFrZE04Qmk?oc=5",
@@ -37566,7 +38296,8 @@
   "2026-12-12": "Nesta edição, destacam-se três importantes movimentações no cenário tributário e fiscal. Primeiramente, o avanço da regulamentação da reforma tributária trouxe a definição da comissão do Senado pela alíquota de 10,5% para a CBS, alteração que impacta o consumo e projeta reflexos inflacionários. Em segundo lugar, a Receita Federal passou a aplicar a retenção de 10% do Imposto de Renda sobre lucros distribuídos de empresas do Simples Nacional, gerando questionamentos sobre a isenção da Lei Complementar nº 123 e incertezas para os contribuintes. Por fim, no âmbito normativo federal, o Congresso promulgou uma emenda constitucional voltada ao ajuste fiscal, instituindo gatilhos para cortes de gastos públicos com impacto direto na gestão das finanças federais.",
   "2026-12-13": "Nesta edição, destacam-se os impactos da Reforma Tributária, com destaque para a inclusão da água mineral na regra geral de tributação e a fixação de sua alíquota em 10,5%, o que gerou reação política com anúncio de projeto para tentar reverter a medida e debates sobre o encarecimento do produto. Outro ponto central envolve as movimentações jurídicas no Supremo Tribunal Federal, onde o setor de serviços acionou a Corte para adiar a cobrança da CBS, refletindo a grande preocupação dos contribuintes com o cronograma de implementação das novas exações federais. Por fim, registra-se a discussão sobre a escassez de profissionais da contabilidade no mercado para suprir as exigências do novo sistema.",
   "2026-12-15": "Nesta edição, destacam-se as movimentações em torno da regulamentação da Reforma Tributária, com ênfase na prorrogação do IPI sobre bens sujeitos ao Imposto Seletivo até a cobrança do novo tributo, e na autorização da Receita Federal para utilizar créditos de PIS/Pasep e Cofins na compensação de débitos da CBS. Esses assuntos importam porque marcam a transição operacional e normativa dos tributos sobre o consumo no país. Outro ponto relevante envolve a unificação das regras de dezoito documentos fiscais pela Receita Federal, medida que impacta diretamente a conformidade e as obrigações acessórias das empresas.",
-  "2026-12-16": "Nesta edição, destacam-se as decisões do Supremo Tribunal Federal, capitaneadas pelo ministro Dias Toffoli, que negaram pedidos de adiamento e mantiveram inalterado o cronograma da reforma tributária, preservando o início da cobrança da CBS e dos novos tributos a partir de janeiro. O tema é central porque impacta diretamente as empresas, o calendário de transição do sistema de tributos e as obrigações acessórias, como o preenchimento de campos de IBS e CBS em notas fiscais. Além disso, ganha relevância a sanção da lei que institui a Cide-Digital para big techs, criando uma contribuição específica voltada para grandes empresas de tecnologia no panorama fiscal brasileiro."
+  "2026-12-16": "Nesta edição, destacam-se as decisões do Supremo Tribunal Federal, capitaneadas pelo ministro Dias Toffoli, que negaram pedidos de adiamento e mantiveram inalterado o cronograma da reforma tributária, preservando o início da cobrança da CBS e dos novos tributos a partir de janeiro. O tema é central porque impacta diretamente as empresas, o calendário de transição do sistema de tributos e as obrigações acessórias, como o preenchimento de campos de IBS e CBS em notas fiscais. Além disso, ganha relevância a sanção da lei que institui a Cide-Digital para big techs, criando uma contribuição específica voltada para grandes empresas de tecnologia no panorama fiscal brasileiro.",
+  "2026-12-17": "O destaque do dia concentra-se nas movimentações da Reforma Tributária e nas decisões judiciais e administrativas. O Senado aprovou o adiamento da incidência do IBS e da CBS, além de alterações que beneficiam produtores rurais e evitam custos extras para entidades sociais. Paralelamente, o Supremo Tribunal Federal atua no julgamento do cronograma de implementação da CBS e de decisões que negaram o adiamento da reforma. No âmbito federal, a Receita regulamentou o uso de créditos de PIS/Cofins para abater a CBS e definiu que a reversão de provisões técnicas de operadoras de planos de saúde não pode ser excluída da base de cálculo do PIS/Pasep e da Cofins."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -38407,9 +39138,17 @@
   "alíquota zero": "Percentual de tributo fixado em zero, que desonera a operação da cobrança do imposto.",
   "OEA": "Certificação de Operador Econômico Autorizado que confere facilidades aduaneiras a empresas consideradas seguras.",
   "Regularização tributária": "Processo para que contribuintes acertem suas contas com o Fisco e regularizem débitos em aberto.",
-  "Dívida da empresa": "Obrigações financeiras assumidas pela pessoa jurídica que podem, em certas circunstâncias, atingir o patrimônio pessoal dos sócios."
+  "Dívida da empresa": "Obrigações financeiras assumidas pela pessoa jurídica que podem, em certas circunstâncias, atingir o patrimônio pessoal dos sócios.",
+  "entidades sociais": "Organizações sem fins lucrativos que prestam serviços de relevância pública e social.",
+  "IVA dual": "Modelo de Imposto sobre o Valor Agregado dividido em duas esferas, federal e subnacional, introduzido pela reforma tributária.",
+  "IPVA": "Imposto sobre a propriedade de veículos automotores.",
+  "regime regular": "Modalidade de tributação padrão disponível aos contribuintes nos sistemas fiscais.",
+  "provisões técnicas": "Reservas financeiras que as operadoras de saúde devem manter para garantir a cobertura de eventos futuros.",
+  "reversão": "Baixa ou retorno de uma provisão para o resultado quando o risco deixa de existir.",
+  "Entidades filantrópicas": "<div>Institui&ccedil;&otilde;es sem fins lucrativos voltadas a atividades de interesse social, como sa&uacute;de e educa&ccedil;&atilde;o.</div>",
+  "Horas extras": "Valores pagos ao trabalhador pelas horas laboradas além da jornada normal."
  },
- "atualizado_em": "2026-12-16T16:17-03:00",
+ "atualizado_em": "2026-12-17T12:56-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
