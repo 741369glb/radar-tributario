@@ -1,6 +1,815 @@
 {
  "itens": [
   {
+   "id": "0f67654078d13e25",
+   "titulo": "Governo Federal propõe adiar início da reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS3JPOGNBckZ0VGZHSHByWnVlRUR6NmFLODFqb1RkUHZXLUxyMlVjdVBhQWo1MHUtVUQ1bjUzRWRyWU80dXhlY3dQY3ByMXJQQWszWnUyMGZPTXF6VXFxdkFmWlVMdzdBZ29iX2trTGFXcnljVmRSaTRBNF92dFM0LUFsbVZWT1l3b1ZFcHFQUXFVNTE5ZUI1elNUMS1aTVQwR0dMZExWclF0bWRjcnlsUTFSZkZjeEVyNzBFMVBjenhJTUFOZzN1cklhYkRlYWVLSHMtTdIB2gFBVV95cUxNQXhWX0pGYlBTWjlISV9ESE9UZHhLUURReGhLWnl1Y3hNZmZvdHl3Y0xjdGIyalpZWGdBNHFKZ042X3Q1MUlETkU4Y3Z2T2FxejRiQllyVFZFMUxWWFNGSXZoRVJHS1N4REJXYUlQZ1VEMWdWbnlQYk5GaXd5LWlzM2dRRzBqaUY3MzNtTmxHV3dEUkdwMGpibFZQTl9Zd2ZWYTl4RUI1S08zWE1JZm5sUXh6TUk4NUh5YXppbTRGbS12Y2puWF9DOEVMcE9DTUtWc0F1ZmJhNUxnZw?oc=5",
+   "veiculo": "GP1",
+   "trecho": "",
+   "data": "2026-12-20T11:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo Federal",
+   "resumo": "Segundo a manchete, o Governo Federal propôs o adiamento do início da reforma tributária para março de 2027. A alteração no cronograma afeta o planejamento e a transição para o novo modelo de tributação sobre o consumo.",
+   "pratica": "Na prática, a proposta concede mais tempo para que empresas e profissionais atualizem seus sistemas e processos de conformidade, caso o adiamento seja aprovado.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural na legislação de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "621ab56559a0efcf",
+   "titulo": "Setor produtivo elogia acordo sobre reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1J1Yks1QUM2YUZMY1h4MFZzMWdSTlNxZmZRU3Y0Wnp3SVNtMlo4N0I3U3VKdHJXWmx2R1dzWXc3UmtaRDc1OU9GOU5WLWx4dF9wNDlaYmhSY0xFbFhmVl9JeGJwNS1NclRoYlljeXBPcTgyTVNCS3VrYnJfeUlTSFBZV3FoMUdCTDQzd1JjRHhfYlRUTU1LSmVhRXFlb0FNMzRFNnFoNG9rZw?oc=5",
+   "veiculo": "Portal Terra da Luz",
+   "trecho": "",
+   "data": "2026-12-20T10:54-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, representantes do setor produtivo manifestaram elogios a um acordo recente envolvendo a reforma tributária. A notícia reflete a repercussão política e econômica das discussões legislativas sobre a reestruturação dos tributos no país.",
+   "pratica": "Na prática, a sinalização positiva do setor produtivo pode indicar maior alinhamento e menores resistências na implementação das novas regras fiscais, embora os detalhes do acordo não tenham sido informados.",
+   "termos": [
+    {
+     "termo": "Setor produtivo",
+     "explicacao": "Conjunto de empresas e entidades que representam a atividade econômica e empresarial."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ecfd89943b2df55b",
+   "titulo": "Fazenda propõe início dos novos tributos em março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc2ZWcUlhY2VMQkhyVXNWZW1EM19sXzZxTk5rQ0dIZEJqbGZEZEpoMHBLODZWNXk0NU1mem8tcnZFTk9XRWJZd1ZIdkFUWXB1SVU2b1NmUnAtYkFzUE4tSWM2YkpFM0ZiRlB5cjhOTTFFOFlZeVUtOERuY0d2Zm1nSm5PeE5DRUVOR0p3T2xlS3Z6UQ?oc=5",
+   "veiculo": "SpaceMoney",
+   "trecho": "",
+   "data": "2026-12-20T10:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Fazenda",
+   "resumo": "Segundo a manchete, a Fazenda propôs o início da vigência de novos tributos para março de 2027. A informação aponta para o cronograma de implementação das mudanças tributárias em discussão.",
+   "pratica": "Na prática, a definição do cronograma exige que empresas e profissionais redobrem a atenção para o planejamento e a adaptação aos novos tributos previstos para 2027.",
+   "termos": [
+    {
+     "termo": "novos tributos",
+     "explicacao": "Tributos decorrentes de reformas ou alterações legislativas propostas pela Fazenda."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "da7b4576d1f8bd23",
+   "titulo": "STF avaliará acordo para iniciar cobrança da reforma tributária em março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUZzMFVJSEpQbjJsNUFybVpybkJSdkU0X2NWSl9HNFNOY20tSlZ1OGYxZGdGcHB1MHB1Y0lJSHEyOFJPLThnZnNzTVZTQ3czbVRPVW5OajVuamQ1dThnR2R4VE5ENFlqNW8yZWRHdk1lMnMzNnQ0OFFXSlJoRG14STcwSzFRa2RqdEYzT3R0OGZNSEVDcW9jdXk3R1ZFaDBpbDg5ZUlLczBBZVVBMWV2Q2lzNEk5Zw?oc=5",
+   "veiculo": "BH 24 Horas",
+   "trecho": "",
+   "data": "2026-12-20T10:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal avaliará um acordo destinado a iniciar a cobrança da reforma tributária em março de 2027. A discussão envolve o cronograma de implementação das novas regras tributárias no país.",
+   "pratica": "Na prática, a definição de um marco temporal impacta diretamente o planejamento estratégico e fiscal das empresas para a adaptação ao novo sistema tributário.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8da0de4d71337f87",
+   "titulo": "STJ admite ITCMD sobre quotas pelo valor de mercado",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTllEQXJod2kyZkJSX3NERFVnbks2QXhOMHV5MXF6bktDSlJvZVlwdUhvM09FZUlkbDdrVV9Ib3pUREtaUWo1dWN0Wk5NQ19oUWdfajJYLVBKb2JlUXN3MEI5cEtYRC1FMU5LR28xYXJzVnVtcS1nYm56STdUal8wNjRJUGRPb3RxTV9qdw?oc=5",
+   "veiculo": "SpaceMoney",
+   "trecho": "",
+   "data": "2026-12-20T10:35-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça admitiu a incidência do ITCMD sobre quotas societárias com base no valor de mercado. Trata-se de uma orientação relevante para a valoração de transmissões causa mortis ou doações.",
+   "pratica": "Na prática, a decisão pode elevar a base de cálculo do imposto estadual em sucessões e doações, exigindo atenção de advogados e planejadores patrimoniais.",
+   "termos": [
+    {
+     "termo": "ITCMD",
+     "explicacao": "Imposto estadual sobre a transmissão causa mortis e doação de quaisquer bens ou direitos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7d69e592e4907364",
+   "titulo": "Fazenda propõe ao STF adiar início da reforma tributária para março",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPazlxQ0xNa25fZGlVZ09MaXRrbThxZWJBa0VnVjhrMXUzckRWRTBYUGE0V184Q21ZR1JnV3pzQ3oxYzliNE9BV3R1M2hudmhET1hOVGh3UzhhZjFNdlg0UV9rX01BN1VFaVZFVkRPSjBCUDlKaWh0bl9BOHZTd2VlRFBENEV1dzlqSzlUVW1GaEtzLXJqcWUtWjlIRlpJUQ?oc=5",
+   "veiculo": "TN Sul",
+   "trecho": "",
+   "data": "2026-12-20T10:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a Fazenda propôs ao Supremo Tribunal Federal o adiamento do início da reforma tributária para o mês de março. A informação veiculada no periódico TN Sul indica uma movimentação do governo junto à Suprema Corte acerca do cronograma de implementação do novo sistema.",
+   "pratica": "Na prática, caso a proposta seja acolhida, contribuintes e profissionais da área poderão ter um fôlego adicional para a adaptação operacional e tecnológica às novas exigências.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que reconfiguram a cobrança de tributos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e30dcca81727ef91",
+   "titulo": "Adiamento da reforma tributária: governo propõe março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTG5FZGtUdTY3aDZrX0E3dng4VFJGcnA5WjNaSnBCRmJSdDFleWJocHlFaE5qZER5RGl4RnNqeHF0TzdURFdDYURyUDhpWEMxUG5XOEw2RnhYNUZjdjYxZHFMRURfU1VnWGRyMG0xWldnXzdmMGEtd2tFQ1otNWt6c3lqV0dCbmZw0gGOAUFVX3lxTE53R2RxbzhsTnlDcnhHUEdlYi1zUFdjSHViSkt3a1EycFBYZ3ZwempVcWJ0VjRxem54QkVGNW1sT2pkb0FQUXV4VU9NOUN0dUg4OE05ZjYyX2VuaURPLXNlNjdPN0o2YW80RkViS0VWaXRHbHVNbDJKbEZJYmV2bERaSWMtRHU5T2tOX00taVE?oc=5",
+   "veiculo": "Jornal Contábil",
+   "trecho": "",
+   "data": "2026-12-20T10:22-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete do Jornal Contábil, o governo propôs o adiamento da reforma tributária para março de 2027. A informação indica uma mudança no cronograma inicialmente previsto para a transição e implementação das novas regras tributárias.",
+   "pratica": "Na prática, a proposta de adiamento altera o planejamento estratégico de empresas, advogados e contadores para a adaptação ao novo modelo tributário. No entanto, é preciso aguardar os desdobramentos legislativos para confirmar a nova data.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural na legislação de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2b4cd66218de1886",
+   "titulo": "Governo recua e adia novos impostos da reforma tributária em dois meses",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTZiU0ctMjF6Mm55d04xUmdXbll3djFKdG9DN19iVkFOOVpWeWVXSTVEOEZpaG9LbTVMbWg1LXBjQzJ3c0NZdHVRLVhFZFVPQTdpTUs1WFZ1WnB1cFIzX1czeFgtM0dEbHZjZGdoVXBjaHhnTzdYN29XUjNkbU5RVFFSY0VCejNKQ3ZSTzZKYmlIRzhLYlJ4UW9lU0htQQ?oc=5",
+   "veiculo": "Veja Bem MT",
+   "trecho": "",
+   "data": "2026-12-20T10:22-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo recuou e decidiu adiar a implementação dos novos impostos da reforma tributária em dois meses. A medida altera o cronograma inicialmente previsto para as mudanças no sistema tributário nacional.",
+   "pratica": "Na prática, a decisão concede um prazo maior para que empresas e profissionais da área contábil e jurídica se adaptem às novas exigências e regras da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c5599a97fb5aa0bb",
+   "titulo": "Reforma tributária pode ter início adiado para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXM4MXN2ODNDNmVNOUs5Tnp6NnVaQzJHWUJUYnR4YWxtVnlmVUM4NTdtVHNITXdHTGlaTF9pa2JTcXBEcWpUTi1FSDIxQlhISjlGdGhGX2ZGYm1BQTdYUnNvcG9sUXZsQmk2V2pLcnowMlhPMF9nVEp2ZUJLYzl0YlE1ZE1hM29yelY5SkhqbUFqeHdkRVoyeDg3QjVLVFFCVnBCNNIBqgFBVV95cUxNNjhqSnN2T1FXcF9BV09ScGN1Tkthc3NCTGJ2WFBLYkVpMVRDZWxVVC15bTRsQlhEQTh2cjhHdkRJaTlwdHFXVDBhd19CSXFvOHlZelhOQVdBWEpsUnBZTFRxb3kycUhKVjFGVE95V3JiUmE3bWI3Zm5hNUw3V215VTBEel9mOUl3ODZtYlRDa0NuaF9QdzhGamp6bldPeVN5NXlUcGgtY1Uwdw?oc=5",
+   "veiculo": "Portal R10",
+   "trecho": "",
+   "data": "2026-12-20T10:22-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, há a possibilidade de que o início da reforma tributária seja adiado para março de 2027. A informação aponta para uma alteração no cronograma inicialmente previsto para a implementação das mudanças.",
+   "pratica": "Na prática, caso o adiamento se confirme, empresas e profissionais terão um prazo maior para adaptar seus sistemas e planejamento estratégico às novas regras.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "727cd895a4656658",
+   "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMV82RXNMRzNhcDZsMEkwNWhlRUJWWlJtVm5HSmM3d25CTEI3OHRfTlBVTDhlWTNhQkMwYV9nazhReVdWTWtKUjBoWTk2RExETkwwa0VhQjlGTmJ0RXl5eTJsUTcwSFR3cWFWZjM1dDFHbTc1YjFJd1ptRFhGRHNCLXpibDJuNnA2eDJUcGo1dTItNUh6RlNzYUtvODJOZVVWMnB0a1M5cHBYZw?oc=5",
+   "veiculo": "Portal Contábeis",
+   "trecho": "",
+   "data": "2026-12-20T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, recursos culturais foram excluídos do cômputo do faturamento para fins do Simples Nacional. A medida impacta diretamente as empresas e profissionais do setor cultural optantes pelo regime simplificado de tributação.",
+   "pratica": "Na prática, contribuintes da área cultural devem revisar a apuração de seus rendimentos no Simples Nacional para desconsiderar os aportes e recursos culturais do cálculo do faturamento.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    },
+    {
+     "termo": "Faturamento",
+     "explicacao": "Soma das receitas brutas obtidas pela empresa com a venda de mercadorias e a prestação de serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ee46810608c31eb2",
+   "titulo": "O que ainda falta ser definido na reforma tributária. Entenda",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGI0T2RZY1duS0pCU3JHbGh0R2NNbWVfUTVnZmI2cXdDbXZXc0hianVLcENQRjItSWZxcWtpTmQ1OU1SN0pnWDFYbVFzb0tTM3YzUDIxbVJTbDN2djgtbzE1OTBLQ2xFd0xZaXJ2MEJLc2ZmYXJRaG1KWFFGZTdOX0xYeWFwUEhnNklfbkYzb0VLOHNldXotT2Z6dTJYbTdHcHhweTZGWFFVVW9zUmF2Ml95RHpzOFNFU0pYedIBywFBVV95cUxOOUhGQU5aNFpBV0t4LWpRUnhoUVg4aWlYNjU4ZXFEZ0lPc05lZGI4MkI0R3NSZ2ctS0pfM3RtRkRBNDBzbk43d19vOUo5MGhZNmdUNGllcnFlNnQ3YXdmY0xDdG1UWFUwcC1OQjNDTWxleTZPTS1fUWtuX2FrQmtlOFJHSHRSRzdER3BKdHBQaU80dWhGdE5IQUFXbzdpczF0WlVsX3FxbnQtLXN5aGZhVENlaGNnYlM0Ukg3WU96VTlhcDZ1MWhjOUVVRQ?oc=5",
+   "veiculo": "Valor Econômico",
+   "trecho": "",
+   "data": "2026-12-20T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do Valor Econômico publicada em 20 de dezembro de 2026, ainda restam pontos a serem definidos no âmbito da reforma tributária. O debate permanece em aberto sobre aspectos essenciais da nova regulamentação do sistema de impostos.",
+   "pratica": "Advogados, contadores e empresas devem monitorar os desdobramentos legislativos e regulatórios para se antecipar às novas regras que afetarão o planejamento tributário. Ficar atento às futuras definições evita surpresas na adaptação ao novo modelo.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Mudança estrutural na legislação e na cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0ff743ff3539f319",
+   "titulo": "Governo e estados querem adiar início da CBS e do imposto do pecado para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdmpzblZwTEY5UVBrX0U5VHpacURzVm1TUFl6cjlpRXFHc3FUeXhOTDlSNHRrVGpiaUpZckVyZWJQMzh3eUdtRnFTUUg0REdVaWtsOHB2WGxqZ1d4N1dDQWR0dU5fa2J1SUZXdVRSRHloWkdIdkRlckNkcmVoRDRwQ1dvZFhDRkdKUU1POQ?oc=5",
+   "veiculo": "BPMoney",
+   "trecho": "",
+   "data": "2026-12-20T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo e os estados pretendem adiar o início da cobrança da CBS e do imposto do pecado para março de 2027. A informação reflete articulações políticas e administrativas sobre o cronograma de implementação das novas exações tributárias.",
+   "pratica": "Na prática, a mudança no cronograma exige que empresas e profissionais redobrem a atenção no planejamento e na adaptação dos sistemas para o novo calendário de transição tributária.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista na reforma tributária."
+    },
+    {
+     "termo": "imposto do pecado",
+     "explicacao": "Tributo seletivo incidente sobre produtos prejudiciais à saúde e ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "56a677e463098fea",
+   "titulo": "Fazenda busca acordo no STF para adiar tributos",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGUyTnNRWVpuVFBoRFBKNlFvSEJQWHNSa0FfUFR6Y3QzUWFOQld4YlJSTnNPMGxGd0dtZURmSXhDdG5abDdyaDRoUnA4MVQzMjFmenVIdF9lOXV5SFhDbGZ2bGw5ZWdURTBNZU1ld1VNU3FTYVp5RUF5OENJRU5LMzNGZzNzdTVvS0xNQQ?oc=5",
+   "veiculo": "SpaceMoney",
+   "trecho": "",
+   "data": "2026-12-20T09:59-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a Fazenda busca um acordo no Supremo Tribunal Federal para o adiamento de tributos. Trata-se de uma movimentação voltada a renegociações ou prazos no âmbito da mais alta Corte do país.",
+   "pratica": "Na prática, a iniciativa pode abrir espaço para que contribuintes e empresas acompanhem possíveis novas condições de adimplemento ou prazos tributários negociados com o Fisco.",
+   "termos": [
+    {
+     "termo": "Fazenda",
+     "explicacao": "Refere-se ao órgão governamental responsável pela administração das finanças e tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "493d9c3319cd258e",
+   "titulo": "Governo propõe ao STF prorrogar testes da reforma tributária até março",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV015SENSTWpTSjF3QlNQZWloVHpsTE1zWENCRzF0aVphVDd2MzJaeFFiQi1NU3FJMXcwQUZ2UzBMWGJPOC1heHR6QnNlYVZHY1pCZ0hlTVliZnkybEoxLU4zY2J3c3pWS0ltdTV3ZEdxdzJZU0pUY2dIYmxrb3hsOHVaUlBiUkhpNDZHcWdsc05fWDZuY01OcXgyNElaQUx1LVVkYkZPd3k?oc=5",
+   "veiculo": "Jornal GGN",
+   "trecho": "",
+   "data": "2026-12-20T09:36-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o governo propôs ao Supremo Tribunal Federal a prorrogação do período de testes da reforma tributária. A medida visa estender a fase de adaptação e simulações do novo sistema até o mês de março.",
+   "pratica": "Na prática, a proposta pode conceder mais tempo para que empresas e profissionais ajustem seus sistemas e rotinas contábeis às exigências da reforma tributária.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural na legislação e na cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "90ec2c1f28102c3d",
+   "titulo": "Governo propõe adiar a CBS e o IBS para 1º de março; até o STF aceitar, vale 1º de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYXlWdXBQbndzaG9RdzhBZ29uTjUydVlnNkM3VzhqYVBJelRKRkVaMjk1TnFFMDc4RlJ2QmQtNlBtQ1dodm56Mm1OLTVKS3VyRTZvaEg4TXppNWtmWjNPQ1ItVkI3cTBKcmhmUll2aGY0WGhfSmVoVG9uZlAyNGpXZ3BjNF9BTTRzb2tHWVR3?oc=5",
+   "veiculo": "soubrasilia.com",
+   "trecho": "",
+   "data": "2026-12-20T09:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo propôs o adiamento da vigência da CBS e do IBS para o dia 1º de março. Contudo, enquanto o Supremo Tribunal Federal não aceitar tal alteração, permanece válida a data original de 1º de janeiro.",
+   "pratica": "Na prática, as empresas e os profissionais devem manter os preparativos para o cumprimento das obrigações considerando a data inicial de 1º de janeiro, aguardando eventuais definições judiciais ou legislativas sobre a mudança.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada no âmbito da reforma tributária."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços que integra o novo modelo de tributação do consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5545bf83d4dc8f92",
+   "titulo": "Mudanças de impostos alterarão o preço dos combustíveis no Brasil em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTFIUlc2QlZtNWJiVHdJSHBYd2lNY3dkNU10UkhZYi1KSVFFX21xaVVXc0REVGZ0WEFDS0FlMmo0MVAtYjVFRTFWV2tKVHNRSXVETTJVZTZpRVYtZXpyYnVPanNxbm9vckN4T3hQVE1xcGhiZngwREwteHkwQTVyRkx1SWFHN2Nqa29taTZYVG5uSE9wYXpibG94LThSdHdwVlNZNHVWczcwMnBwaHVobkhBcjhIaXQ4?oc=5",
+   "veiculo": "Diário Goianiense",
+   "trecho": "",
+   "data": "2026-12-20T09:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Diário Goianiense de 20 de dezembro de 2026, futuras mudanças de impostos deverão alterar o preço dos combustíveis no Brasil a partir do ano de 2027. A publicação indica que o cenário de tributação sobre os combustíveis passará por modificações relevantes no período mencionado.",
+   "pratica": "Na prática, profissionais da área e empresas do setor de combustíveis devem monitorar a regulamentação dessas alterações para replanejarem a formação de preços e a carga tributária a partir de 2027.",
+   "termos": [
+    {
+     "termo": "preço dos combustíveis",
+     "explicacao": "Valor final ao consumidor que sofre influência direta da incidência de tributos federais e estaduais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bb0de5a56fccbccc",
+   "titulo": "Reforma Tributária: Governo aceita estender fase de testes até março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2dDN2xDbW9tMlRDZWI0eWxlcmtxSnFoRTJfTWpXV3VOWVlXWXdQV0hjNEZUeDVrZjE4T3RGblRIelZZaV9Zcm1IRGZLbkUtNFo0V2ZNM1ZiVkNtd2p2YkNxMXBaOUU3OGl4M0hhaldlV0VqTTM3ZUgtaGxPQnVvdWdqYVcwQmVVMDBNSU1WTHdvS0NPVVl3UzJkT19NblFYSVFmaVlmbjR2TzFTR2pManV3?oc=5",
+   "veiculo": "Diário de Goiás",
+   "trecho": "",
+   "data": "2026-12-20T09:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo aceitou estender a fase de testes da Reforma Tributária até março de 2027. A medida prorroga o período inicial de avaliação das novas regras tributárias propostas.",
+   "pratica": "Na prática, a extensão do prazo concede mais tempo para que empresas e profissionais adaptem seus sistemas e rotinas à transição da reforma. No entanto, é prudente aguardar a confirmação oficial da norma para planejar o cronograma de conformidade.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações legislativas na estrutura de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "eec42c52eaa55c38",
+   "titulo": "Governo da Paraíba prorroga prazo para adesão ao Refis 2026 até terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMYjZqTFJFaHNyektlbjF4UlJFWEhSQWlidWxRQ3ROQ1Raa05MQTJhZUh2U05XY3NONVdlS3NaVFJ2aFN1Wl9kX0FqQlFqaVhvVkE4aGpOdE4tc1ZabmoweVNWRmN6WnA0UGtfRlk4OWVTQXlzMXc?oc=5",
+   "veiculo": "ClickPB",
+   "trecho": "",
+   "data": "2026-12-20T09:25-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Transação e dívida ativa",
+   "orgao": "Governo da Paraíba",
+   "resumo": "Segundo a manchete, o Governo da Paraíba prorrogou o prazo para adesão ao Refis 2026 até a próxima terça-feira. A medida amplia o período para que os contribuintes possam regularizar suas situações fiscais com o Estado.",
+   "pratica": "Na prática, a dilação do prazo oferece uma nova oportunidade para empresas e contribuintes locais quitarem débitos tributários com eventuais benefícios de regularização. Profissionais devem atentar-se à nova data limite para evitar a perda do benefício.",
+   "termos": [
+    {
+     "termo": "Refis",
+     "explicacao": "Programa de recuperação fiscal que facilita a quitação de débitos tributários com reduções de multas e juros."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9a4100d28a4e7f39",
+   "titulo": "Governo propõe ampliar período de testes da reforma tributária até março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlNmZkx6cmhLLUdzT09jZ3pXVm9mdHpzRjVlNW9weW85NFNaMVhnTkVqUHJURWtqLVl2VmstbG5BV3dnYlk0em9fSTB2bXRBZ1p3d3l1WkkyMXNCU3BjY2NQSzlFM1hHY0dwNlRhMXg0Z1pMZlU0WnE3clVMbmJMSlhtQktDQVZPaTlTYVdSeWsyeE9Wd1k5SGUyc285clE2U0dlQXd1ZVJJOURiSENmWUxjTVNnSHJfal9r?oc=5",
+   "veiculo": "4oito",
+   "trecho": "",
+   "data": "2026-12-20T09:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo propôs ampliar o período de testes da reforma tributária até o mês de março de 2027. A medida visa estender a fase de experimentação das novas regras fiscais antes de sua implementação definitiva.",
+   "pratica": "Na prática, a ampliação do período de testes oferece mais tempo para que empresas e profissionais adaptem seus sistemas e rotinas às exigências da reforma tributária. Contudo, detalhes operacionais ainda dependem de confirmação oficial.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações legislativas na estrutura de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0496e5bc28e94589",
+   "titulo": "Governo aceita adiar reforma tributária por 60 dias; decisão depende do STF",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yQmlyUzF2U2pTaXJZR0lkaWp2bks1S09OSUZJSU42OE5Kc1ZfcXlfb3cyNjZjQkdzcWw5WFBSdk1DMXVWSXI4UXhsTXlvQlV0ZWVMWDBfb0lDQlJEUnU5WFVieFhNUFYxR3F5clJDbDdJUGViMEthWQ?oc=5",
+   "veiculo": "ISTOÉ Independente",
+   "trecho": "",
+   "data": "2026-12-20T09:19-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o governo aceitou adiar a reforma tributária por 60 dias. No entanto, a efetivação dessa medida ainda depende de uma decisão do Supremo Tribunal Federal.",
+   "pratica": "Na prática, profissionais e contribuintes devem aguardar a definição judicial para reorganizar o planejamento e o cumprimento das novas regras da reforma.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural na cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "aacc177826bab92d",
+   "titulo": "Governo Lula propõe ao STF estender testes da reforma tributária até março",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOem5RLXg1WGFaem1Vel9yQ0xaOWJxSnJYT2NYc1ZLVDlQRFRzd19iWnpXWGNQdjhBeXo1YVBGaEQ1ZjM2ZmFEZEVzQ3RkM3pJeUIwdUpwQzdNQUlNV1N5eHJocWR2d2ZkV0wwUEJjNXNfOEQ2TDFHNUk2ZDVKbHZ2WnNzOVJuOFRLZ3NhT3RON0dhSkJGQWVnY3dOSE5QOF9ZbHFTSWxQSm1BUmNTQ0hZ?oc=5",
+   "veiculo": "vermelho.org.br",
+   "trecho": "",
+   "data": "2026-12-20T09:17-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o governo Lula propôs ao Supremo Tribunal Federal a extensão do período de testes da reforma tributária até o mês de março. A medida visa dar mais tempo para a adaptação ao novo modelo de tributação em curso.",
+   "pratica": "Na prática, a dilação do prazo de testes pode conceder um fôlego adicional para que empresas e profissionais ajustem seus sistemas e rotinas contábeis às novas exigências da reforma.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que remodela o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "14e28959be2a7d36",
+   "titulo": "Governo propõe adiar reforma tributária para 1º de março",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGZnUU9YYnYybkZnblVSNjNLaGJZTlhnMWh1QjczWHI3M0lQSjJIY3FTSDBveHlsb3pvUVVOVnhfWGR3NzEzWWNOWEdjcFpqX2NRdUNvSFVUMU90a3F6LWY4MVNPUGktdkFaRVg1N0NZYm5yOXdBMXZoZVRDTzdrU2tRYkZVRXd2NUpmeHlzYkVUazg?oc=5",
+   "veiculo": "Diário do Sudoeste",
+   "trecho": "",
+   "data": "2026-12-20T09:14-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo propôs o adiamento da reforma tributária para o dia 1º de março. A informação veiculada aponta para uma alteração no cronograma inicialmente previsto para a implementação das mudanças.",
+   "pratica": "Na prática, a mudança de data exige que empresas e profissionais redobrem a atenção para reajustar seus cronogramas de adaptação e planejamento estratégico.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações legislativas que modificam as regras de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "69ed287acbc23895",
+   "titulo": "Governo pede ao STF para adiar reforma tributária após acordo com empresários",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUZvM0JyNXRNVzlhLTRtYzFXX1ZIUlItbTExUFNCWGIteVFrRFg0TUtSb2dSMmZqemhWV0NnYlR1Y25OVjFtR1R5VDYxU1M4T3BRM05NRDA1TmZBb2wwT1VPV1N6WE5OVGcxVjBSLUdIMC1FaldnbjhBczdEWGxrREduM3E1UzhrSVRaQkhWSmdEZVYwekdwYnAwNjhfMEkzYjFLdm9GOTFlYkVUcFFHZUsycjVGY25ocEZUdU1ZZTQ5R2tF?oc=5",
+   "veiculo": "Portal MPA",
+   "trecho": "",
+   "data": "2026-12-20T09:12-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o governo pediu ao STF para adiar a reforma tributária após firmar acordo com o setor empresarial. A notícia aponta para uma possível alteração no cronograma de implementação das mudanças tributárias em discussão.",
+   "pratica": "Na prática, a movimentação sinaliza que empresas e profissionais devem acompanhar eventuais mudanças nos prazos de transição da reforma tributária, ajustando seus planejamentos estratégicos.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam a estrutura de cobrança de tributos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "faca6bce6adcc738",
+   "titulo": "Setores produtivos apoiam adiamento de 60 dias na reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWVRPa29aS0ZIRXRZZ0tOUzhDOTZHc1diaFRPS3prd0h5bWFvWWJTNDBid2ZCTEhXckduVGNURkNLcDJIZkpwTGJ0M21CejNLajJOTmFLbkZpZTR4VWY1SDVCUmg4eXA4QkhCaVIxbDk0aFI5VFVZSlhyOUNEM0wwSHZ3?oc=5",
+   "veiculo": "ISTOÉ Independente",
+   "trecho": "",
+   "data": "2026-12-20T09:09-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, setores produtivos manifestaram apoio ao adiamento de 60 dias no andamento da reforma tributária. A notícia reflete a movimentação dos contribuintes e do mercado em relação ao cronograma de implementação das novas regras fiscais.",
+   "pratica": "Na prática, a dilação de prazo pode conceder mais tempo para as empresas avaliarem os impactos operacionais das mudanças e adaptarem seus sistemas de compliance.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d6df9cca04a99220",
+   "titulo": "Reforma tributária foi adiada? Entenda a proposta ao STF",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjhBT0hUX3dWRmY3QmF6MUc3YlBJU1A2ZE5NQzZVbFBmcUU5MkliRW9oSklROEJha2tiVTNCMTRJTm5iZDVqZkxGcE9PZXZQTDR6ZG9xb04wb0JGdlJjeVFaTHJJQm5JNGxXa0RDaHVneUtUcVBvRTMzVXFtUkdBcC1OY0RoWEZkWm5OaTNmMHc1U0pYNmdzNg?oc=5",
+   "veiculo": "Revista Empreende",
+   "trecho": "",
+   "data": "2026-12-20T09:07-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete da Revista Empreende de 20 de dezembro de 2026, discute-se se a reforma tributária foi adiada, buscando-se entender uma proposta apresentada ao Supremo Tribunal Federal. Como o trecho original não foi fornecido, restam dúvidas sobre os fundamentos e os detalhes práticos dessa movimentação jurídica.",
+   "pratica": "Na prática, profissionais e empresas devem monitorar eventuais repercussões jurídicas no STF que possam impactar o cronograma ou a aplicação das regras da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural nas regras de arrecadação de impostos no país."
+    },
+    {
+     "termo": "STF",
+     "explicacao": "Supremo Tribunal Federal, corte máxima do Poder Judiciário brasileiro."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "029ac99d020e1800",
+   "titulo": "Quando começa a reforma tributária? Fazenda propõe nova data ao STF, mas tributaristas veem riscos jurídicos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFVRV1RzTE5Cdk1qM1dBUUJ3NGZmLUVGREVKMU5KWE9vRy1sUEZyN2x1dU84YVdLODlaUENUQXZHbzRDVEo5NHpMbnlvZFZYd2QydDZjakxReXdWajJuaGdpQUZWUXpkT2ZEM0NKSFdCVHhEWmNSaFA1WUt2RlctNVlYQzk3bW9FWW45SUVBRTNYX0hzaDVtcEVlWVFaUHBpeURpem1xcWxFU1BxZmhXUEIxdFE?oc=5",
+   "veiculo": "Seu Dinheiro",
+   "trecho": "",
+   "data": "2026-12-20T09:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Ministério da Fazenda propôs ao Supremo Tribunal Federal uma nova data para o início da reforma tributária. A iniciativa, contudo, tem gerado preocupações entre tributaristas quanto à existência de potenciais riscos jurídicos.",
+   "pratica": "Na prática, a indefinição sobre o cronograma de vigência gera insegurança jurídica para empresas e profissionais que planejam a adaptação às novas regras. É prudente acompanhar os desdobramentos da proposta no STF e avaliar os impactos nas operações dos contribuintes.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "Riscos jurídicos",
+     "explicacao": "Possibilidade de surgirem contestações judiciais e incertezas na aplicação das normas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6e3c931f3a71e7da",
+   "titulo": "ICMS de combustíveis sobe em 2027; veja impactos - BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wM3R6eWQ4Z3FDQngxMDliMmVlUkpCWC1XaW5QWEZXcl9Db0ZfSmNudVI3TC0xaFpWUThVODJVTDJJVzRnbDlpNmFwN2ZJZy1aenJ5WUlLZjlmdVk5N2RSSko4aG9tM2wwV0E0ZTNvTzM0OUJob3B6WHE0RVhtZw?oc=5",
+   "veiculo": "BNT - Boca no Trombone",
+   "trecho": "",
+   "data": "2026-12-20T09:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o ICMS incidente sobre combustíveis sofrerá um aumento a partir de 2027. A notícia aborda os reflexos dessa mudança na economia e no setor.",
+   "pratica": "Na prática, a alta do imposto exige que empresas e consumidores recalculem os custos logísticos e operacionais com combustíveis a partir de 2027.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual que incide sobre a circulação de mercadorias e a prestação de serviços de transporte e comunicação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bd052ecfc611d5a4",
+   "titulo": "Governo propõe adiar início da reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZm56WnhBT0M1dmluTEs3STk1eEJFcUtsTnpNSlExaXU3N1lYNE5RYTBoc3d1VDZNb3AtNThkaUJZdHVuOExjNUlHMVNwU3pCTlhKYTh0WmlxeFN1YmVCdXlkME80Y19PengwbW5yRkxFdVUtekVINDdpYVI2R0lYeWlfM3d6MmtDSHIzZUVfLS15ZldhYjlzbkU0aWJ2bV9jQ0xuUktTV0ozSUhqM1BjNQ?oc=5",
+   "veiculo": "Mais Goiás",
+   "trecho": "",
+   "data": "2026-12-20T08:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo propôs o adiamento do início da reforma tributária para março de 2027. A medida altera o cronograma inicialmente previsto para a transição do novo modelo de tributação sobre o consumo.",
+   "pratica": "Na prática, a proposta de adiamento altera o planejamento estratégico de empresas e profissionais para a adaptação às novas regras. É prudente aguardar os desdobramentos legislativos para confirmar a nova data de vigência.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais que alteram a tributação sobre o consumo no Brasil."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b3edc447bb74432e",
+   "titulo": "Governo federal aceita prorrogar testes da reforma tributária até março e leva acordo ao STF",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU1B4bmRTelBFQjZBTHJmTXRweXI2VDFMdHlQeGNobW5YRnczbGJaZkZMUDNRUHN6aHU3bmRNalB0Q3ZoU0hXY19LNWhYRDFyckQwWHhvSU5Fb3Y4WXVyMWJfYnpDak5fM3VWbk1uUFI1MWt3UnRsbVRtaHBSR21hV1VHMTVXMzZ0dHIzUVJJVTFvWnpTWW9BcjBtQ2d4aUIwTzhsTXh3bTJCSlRiNmRxbUk1N1JUWC1HQ1JSaWt5ODBBZ2ZDVHRrdlJWcHlfQ3E0S1ktcGtZRV9tUdIB3wFBVV95cUxNWU5ELVZ2QTM5OGpqVWhVQV92eE5fT3FYY2syalpfTFBDYW1yZVl4NF8xcXVPeDZzeHBUWGlBLWpTR2JBb1c1anNGdVhndGFMOXUzZXNlb0h2MlpBcEhKLW5MQ0dWbE10SUxQVTRFRDRHZl9Eckl1V2lPc3g4bmI4WVlFTXpjOWxsWXJVMnZFbFVoVHVEVWR0eGpwZWZfcnd6Z2dHWmh4MFNKdFNKM0VuOEhlU2tyTWFUVGFTOEYta1R5NHVVSExCUEV2eDByOHV4a1loMmg2eXFhQlotM2JB?oc=5",
+   "veiculo": "BNews RN",
+   "trecho": "",
+   "data": "2026-12-20T08:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o governo federal aceitou prorrogar os testes da reforma tributária até o mês de março. O acordo obtido foi levado para apreciação do Supremo Tribunal Federal.",
+   "pratica": "Na prática, a dilação do período de testes concede mais tempo de adaptação para que os contribuintes e o fisco avaliem o funcionamento dos novos tributos previstos na reforma.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural no sistema de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c257592b812256b1",
+   "titulo": "Flamengo mantém cobrança de R$ 11 milhões por repatriação de Gerson",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXBnQmNIbWFIUl8zU0xERmNrMmlyS1JOUk1fTlFUVzJnMnVHNUIzWTRzcUNRMGZBZ3FvTkpuNGtLZVZ5RUJISDI2MzdvNnNHbzN1N0lGVFBmYVZtUjdTUVJCT09IVHBZbmc4VE50Q0RiZ2RvT29oaDhHdks3cXIzR2dIYVlERmZVZHh1RGdWV0FMWjlwdms3TV9qV1YtVDhMVEdWZmpLUlBnMGEwdXdfLTNGemdCTVE?oc=5",
+   "veiculo": "Torcida Flamengo",
+   "trecho": "",
+   "data": "2026-12-20T08:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Flamengo mantém a cobrança judicial ou administrativa de R$ 11 milhões relacionada à repatriação do jogador Gerson. A discussão envolve valores financeiros expressivos ligados a operações de transferência ou movimentação internacional de atletas.",
+   "pratica": "Acompanhar o desdobramento deste caso é importante para compreender os riscos financeiros e tributários em negociações internacionais de jogadores de futebol. Na prática, evidencia a necessidade de rigor no planejamento e compliance dessas transações para evitar contenciosos de alto valor.",
+   "termos": [
+    {
+     "termo": "repatriação",
+     "explicacao": "Retorno de recursos ou ativos financeiros que estavam no exterior para o país de origem."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5941c379c9a1d547",
+   "titulo": "Adiamento da Reforma Tributária divide especialistas e gera alerta jurídico",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYWNVSnhMbTk3ci1qTVp3LWxpRTNqU3dtREFEdzRVdkFLX1UwVnBTUVc4UTI1YkJtZ2dkNE1rWUVhS1RvQm1ZQlJ4X3VRSW5MMnVaRzBZX2lNa25iRy12ajZvbFY4a2RxcEMyRlFSTXIzb3BQWUFVeXJfN2E3TW5WLUh6RXNfcUFqdGo0djNkWllBNVZrRGpWaGI2Tmt0dTFPNGd2UVZiRTItUFd0UW9OekF6eUF6N1pVZHIzbjJyMEQ5Q3pC?oc=5",
+   "veiculo": "Correio do Povo Penedo",
+   "trecho": "",
+   "data": "2026-12-20T08:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Correio do Povo Penedo de 20 de dezembro de 2026, o adiamento da Reforma Tributária tem dividido especialistas e gerado alertas jurídicos. A discussão envolve os impactos e a segurança jurídica decorrentes postergação das mudanças no sistema tributário.",
+   "pratica": "Na prática, a indefinição e o adiamento exigem cautela redobrada de advogados e contadores no planejamento estratégico dos clientes, diante da instabilidade normativa.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "aaa5ba81045ee643",
+   "titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0RKRnRrbWRRMUo2N2w5cXFhWEI4NVNpUUhpdG5VVzh2UXdBM1dsdkYwSVpPZXBaNWtxVTgwMDN4SEN0ckt5YzI0aUVMck82cV9YZTdXRzFXeUlWYUlrYzk3eHJzdERDeWlrNW5HbXYxSmZidndCcy1feHJtZ0xKVTJ2dzBRanF0YkFGOVZKaWtTblFMQWlsRERIYjh0NjVtUFBseHA4eHp6OXRsbm1jUWR3TGlMV0ZpMEtKR1J0OTRmLVE?oc=5",
+   "veiculo": "Money Times",
+   "trecho": "",
+   "data": "2026-12-20T08:28-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a Fazenda aceitou um acordo e pediu ao STF para adiar o início da reforma tributária para março de 2027. A informação indica uma movimentação do governo junto à Suprema Corte para alterar o cronograma de implementação das novas regras.",
+   "pratica": "Na prática, a medida pode alterar o planejamento de empresas e profissionais caso o adiamento seja formalmente acolhido pelo tribunal. No entanto, é preciso aguardar o desdobramento do pedido para avaliar os impactos definitivos no calendário de transição.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que reestrutura o sistema de tributação sobre o consumo no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d933865a227fb488",
+   "titulo": "Governo aceita adiar CBS e IBS para 1º de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXZwRnhhRVgtaEtqblJna3ZiaWJtakRzVjFCVGtsNURxMjdEUnJLY18tUW1hdUZUOGJ3Mk1hUzB1OERvTFJTc0VvVlZUNmhJUGp2ckgyMU5NSWdaenBIT2JMd0djTlpqWURPNzNlV0xydmVFQURhVUF3aXZJZkt5Mjc1WUVpbm1UVUk4?oc=5",
+   "veiculo": "Blog do Esmael",
+   "trecho": "",
+   "data": "2026-12-20T08:28-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo aceitou adiar o início da cobrança da CBS e do IBS para o dia 1º de março de 2027. A alteração refere-se ao cronograma de implementação dos novos tributos decorrentes da reforma tributária.",
+   "pratica": "Na prática, a medida altera o planejamento temporal de empresas e profissionais para a adaptação às novas exigências e obrigações acessórias dos novos tributos.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada no âmbito da reforma tributária para unificar tributos federais."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços destinado a substituir tributos estaduais e municipais."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "be57eb20253234f1",
+   "titulo": "Reforma tributária 2027: adiamento para março depende do STF",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFBzSjEwQmRUdEhoSUc3cjBEeHdFcDRwUG9FamtURFZ4ZUtlMlh3d1JyM2dpZFJDeEx2ajQtZWxBM0VzcEZoQTRWdXdxUHZEUGI2V2xyVG1wUEFITXN2YmRtdHItQnZWcHJyZXBXeE14ZHFqRmRKc2pyZlBKQlNXSk84ZUkwbm9TX29BX3hkM0p2ZDA?oc=5",
+   "veiculo": "Rádio Corredor",
+   "trecho": "",
+   "data": "2026-12-20T07:38-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o eventual adiamento da Reforma Tributária para março de 2027 depende de uma definição do Supremo Tribunal Federal. A discussão envolve os prazos de implementação das novas regras do sistema tributário nacional.",
+   "pratica": "Na prática, advogados e contadores devem acompanhar o posicionamento do STF para ajustar o planejamento e a adaptação das empresas ao novo calendário da reforma.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fc868235bdd77989",
+   "titulo": "Empresas pressionam por prazo maior e Fazenda propõe acordo ao STF",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEhEdmh5X2I3YnVRdXBGVlhnc3VQTnRBZWJmemZTYXhROFlXbkR3dXpmMzA4bDRyVGVOdzhNUVpYZExrZEI4OHdnb0RBSGpHOEJfenZTZ25IWmRVMVJfU3U1eWI5THF0eFJWYWlObGZybGlEZFBZSVBLRGhFTm4tRzc1T25NX0xTRVN3cnZUbEptbHM4MnZyV1NQeS1HSGV2MnlnWA?oc=5",
+   "veiculo": "Nativa News",
+   "trecho": "",
+   "data": "2026-12-20T07:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, empresas estão pressionando por um prazo maior em um contexto tributário, o que levou a Fazenda a propor um acordo ao STF. Trata-se de uma negociação em curso que envolve o Supremo Tribunal Federal e as instâncias da Fazenda Pública.",
+   "pratica": "Na prática, a movimentação indica a possibilidade de repactuação de prazos e condições para contribuintes, exigindo atenção de advogados e contadores aos desdobramentos da proposta de acordo.",
+   "termos": [
+    {
+     "termo": "STF",
+     "explicacao": "Supremo Tribunal Federal, corte máxima do Poder Judiciário brasileiro."
+    },
+    {
+     "termo": "Fazenda",
+     "explicacao": "Órgão governamental responsável pela gestão fiscal e arrecadação de tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "158be3bbfa63ff7c",
+   "titulo": "Carf derruba cobrança de Cide contra Apple",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zNkMwLXlxN2N4aXlfVzZtQk5nVHpFTUJwVUpNT1ptWUhKMUd6YUlub3RBeGhFNldrQXFtU3JXNDJNR3czLXhxY2ozTFAwXzdxUC02LWVSX0NGQzBHck1veEJCRzVlQ0tDRHllZndQMWwyR0ltN3ViX2NCaTl2QQ?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-20T07:12-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Outros temas",
+   "orgao": "CARF",
+   "resumo": "Segundo a manchete, o Carf derrubou uma cobrança de Cide contra a empresa Apple. Como o trecho original não foi fornecido, trata-se de um resumo prudente baseado exclusivamente no título da notícia.",
+   "pratica": "Na prática, a decisão sinaliza o entendimento do Carf sobre a incidência da Cide em casos semelhantes, servindo de referência para estratégias de outros contribuintes no contencioso administrativo.",
+   "termos": [
+    {
+     "termo": "Carf",
+     "explicacao": "Conselho Administrativo de Recursos Fiscais, órgão que julga recursos de autuações fiscais federais."
+    },
+    {
+     "termo": "Cide",
+     "explicacao": "Contribuição de Intervenção no Domínio Econômico, tributo federal cobrado sobre remessas ao exterior."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3bf300a39680a14d",
+   "titulo": "Governo aceita propor ao STF mais dois meses de testes da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdy1hRVYtV1BtbjZweDc3NGRkMWN3QzRWTTJxM0pQdHdwMWlkN0hwNzV2U2poXzF5VFo3RnRoZEYzNWN3bDFnUlk5eTV3emdyYXVaWHRwREVpdk1fWjhmWTJURzBiMHdRX2JMWmxVM3cwT1loRjJrODV6Zm1aQV9jN0liQjJMWkk3d0tmeVBXbnZCNkJVd3NnWE43ekh4UlhDM2ZKeHJ3?oc=5",
+   "veiculo": "Vitória News",
+   "trecho": "",
+   "data": "2026-12-20T06:51-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o governo aceitou propor ao STF a concessão de mais dois meses para realização de testes da reforma tributária. A medida envolve a adaptação e avaliação do novo modelo de tributação em andamento.",
+   "pratica": "Na prática, a dilação do período de testes pode impactar o cronograma de adaptação tecnológica e operacional de empresas e profissionais ao novo sistema.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural no sistema de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "495ba883b4701be3",
    "titulo": "Aumento do ICMS dos combustíveis em 2027",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWR5eHlfVHBUNnRpMDhWZkZvcExoaGF4SmgxcVJ1bFBGNHhKVm91UHhGc2dvajJSTlRWcTlVTU9WOFM5T090Qk1OdGQ1cUJYdnN6YXFjTTZMRnhxZFZNdlVqcUd1aDFaVGtOemF6RXVHM0g2N0pkcDEwdjVic1dBOVFseGNjYkZVbGxwa21DTWdkTVVwX0FMYkpXbFJvYzlXNUtOVF9MQ2Nwa1NTdlctTw?oc=5",
@@ -39956,7 +40765,8 @@
   "2026-12-16": "Nesta edição, destacam-se as decisões do Supremo Tribunal Federal, capitaneadas pelo ministro Dias Toffoli, que negaram pedidos de adiamento e mantiveram inalterado o cronograma da reforma tributária, preservando o início da cobrança da CBS e dos novos tributos a partir de janeiro. O tema é central porque impacta diretamente as empresas, o calendário de transição do sistema de tributos e as obrigações acessórias, como o preenchimento de campos de IBS e CBS em notas fiscais. Além disso, ganha relevância a sanção da lei que institui a Cide-Digital para big techs, criando uma contribuição específica voltada para grandes empresas de tecnologia no panorama fiscal brasileiro.",
   "2026-12-17": "O destaque do dia concentra-se nas movimentações da Reforma Tributária e nas decisões judiciais e administrativas. O Senado aprovou o adiamento da incidência do IBS e da CBS, além de alterações que beneficiam produtores rurais e evitam custos extras para entidades sociais. Paralelamente, o Supremo Tribunal Federal atua no julgamento do cronograma de implementação da CBS e de decisões que negaram o adiamento da reforma. No âmbito federal, a Receita regulamentou o uso de créditos de PIS/Cofins para abater a CBS e definiu que a reversão de provisões técnicas de operadoras de planos de saúde não pode ser excluída da base de cálculo do PIS/Pasep e da Cofins.",
   "2026-12-18": "Nesta edição, destacam-se as movimentações em torno da Reforma Tributária, com o Supremo Tribunal Federal formando maioria para manter o início do cronograma e a vigência da CBS e do IBS a partir de 1 de janeiro de 2027. Além disso, a Receita Federal decidiu manter válidas as habilitações e autorizações fiscais para a CBS e o Imposto Seletivo, trazendo diretrizes importantes de transição para setores estratégicos. Esses assuntos importam porque consolidam as etapas fundamentais da transição do novo modelo de tributação no país, exigindo que empresas e contribuintes intensifiquem a adaptação operacional e o planejamento prévio antes da virada do ano para evitar problemas fiscais.",
-  "2026-12-19": "Nesta edição, destacam-se três importantes movimentações sobre a Reforma Tributária. Primeiramente, o Supremo Tribunal Federal (STF) rejeitou pedidos de adiamento e manteve o cronograma oficial, consolidando o início da reforma, a cobrança dos novos impostos e a transição do novo modelo de tributação sobre o consumo para 1º de janeiro de 2027. Além disso, o Senado aprovou alterações na regulamentação da reforma e foi publicada a lei que regulamenta os critérios de distribuição do IBS. Essas decisões e normas são fundamentais por preservarem os prazos, definirem a partilha de recursos e estruturarem a implementação das novas regras do sistema de tributos no país."
+  "2026-12-19": "Nesta edição, destacam-se três importantes movimentações sobre a Reforma Tributária. Primeiramente, o Supremo Tribunal Federal (STF) rejeitou pedidos de adiamento e manteve o cronograma oficial, consolidando o início da reforma, a cobrança dos novos impostos e a transição do novo modelo de tributação sobre o consumo para 1º de janeiro de 2027. Além disso, o Senado aprovou alterações na regulamentação da reforma e foi publicada a lei que regulamenta os critérios de distribuição do IBS. Essas decisões e normas são fundamentais por preservarem os prazos, definirem a partilha de recursos e estruturarem a implementação das novas regras do sistema de tributos no país.",
+  "2026-12-20": "Nesta edição, destacamos a movimentação do Governo Federal junto ao STF para propor o adiamento do início da reforma tributária, incluindo a cobrança da CBS, do IBS e a prorrogação da fase de testes para o dia 1º de março de 2027. A alteração no cronograma afeta a transição para o novo modelo de tributação sobre o consumo e depende de avaliação da Suprema Corte. Além disso, o Superior Tribunal de Justiça admitiu a incidência do ITCMD sobre quotas societárias pelo valor de mercado, orientação relevante para transmissões *causa mortis* ou doações. Por fim, registra-se que recursos culturais foram excluídos do faturamento para fins do Simples Nacional."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -40828,9 +41638,14 @@
   "compensación": "Forma de extinção do crédito tributário em que o contribuinte utiliza créditos próprios contra o Fisco para pagar tributos devidos.",
   "Carro PcD": "Veículo adquirido com isenção de tributos destinada a pessoas com deficiência.",
   "Contribuição sobre Bens e Serviços, instituída no contexto da reforma tributária.": "Contribuição sobre Bens e Serviços, criada no âmbito da reforma tributária para unificar a taxação sobre o consumo.",
-  "Compensar": "Ato de quitar débitos tributários utilizando créditos que o contribuinte possui perante o Fisco."
+  "Compensar": "Ato de quitar débitos tributários utilizando créditos que o contribuinte possui perante o Fisco.",
+  "Setor produtivo": "Conjunto de empresas e entidades que representam a atividade econômica e empresarial.",
+  "Faturamento": "Soma das receitas brutas obtidas pela empresa com a venda de mercadorias e a prestação de serviços.",
+  "preço dos combustíveis": "Valor final ao consumidor que sofre influência direta da incidência de tributos federais e estaduais.",
+  "Riscos jurídicos": "Possibilidade de surgirem contestações judiciais e incertezas na aplicação das normas.",
+  "repatriação": "Retorno de recursos ou ativos financeiros que estavam no exterior para o país de origem."
  },
- "atualizado_em": "2026-12-19T11:50-03:00",
+ "atualizado_em": "2026-12-20T12:00-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
