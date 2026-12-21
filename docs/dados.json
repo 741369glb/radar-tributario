@@ -1,6 +1,839 @@
 {
  "itens": [
   {
+   "id": "14d342e74a4dbde9",
+   "titulo": "Receita Federal libera consulta a lote extra de restituição do IR 2026",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWkdKZ3ZpSkJpTkpRYWw0U3lTSkJNZ1g2WkRYejhzdWVYOHEyLUc3OXFSNjNLLTFacEdFQldmT0Y5WmNMZHN3UUZHT1VVcEg1RHM1X1dKRHU5X05TSFlfY0ZMOF9XMHJCNGRvcVV1bUN6cXZyOFlXYVVTVDRHVGVqTXI1aGZ6OFUyUF9xeHJFQ29TNTl2WmpEZHd0UmE4RTNnWTZINF9lMWZhdUlhTmdXaklsWU9EbUlJU1NxemtoV1JsSzTSAcgBQVVfeXFMTUhLVGpDcy1nTVZQVXptZ3FlN3E4Yk1Samp3RjNiTWhyNHZiQ0pFaVNnWm5qemhzSW1wYVExZk5pWUxMQ3VLV0lXcTVqT1BPaGhPd0d3MDBNMEVjbmhKOUFsb3E3eHp5TnNzNGg0RmVuaHR6M2VOWlpWVEpIV1NYcDdwanVwZkNmQzlUZWtydEFkbmQtTV9YYVZmMGhKMjlvT1pwOFVlUnd3QVhaNDBfSEJoMU5NeVZjYUFBUkM1bTVianc5UjRseHg?oc=5",
+   "veiculo": "Jornal da Cidade Online",
+   "trecho": "",
+   "data": "2026-12-21T15:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal liberou a consulta a um lote extra de restituição do Imposto de Renda. A medida permite que contribuintes verificem a liberação de valores retidos ou remanescentes junto ao Fisco.",
+   "pratica": "Na prática, contribuintes que aguardavam a malha fina ou acertos de anos anteriores podem acessar o sistema da Receita Federal para verificar se foram contemplados neste lote.",
+   "termos": [
+    {
+     "termo": "Restituição do IR",
+     "explicacao": "Devolução feita pela Receita Federal de valores pagos a mais pelo contribuinte ao longo do ano-calendário."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ac356a41dee870cb",
+   "titulo": "Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWxjc2lNRklMME9hMTVrYWRTTjlnZnFhVjJUTXJ4UzRtR3k0NTJNNHVvYmxZNjhWTVJMakdfQnhYTEdfY0J3MFJIVXpwMy1ORVVJUmZLdkl0NndxTmNQSjBuMlRGN01CZnBJeFp4Sy13cTU1OG5pU29KSUg4S25WRmhZaU54V1BnWWFoVzRBZ013a0NIaXdENFlnMnJBT0Z2QmdrQU4wdjM2UmZHeGRrOFkxTVF5dUxtTUlmWjJvUEVBT2dFblZsSTI3eUkwTmoyY0ZGdw?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-21T15:13-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli homologou um acordo para que a CBS seja cobrada a partir de 1º de março. A informação restringe-se à homologação judicial da data de início da cobrança da contribuição.",
+   "pratica": "Na prática, a decisão estabelece um marco temporal específico para o início da exigência da CBS, impactando o planejamento operacional e fiscal das empresas.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2ddffc73c33189ae",
+   "titulo": "Urgente: STF adia reforma tributária e empurra cobrança dos novos impostos para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDRFdGhlQ3VKUndzazc5c25LZ19YRU9kVlVRS2NoZDItVE1VaV9tTk85Qm1wUjhRN0FEOWlWYVhpaGI2UHlpSnllS2MtQUpjbUh0dzhPSWR3UzF5LTVZWHBJa29hN2tBMUVTWGk1ZDJuZnNITlNHZmk4ajJ1ZHNkM2kzZ2JzTG5XZmttSkhXTFF0NzJuTUhsS1ZqV1NaS1lBNk93dWtVSGZLZ193a3h4bk5Hb1lUSmk4VTdDdmlCbw?oc=5",
+   "veiculo": "AM POST",
+   "trecho": "",
+   "data": "2026-12-21T15:12-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal (STF) adiou a implementação da reforma tributária. Com a medida, a cobrança dos novos impostos foi empurrada para março de 2027.",
+   "pratica": "Na prática, a alteração no cronograma concede mais tempo para que empresas e profissionais adaptem seus sistemas e rotinas de compliance às exigências dos novos tributos.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "559f0ba168505888",
+   "titulo": "STF Dias Toffoli homologa acordo e adia início de impostos da reforma tributária para março",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUlZZEt4cU1wMVRWVzUycDRxNlR2YmJmRHE0dl9xRHNmTTNFZDU2MENKaHEzMlZlS2syNW8yX3p3dzBkMGh3aUhHU3doaWhmdHdpOTZlYmQyS19tbER6OEg3UlU4RmdPeWdLSC04azJyYzI1czNnc2Y2QVNCRGlGbTZQWGhiMm9Cd3NfeUUxdC12SEZiQ0tKaldxa3hlWGYtY3lmWUhGTTM5ODRCUW5LNm1ndWJ1RlU?oc=5",
+   "veiculo": "NOVO Notícias",
+   "trecho": "",
+   "data": "2026-12-21T15:07-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli, do Supremo Tribunal Federal, homologou um acordo que adia o início da cobrança dos impostos da reforma tributária para o mês de março. A decisão impacta o cronograma de transição e vigência das novas exações previstas pela reforma.",
+   "pratica": "Na prática, a medida concede um fôlego adicional para que empresas e profissionais da área contábil e jurídica adaptem seus sistemas e rotinas às novas exigências dos tributos da reforma.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de tributação sobre o consumo no Brasil."
+    },
+    {
+     "termo": "Homologação de acordo",
+     "explicacao": "Ato judicial que valida formalmente um entendimento consensual firmado entre as partes envolvidas no processo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f452a445815ae342",
+   "titulo": "Toffoli homologa acordo e reforma tributária é adiada para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDVGclI3MHN4NXUzeVdVT1RyM09wcWlqcDNwMWZEMzFsdmxlcDZLQVhqbWJ5SkNCTkI3UHQ1TThSRkZOMlBISGFSQ1c4eGN3OS1IRlNYZmxFbXM1U0ZZTWlxM3pzOEJlSlVMUUEzYzhacExOMi1OY05YUmhCVGtQRmZyNmVHSGZEbGpVelBBS29uRGNEZGt0Y28wMm45bTF5b0tqS3B4TQ?oc=5",
+   "veiculo": "MundoBA",
+   "trecho": "",
+   "data": "2026-12-21T15:07-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli homologou um acordo que resulta no adiamento da reforma tributária para março de 2027. A decisão altera o cronograma previamente estabelecido para a transição do novo sistema tributário brasileiro.",
+   "pratica": "Na prática, as empresas e profissionais da área ganham mais tempo para adaptar seus sistemas e planejamentos fiscais ao novo modelo tributário. No entanto, é preciso aguardar os detalhes do acordo para confirmar os impactos específicos nos prazos de obrigações acessórias.",
+   "termos": [
+    {
+     "termo": "homologa",
+     "explicacao": "Ato pelo qual um juiz ou tribunal valida um acordo feito entre as partes."
+    },
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "04e33304676ae467",
+   "titulo": "Adiamento da reforma tributária: Toffoli leva CBS e IBS para 1º de março; veja o que muda",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzVQOGRyZmI1OU5QTi0wRHZ1R2xrXzEzWGJ4TVJDZTZRWGRiRmctS0FKX0luZUNSOFc3eFlXU0x5TmlnOFZwSWRGeDBVWkk0ZzZ5cFRIUU5YdVVfaElvVDhwTHplWkZ5WVhmUmRtU2VJRGJxSzVpeDFuZ1Juak1PMzZWcw?oc=5",
+   "veiculo": "melhorinvestimento.net",
+   "trecho": "",
+   "data": "2026-12-21T15:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli promoveu o adiamento da reforma tributária ao levar os prazos da CBS e do IBS para o dia 1º de março. A alteração traz novas expectativas quanto ao cronograma de implementação desses tributos previstos na reforma.",
+   "pratica": "Na prática, a mudança exige que empresas, advogados e contadores redobrem a atenção para o novo calendário e ajustem seus planejamentos de conformidade fiscal.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços que substituirá tributos atuais sobre o consumo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2da7ea1fc9c9acad",
+   "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXh5enczVUstY1E0X25qOUFFWFRXRGRqV2xoSXg2c0NHWTVsYTAtLXNuSEV0SzdWMUtQY3JiMXpVNFRaTWZFRk9tUUM5eTNHV3BfTmZyd184cXdqcnZvRmpzajlXNEFkazJ5TGdQMDg3d0tXbTVmNUwtUG9sTW8yYlF0cEp1d1BEbDBUTXRvbnJiQy11?oc=5",
+   "veiculo": "Portal 98 FM Natal",
+   "trecho": "",
+   "data": "2026-12-21T15:04-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli homologou o adiamento da reforma tributária. Com a decisão, a nova data estipulada passa a ser 1º de março de 2027.",
+   "pratica": "Na prática, a medida estende o prazo para que empresas e profissionais da área contábil e jurídica adaptem seus sistemas e rotinas às novas regras da reforma tributária.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam a estrutura dos tributos no Brasil."
+    },
+    {
+     "termo": "homologação",
+     "explicacao": "Ato judicial que valida ou confirma um acordo ou pedido apresentado nos autos."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ce202468f8a023a2",
+   "titulo": "Reforma Tributária é adiada para 1º de março e amplia prazo de adaptação para empresas",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWx4Mkw2VFd3bm9paFNQRWdieUNSVzZobWlrNUJmdXBjelFuNHpYUk1aZFJtencwRmZnUDVrM21yaFNWSUt4aGVNRmlhcm9wRlhYSTFhTTZORjBWN1pfZlhFMnZhcXU2dThSdDJkUVVWZ0RrM0JxcHpCQWVPS1Z5TmNfbFEwbXpQTkx6Z29PaV9PZGJDNzRfNVQzbE43N1J2M0pBQkMwVQ?oc=5",
+   "veiculo": "ASSERJ",
+   "trecho": "",
+   "data": "2026-12-21T15:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da ASSERJ, a Reforma Tributária foi adiada para 1º de março. A medida também amplia o prazo de adaptação para as empresas.",
+   "pratica": "Na prática, as empresas ganham um tempo adicional para se adequarem às novas regras da reforma, conforme divulgado.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Alteração nas regras de tributação do país que exige adaptação operacional e contábil das empresas."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "67555f653ee9b72b",
+   "titulo": "STF adia início da nova tributação para março após falhas operacionais das empresas",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZHdNME5Sa0V3Q01GQ1c2LXRIME95Qm1vQXRQUlFZLWhDV3EyX0x6WVdYblZhWGNyUTRGUnZ6UkFUMVl1ZDIzemk3SW5ORFZ0MkdONWVySTdJYVVJNmJZcVItenk2VEVSanZtdzB2eGhrbmowb0lVWmo3cXI2TG1pOVVhb0tsWFNJT3p5bkN5LS1KVjdTbTdWR2EtSThiN0FUTVU1bFd1T0VaeEZKcmFFVHVJS1o2QXgwZFltbDh5bUUyUlBWUWVVXw?oc=5",
+   "veiculo": "Plantão Brasil",
+   "trecho": "",
+   "data": "2026-12-21T15:02-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal adiou o início da nova tributação para o mês de março. A decisão ocorreu em razão de falhas operacionais apresentadas pelas empresas.",
+   "pratica": "Na prática, os contribuintes ganham um prazo adicional para adequar seus sistemas e operações às novas exigências tributárias.",
+   "termos": [
+    {
+     "termo": "nova tributação",
+     "explicacao": "Alteração nas regras de recolhimento de tributos que exigiu adaptação operacional das empresas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0525b8f16a494293",
+   "titulo": "Reforma tributária: STF convoca sessão extraordinária para analisar acordo que adia cobrança de novos tributos",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa043RjF3TWctWTZ5bjZ0LW1BMlQwSWZpa0F3RHFsZjcxY3R4Tkd2SWdSY3Y4MC05YlBwczBYdGpidzRaT2g4LXZXSGlvbkFxUUNIQU4xMGNvemxTUk45cFFYMGswUDJGY0NjR2pEa2pwRVhQdGl6THg1MVB1Y21FeXVuV2ZINjlVRnRVbkFzeU9HblJEb21wckpEVTJuM0NxNFdKRGdfVmRza2w4TXhtdlhLR0xrSGtKTXdFQ3VGMS1teVFfYWFfa2xQcFpVSDJvRzVvb2lKd3BBY2hyVXQzdEVPTUVtREU?oc=5",
+   "veiculo": "STF",
+   "trecho": "",
+   "data": "2026-12-21T14:57-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal convocou uma sessão extraordinária para analisar um acordo que prevê o adiamento da cobrança dos novos tributos da reforma tributária. A medida coloca em pauta a discussão sobre o cronograma de implementação do novo sistema de tributação nacional.",
+   "pratica": "Para profissionais e empresas, a decisão pode redefinir o calendário de adaptação aos novos tributos trazidos pela reforma, exigindo atenção quanto aos prazos de conformidade.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural nas regras de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7f74576297e18505",
+   "titulo": "STF adia início da cobrança de novos impostos para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkJxNlJ4Z2JoSlVudDhuMWE0aWRuQ2kzUzlEQkFtRXRGVXlwUUpTMU5GSVpNU0ZRQ0tzcVRYck81TUpoSkJBUU45V2NsU0V5UkVwRU9vMXhmYU1LaEFqR21VT3ZUR2tkbzl4S0ZvMVh3clNHb3l6UEZPbDFwQzNaY3JlQ0FSM0xweWdmSGhadFhsRHZBTXBjY2pja096eFRrLXVfTXVQem9ZN0hDbFgzU1VXUk5kdHB1LVBnWHFR?oc=5",
+   "veiculo": "TV Guararapes",
+   "trecho": "",
+   "data": "2026-12-21T14:57-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal adiou para março de 2027 o início da cobrança de novos impostos. A informação aponta uma alteração no cronograma inicialmente previsto para a vigência das novas exações tributárias.",
+   "pratica": "Na prática, a medida concede um fôlego adicional para que empresas e profissionais da área adaptem seus sistemas e planejamentos tributários ao novo calendário. No entanto, é prudente aguardar a publicação oficial para confirmar o alcance exato da decisão.",
+   "termos": [
+    {
+     "termo": "novos impostos",
+     "explicacao": "Tributos cuja exigibilidade foi postergada conforme a determinação noticiada."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8ce79cc15c9008e9",
+   "titulo": "Reforma Tributária é adiada para março de 2027, sem possibilidade de nova prorrogação, diz Toffoli",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdkhFbWVjNFkyRkN3SC1OYnZsYUU3cS1NNVh3TFJWUWcySGZTVUQ3YjZMeXdudE5mVzIxb1o2S2cxcHY1a2ZUX1YyV3NCWDZ1V2U3ZVdIQVNZLWc4aThYalkxX1F6RmNrMTNVcXNGS3NOZ1AyYUhENHp1XzA1Vk51M2ROb1BTWk1JTy1lQTE4N01wbXY3Q2Q2YU8yYlpaZTYwbHI3blpJek5uTDdmMXRYNjgxX2NQTXBoY2N0VUh4VjhHZ1RNZUVpSDY0bkM?oc=5",
+   "veiculo": "Rede 98",
+   "trecho": "",
+   "data": "2026-12-21T14:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a implementação da Reforma Tributária foi adiada para março de 2027. A declaração foi feita por Toffoli, que também ressaltou a impossibilidade de uma nova prorrogação do prazo.",
+   "pratica": "Na prática, o adiamento concede um prazo maior para que empresas e profissionais da área contábil e jurídica adequem seus sistemas e planejamentos. Contudo, reforça a obrigatoriedade de cumprimento do novo prazo fixado para 2027.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fd941ca0a1d14519",
+   "titulo": "Toffoli homologa acordo e adia para 1º de março o início da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnpwVmRrcm9kTGlvMWN4SGV2YUZ5UkN6YmpodnJZYmZ0SGJ4UEo4U1huSk5SbjhCTUptUXNYUDhwTDhLeFdUN2tUaHB3aC1QNzhQTXd2cjFqaVhyWEFqT1VrNEE0QmhETFQtVjVDUGpOTk9rY3owT3A0Z1VoNEc0amMzNVdDUzNway1JWDRfVVQ5dlpDaTAzRmh2cHY0Ui04NDFLeG9nNlI0d1ZMS0hzbHpBQ1A?oc=5",
+   "veiculo": "Money Times",
+   "trecho": "",
+   "data": "2026-12-21T14:52-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete do Money Times, o Ministro Dias Toffoli homologou um acordo que resultou no adiamento do início da reforma tributária para o dia 1º de março. Como não há texto adicional disponível, os detalhes específicos da negociação e das partes envolvidas não foram informados.",
+   "pratica": "Na prática, a alteração da data exige que empresas, advogados e contadores redimensionem seus cronogramas de adaptação e planejamento para cumprir as novas exigências da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações estruturais na cobrança de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e5bc563dca84fbf2",
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNG1sUG1JUklONWpnYXBkaFdrTkZreXQ2YTFpNDYwcUNNOXZURTU1RUJwLWQxTFlyczFPRWZJWnRsYUxVU0l2R3kxcm1DWE4wT0FtM2Z2dkFWc3d3dDVkVi1MRGZUaUxKU1BBSUNQUVFwRHdOTmhZQnJveXoycUhvRkQxWWcwNGMwUENVRDMzQTVQSEd1eVREVXFIbUZHSHI1TjZGc3BOMlhGTUllSjdWbXhTZFJGcTlWRm94M21nT3E?oc=5",
+   "veiculo": "Agência Brasil",
+   "trecho": "",
+   "data": "2026-12-21T14:46-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli homologou um acordo que resulta no adiamento da reforma tributária por dois meses. A medida impacta o cronograma de implementação das novas regras fiscais no país.",
+   "pratica": "Na prática, os contribuintes e profissionais da área ganham um fôlego temporário de dois meses para a adaptação às exigências da reforma tributária.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de mudanças estruturais na legislação dos impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "af3a85c7fb5ad5c5",
+   "titulo": "STF valida adiamento da cobrança de novos tributos para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR1BjREdvYXJYM1FuVm5hUEViOGF6OEwxZkk3dUEzQnJNRkNyczlLR215M3NtSmxGMDYyVTd3V2lMLWFKQTdRTWVVSlNuUGpMMy1vMFlIRmtETzlNcXE4QXJxWDNoN2V5cVVsa1otdDJMVDlVMkFDQlRKSDQ5Y1hmUmlMRGhxOGtuRzFwdHBjYVk4UTAyV3ZxRWRtaFpsNm9hZ2dGOGdTZm1ZeU54YlZXblFfZ1RIUFA1OHJrSTE1c055T3BFVUZvWmJB?oc=5",
+   "veiculo": "Tribuna do Agreste",
+   "trecho": "",
+   "data": "2026-12-21T14:46-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal validou o adiamento da cobrança de novos tributos para março de 2027. A decisão impacta o cronograma de implementação de exigências fiscais no país.",
+   "pratica": "Na prática, empresas e contribuintes ganham um fôlego temporal adicional até março de 2027 para se adequarem às novas exigências de tributação.",
+   "termos": [
+    {
+     "termo": "Novos tributos",
+     "explicacao": "Exigências fiscais cuja cobrança foi postergada para março de 2027 conforme a validação do STF."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2a21280715ba4dea",
+   "titulo": "Toffoli adia cobrança de tributos da reforma tributária para março",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObm5RbHBIMy1RX0FYb1ZFZmpXWHVEckVCaklmQUNnSl80Nks0b0RNYjQtSzhKbUwwZHB5dkhPV2xGemFQWENjZGNMN0FJMXRXd19MeHNLcHZxWnRNTk5sd2Z4amhfdmV3ZUdWaTBLZWJZQzRvTE1HUGx0Yjk2TjNkV253?oc=5",
+   "veiculo": "ClickPB",
+   "trecho": "",
+   "data": "2026-12-21T14:46-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli adiou a cobrança de tributos relacionados à reforma tributária para o mês de março. Como não há trecho detalhado disponível, o resumo limita-se estritamente à informação de adiamento trazida no título da notícia.",
+   "pratica": "Na prática, a medida concede um fôlego temporal adicional para que empresas e contribuintes ajustem suas operações e sistemas às novas regras tributárias.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações estruturais na legislação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "34fe49799787c4eb",
+   "titulo": "Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUpxVDNiLUNnTEp5S1pBUUU5YUVrYnBxNEQzWFRFWkRyVEpFMG02SUhFV1pNNXdwOXVpRWhMTFdRS2huV1ZTTnRxVlZ5UmNHalUzYk9iazYxOGN5RGk5OUhsU1dDT3gzS0t6SWZNYll1TkdVRHI0Y3dXcjUtSWxMREYyOWxKaDV6OG5CYTlYZEFrX3p0eUsyTEdqTWR3SDhIajlobHFTNHRwcUctbXhrMzJVdUdJQUxVXzhfTzI4ONIBxAFBVV95cUxQV1p0UVJhb21ZT3AxRG1CMjlFLUNQTUNrQ3cwWndScHdyREZHeC1IVzVWVktGdGVjaU1Uc2toeDZaNk5WLUtEN2RIVm5jc2xyeHRBYXZ0ZldwNnRjYV90OE1yVVBDOW9Da3poandpSl9zOUx2OEMyUEhyLVU4YWpDdDhKT0FNT3FrbnlzTkVhaTJKSjRjczFiT0JFajluZkJpbXp2ZnZCWVBBLVpOc3RQeEFUcU9NZkEzbGg4cGZHRGlZTThf?oc=5",
+   "veiculo": "InfoMoney",
+   "trecho": "",
+   "data": "2026-12-21T14:41-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli autorizou o adiamento de pontos relacionados à reforma tributária. Ainda restam pendências a serem decididas sobre o tema.",
+   "pratica": "Na prática, a decisão exige que profissionais e empresas acompanhem os novos prazos e as próximas definições judiciais e legislativas sobre a reforma.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais destinadas a modificar o sistema de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d32088d05f7eefe3",
+   "titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bilhões, estima a AGU",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3NZaGVDYWpJcjZtaWx1MDRrQWs4anBlUFV1VEJxWXBGUlJzYnVkR0pxUkVIczNNOGI5T2h5TG96dnhhMHFxRjNOazJ1WWpFaWJ2dG5zSWN0M2lEcXA4WDYwaUhuU2NESHAxZkViUmpBVUc1Uy1CbFZqZ2xXR0RxV1RMaWNFbFlyVmp6NU54OWlhbEtwbk1TX2tlbGpiTHFIcUJjV1NGT0loUQ?oc=5",
+   "veiculo": "Paraíba Business",
+   "trecho": "",
+   "data": "2026-12-21T14:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "AGU",
+   "resumo": "Segundo a manchete, a Advocacia-Geral da União (AGU) estima que um eventual adiamento da reforma tributária pode gerar um custo de até R$ 11,3 bilhões. A informação reflete projeções oficiais sobre o impacto econômico e fiscal decorrente de atrasos na implementação das novas regras tributárias.",
+   "pratica": "Para profissionais e empresas, a notícia sinaliza a relevância econômica de acompanhar de perto o cronograma da reforma tributária, cujos atrasos podem gerar impactos financeiros significativos avaliados pelo governo.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações legislativas voltadas a modificar a estrutura de cobrança de impostos no país."
+    },
+    {
+     "termo": "AGU",
+     "explicacao": "Advocacia-Geral da União, órgão responsável pela representação jurídica e defesa dos interesses da União."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "10b1bd54e823ded6",
+   "titulo": "Toffoli homologa acordo e adia reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0hVVzh5Yks5M1NLOTNNZGlIaEwxVTRfblNYdDRFaGFuUHBpODg1ZzZuRElNc3M2MFJJMXkwb0ROTkRTNmJhYXhMN1EyajhYY3VSTHgxcXRWemdqcU9paEoybzdRLWR5cXZrajl1UGhaUXpma3otVlJWdGlGNjA1bVk4V2FoX0RjMVBoWFVKNk4tRXBYWFpPd2x2NHplbU1MdGhCQmJDOVlpeFA5OXVnTA?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-21T14:39-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli homologou um acordo que resulta no adiamento da reforma tributária para março de 2027. A decisão foi veiculada pelo portal Migalhas em dezembro de 2026.",
+   "pratica": "Na prática, a medida estende o prazo para que empresas e profissionais se preparem para as novas regras da reforma tributária. Contribuintes e consultores ganham mais tempo para adaptar seus sistemas e planejamentos.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações estruturais na legislação de impostos do país."
+    },
+    {
+     "termo": "homologação de acordo",
+     "explicacao": "Ato judicial que valida um consenso obtido entre as partes envolvidas."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "382926dd54280588",
+   "titulo": "Toffolli homologa acordo e adia início da reforma tributária para 1º de março",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdnNSd3QzSXlpU0dYN0N4OFFjZ2gzaHRSbXBkT3lWanlmaU4yZGE1c2FOemQxMjUzQzZ6YmtEaks1c1RrcEtnVl90Qk42MUZkSk1TdlFkQ3NFUDZoR1pBRlZKQ3lWdUdETmdLUDRPMnRCaUN0bzBnYjlxa21ybkR5VElsRnFyZHBTSllydXc1czVWLVFxNlRQSUVqRkMzbU9OR252VDh2ekxuY1BGeHNacG9TWGVqa3RzNG40VjFnOGJacHQ1NEI5aGFmWGFYWjI2U3NZMVVCWkVVakVVUHc?oc=5",
+   "veiculo": "UOL Economia",
+   "trecho": "",
+   "data": "2026-12-21T14:37-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete do UOL Economia de 21 de dezembro de 2026, o ministro Toffoli homologou um acordo que resulta no adiamento do início da reforma tributária para o dia 1º de março. A decisão altera o cronograma de vigência das novas regras tributárias estabelecidas.",
+   "pratica": "Na prática, a medida concede um prazo adicional para que empresas, contadores e advogados ajustem seus sistemas e rotinas de conformidade ao novo modelo tributário. No entanto, é prudente aguardar a publicação oficial dos detalhes do acordo para orientar os clientes com segurança.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de mudanças nas regras e na cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9fe0e814f2410034",
+   "titulo": "Ministro do STF adia cobrança de novos tributos da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3JsU2FHMlFPRnZid1BPdTdwRkc4NnJGdGJnZk5UWnhfX1kwcmt4WklnaE8zSFMzWkgyQVgwOGp1dFRLVXdqcjVCWjlCTHdYbU01TlN0cGVEQUg4NExpaWY1Y3lRUDJPY1d5T1lzdlZaT29XZXlhOEVqVWdxV1BONmc1V2hlRlVHSnYwTzlFdHJwX3A4UmJrTFhYOWFremJGS3NiaW9nak81UWhU?oc=5",
+   "veiculo": "Portal VV8",
+   "trecho": "",
+   "data": "2026-12-21T14:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, um Ministro do STF determinou o adiamento da cobrança dos novos tributos previstos pela reforma tributária. A medida impacta o cronograma de implementação das mudanças tributárias no país.",
+   "pratica": "Na prática, a decisão traz um fôlego temporário para empresas e profissionais adaptarem seus sistemas e planejamentos às novas exigências da reforma, conforme o andamento processual.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "STF",
+     "explicacao": "Supremo Tribunal Federal, corte máxima do Poder Judiciário brasileiro."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b148b840567c974a",
+   "titulo": "Toffoli homologa acordo e adia início da reforma tributária para março",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXFwZVlMTjdrS3R0MW5GUWRWSHdWVEx1bVQ1WGpla241ZnBCV3A4OEN3dkJZdUtFTXN5UkJvRlM3bGoydVBOdGpHRy00Ry1hd0gtNjJMVENSMzBxSHNtLWR6eVBrQ2RDcDI0dXlFQ0hsVEd3aWI2c09CMVZORmhnTGVqQkp1ZXNUS2VvcmJ4dVcyZTZ4ZW9ydWpKZEhkOGlGWFdpa2xfcjJrQlpnQndNNVI3STA?oc=5",
+   "veiculo": "Poder360",
+   "trecho": "",
+   "data": "2026-12-21T14:30-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete do Poder360 de 21 de dezembro de 2026, o ministro Toffoli homologou um acordo que adia o início da reforma tributária para o mês de março. A decisão impacta o cronograma de implementação das novas regras tributárias no país.",
+   "pratica": "Na prática, a medida concede um fôlego adicional para que empresas, advogados e contadores adequem seus sistemas e rotinas às exigências da reforma tributária. O adiamento exige atenção redobrada aos novos prazos de conformidade que passarão a valer em março.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de tributos sobre o consumo no Brasil."
+    },
+    {
+     "termo": "homologação",
+     "explicacao": "Ato judicial que valida e confere eficácia jurídica a um acordo celebrado entre as partes."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b233f0dc9d478ce4",
+   "titulo": "Toffoli homologa acordo e adia cobrança da CBS e do IBS para 1º de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGNCNmktY25oaHEzUUY0Ti01Z29zTHBBbUFTZTJDc1Uzd2U1eVRWNU5OY09nc3JmR2c1WkpnNk05VV9rcE9PbDcxSGNDNVdXSm14SHd6dVktNjRtLUNuQWFJTV9hYWNpa1VWaGZrQmxBOE04N0U3MEZuOEMyRU9XLW5BM0dLV3Zkc3d4RkJBTkNydENWbno4?oc=5",
+   "veiculo": "BPMoney",
+   "trecho": "",
+   "data": "2026-12-21T14:27-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli homologou um acordo que resulta no adiamento da cobrança da CBS e do IBS para o dia 1º de março de 2027. A medida impacta o cronograma de implementação dos novos tributos previstos na Reforma Tributária.",
+   "pratica": "Na prática, a decisão concede mais tempo para que empresas e profissionais contábeis adaptem seus sistemas e rotinas de conformidade fiscal ao novo modelo de tributação sobre o consumo.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, tributo federal criado pela Reforma Tributária para substituir o PIS e a Cofins."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços, tributo subnacional que substituirá o ICMS e o ISS."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2f5c6e30721d5882",
+   "titulo": "Abrafrigo alerta que reforma tributária pode causar onda de falências de frigoríficos",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbV9fQllmS21iVmVNLWlDajY0dGJBZ0dOMWdjUUNNdkVrNndUM1Q2WEFMTEhreWpVRWFKUS1FdkwyTEg1NFBjdDlXUlctUkF6X1NPRUJWRkpDbmV2aXZtRWJDYkM0cnAxdjk2ZXFIXzdGdU1JZktqR3I3Z2JBZkR0eXlGSjRxYTFSajNVTlZUdw?oc=5",
+   "veiculo": "BPMoney",
+   "trecho": "",
+   "data": "2026-12-21T14:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Associação Brasileira de Frigoríficos (Abrafrigo) fez um alerta de que a reforma tributária poderá provocar uma onda de falências de frigoríficos. Como não há trecho detalhado disponível, a informação baseia-se estritamente no aviso emitido pela entidade setorial.",
+   "pratica": "Na prática, o setor frigorífico deve acompanhar com atenção os debates da reforma tributária para antecipar possíveis impactos nos custos e na competitividade das empresas.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança nas regras de arrecadação de impostos que afeta a economia e os setores produtivos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "648c6985a67b5734",
+   "titulo": "Receita Federal retém ônibus de “turismo” com cerca de R$ 1 milhão em mercadorias irregulares",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbGJVYnFJN0REU28tTkFPVDBkVkJ1TThLcG5zUVhBTjRUSnBodnVOWnNlSXlNMm9JWUMtS2ZDdkduRW9oN0o1TjJuamx4ejdfTlZvWG4wVTZPMXI2YkdoWmtmeGhiak1sT296ak1CRTc1UUU2QVNjS0tqblUyZW11bzZSTF9rdWg2c0dGVzJQZVJhSjMwUFppbWpJWW94VUNOd1MzZlJ2NVQ5QklIMDQyOVE3TTlPVEhxaThPUFhjaXphQTZNeTNSSm5DcUxoUU5STWZFQjhiVGhiTUx3UTdic3g0UnhxYU5yUENJRTVUMFNNY014cDNYd3NNVkdKV2M?oc=5",
+   "veiculo": "Governo Federal",
+   "trecho": "",
+   "data": "2026-12-21T14:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal reteve um ônibus de turismo que transportava cerca de R$ 1 milhão em mercadorias irregulares. A ação fiscalizatória demonstra o controle aduaneiro e o combate à circulação de produtos sem a devida documentação fiscal.",
+   "pratica": "Na prática, reforça a necessidade de rigor no cumprimento das obrigações acessórias e na regularidade fiscal de mercadorias em trânsito para evitar retenções e perdimento.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "664a3274990e68da",
+   "titulo": "Reforma Tributária é adiada para 1º/3, sem possibilidade de nova prorrogação, decide Toffoli",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMzlXdXFMMlBvUWpHcGpWTXBrb0VyOVVHWkRpYUVhT3lvWTl2ZjZxSjNzd1BiNEo4VE0tZmNQcU9TNnZVOG9seUtXQU4xVXhidTcyM1dibUlUMUNFYWpyZmE4a3A0LV92X2tOeTJYSGQ5YzBCRXB0Qi0xNGFrNGRrUmhqUzVBbnlrQXRJMGpjeUEyRkJIMGIyX21VUEl4MGtwRHF1Qnoxbk1GLVZJRHfSAbIBQVVfeXFMT2R6ZmUza3RuM0ZsMkVuQkhsUXVSbnRWa0hjS2tfcWdISEJsdmxlblBOYjVmMTczdGtwM1dUcWRtem9tNnVEOWJ2eTJqNzU0YmRoNnBkT2pTanRHamF4WVRqQmdEVEFfYzJVc1lQbEFnSUNPTldrc3lDd2ZDX0xROE9Nelp6MC1IR1R5ZGIzd2hIRE1IUG5scDhIV0RVeE5ranRkdzFRVkZQRjdPX2taTkRkZw?oc=5",
+   "veiculo": "Folha de Pernambuco",
+   "trecho": "",
+   "data": "2026-12-21T14:21-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete da Folha de Pernambuco, o ministro Toffoli decidiu pelo adiamento da Reforma Tributária para o dia 1º de março. A publicação destaca ainda que a medida foi tomada sem a possibilidade de nova prorrogação.",
+   "pratica": "Na prática, os contribuintes e profissionais da área ganham um novo prazo para adequação aos ditames da reforma, devendo ficar atentos à data limite estabelecida sem expectativa de novos adiamentos.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações estruturais na legislação e na cobrança de tributos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "44f50b5627fc76de",
+   "titulo": "Toffoli autoriza adiamento da reforma tributária para março; decisão será analisada pelo plenário do STF",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVVJjVFBwZXdaTF9pR1R6MXNrYVFPTlVQSW1Ra1pvNUt5WlZxLWh5ejFrcGl3Zms1X1IzV2tJLVdIa1FlS3B4Y1FkWUszVXpEYnpOUDQ0UXpub3dlbnFrZWdMRm9iQUVmNV9WZFlIYi1QS3hENXJELURxOVZRX3B1NUZuYVNLWlFXcUpYS0hsRXlaM19Yeks1Q0FGVUNkT1pzeFZqcmJ1c29yNUhuRVdrcWY1WjdPcmlhaTk0eTRrTThnQjk2Uk95UVJDNG4waEZDTVRHMUEwR2U?oc=5",
+   "veiculo": "Rádio Itatiaia",
+   "trecho": "",
+   "data": "2026-12-21T14:21-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli autorizou o adiamento da reforma tributária para março. A decisão monocrática ainda deverá ser analisada pelo plenário do STF.",
+   "pratica": "Na prática, profissionais e contribuintes devem aguardar a deliberação do plenário do STF para confirmar o novo prazo da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Plenário do STF",
+     "explicacao": "Órgão máximo do Supremo Tribunal Federal composto por todos os ministros."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cc0db7334d83bf22",
+   "titulo": "Toffoli homologa acordo e adia cobrança de impostos da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWY0Y1pXT25zcnp2a1VzYk8xcXBQa1V6MXNKS2NfWll5elVRNUZObHBPRUp3dlNGRmVrZElBRERUWERaUC1WQmtJVmttMHhWYzBRN1lhWFBROEp6NXdsQzc3LTdGaUI2a3BYTnl0ODNSellQMUxXbUp1bnYyOWs4X1VqTTdvM1VYbS1pNzBYRjJRbGtFelRSdlo5WjNNM0oyM0hKX0dUc1pxeWVJbkdzU3h1RE5GY1pDZGV3ckhUYXlqeHdBQURnZTFxRkxPZ1BwWlVvOTFlQQ?oc=5",
+   "veiculo": "UOL Notícias",
+   "trecho": "",
+   "data": "2026-12-21T14:19-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli homologou um acordo que resulta no adiamento da cobrança de impostos relacionados à reforma tributária. A medida impacta diretamente o cronograma de exigibilidade das obrigações fiscais decorrentes da nova legislação.",
+   "pratica": "Na prática, a decisão concede um fôlego temporal para que empresas e contribuintes adaptem seus sistemas e rotinas contábeis às novas exigências da reforma tributária.",
+   "termos": [
+    {
+     "termo": "homologa acordo",
+     "explicacao": "Ato judicial que valida um entendimento consensual entre as partes envolvidas."
+    },
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4451c9d32aa06a11",
+   "titulo": "Adiamento de IBS e CBS pode evitar pressão sobre o caixa do produtor, diz consultoria tributária",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNTRPQjJIVDF1Z2NoWlc3eG5YRWw3XzZBY0h6N3JJMlpTUjN6T29ta19FLXR3Ym1GSktYeHJqSGhqX2NuRHdxZU45OENVR2pBSU1PdENMU2RZN0N6UFF4RmhiZW1Yd0EzWldGS2hab0w3WlU0Q1J4UW56MGVUYXJXdW5PcDB1WHI3NUp2Qm5IdGd4MDJyQi1uRk1YeUtBZWxWQVRPZzNSZW1tRDRJX3J2M0lXV0laNFVnY2RMaEw2bzZjS2tHWHVvNi1ScWNEcjNNa0JIdA?oc=5",
+   "veiculo": "Canal Rural",
+   "trecho": "",
+   "data": "2026-12-21T14:16-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, uma consultoria tributária aponta que o adiamento de IBS e CBS pode evitar pressão sobre o caixa do produtor. A discussão envolve os impactos financeiros da implementação dos novos tributos para o setor produtivo.",
+   "pratica": "Na prática, a medida pode aliviar a liquidez das empresas do setor produtivo durante a transição tributária, exigindo atenção dos profissionais no planejamento financeiro.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado pela Reforma Tributária."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços que substituirá tributos federais na Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a115488d19971d50",
+   "titulo": "STF homologa acordo com governo e adia início da reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVZkVmpEbWszQ0NpZlRweHVOMlRtWEsxbk9rMXg4S0hVazJIbHdzSEVhdTVkdkxGUF9mMUFxSDRCazhWR3FPODUzMTR0UkZxZ2c0RkNJRG5tblNDbUZfdjlqVl9NeU9NcEpMNmVianFoaHhuOXQxUUY1c3pTaXpIYklFNHFmWjFhdjlTWVNSajlUUkN1UERkUTBzYVNpMUFkb2diTlVuS2xRWkwzVE9sTDhR?oc=5",
+   "veiculo": "Exame",
+   "trecho": "",
+   "data": "2026-12-21T14:15-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal homologou um acordo com o governo para adiar o início da reforma tributária. Com a decisão, a nova fase do sistema tributário passa a vigorar apenas em março de 2027.",
+   "pratica": "Na prática, a medida concede mais tempo para que empresas e profissionais da área contábil e jurídica adaptem seus sistemas e rotinas às novas exigências da reforma.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural na legislação e na cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "70c6ad85ae2ae012",
+   "titulo": "Toffoli valida acordo e adia cobrança CBS e IBS da reforma tributária para março",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1Z0MlJZWTd4aGFMVjNpd2RJUGREQ1JFQk1kN19uVjRzaGhSVGVBMmxfVVdrWGJYb1dWdFBjaWQ2OEd0bVJQU1liaEJkdmdIajFCaDMtRWlubWlDTDVIXzVFWElHWlZvZjJiUTlncHlXTUtjTmoyQi1ORDU4RTdXUFNhRE12TjJYX2s2OE1qVXc5TUFZMUdhTlBSWDlFSGFiS2xRVmlrcGdGZzU5UW5GNTNPVEhLeU5MYV9z0gHAAUFVX3lxTE9aZUczdVBRdkRtU3ZITVZnNFIyT1dkeVFULUZsc1k0TVpIZFdGMXMwQlRNQXl2WWxXUjkwY3IxTEZ6LWJzZGtuXy1xRFhXMWxneHc3TXhaRm8tdXBfcmgxbGIwcDhCSVhjT3hVbGVKNXdXRkI3UUpmZlptYnRZVkdwRWt0UXhxSmNGUVoxWkpVTENiTUg4dlZrS295eXV5RkpBYktWZXJKdGFQZU5Mb3BxM0t6MWxCWGQwa0tIdjJvdw?oc=5",
+   "veiculo": "InfoMoney",
+   "trecho": "",
+   "data": "2026-12-21T14:13-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli validou um acordo que resulta no adiamento da cobrança da CBS e do IBS, integrantes da reforma tributária, para o mês de março. A medida altera o cronograma inicial previsto para a implementação desses novos tributos.",
+   "pratica": "Na prática, a decisão concede um fôlego temporal para que empresas e profissionais da contabilidade e do direito tributário possam adaptar seus sistemas e rotinas de compliance às novas exigências.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado para substituir tributos sobre o consumo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "69b1f72e7b793569",
+   "titulo": "STF: Toffoli oficializa adiamento da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV25rak5VZVRqajg1bkpTWjZmQjlJTDBkT1pSdGdHV3NPWmFZRmdac0JXWHowUl82TDF4a0l6Mnc5Wk9QRi1jc0RQQlMyS2w3Nk0zUGN0OWdJc210X29OcldsTVhMd2d4ZnAwOG9Ec2pOOUY1cDNKN2lWTEhEd2dudVZjNmd4WUpFdWhWQXh5VDJsZ0NyeTZjVUhpZ0ZUcjg?oc=5",
+   "veiculo": "SBT News",
+   "trecho": "",
+   "data": "2026-12-21T14:09-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete do SBT News, o ministro Dias Toffoli, do Supremo Tribunal Federal, oficializou o adiamento da reforma tributária. A notícia veiculada em 21 de dezembro de 2026 traz desdobramentos importantes sobre o cronograma de implementação das novas regras fiscais.",
+   "pratica": "O adiamento impacta o planejamento estratégico e a adaptação operacional de empresas e profissionais da área contábil e jurídica diante das novas regras.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ca30e1c471a40af3",
+   "titulo": "Receita Federal divulga resultado do Exame de Qualificação Técnica para Despachante Aduaneiro",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTHB5aGZacEx0ZkpaRVdDdkpnNmVTU1RVT2VSSWNJSlpWaGNkOHRQR08tcC1scmVjemhwQjBXSmJMSVRwVWxSTV9pb2NVS3F5enVHWnRHU1NjWmRkRjZza3JFc1VmNzBybFV3ZVNScWs4dmhJQnFFVm9kMjR5ejVvaldCQWd1cDZjWWlaeWVrdVZ3T25sN0hKaEg0dzUwZlduclpfUUd0VF83a0FvbDdiYi1jckhnNmI2U1JiTVhiZWx5bXdwQ0VvUnFYYWozUng0Yk5xT1RsSVAzNVBlT2lLcDVIX250UGhfY2ttR3ZodlhsQV83LWRVVA?oc=5",
+   "veiculo": "Governo Federal",
+   "trecho": "",
+   "data": "2026-12-21T14:08-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal divulgou o resultado do Exame de Qualificação Técnica voltado para Despachante Aduaneiro. Trata-se de um ato oficial do Fisco relacionado à habilitação desses profissionais que atuam no comércio exterior. Como não há texto detalhado, as informações disponíveis limitam-se ao anúncio do resultado.",
+   "pratica": "Na prática, os profissionais que participaram do certame podem conferir se obtiveram a aprovação necessária para atuar regularmente perante a aduana. Acompanhar essa divulgação é fundamental para regularizar a situação profissional junto à Receita Federal.",
+   "termos": [
+    {
+     "termo": "Despachante Aduaneiro",
+     "explicacao": "Profissional legalmente habilitado para atuar em nome de importadores e exportadores nos trâmites alfandegários."
+    },
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão do Ministério da Fazenda responsável pela administração dos tributos federais e pelo controle aduaneiro."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f24f9e2b1998d207",
+   "titulo": "STF homologa acordo e reforma tributária é adiada para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGlrbVdvdndHd2dyYzB2QVFjN3M0X0FuUWt4UE1qNHdBS1VwOXY4cm1SRHdUd0RBQnJBX3U5REtaLTNYMEx2OEVtTmVDT2RYR3RtZ1gxZTdTWTV3MHptRWNMZVRaek5wZUtOQkp1X0tBWjNpR3VHOEpmQ2JYZ3p2YXVQQnVuMVhmU2xURThRd2JvNlRfUUhCYmpCNGV3MHF6STdFNEVBQi1oWUlvcFI0VllobGhCeHhHcm5Ob3MxU2RkODktemc?oc=5",
+   "veiculo": "CNN Brasil",
+   "trecho": "",
+   "data": "2026-12-21T14:06-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete da CNN Brasil, o Supremo Tribunal Federal homologou um acordo que resulta no adiamento da reforma tributária para março de 2027. A decisão altera o cronograma inicialmente previsto para a implementação das mudanças no sistema de tributos do país.",
+   "pratica": "Na prática, as empresas e os profissionais da área ganham um prazo maior para se adequarem às novas regras e exigências trazidas pela reforma tributária. O adiamento exige que o planejamento de compliance tributário seja revisto para a nova data limite.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "homologa acordo",
+     "explicacao": "Ato em que o Poder Judiciário valida um entendimento consensual entre as partes envolvidas."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ebc0ca41742cbc5d",
+   "titulo": "Toffoli homologa acordo e adia início de nova etapa da reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVDJodlo2cTIzUXAxSVJkelJDUjZRdGFNd3RlX0NyNUFaQXBoSmxLR0hRcWVlS3VqbGxKOXhJTS10REpjM1BWYWVDYTdzQVI3dlJES0d3dmdTQlNHSWhWVkl6UkxFWVNtYThHRHRCQWRzbDk3QkhFZ0libDE3TlRsZGpmeVJfSG1iMmdidC1aZUhuR2RCeWEtZHJSdzB2eXF4NUNhbUl6b3ROeHZJS3FESzJmMDk4LVZqZHdrUW10eUFjNG5l?oc=5",
+   "veiculo": "Jovem Pan",
+   "trecho": "",
+   "data": "2026-12-21T14:02-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli homologou um acordo que adia o início de uma nova etapa da reforma tributária para março de 2027. A decisão impacta o cronograma de implementação das novas regras tributárias no país.",
+   "pratica": "Na prática, a medida concede mais prazo para que empresas, advogados e contadores se adequem às exigências da nova fase da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7ca88f762e31309e",
+   "titulo": "Reforma Tributária é adiada para 1º de março, sem possibilidade de nova prorrogação, decide Toffoli",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMEZxZEZjbU9zakZ2VExtQ3YtNW81aEQ1Z2hRT3lCdjBnU2hqWVlPSS01SFVoazVjSG9zb3M5RjB2SXNhYkJXRy1TLTMzWnVaM3VqaC1aOVhtaUlNWEwyVHo0dHBaRGhqUW1ISEFEOXJIZ0lpZEVNdDZld1BDNkE5TXhVc1VCbGJfLVROMUx6SW9CVUllUHRMLXpEbzRlY19YXzA3U2pKOGRzdVI3OFFLcmNxTFpVamtoRjBUMGw4M0NOVEdCN1RHZUE1U2hLNkhsUHVz0gHiAUFVX3lxTE1SRVYteWVJb3FnVzlKcTlscWpTMnpxYTlRMzdxZUU5VXdOSjVrRmVlRHg4NjhrQTNqdFNSdjB1LXRrODBhS3JPZW5jbzNSaGpsaVYxX3Vzc0RpY1doYUJzMEd5akczQ0V2eEdfbnpBUWppU2lvLTVhUmVlQTdzeG0xQ2wzN1VJaV9ZZTRYeV9yV2ZjYWNxVU1Rby1WejFoRnhBbnZ6NW9sT3RFZFJsb3dKUXJLRm8wWWhsT0twaEtvLVBkY2JZSjQzT2UtODNSTm9takpYNjJkb0hKQVc1SV9UM2c?oc=5",
+   "veiculo": "O GLOBO",
+   "trecho": "",
+   "data": "2026-12-21T14:00-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli decidiu adiar a Reforma Tributária para o dia 1º de março de 2026. A notícia destaca ainda que a decisão não abre possibilidade para uma nova prorrogação do prazo.",
+   "pratica": "Na prática, a decisão concede um prazo adicional para que empresas, contribuintes e profissionais ajustem seus sistemas e planejamentos à nova data limite estipulada.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações estruturais na legislação de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a7991637e33e130b",
+   "titulo": "\"Quanto cobrar?\" Reforma Tributária aumenta o desafio de precificação para empresários | SEGS Portal...",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDJmWkJfN045VWFHRzFaRW0wVFNJU0hScXJJRnpwNjFTbEFQYm4wd2xON21OcVlxTzl1SzdqOElKckkyTTVfdWUtN1ZSRXpKNXUwOXlzc1dTVEpHanBmV3BhZno1OTk3RXVoR3gwYjBCZTRKcU5CWXR4VzRYemJEM09xd19yZVNqUHcyVWQ2eHZGUTZQTTFjRUR3RDVPenBQQktwY0F3WkUySUNxelp2emM4bDVBdEg2U1NWcmIwc9IBxAFBVV95cUxPTlZnRnZnSlkzYWItU1RCRXBvNFczREt3QjFXMWRNbEdRVV9pVUlMeHUzVUVjZktpallJS3ZvNFl3TkhWY0RlWG41cWxLOVpFY01QUGtabmhVcmlOWTJGQ0p5aW1JWmhuSk94RWFuWlg2NDZMalY2X3g4NnJBWTJYeWlzQzdURE93NG9yRmNVcEtka0tfNjQ2aW93cFV6VkVCazZDQnFjdTlZMVF4elNjQW5WWTJ4dnFjVW9WOU40ZTJiV2pp?oc=5",
+   "veiculo": "SEGS Portal Nacional",
+   "trecho": "",
+   "data": "2026-12-21T13:59-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária traz um novo desafio para os empresários no que tange à precificação de produtos e serviços. A mudança no sistema de tributação exige atenção redobrada das empresas na hora de calcular os custos e repassar os valores ao mercado.",
+   "pratica": "Na prática, advogados, contadores e empresários precisarão revisar as estratégias de formação de preços para se adaptarem às novas regras da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Precificação",
+     "explicacao": "Processo de definição do preço de venda de um produto ou serviço considerando custos e tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "0f67654078d13e25",
    "titulo": "Governo Federal propõe adiar início da reforma tributária para março de 2027",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS3JPOGNBckZ0VGZHSHByWnVlRUR6NmFLODFqb1RkUHZXLUxyMlVjdVBhQWo1MHUtVUQ1bjUzRWRyWU80dXhlY3dQY3ByMXJQQWszWnUyMGZPTXF6VXFxdkFmWlVMdzdBZ29iX2trTGFXcnljVmRSaTRBNF92dFM0LUFsbVZWT1l3b1ZFcHFQUXFVNTE5ZUI1elNUMS1aTVQwR0dMZExWclF0bWRjcnlsUTFSZkZjeEVyNzBFMVBjenhJTUFOZzN1cklhYkRlYWVLSHMtTdIB2gFBVV95cUxNQXhWX0pGYlBTWjlISV9ESE9UZHhLUURReGhLWnl1Y3hNZmZvdHl3Y0xjdGIyalpZWGdBNHFKZ042X3Q1MUlETkU4Y3Z2T2FxejRiQllyVFZFMUxWWFNGSXZoRVJHS1N4REJXYUlQZ1VEMWdWbnlQYk5GaXd5LWlzM2dRRzBqaUY3MzNtTmxHV3dEUkdwMGpibFZQTl9Zd2ZWYTl4RUI1S08zWE1JZm5sUXh6TUk4NUh5YXppbTRGbS12Y2puWF9DOEVMcE9DTUtWc0F1ZmJhNUxnZw?oc=5",
@@ -40766,7 +41599,8 @@
   "2026-12-17": "O destaque do dia concentra-se nas movimentações da Reforma Tributária e nas decisões judiciais e administrativas. O Senado aprovou o adiamento da incidência do IBS e da CBS, além de alterações que beneficiam produtores rurais e evitam custos extras para entidades sociais. Paralelamente, o Supremo Tribunal Federal atua no julgamento do cronograma de implementação da CBS e de decisões que negaram o adiamento da reforma. No âmbito federal, a Receita regulamentou o uso de créditos de PIS/Cofins para abater a CBS e definiu que a reversão de provisões técnicas de operadoras de planos de saúde não pode ser excluída da base de cálculo do PIS/Pasep e da Cofins.",
   "2026-12-18": "Nesta edição, destacam-se as movimentações em torno da Reforma Tributária, com o Supremo Tribunal Federal formando maioria para manter o início do cronograma e a vigência da CBS e do IBS a partir de 1 de janeiro de 2027. Além disso, a Receita Federal decidiu manter válidas as habilitações e autorizações fiscais para a CBS e o Imposto Seletivo, trazendo diretrizes importantes de transição para setores estratégicos. Esses assuntos importam porque consolidam as etapas fundamentais da transição do novo modelo de tributação no país, exigindo que empresas e contribuintes intensifiquem a adaptação operacional e o planejamento prévio antes da virada do ano para evitar problemas fiscais.",
   "2026-12-19": "Nesta edição, destacam-se três importantes movimentações sobre a Reforma Tributária. Primeiramente, o Supremo Tribunal Federal (STF) rejeitou pedidos de adiamento e manteve o cronograma oficial, consolidando o início da reforma, a cobrança dos novos impostos e a transição do novo modelo de tributação sobre o consumo para 1º de janeiro de 2027. Além disso, o Senado aprovou alterações na regulamentação da reforma e foi publicada a lei que regulamenta os critérios de distribuição do IBS. Essas decisões e normas são fundamentais por preservarem os prazos, definirem a partilha de recursos e estruturarem a implementação das novas regras do sistema de tributos no país.",
-  "2026-12-20": "Nesta edição, destacamos a movimentação do Governo Federal junto ao STF para propor o adiamento do início da reforma tributária, incluindo a cobrança da CBS, do IBS e a prorrogação da fase de testes para o dia 1º de março de 2027. A alteração no cronograma afeta a transição para o novo modelo de tributação sobre o consumo e depende de avaliação da Suprema Corte. Além disso, o Superior Tribunal de Justiça admitiu a incidência do ITCMD sobre quotas societárias pelo valor de mercado, orientação relevante para transmissões *causa mortis* ou doações. Por fim, registra-se que recursos culturais foram excluídos do faturamento para fins do Simples Nacional."
+  "2026-12-20": "Nesta edição, destacamos a movimentação do Governo Federal junto ao STF para propor o adiamento do início da reforma tributária, incluindo a cobrança da CBS, do IBS e a prorrogação da fase de testes para o dia 1º de março de 2027. A alteração no cronograma afeta a transição para o novo modelo de tributação sobre o consumo e depende de avaliação da Suprema Corte. Além disso, o Superior Tribunal de Justiça admitiu a incidência do ITCMD sobre quotas societárias pelo valor de mercado, orientação relevante para transmissões *causa mortis* ou doações. Por fim, registra-se que recursos culturais foram excluídos do faturamento para fins do Simples Nacional.",
+  "2026-12-21": "Nesta edição, destacamos a decisão do Supremo Tribunal Federal (STF) e do ministro Dias Toffoli que homologou um acordo para adiar a implementação e o início da cobrança dos novos impostos da Reforma Tributária — incluindo a CBS e o IBS — para 1º de março de 2027, sem possibilidade de nova prorrogação. O adiamento, motivado por falhas operacionais apresentadas pelas empresas, importa porque altera de forma significativa o cronograma de transição, vigência e exigibilidade das novas regras fiscais e exações tributárias, impactando diretamente o prazo de adaptação para os contribuintes do novo sistema de tributação nacional."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -41643,9 +42477,20 @@
   "Faturamento": "Soma das receitas brutas obtidas pela empresa com a venda de mercadorias e a prestação de serviços.",
   "preço dos combustíveis": "Valor final ao consumidor que sofre influência direta da incidência de tributos federais e estaduais.",
   "Riscos jurídicos": "Possibilidade de surgirem contestações judiciais e incertezas na aplicação das normas.",
-  "repatriação": "Retorno de recursos ou ativos financeiros que estavam no exterior para o país de origem."
+  "repatriação": "Retorno de recursos ou ativos financeiros que estavam no exterior para o país de origem.",
+  "Restituição do IR": "Devolução feita pela Receita Federal de valores pagos a mais pelo contribuinte ao longo do ano-calendário.",
+  "Homologação de acordo": "Ato judicial que valida formalmente um entendimento consensual firmado entre as partes envolvidas no processo.",
+  "homologa": "Ato pelo qual um juiz ou tribunal valida um acordo feito entre as partes.",
+  "homologação": "Ato judicial que valida ou confirma um acordo ou pedido apresentado nos autos.",
+  "nova tributação": "Alteração nas regras de recolhimento de tributos que exigiu adaptação operacional das empresas.",
+  "Novos tributos": "Exigências fiscais cuja cobrança foi postergada para março de 2027 conforme a validação do STF.",
+  "AGU": "Advocacia-Geral da União, órgão responsável pela representação jurídica e defesa dos interesses da União.",
+  "homologação de acordo": "Ato judicial que valida um consenso obtido entre as partes envolvidas.",
+  "Plenário do STF": "Órgão máximo do Supremo Tribunal Federal composto por todos os ministros.",
+  "homologa acordo": "Ato judicial que valida um entendimento consensual entre as partes envolvidas.",
+  "Despachante Aduaneiro": "Profissional legalmente habilitado para atuar em nome de importadores e exportadores nos trâmites alfandegários."
  },
- "atualizado_em": "2026-12-20T12:00-03:00",
+ "atualizado_em": "2026-12-21T15:24-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
