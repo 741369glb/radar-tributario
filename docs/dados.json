@@ -1,6 +1,875 @@
 {
  "itens": [
   {
+   "id": "a6ecf744b1f68f33",
+   "titulo": "Caxias do Sul pode perder em arrecadação com a Reforma Tributária? Entenda a nova distribuição",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQRXJoai0xQnNrR09WR0hVVmVFbTV4UzNVV2I2UUVXUEdkRnlCU2RTcWF4dk9CZ1VRdXlGaWRsekM0am4zdDI4UnJadVBMX0FTRHA4MWtpNV93QzhnRWFHc3loa2o1TUpzZTAzTFdZaGQxUHNFRkdDM281bmpxckNHeE5reHVJaUFVS01PQkRQanV4MVhoLWpqNmxPcmhveWZmSTgwb3RsNkk2U2p4N3VWRmFmVTlzMXFqb1JNSExjRW5Wa3R5d053YjZvcy1ZSUZ5NUphcnN1VDVhMHFBOFFaMWIwR2xHOGpZVnBTaWdNOUloa3h5ckVveC11elllZ2xVLWRGcC1yVndaN2xhWnNwQnhoSGJwQ2Mya1E?oc=5",
+   "veiculo": "GZH",
+   "trecho": "",
+   "data": "2026-12-23T12:22-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o município de Caxias do Sul pode enfrentar perdas na arrecadação decorrentes da nova distribuição trazida pela Reforma Tributária. A discussão aborda o impacto financeiro local gerado pelas alterações nas regras de repartição de receitas.",
+   "pratica": "Profissionais e empresas da região devem monitorar os reflexos fiscais e orçamentários das novas regras de arrecadação para planejar seus negócios com segurança.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança e distribuição de impostos no país."
+    },
+    {
+     "termo": "Arrecadação",
+     "explicacao": "Receita obtida pelo Estado por meio da cobrança de tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b056808844c9e7a9",
+   "titulo": "Casas Bahia perde liminar em MT sobre cobrança de ICMS com IBS e CBS | HiperNotícias - Você bem informado - HiperNotícias - Você bem informado",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWC13eEd4LW9ya1NhcEFZeDEtRWtCbDhJMW9qLXBXSVRJT3FfVTJjcVY4VjZHNGFWTTU1bGs0bzJvQ0ZBY2xHaTl6eDdzTnJFb3RvdURTTmNHZXJzTWE5bUdQTzZlNjJIb192akxfSnE1SFdWajFnd2ppbVVGZDYta3FhWERHSU9hYjVobTcyMmNTc2czemhuREhFbHJKLXVxVlE1V0hmMHZ4UQ?oc=5",
+   "veiculo": "HiperNotícias - Você bem informado",
+   "trecho": "",
+   "data": "2026-12-23T11:50-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "ICMS",
+   "orgao": "MT",
+   "resumo": "Segundo a manchete, as Casas Bahia perderam um pedido de liminar no estado de Mato Grosso relacionado à cobrança de ICMS associada ao IBS e à CBS. A discussão envolve os impactos e a transição tributária trazida pelos novos tributos sobre o imposto estadual.",
+   "pratica": "Na prática, a decisão sinaliza a dificuldade inicial dos contribuintes em obter tutelas de urgência contra o fisco estadual em litígios envolvendo a coexistência do ICMS com as novas regras da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual incidente sobre a circulação de mercadorias e prestação de serviços de transporte e comunicação."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços, criado pela Reforma Tributária para substituir tributos como o ICMS."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, instituída para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4dd14b2ba1dea5bf",
+   "titulo": "Reforma tributária: OAB orienta advocacia sobre novas obrigações fiscais previstas para 2027",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWdPZGhVQ3VjdHpFb1QyOVNlWjc5dWEzcHA2SWNjSmxRdXcyZ1p0dVgxcGxoM1JucnRCV1lMTjV5WVhwY0RlNFBVUEtoMlJTWFpJeWVpNllUWG9DOVA2LXBXRXFLU3l2T0VaTHcyeGExZ1plZ1JpUmlqY1pxNUpXTU1iQ3ppZ2dmaG1PY1I2c2hFcmhqbkI3WkpUWE5iaXJtcXUwRVhuYXJUak9VQ2lWam5ZZWhpYzNjbTZfdURkeTJuRklJS1Y0?oc=5",
+   "veiculo": "OAB",
+   "trecho": "",
+   "data": "2026-12-23T11:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "OAB",
+   "resumo": "Segundo a manchete, a OAB emitiu orientações voltadas à advocacia a respeito das novas obrigações fiscais que foram previstas para o ano de 2027 no contexto da reforma tributária. A iniciativa busca preparar os profissionais do direito para as mudanças que se aproximam no cenário normativo.",
+   "pratica": "Na prática, a orientação serve de alerta para que advogados e escritórios comecem a se planejar e a orientar seus clientes sobre as futuras exigências fiscais decorrentes da reforma tributária.",
+   "termos": [
+    {
+     "termo": "obrigações fiscais",
+     "explicacao": "Deveres de natureza tributária que os contribuintes devem cumprir perante o Fisco."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3b3be66df5390828",
+   "titulo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjktbzRJVThQOWNPV3Z0TU52MHNFbmkzbXZwaktERDhPY0htQVpIRFE4MEFRb0lfV3hHSTU4dHZyRTM2MnNlaTZhcHRpdFNVOWhvcldVaVpqY1ZBWnM4VzZHWGk1U2d2Q08wYzUxRjNNX2RsOEx6dzdib3RSb0tUSDNwalNYYXdrYlNZRy1lS2VjSjFfVm1UWjhVRVluM0YxWVdBNHg5VllxcXlYc2padEFzRjJOZ3JUaUZEWUlMUE9yUWlFRWMydEd4RnQwUQ?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-23T11:23-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do veículo JOTA Info de 23 de dezembro de 2026, o acordo envolvendo a CBS evitou o caos institucional. A publicação aponta, contudo, que a responsabilidade pela insegurança jurídica recai sobre a União.",
+   "pratica": "Na prática, o cenário exige atenção redobrada dos profissionais na análise dos impactos da nova tributação sobre o consumo e na gestão de riscos frente às diretrizes da União.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "91c17aee1bf8a10e",
+   "titulo": "Rateio do parágrafo único do art. 291 da CBS: legalidade e riscos",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUJRYzhncW4wUFNfbjRka1ZneXNRcUk4dG02bXpFLW5lTXczRXpuNzFCMjg5dzlzemV5WFF2eUZPdC01Q0t1cThXaHlrd2IxWDBTWUNxMzV6WW1lcFllQ1o3Y1BqTXJ0VkM1TEhXMkM2aWNkbHpfSU9kaEYzM0N0NFE2WTRGRzdZRjVOeWtWeVdKTFlCZTd1czRkanVIYVI1SS1fazM2OEg?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-23T11:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do portal Migalhas, há um debate em curso acerca da legalidade e dos riscos envolvidos no rateio previsto no parágrafo único do art. 291 da CBS. Como o trecho original não foi fornecido, maiores detalhes sobre a controvérsia não constam na análise.",
+   "pratica": "Profissionais da área devem acompanhar os desdobramentos sobre a CBS para avaliar possíveis riscos de conformidade nas empresas.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ded63c6d64fb7b6f",
+   "titulo": "Reforma Tributária muda a rotina financeira das empresas a partir de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeWVlVExUWlREcllibk1aUlBwYzQ2ZnNVV0NrQmlROWZDNDBzendZeWVtMG90cjJjcDdJZjJqd1FramFaNjgyMmx3NFlVNEp0dzZudzhRMXZOeFBsQWIyd0dMSERwdHI2a2VaWG5qTGhZaFhwRzFnQnplQTVIeUxveHZBOTlfSkFtZTVIdzdBVVdSZmMwV1ZWaW81RFRtYkhxazBCN3I0RkMybk1NMnZRUEdaY1FXaUFRSEZacFRTQ2lVcW8?oc=5",
+   "veiculo": "NSC Total",
+   "trecho": "",
+   "data": "2026-12-23T11:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária altera a rotina financeira das empresas a partir do ano de 2027. O tema desperta grande atenção dos profissionais da área devido aos reflexos esperados na gestão corporativa.",
+   "pratica": "Na prática, as empresas precisam se preparar para adaptar seus processos financeiros e operacionais às novas regras trazidas pela reforma a partir de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais no sistema de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "48e5340634cb0159",
+   "titulo": "Grupo Casas Bahia alega prejuízo às atividades, mas TJ mantém impostos na base do ICMS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbTBfT0tFeGxkZkJ3QjlsekNkazVZRXNGR1lUUG1BUlkwcnRZUW1MazkxSHZXbGI1eUl4V1ZPbWc0MlNGYWZMaGx1aDFLNU9Dd1Z0OEFmMmVQNS1YdF9JcnJxTGQxWnA0c0FOT29GOXJnU2NNWE1hQU9SdmpCYlk2dkFqQUMtWGxuUXdHQkRTY0U2clVlcWdjMElpWUYzT1JJeWttZWNHeHNFbWFMcEVPaGxNTlBiUUZrSmNMN3FWbjhXUU9GV1RtNnI1UFpEbDg?oc=5",
+   "veiculo": "Olhar Direto",
+   "trecho": "",
+   "data": "2026-12-23T10:25-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "TJ",
+   "resumo": "Segundo a manchete, o Grupo Casas Bahia alegou prejuízo às suas atividades, mas o Tribunal de Justiça manteve a cobrança de impostos na base do ICMS. A decisão reforça a manutenção dos critérios atuais de incidência tributária contestados pelo contribuinte.",
+   "pratica": "Na prática, a decisão sinaliza resistência do Judiciário em afastar a base de cálculo do ICMS sob a justificativa de prejuízo financeiro da empresa, exigindo cautela em contenciosos similares.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e serviços."
+    },
+    {
+     "termo": "Base do ICMS",
+     "explicacao": "O montante sobre o qual se aplica a alíquota para calcular o imposto devido."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "686aa29468bd9250",
+   "titulo": "Receita Federal passa a negar benefício fiscal a empresa com sanção ativa",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObEU0YXBmcjdtRjE2eHlPN0Y4ckpCQTY0dmRval9sSGFPSVJOV0tvdlFUNDJyZlpPT0Z3a1JBX3RWd3NHS0tIYzZKOEt4M2VsMy1nT1I3Ml9fNXdERkhBXzhnY1Znd1lpaHg3VlQ2VXYzaTJ0bUhOeVBqSFEwLUs2UGVPWmtNYmk0ZGdha25ZT1BTMXhSWmFHREYybzVZUElUdDA1V1NRZFdwLWhySUNaT3pB0gG3AUFVX3lxTE51Z3RYMUxIMGRiTlhObTVsUzV2UmlLOGs4NmhQZlBhQ0lpVnlrSVcxR1ZBT2Z0ODhoclZiTGZxZC1LTG1kWUZwcTREZEtDMGRMVkkyVXoyU0VMLU1iZkoxRkZUMkZqSUt1SmRZZHhZNEQ5X2RWYUZJZjlNbWdMUUdiMkE3MzQyLUZmS2RLNkJ6VjF1UXdobVVjamhEX3RKSHdTYTFXc25sNGRuLUJCUkNESGE2OUFXZw?oc=5",
+   "veiculo": "O Cafezinho",
+   "trecho": "",
+   "data": "2026-12-23T10:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal passou a negar benefícios fiscais a empresas que possuem sanções ativas. A medida endurece o controle sobre a concessão de vantagens tributárias a contribuintes penalizados.",
+   "pratica": "Na prática, as empresas devem redobrar a atenção com sua regularidade jurídica e o compliance para evitar a perda de benefícios fiscais importantes devido a sanções ativas.",
+   "termos": [
+    {
+     "termo": "benefício fiscal",
+     "explicacao": "Vantagem legal concedida pelo Estado que reduz ou elimina a carga tributária."
+    },
+    {
+     "termo": "sanção ativa",
+     "explicacao": "Penalidade vigente aplicada a uma empresa por descumprimento de normas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d82a2accd1f2766d",
+   "titulo": "Reforma tributária: cobrança da CBS, IBS e Imposto Seletivo são adiados para março",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMm9HS3ZXTlZhNmR6bHVvTXR6aTlqdXVpYi1QZ2w1S05ybldTV0k0emQ2WHpVVWVWTDRhNlhubEVDQXFEN2FKRTNOTFpXSU9lekY4ckt2MGlmR3Rub0ZUMjJWMkw1X1N2dDU0OTQ3NXpIRlNEMmtqcTZ6NXhxa0FWWkM2bEpidnpYZy1Qbldub0UwclFVOGJsZkVKOW9Gc09USGQ5RnVucFh6bXVQSFhnaGswTlcxb0hkcktxQWFaRWhodjktelNpWTl2S1ZsT0JLdXRNelFWMkF0ckk?oc=5",
+   "veiculo": "MilkPoint",
+   "trecho": "",
+   "data": "2026-12-23T10:12-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete divulgada pelo MilkPoint em 23 de dezembro de 2026, a cobrança da CBS, do IBS e do Imposto Seletivo foi adiada para o mês de março. Trata-se de uma alteração no cronograma de aplicação das novas exações previstas pela Reforma Tributária.",
+   "pratica": "Na prática, a medida concede um fôlego adicional para que empresas e profissionais ajustem seus sistemas e rotinas de conformidade fiscal para a nova realidade de tributação sobre o consumo.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, tributo federal criado pela Reforma Tributária."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços, tributo subnacional que substituirá o ICMS e o ISS."
+    },
+    {
+     "termo": "Imposto Seletivo",
+     "explicacao": "Novo tributo incidente sobre a produção, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "dfc09cf8e265f7e8",
+   "titulo": "Perdão automático de dívidas do MEI deve beneficiar 4 milhões em 2027",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WRmdqNUZUNW1xOUxzU25CbTM5YjNacGpwSVk1UGRXRmRLMU42bHZYWXRoODBldGVKaHhrYmhzVGlBYmhSWHJiSjhJc19CSlpUTTllVDBGUERDY21JQkZfdWxjWUFRWkhJRlpMV0lJbzE?oc=5",
+   "veiculo": "Diário do Comércio",
+   "trecho": "",
+   "data": "2026-12-23T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Diário do Comércio, está previsto para o ano de 2027 um perdão automático de dívidas que deverá beneficiar cerca de 4 milhões de Microempreendedores Individuais (MEI). A medida impacta diretamente o estoque de débitos fiscais desse público no âmbito federal.",
+   "pratica": "Na prática, profissionais que atendem MEIs devem acompanhar a regulamentação dessa medida para orientar seus clientes sobre a regularização de eventuais pendências fiscais em 2027.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos empreendedores."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6ea3589d937b5e45",
+   "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTHNJWjZVc0I2bE11LWVqdmUzSi1za1dheFo4c1I3U0RZeGdFRHBpWWdpT0xvSEdaOGRNMldnLVR5VWdrc3AzQ3dLVnN2WnlyTVBLN2tvWlpLWXp2MWpjWlFJV2otNk0wV2JwbWUwOS10WkwzQWVia2FEdUpyaGN1cHhYV3NXRjdiTFlTYUNST0lsMHYtZlhtSTVZcGlZNnZNNS1IWWdtanFkM2xSSmFwV1UxU3NBa001VlFSbnNycHRfR0dibUJDa1FaZ2RhM3RLeHdCcFlmTWpDdUVUaE1ETFRSZEllb1d5REJTbw?oc=5",
+   "veiculo": "Contadores.cnt.br",
+   "trecho": "",
+   "data": "2026-12-23T09:49-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "PGFN",
+   "resumo": "Segundo a manchete, o perdão de dívidas do MEI concedido pela PGFN ocorrerá de forma automática, sem a necessidade de solicitação por parte do contribuinte. Além disso, a medida dispensa o pagamento de qualquer taxa para a efetivação da benesse.",
+   "pratica": "Na prática, os microempreendedores individuais beneficiados não precisarão adotar procedimentos burocráticos ou arcar com custos para regularizar seus débitos junto ao órgão federal.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual sujeito a regime tributário simplificado."
+    },
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, órgão responsável pela inscrição e cobrança da dívida ativa da União."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "042e68fe7edb97e4",
+   "titulo": "TJ nega pedido das Casas Bahia para evitar alta do ICMS em MT",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rVTJabno0RTlFWU1wQ05hVms4QjdpRlhrY2YyeFJ1Y1dWcTFqZWtqR0QzQ0IwMlFxZmZHVVBJNW9fd1B1VmdWdk1vZ1MzcVN0REZnazFYM2YwYWFoWFk4QVhNR2c1Tm9UNEIw?oc=5",
+   "veiculo": "MidiaNews",
+   "trecho": "",
+   "data": "2026-12-23T09:40-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "TJ",
+   "resumo": "Segundo a manchete, o Tribunal de Justiça negou um pedido feito pelas Casas Bahia para evitar a alta do ICMS no Estado de Mato Grosso. A decisão mantém a incidência da tributação questionada pela empresa no âmbito estadual.",
+   "pratica": "Na prática, a decisão sinaliza resistência do Judiciário em suspender aumentos de ICMS por pedido de empresas, mantendo a arrecadação estadual e exigindo cautela em contenciosos tributários semelhantes.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência estadual."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4d560bd5af40cffe",
+   "titulo": "Receita restringe compensação cruzada da CBS, mas mantém uso de créditos de PIS e Cofins",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd2s5WDNXUEpCTEtyZnNzYTlya1l6UnhNS2NIR0JCNURKWEhORzdLUEFHT0dUQzBSTWJzelc2QlBJV1NFblpxMjVqQnVvTTFocm95U0JMakdXOWlvRmdVaFNnNlNMYXNYUEVROVlGTmRnT0VwY0tMVFRFeHFYWHNXTS1ja1hJcmQwdW4tN25DVWplaVNLV2lpNVM4bE94WnVZTzBlWE5JSGpySTlDMnZiNk5HY1JtdDJJOENtZ1MwM19OcldLQV85RlQtbTFRZy01UmpUdTMybDFOVk5xWGhQcXVHTlBxRnEz?oc=5",
+   "veiculo": "Contadores.cnt.br",
+   "trecho": "",
+   "data": "2026-12-23T09:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal restringiu a compensação cruzada envolvendo a CBS. Por outro lado, a medida manteve a possibilidade de utilização de créditos de PIS e Cofins.",
+   "pratica": "Na prática, os contribuintes e profissionais da área devem redobrar a atenção ao planejar o aproveitamento e o encontro de contas de tributos, acompanhando as restrições impostas à CBS.",
+   "termos": [
+    {
+     "termo": "compensação cruzada",
+     "explicacao": "Procedimento que permite utilizar créditos de um tributo para pagar débitos de outro."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, instituída no contexto da Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5811967c194726e2",
+   "titulo": "Dino leva adiamento da reforma tributária ao Plenário físico do STF",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWI0eEF3RngzMlFUcnhuNlJVSE5JVHAxNXd0U0FaRlU4WHY2cXBFSVdEOFEwcXVPYTlDanN2S2drUU5zS0ZVSUV0VE9yTnZMY25XNHRqeUdKRVk5dm1zWXVEV2VIU3VaSENFVUQtYXJSVFJGODhSRm9yVGFWRXpqS2ptdnJVSmFraXRnYkNSSHo5ckhUcWZXTU1sQWlUNXllVzhKZk1jRjlGTW1RR2E2emRKOTNaa0Y5?oc=5",
+   "veiculo": "Congresso em Foco",
+   "trecho": "",
+   "data": "2026-12-23T09:32-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dino levou a discussão sobre o adiamento da reforma tributária para apreciação no Plenário físico do Supremo Tribunal Federal. O caso coloca em debate judicial o cronograma de implementação das novas regras tributárias.",
+   "pratica": "Na prática, a movimentação gera expectativa entre contribuintes e profissionais quanto à definição do cronograma da reforma, exigindo atenção aos desdobramentos do julgamento presencial.",
+   "termos": [
+    {
+     "termo": "Plenário físico",
+     "explicacao": "Sessão de julgamento presencial realizada por todos os ministros do Supremo Tribunal Federal."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que remodelam o sistema de tributos sobre consumo no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bfb7749fb2bee1ce",
+   "titulo": "Reforma tributária: Toffoli homologa acordo e adia cobrança da CBS e do IBS para 1º de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUEUySHZaYmN6VnlaU3hxY3d2WnRBUEhEX1RJTzdqMmhkcDZFR3k0NExoa1BCV3JJeGNBbGF0NUdvSm5VekNWeXo0c3l5X0wzUzg3OWRPQ2NONlNtTG84bExWeWJjYnJ4UFVQQldzUUM2TDhoMkQtMUxHMmlyNDhwOUZXWTNydHJRTE83VVlEQTBVeENhTXh5MjNycEZsQjN0b2ZINFpxb0lDV0lma0huOXotZUJJSVpHejIwbnVrdVROOTlwZXR4Z1NDeXIxVkZiX1hSVW4xNEVIbktMbzJFdFJpd3RmXzhBa3Bv?oc=5",
+   "veiculo": "www.cachorraotv.com.br",
+   "trecho": "",
+   "data": "2026-12-23T09:32-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli homologou acordo para adiar a cobrança da CBS e do IBS para o dia 1º de março de 2027, no âmbito da Reforma Tributária. A decisão impacta o cronograma de implementação dos novos tributos sobre o consumo.",
+   "pratica": "Na prática, a medida concede mais tempo para que empresas, advogados e contadores adequem seus sistemas e rotinas fiscais às novas exigências da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista pela Reforma Tributária para substituir tributos federais."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado para unificar a tributação estadual e municipal."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "db5ab7b5a935dff5",
+   "titulo": "Inventário não é assunto só de gente rica: quem deixa um carro e uma casa simples passa por ele, e o dono de uma grande empresa também. Planejar a sucessão é garantir que a família tenha dinheiro sem esperar meses. A previdência ajuda nisso: o sald",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yRy0zQlVReUI0OEZCaG1RenZZbXhjU3B5NkV2NnF0NEVvZGtoYWNpT3NKOFc0VTQ1YWdPOEdLc2hPd3dBS2lUdXcwaFV1MGNLN2pjVHZn?oc=5",
+   "veiculo": "Instagram",
+   "trecho": "",
+   "data": "2026-12-23T09:18-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo o título, o inventário é necessário tanto para quem possui bens simples quanto para donos de grandes empresas. A publicação destaca que o planejamento sucessório, auxiliado por instrumentos como a previdência, é fundamental para garantir liquidez à família rapidamente.",
+   "pratica": "Na prática, profissionais e contribuintes podem utilizar ferramentas de planejamento sucessório, como a previdência, para evitar a demora e a escassez de recursos financeiros durante o processo de inventário.",
+   "termos": [
+    {
+     "termo": "Inventário",
+     "explicacao": "Procedimento legal obrigatório para apurar os bens deixados por uma pessoa falecida e transmiti-los aos herdeiros."
+    },
+    {
+     "termo": "Planejamento sucessório",
+     "explicacao": "Conjunto de estratégias jurídicas e financeiras para organizar a transmissão do patrimônio em vida."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b028c9cd46bcfca6",
+   "titulo": "Reforma Tributária em 2027 e os impactos para o produtor rural",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemllMVBITWpyV0laN1U2NTNsLU13d1RISlFXeTNsQjlUVzNNUG9vdnBXR1ktc1hySWZBZDJYWkFfYmZmMGlfazA2NndWb1NDa2M1M0FIVC1OYmYzcEZ4bkJRVzRGYi02YTFYUTRJQk94Wl9JYW93bUFHSVhpLVJfRFRnZi1pWHJ2d0FOWU5udEt5NF90MnhUajlMYmNsallhbnNJczRyYmhha1NzRnc?oc=5",
+   "veiculo": "Araguaína Notícias",
+   "trecho": "",
+   "data": "2026-12-23T08:55-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se a Reforma Tributária prevista para 2027 e seus impactos específicos para o produtor rural. O tema aborda as mudanças futuras no cenário tributário aplicadas a esse setor produtivo.",
+   "pratica": "Na prática, produtores rurais e profissionais da área devem acompanhar a evolução dos debates sobre a Reforma Tributária para antecipar eventuais ajustes em suas atividades a partir de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações estruturais na legislação de impostos do país com previsão para o ano de 2027."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e8ec0cb476934a82",
+   "titulo": "Reforma Tributária: dois meses extras podem evitar erros fiscais nas empresas?",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0ZmVXg0Ny1qeUVVMW02LV9idGlwRkpzOHR5M1E1WU5ZX3FGYkctSVJQcnJmc1FnZlZsOExNYmh1S0pBS09PT3hvekVZdk9sY0p3NGlXc0F5blFmajc1dDk3Q1RLYnVIZWMyYUJRZXFQQlQ3LU9ZT0pJdUZQMDBSd0s3clJyZ3g4MTRlUHVDM21YdWs4V1p0SkV6R0pMb3FlX00zRF9TTnJRQU5ueFRFbThHcE85Z9IBuwFBVV95cUxOR0RWeUJHN3UyT1RSV01Jc2hrdW95UGhkQ0d3dThkOEdEa1FZeU1FaXUwQ0NOdWt0aFBHMGlTMk42YzlDa3VHZnhYcnJ2S3FrRDlrQ2JkdzJBNk9kRlN4bG5tMjBBUzRfQVc4OXZOdFpKXzFjbUFiSUZ2Q3Q3b0lua0tEWl9aMXp6SV9OYndGeUYxVHg0dGhySDJWWi10QjZHVWIzcnptaGZQajhVd3RzZlZPOVpVd0t5V3Jz?oc=5",
+   "veiculo": "Jornal Contábil",
+   "trecho": "",
+   "data": "2026-12-23T08:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o debate gira em torno da possibilidade de que dois meses extras ajudem a evitar erros fiscais nas empresas no contexto da Reforma Tributária. A discussão aponta para a necessidade de cautela e adaptação dos contribuintes às novas regras.",
+   "pratica": "Na prática, a dilação de prazo pode representar uma oportunidade para que as empresas revisem seus procedimentos de compliance e evitem autuações, embora os detalhes exatos dependam da regulamentação.",
+   "termos": [
+    {
+     "termo": "Erros fiscais",
+     "explicacao": "Incorreções no cumprimento de obrigações tributárias que podem gerar multas e sanções às empresas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f50c06a78517590c",
+   "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSnJsanpMdDh1RGtGSHRnU0pRdm44VnAwRXZ4OXhhekhKS2JpYkxRMVdmLXdPaDh2WWVtM3liTnpCLUdjZFZ4WHAzUnBYOXpBUW5ZNHY0eG9QeUlWcmg4UDFxWHltTWMyRGMyZ0RTTHExZWJ0RlVLX0R5cnk0NG1nSGdmMHJjcnNreUhvX3VnT21MUlM4R2NrN3VPYm8yNWl3VEphdjJfelVEb2szTzllLUdLbFZCTjVmdnZQYWM2UlFVOTZOaDM1TG4zT0hZaUFVcVhoWUhZSWxZalQ5REVB?oc=5",
+   "veiculo": "Contadores.cnt.br",
+   "trecho": "",
+   "data": "2026-12-23T08:39-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, os pequenos negócios ganharam mais tempo para se preparar para as mudanças trazidas pela Reforma Tributária. A informação destaca uma dilação de prazo voltada a esse segmento específico.",
+   "pratica": "Na prática, a medida concede um fôlego temporal adicional para que empresas de menor porte ajustem seus procedimentos e sistemas à nova realidade tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de tributos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "597108f9579b81a1",
+   "titulo": "Receita esclarece quando serviços de saúde podem usar presunção de 8% no IRPJ e 12% na CSLL",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWVpncTBmSnhnUldEU1Z6dTNEMHYyNS1hbXhHX3FKZVdTMks4OW13dTNvZTRHRVNjTnBPclhhMFlSZlhOeWREdDRLTGNEZEVFby1FMDc4aTltcGU2WTk5ZGcxN0ppTDF4WnMzM3FLWHN3eG5Zc00tT2d1S1ZoWmJqdFdDMEo3QXA2RGlaRGpVeXZMbVh3N1R2djVwa0N3QQ?oc=5",
+   "veiculo": "atlaspublico.com.br",
+   "trecho": "",
+   "data": "2026-12-23T08:26-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal esclareceu os critérios para que serviços de saúde possam utilizar a presunção de 8% no IRPJ e de 12% na CSLL. O tema envolve a apuração do imposto de renda e da contribuição social sobre o lucro líquido para o setor de saúde.",
+   "pratica": "Na prática, a orientação auxilia profissionais e empresas de saúde a aplicarem corretamente os percentuais de presunção na apuração de tributos, reduzindo riscos de autuação.",
+   "termos": [
+    {
+     "termo": "IRPJ",
+     "explicacao": "Imposto de Renda da Pessoa Jurídica devido pelas empresas."
+    },
+    {
+     "termo": "CSLL",
+     "explicacao": "Contribuição Social sobre o Lucro Líquido incidente sobre o resultado das pessoas jurídicas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "151480ada1f2a7bb",
+   "titulo": "Receita Federal detalha requisitos para presunção reduzida de IRPJ e CSLL em serviços de saúde",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnFZSllycjV4SnF0eUhzZHVmUHdHUTlhU0I2Rm1zT2R6aFdZRy12VjFFcWtpREswdmFfVkhzLW5mQTZoblhnbVNPcnZQc3hLcHNVLVdiQWJ0YzhjNWYwNFNGelZ6QWY1bE8yR2t4LTc0Sm1oQ3lMWGVJUkh0SGVtWXkwUXlfNUMxWUFnYVFkdWhEcWFHd2dTSzhUSzhMS2Jtd2tsSA?oc=5",
+   "veiculo": "atlaspublico.com.br",
+   "trecho": "",
+   "data": "2026-12-23T08:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal detalhou os requisitos necessários para a aplicação da presunção reduzida de IRPJ e CSLL em serviços de saúde. A medida impacta diretamente a apuração desses tributos por empresas do setor.",
+   "pratica": "Na prática, profissionais e contribuintes da área da saúde devem revisar seus procedimentos e enquadramentos para garantir a conformidade com as novas exigências da Receita Federal na apuração dos tributos.",
+   "termos": [
+    {
+     "termo": "IRPJ",
+     "explicacao": "Imposto de Renda da Pessoa Jurídica devido pelas empresas."
+    },
+    {
+     "termo": "CSLL",
+     "explicacao": "Contribuição Social sobre o Lucro Líquido incidente sobre o resultado das pessoas jurídicas."
+    },
+    {
+     "termo": "Presunção reduzida",
+     "explicacao": "Percentual menor aplicado sobre a receita bruta para definir a base de cálculo do imposto no regime de lucro presumido."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ba021dacc57b0bfb",
+   "titulo": "Serviços de Educação Física podem ser incluídos na Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2kxSDJhZjdKQ3dScEZySHhOWlBEcG1pV3VmLUhrX0xSeWJMVjdZMTRTMEwxTGNocGhyRWtvZFlQNWJncGJnQ0RIZUFfNTRubWVDTGZ2MG5kVmV1bFI5NldFWWxkWGx1WUpldkxTS2RfaVp5Vi1IUXRrdHRQYWJ5WnhQeFhCLTE1ZV9zb2JxR3A2NEVnV0tjMWpxUUFReGR0?oc=5",
+   "veiculo": "Blog do Carlos Britto",
+   "trecho": "",
+   "data": "2026-12-23T08:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, os serviços de educação física podem vir a ser incluídos nas discussões da Reforma Tributária. Trata-se de um debate em andamento sobre o tratamento fiscal aplicável a essa atividade no novo sistema.",
+   "pratica": "Na prática, a inclusão pode alterar a carga tributária incidente sobre academias e profissionais da área, exigindo atenção de advogados e contadores.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenha o sistema de impostos do país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b8657435f11ce55e",
+   "titulo": "STF decidirá se uma única contribuição garante salário-maternidade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEZqSXA2YVRjZ1RLeENjQUFPemxLZjdZR2lVWkZZOWFpRHJKRUtqVnBVTGlQekZ4V1NCM1NYdE9qeUs4amhxVFpjTFdORUw4cW9POXhXMTVCTF9aOFp1TWtEY3U2M2Q0VEZISVpxbnpycHpFQ0FQZ01sbWltZWY5UXlpQk96LTRNNEh0YmtQNk9OYUpEVDl1RXZyeTZnY0tRQWlSUHJRVnRpcE9Wa0E?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-23T08:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal definirá se o recolhimento de apenas uma contribuição é suficiente para garantir o direito ao salário-maternidade. O tema envolve discussões sobre requisitos de carência e concessão de benefício previdenciário de natureza contributiva.",
+   "pratica": "A decisão futura da Corte trará segurança jurídica sobre os requisitos exigidos para a concessão do salário-maternidade, impactando diretamente o planejamento de segurados e as regras aplicadas pelo INSS.",
+   "termos": [
+    {
+     "termo": "salário-maternidade",
+     "explicacao": "Benefício previdenciário pago pela Previdência Social à segurada durante o período de afastamento por motivo de nascimento de filho, aborto não criminoso, adoção ou guarda judicial."
+    },
+    {
+     "termo": "contribuição",
+     "explicacao": "Recolhimento financeiro obrigatório destinado ao custeio da Seguridade Social."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "da7155e5facb4bc9",
+   "titulo": "Toffoli adianta início da reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTBPQ0pMVUdkTFdHeERISlp3bDNkTnV3dXVYTVV0VmxCWVVMdUNpR0pXM2RUNEpDSG9TY25GWDVjOThTc25DMUhrY0ZkUjREVWdQaDdmV1ltcFV0ZVR5aVJrZl82QnVaU2VFUFlVaWtFUTdaNXBvWnNmRVJKaGp5TW1pT09kWU1ob1oxS0c2MWRCYmhLZWcwN2tUSmcyYjNuWTI4QmxncWpZZ0prMDRWOWNqcGdsdFF10gG-AUFVX3lxTFBSZ3FjSUI5ZlVyYTBaekRUb3M2T29kRzd0VDVRaWVIQjVfbWRXVU5GM0FteGhYZzFQeWU2M0VsckNLX2dfQ3JlbzVBUzExOEFZZzItRUEydnc3UW4yblFsYUw5YWVlU2RXa3lvSjNFVU95MlpiSzNOd0pXV0dFRmE0OVNURGNELUJ1OHczYXJWQmNXMFVkT3JXYldsRjloRkgwdXR5MDlWQ2E0cjl2UGxtS2ZTQ283TXl5OVMza1E?oc=5",
+   "veiculo": "Hora Piaui",
+   "trecho": "",
+   "data": "2026-12-23T08:18-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Toffoli adiantou o início da reforma tributária para março de 2027. A informação divulga uma alteração no cronograma inicialmente previsto para a transição do novo sistema de tributação.",
+   "pratica": "Na prática, a antecipação exige que empresas e profissionais redobrem a atenção no planejamento e na adaptação dos sistemas contábeis para o novo cenário fiscal. Contribuintes e consultores devem acompanhar os desdobramentos formais dessa decisão para evitar surpresas no cumprimento das obrigações.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural nas regras de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3e6bfa951d38ada1",
+   "titulo": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOejl0dGRuYVRvd0ZjMS1oblFBRFRRb09PV1ZjSlk3eFhTbUNoY0xuX2lKTVRUa3hSNGpuMm0yMzFyMm5IQUJzdjVaMkFNTFc1aDYzXzBFTngxeEplUFVSaDBKanhZZ3JVRGtrY2NZdmcyaF9rNkh1dnVWcVktX1h3bExacXdLS0RwaXQySjBDelRGVmpsZ1dCZmYwbm5NeW9SYWR1MkdFdER2d3hTeFk0NkNrb0ZxVXNobUN6U1dXSVJ2aE5MQjRXVHVGUWxsR0dHbjVxbkMxWWczbG9FTEhNdzlWenpCLVprRjgzNWY4V3gzQ3JoRzRKcHF6aDV5dml0eE5tMFhleHF5ZDhFN0lUWVdfUlhULW5YNHlMYV83Zm02eGlZSmVnTU9QNjg?oc=5",
+   "veiculo": "GZH",
+   "trecho": "",
+   "data": "2026-12-23T08:16-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal abriu inscrições para um concurso público com 146 vagas e remunerações de até R$ 22,9 mil. A notícia detalha as oportunidades oferecidas pelo órgão responsável pela administração dos tributos federais.",
+   "pratica": "Na prática, o certame representa uma oportunidade de ingresso na carreira fiscal, reforçando o quadro de servidores da administração tributária federal.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão do Ministério da Fazenda responsável pela administração dos tributos federais e fiscalização aduaneira."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "22b79c27671e7715",
+   "titulo": "ANTT define equipes para avaliar impactos da Reforma Tributária nos ônibus interestaduais, rodovias e ferrovias e analisar reequilíbrio de contratos",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNR3l3bEpQLXp0elZNMDdVNVhBdGZvY2ZqVXVlczlhWVBhOGJaSGszb2RSZXdTa3VYMWlJWVB3RFd6UTd3eS1WV1kzVnFnMVhldVpyTk5aODg5Vmo1UDh2amYzY0tsNngxRFFEdEgwWjBLalBBa2pLR3ptNEsyQVFyaEdvcVI5MmZqSU5BcFh5Vzd6aXlUVGFBSmhERERxOTBDN2J0VHc4OFIzRkZVY1VBNWxSNkZVUUZrbUhxN05XcXo5eTFkWEROS3luOWdOazRtVHVybU5hc0NYSDRhYkZXYThuYXNTNXNpNDBMUGdNOFRLNzVlenFHekxmc3lwMk9HZlFpWm5mZ0xmbm9kazhmWHVYM1hDS29lTXVqRjdn0gGjAkFVX3lxTE9WV0ZfY1o4VXlEOEduUGZQdDN4amN3ZWEwUmJhS3liOF9HX2xlVDhIcW1GMXg4NC1VZXF2bEVuNnYwNXo2amg1bEEwbUhTbjVUbHp2WmNiTEdYcG80cHphZkI2c3YxYTJkUjhmR2NiWFRCcHFvcVd5SGhYaGxhMy1rOExxR3oxbHpMaHJELTkxTUs2dDNiM1VJWWN2aWtDTHhZbTM3LWtURndta2xBYllLVy1tZXFOSU14NXJkY240X3p4aUZ2X1B5RFV0enJxVVNXckU2RnVTWDdfaXpCdnBOZGViQVNyLXUtRFZ4Q2lMeEdvem1xd09OWWFNdm5vV2xqcFpfSzRhUEI0TjdkWWFnRHdMTHV5VDliOWthb0xLUVRSUQ?oc=5",
+   "veiculo": "Diário do Transporte",
+   "trecho": "",
+   "data": "2026-12-23T08:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "ANTT",
+   "resumo": "Segundo a manchete, a ANTT definiu equipes para avaliar os impactos da Reforma Tributária nos setores de ônibus interestaduais, rodovias e ferrovias. O grupo também será responsável por analisar a necessidade de reequilíbrio dos contratos vigentes.",
+   "pratica": "Na prática, empresas concessionárias de transporte e rodovias devem monitorar essas avaliações para antecipar eventuais discussões sobre revisões contratuais decorrentes da nova tributação.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural no sistema de tributação sobre consumo e renda no Brasil."
+    },
+    {
+     "termo": "Reequilíbrio de contratos",
+     "explicacao": "Revisão das condições econômicas e financeiras de contratos públicos para neutralizar impactos de novos encargos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "872cb083d1f802b7",
+   "titulo": "STF vai decidir se uma única contribuição ao INSS garante direito ao salário-maternidade",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDRZbEpkeXVUZFR1ZVJsOG1wVEh1ajBDbm1aLXctalhicFRPUHFmclNFZDlWelF4SldaZTczRnhSNWNJLU1vd25Ba2tWYWpTOS00WjR4MWV2bjNudU9yRXE5cUJURzFGNnlOSS03X3VDbXo0MDRrNEd0VFNjV1JYREtwRGtPZUxVSG9aV0NMRkFGUHI2UlhmUDQ1WkFTWnQwdWlwaHF2XzZkZlB1ZEZjaGlySjZsQ3hacmhiSVpDNnlPaVNhNjhnYk5wWFduUQ?oc=5",
+   "veiculo": "Portal Chapada Grande",
+   "trecho": "",
+   "data": "2026-12-23T08:01-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal vai decidir se o recolhimento de uma única contribuição ao INSS é suficiente para garantir o direito ao salário-maternidade. A questão envolve os requisitos exigidos para a concessão do benefício previdenciário em relação ao tempo de contribuição.",
+   "pratica": "A decisão futura do STF trará segurança jurídica sobre a exigência de carência para o recebimento do salário-maternidade, impactando diretamente seguradas e a análise de requerimentos pelo INSS.",
+   "termos": [
+    {
+     "termo": "salário-maternidade",
+     "explicacao": "Benefício pago pela Previdência Social à pessoa que afasta sua atividade devido ao nascimento de filho, aborto não criminoso, adoção ou guarda judicial para fins de adoção."
+    },
+    {
+     "termo": "contribuição ao INSS",
+     "explicacao": "Valor recolhido pelos segurados para custear o sistema de previdência social brasileiro."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "48004a7d2aa3dd21",
+   "titulo": "Distribuição de dividendos de ganhos de valor justo configura renda?",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWNOYXVHakdma3dSa2RIaTB6bFBPbWFveUNPcTFWU29UVzFiRHVFeFBmWVZNSm9sVlZTeXJLNDZYcGU1SXBKbHVYa3RtUHlrenhCRmo2SlJsbV9VZWZyS1VZU0xRb3JJYVVEdVlRNHMySWY2b3p4TzYwU05kMFlvdHdrR3RtdzRpcEZMTWdNODZTbWROWWZjMmRfMjZkclJ3YVdfaw?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-23T08:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se no meio jurídico se a distribuição de dividendos originados de ganhos de valor justo pode ser caracterizada legalmente como renda. O debate aborda a incidência tributária sobre essa modalidade específica de resultado contábil distribuído aos acionistas.",
+   "pratica": "Na prática, a definição desse entendimento impacta o planejamento tributário das empresas e a retenção de impostos sobre a distribuição de lucros e dividendos aos sócios. Profissionais devem acompanhar a evolução do tema para mitigar riscos de autuações fiscais.",
+   "termos": [
+    {
+     "termo": "Distribuição de dividendos",
+     "explicacao": "Pagamento de parte dos lucros de uma empresa aos seus acionistas ou sócios."
+    },
+    {
+     "termo": "Ganhos de valor justo",
+     "explicacao": "Aumento no valor de ativos ou passivos reconhecido contabilmente, mesmo sem ter sido realizado em dinheiro."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bd40d357b5c68ec8",
+   "titulo": "FAEP destaca importância do adiamento da Reforma Tributária para o meio rural",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWdMbTBDYURUdTBtbjFDSkNPZFl6ZmlweWpNdTd1TTFLTkZQLW1LSDYyMllHYXBBV2twUnFSX1BIZE1mQXNsaE1iZ3hqbWdyWDV0c19rM1BjdXJIZUF4UkdXNFlvVW9mRHVtYWdqejFEeEZ1Q2VIN0ZSVTMzOXQzclU1cVI1bzhoenRKVnpRYy1zeHg5dkdRek1obzZyaTEwa1k4QkRPRDRCaHRESTQ0ZGVLTnHSAboBQVVfeXFMT0tUbWROTWNRLUJ6WEo3bVQ2cXBzZmNNdFd2dXdIdjJ0N2dWTFNOZ2J3akZ5RlZMTUxNWGxfektvLWdCbEkyLWwycU9yZUlacjdiek1ldDB0V3ZBNU5kWEJFWlM2cnliaC1sa0xqU0xVVXFrbm9XcDQ2N0dTd1oyekFUZ2dDRmpxalFHVER3SzZpZkpqMzJNRUF3VGlMR3IyUUpBUnlHQnVkc1BRRnhKdnQzX0NaUlVkWmFB?oc=5",
+   "veiculo": "Sou Agro",
+   "trecho": "",
+   "data": "2026-12-23T07:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a FAEP destacou a importância do adiamento da Reforma Tributária para o setor rural. O tema envolve debates relevantes sobre os impactos das mudanças tributárias na economia e nas atividades do campo.",
+   "pratica": "Na prática, a discussão sinaliza que produtores rurais e profissionais da área devem acompanhar de perto os desdobramentos legislativos e o cronograma da reforma.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2b4806b8dcc2f3f7",
+   "titulo": "Início da cobrança da reforma tributária é adiado para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTVJpejBMUnI1ZDdiQzQ2b3M5bGx1djVPblBVRzlUSU40ZjRaTUpZSTV3MXUwQVZ6T1J4SW5CWnRCSVpuS2g5cXVmQmNSMVVFUjZHY21NYWpzWVdaNmVlNVpTMGtWZW9jNmZ5UEJGTFp0TmxEaV9CRHZuZkVBRFBiRFVnWHhBZ2VfZ1NyVW56MUlQR1VrTHF1Xzh0RC00cnlYbVVQR3JrZktEeXozd1BhVg?oc=5",
+   "veiculo": "bra1.com.br",
+   "trecho": "",
+   "data": "2026-12-23T07:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o início da cobrança da reforma tributária foi adiado para março de 2027. A alteração afeta o cronograma previamente estabelecido para a implementação das novas regras de tributação.",
+   "pratica": "Na prática, empresas e profissionais ganham mais tempo para adaptar seus sistemas e planejar a conformidade com as novas exigências da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações legislativas que reestruturam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7808e8e09835c047",
+   "titulo": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUFVck84Z1d1SHdSYlR4OHJOZl80VnRZdzRTUVFLMm5mU0llYWpJcEVGRXRmZXVoTXVDYW9TREtKbW1fbTNQM0JNd3cxa2gzNmV3WXlSbFRZMHEwd0w4aEFWQzQ1S1FYRW1qS2lIejFOY0MzMTJieTU2VW5LcG9YZjRKMjRBRGk4ZnBPc0FabG5UUEZPNDNVVEhJR3haQzlzYXpnaWhBNWxzTHNseS1HUkhVTFJwNEVi?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-23T07:18-03:00",
+   "tipo": "Julgamento",
+   "tema": "Reforma Tributária",
+   "orgao": "Poder Judiciário",
+   "resumo": "Segundo a manchete, um juiz manteve a inclusão do IBS e da CBS na base de cálculo do ICMS no estado de Goiás. A decisão aborda a interação entre os novos tributos da reforma tributária e o imposto estadual tradicional.",
+   "pratica": "Na prática, a decisão sinaliza resistência judicial inicial à exclusão dos novos tributos da base do ICMS para empresas em Goiás, gerando alerta para o contencioso tributário local.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado pela reforma tributária para substituir o ICMS e o ISS."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada para substituir o PIS e a Cofins."
+    },
+    {
+     "termo": "Base de cálculo",
+     "explicacao": "Montante sobre o qual se aplica a alíquota para calcular o valor do imposto devido."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4c1a695a4c1b06aa",
+   "titulo": "Adiamento da reforma tributária dá dois meses mais de preparação para pequenas empresas",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtNal9lRnVxazJ3aUZRY2RsUFlEN3ZvSy1GWjJzQk50VTl3cWpHcG1XSTZ6cmVObktFU2R1cmdaVWRwdHdnS1I5QmtVZUVJc28ya3JBbDAwYXlKV1VXeUFNXzNfd0ZmOW44cTJrY2lVcXY4eW1HZlllTHlMdlFndU5RME1NZHZ5c0RqdGFDSDdYM0F6VF9EZnBfOXBjQ1NBeWtaLVlsbXlUenFMOC1TRGdB?oc=5",
+   "veiculo": "Startupi",
+   "trecho": "",
+   "data": "2026-12-23T06:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, houve o adiamento da reforma tributária. Essa alteração no cronograma concede um prazo adicional de dois meses para que as pequenas empresas se preparem para as novas regras.",
+   "pratica": "Na prática, as pequenas empresas ganham um respiro temporário de dois meses para adequar seus processos internos e sistemas à nova realidade da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações nas leis de tributos que modifica a forma como impostos são cobrados no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "22b78032df7d3ab0",
+   "titulo": "MEIs terão dívidas perdoadas a partir de 1º de janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSk4yN2JMSXRIeS1yQTlKbU5FT0I2WFBaSnVtWko1cHA1dzFnV2RVaXpkbXVLYUp4ZUkxVWNja3ZLUEFjYXRVSXpJU19fdlF0TWo1WFV2LVNZTUo5UWRKbmU2TXNtNkhQOTlTOHBzeXlDSkZYVlNEaWNFbzFTcVlLTVJmbzNiQU9PcU9reVc3Q25ZV0gtS2RYQ01KRDlCZzN1bGh4alFiU3lJdw?oc=5",
+   "veiculo": "SBT News",
+   "trecho": "",
+   "data": "2026-12-23T06:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete do SBT News, publicada em 23 de dezembro de 2026, os Microempreendedores Individuais (MEIs) terão suas dívidas perdoadas a partir de 1º de janeiro de 2027. Como não há trecho detalhando o ato normativo, trata-se de um anúncio de perdão de débitos fiscais para essa categoria.",
+   "pratica": "Na prática, os profissionais devem aguardar a regulamentação oficial para confirmar quais débitos serão abrangidos e orientar os clientes MEIs sobre a regularização de suas situações fiscais a partir da data informada.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos negócios."
+    },
+    {
+     "termo": "Dívidas perdoadas",
+     "explicacao": "Extinção de obrigações tributárias pendentes por ato legal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "09d56f736538e80f",
+   "titulo": "Jorge Filho | O varejo apoia a reforma; agora, é hora de estabilizar as regras",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOXkzdzFmR3ZVc25hVkdKWEcyUllMMVBNdXgtbmVKdkVIbDQxRWJ0TE5ibklCeW9ISG5pV0JwbjBlaTIxUElyU0RPNy13VXVuX190emFLOWdCYjBPREk0cDNXdVdGQ0hFbGswTE9KR2VETERvV0RLQ3pGb0Y0djBhaHJfclYwaVJSRzZsTURoLTd3d19QcnZ6N3VJY09uaUx0?oc=5",
+   "veiculo": "Poder360",
+   "trecho": "",
+   "data": "2026-12-23T05:58-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o setor varejista apoia a reforma tributária e destaca que o momento atual exige a estabilização das regras. A discussão reflete a preocupação dos contribuintes com a segurança jurídica durante o processo de transição do novo sistema de tributação sobre o consumo.",
+   "pratica": "Na prática, reforça a necessidade de advogados e contadores acompanharem de perto a consolidação normativa para orientar os clientes com maior segurança regulatória.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural no sistema de impostos do país, especialmente sobre o consumo."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "521105a2944f8b1c",
+   "titulo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUFFXME5nSlc2RUZmS0VsQTViSE0xVEdYM2t1bW02Vzl3bEZTcE5vRDJIM0laUDlldnhITnRlU2k2SWpVeXUxQjRRY0dCdS1BcGZOTUk3N0VQZDMzeFZnR3dDaGtNdlVTWndlWWRZUVNQSk1kNUI5MVRPWFo2STF0OWo4TWYzR29IX1ZsdGM2Ri1vV2R5LXo2XzZTYzVvYUF6WDBpUlJGQ2xndzZIcGdxcnF6R2hCSnhKVDZYbkxCWHBQRURZTFE?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-23T05:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o debate atual aborda a situação do lucro presumido e o crédito de CBS durante a transição tributária, destacando uma suposta omissão da LC 214/25. A discussão é relevante para compreender os reflexos da nova legislação sobre os regimes de apuração e os créditos do novo tributo.",
+   "pratica": "Na prática, profissionais e contribuintes devem acompanhar atentamente os desdobramentos legislativos e regulatórios sobre a transição tributária para evitar surpresas na apuração dos créditos de CBS.",
+   "termos": [
+    {
+     "termo": "Lucro presumido",
+     "explicacao": "Regime de tributação em que a base de cálculo do imposto é estimada com base em um percentual sobre a receita."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária para substituir o PIS e a Cofins."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1f5b3899aee10145",
+   "titulo": "Professor de Ciências Contábeis lança livro sobre reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDFtNFY0ZHh2dHNZbXNnV0NIZVN2WUhvUllzZWZfc2F6aFhkV1U0U0hCQUR0RnRCZkdiVHlLdjBaTVFSaUdxeHdvWUFGNzlKUzJSTGo2MUFxMm9DODZhNUlBWXowVHFPOThKTGFuWHpHaUhocDU2TDdWbDNOYVJXTFFvX1hxN2J4ZE0yNU1oTndILTVFMWdaSXlqVEFsYUlDcTg3eWR1cEVUdDQ?oc=5",
+   "veiculo": "UFAC",
+   "trecho": "",
+   "data": "2026-12-23T05:28-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "UFAC",
+   "resumo": "Segundo a manchete, um professor de Ciências Contábeis lançou um livro abordando o tema da reforma tributária. A obra busca trazer análises acadêmicas e profissionais sobre as mudanças trazidas pelo novo cenário fiscal.",
+   "pratica": "Na prática, a obra serve como material de estudo e consulta para profissionais e estudantes que buscam compreender os impactos das novas regras tributárias.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações legislativas na estrutura de cobrança de impostos do país."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "446cd7bdc7b3a448",
+   "titulo": "Quanto vale um crédito tributário?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV0pySklaZ0hub0NscjJ5MVF0WlNpbWlTYnc4cVFKc0xIV0RwTTNZUnd4dkJrNC01Zk0zNUNqUjJXRS1hR0I4elRwMkg3NER6VlF6QnhfUTZwdUNyWlZaRjFyYU1vbTRBTnQxSWswREtwTHZVa2RyaUtwZUxfekxSZXZ0Nk04RlVV?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2026-12-23T05:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete do portal JOTA Info, discute-se o valor e a valoração de um crédito tributário. O tema aborda aspectos financeiros e jurídicos essenciais para a gestão dos créditos no âmbito das relações tributárias.",
+   "pratica": "Na prática, a discussão sobre a valoração do crédito tributário afeta estratégias de planejamento financeiro, contencioso e transações envolvendo créditos entre contribuintes e o Fisco.",
+   "termos": [
+    {
+     "termo": "crédito tributário",
+     "explicacao": "Montante que o Estado tem o direito de cobrar do contribuinte após a ocorrência do fato gerador."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
    "id": "adb0ccbb2156ef66",
    "titulo": "Perdão de dívidas do MEI pela PGFN será automático — Procuradoria-Geral da Fazenda Nacional",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1dFVXZlV1FaWXdHRm9ld1N0NHpSS2R4RVVHdG5kTUdXSjBFN1p3eGdtNDFacmE4Y1YtLXJGV3o4emEwQkZ5clpUaDlCUUZVUHpDM3lJNHRjM2NpcU9jd3NSWFY2UmNqQ1RZaEdpYkN1TXhVR1JVb2tCcUlWNzNVMURnTlc5d1pGX3JKeGw4QWlzVFNsaXkzWUstTnV4UE9RUk1UbzZR?oc=5",
@@ -42508,7 +43377,8 @@
   "2026-12-19": "Nesta edição, destacam-se três importantes movimentações sobre a Reforma Tributária. Primeiramente, o Supremo Tribunal Federal (STF) rejeitou pedidos de adiamento e manteve o cronograma oficial, consolidando o início da reforma, a cobrança dos novos impostos e a transição do novo modelo de tributação sobre o consumo para 1º de janeiro de 2027. Além disso, o Senado aprovou alterações na regulamentação da reforma e foi publicada a lei que regulamenta os critérios de distribuição do IBS. Essas decisões e normas são fundamentais por preservarem os prazos, definirem a partilha de recursos e estruturarem a implementação das novas regras do sistema de tributos no país.",
   "2026-12-20": "Nesta edição, destacamos a movimentação do Governo Federal junto ao STF para propor o adiamento do início da reforma tributária, incluindo a cobrança da CBS, do IBS e a prorrogação da fase de testes para o dia 1º de março de 2027. A alteração no cronograma afeta a transição para o novo modelo de tributação sobre o consumo e depende de avaliação da Suprema Corte. Além disso, o Superior Tribunal de Justiça admitiu a incidência do ITCMD sobre quotas societárias pelo valor de mercado, orientação relevante para transmissões *causa mortis* ou doações. Por fim, registra-se que recursos culturais foram excluídos do faturamento para fins do Simples Nacional.",
   "2026-12-21": "Nesta edição, destacamos a decisão do Supremo Tribunal Federal (STF) e do ministro Dias Toffoli que homologou um acordo para adiar a implementação e o início da cobrança dos novos impostos da Reforma Tributária — incluindo a CBS e o IBS — para 1º de março de 2027, sem possibilidade de nova prorrogação. O adiamento, motivado por falhas operacionais apresentadas pelas empresas, importa porque altera de forma significativa o cronograma de transição, vigência e exigibilidade das novas regras fiscais e exações tributárias, impactando diretamente o prazo de adaptação para os contribuintes do novo sistema de tributação nacional.",
-  "2026-12-22": "Nesta edição, destacamos o andamento das discussões sobre a Reforma Tributária no Supremo Tribunal Federal, que envolve o debate acerca do adiamento da cobrança da CBS, do IBS e do Imposto Seletivo para março de 2027, impactando o cronograma de implementação das novas regras fiscais e gerando discussões sobre o cenário de transição e segurança jurídica. Além disso, a Receita Federal e o CGIBS editaram atos para regulamentar a CBS e o IBS, com foco nas operações imobiliárias. Outro assunto de relevância é a decisão do STF que vai analisar se o recolhimento de uma única contribuição ao INSS é suficiente para garantir o salário-maternidade a seguradas sem carência."
+  "2026-12-22": "Nesta edição, destacamos o andamento das discussões sobre a Reforma Tributária no Supremo Tribunal Federal, que envolve o debate acerca do adiamento da cobrança da CBS, do IBS e do Imposto Seletivo para março de 2027, impactando o cronograma de implementação das novas regras fiscais e gerando discussões sobre o cenário de transição e segurança jurídica. Além disso, a Receita Federal e o CGIBS editaram atos para regulamentar a CBS e o IBS, com foco nas operações imobiliárias. Outro assunto de relevância é a decisão do STF que vai analisar se o recolhimento de uma única contribuição ao INSS é suficiente para garantir o salário-maternidade a seguradas sem carência.",
+  "2026-12-23": "Neste boletim diário de direito tributário, destacam-se três assuntos centrais. Primeiramente, o adiamento da cobrança da CBS, do IBS e do Imposto Seletivo para março de 2027, formalizado por acordo homologado pelo ministro Toffoli e levado ao Plenário físico do STF por Dino, altera o cronograma da Reforma Tributária e impacta a gestão financeira e o planejamento das empresas. Em segundo lugar, a Receita Federal restringiu a compensação cruzada da CBS, embora tenha mantido o uso de créditos de PIS e Cofins. Por fim, o STF definirá se o recolhimento de uma única contribuição ao INSS é suficiente para garantir o direito ao salário-maternidade, tema relevante sobre requisitos de carência e benefícios contributivos."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -43411,9 +44281,21 @@
   "Incorporação imobiliária": "Atividade de promoção e construção de edificações divididas em unidades autônomas para comercialização.",
   "Alienação de unidades imobiliárias": "Ato de transferir a propriedade de imóveis ou unidades autônomas a terceiros.",
   "Parcelamento do solo": "Divisão de uma gleba em lotes para edificação, realizada sob as regras urbanísticas e fiscais.",
-  "Impostos retidos": "Tributos que a empresa pagadora desconta na fonte no momento do pagamento ao prestador e repassa ao Fisco."
+  "Impostos retidos": "Tributos que a empresa pagadora desconta na fonte no momento do pagamento ao prestador e repassa ao Fisco.",
+  "Arrecadação": "Receita obtida pelo Estado por meio da cobrança de tributos.",
+  "obrigações fiscais": "Deveres de natureza tributária que os contribuintes devem cumprir perante o Fisco.",
+  "sanção ativa": "Penalidade vigente aplicada a uma empresa por descumprimento de normas.",
+  "compensação cruzada": "Procedimento que permite utilizar créditos de um tributo para pagar débitos de outro.",
+  "Inventário": "Procedimento legal obrigatório para apurar os bens deixados por uma pessoa falecida e transmiti-los aos herdeiros.",
+  "Planejamento sucessório": "Conjunto de estratégias jurídicas e financeiras para organizar a transmissão do patrimônio em vida.",
+  "Erros fiscais": "Incorreções no cumprimento de obrigações tributárias que podem gerar multas e sanções às empresas.",
+  "Presunção reduzida": "Percentual menor aplicado sobre a receita bruta para definir a base de cálculo do imposto no regime de lucro presumido.",
+  "Reequilíbrio de contratos": "Revisão das condições econômicas e financeiras de contratos públicos para neutralizar impactos de novos encargos.",
+  "Distribuição de dividendos": "Pagamento de parte dos lucros de uma empresa aos seus acionistas ou sócios.",
+  "Ganhos de valor justo": "Aumento no valor de ativos ou passivos reconhecido contabilmente, mesmo sem ter sido realizado em dinheiro.",
+  "Dívidas perdoadas": "Extinção de obrigações tributárias pendentes por ato legal."
  },
- "atualizado_em": "2026-12-22T13:29-03:00",
+ "atualizado_em": "2026-12-23T13:12-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
