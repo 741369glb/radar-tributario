@@ -1,6 +1,758 @@
 {
  "itens": [
   {
+   "id": "7e2103f388546e41",
+   "titulo": "Gasolina pode ficar R$ 0,14 mais cara em cada litro no começo de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yQWQtak5XX2Q1XzVNOUMzcEFJU25aVG1qLVMwTHdOS0Y3LWNTYnZxMXZaVzNncmxPNTYyS2F5RFJ0WlY4d2ZzS3JMaG1taGlUMmdPV2dUSnZsOUJpb1pSMHhLZmFVMFkyTkpUV05aU1BMNDZCWkh6cVRn?oc=5",
+   "veiculo": "SpaceMoney",
+   "trecho": "",
+   "data": "2026-12-29T13:45-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, há expectativa de que a gasolina possa sofrer um aumento de R$ 0,14 por litro no início de 2027. A informação sugere um possível impacto nos custos dos combustíveis para o consumidor e para o setor produtivo.",
+   "pratica": "Na prática, profissionais e empresas que dependem de transporte e logística devem monitorar o cenário para eventual repasse de custos na formação de preços.",
+   "termos": [],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "23645cf901686db6",
+   "titulo": "Reforma tributária: prazo para inscrição no CNPJ técnico é adiado; veja quem precisa se cadastrar",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHE2R0d0dVZIdlFHbGdROWM0MjdMcHBMT0t3aGNwdVpPS2U1V091MjlaTk5rRGI2Rl92Ym5VN3dUTlNnY09IYUFYNjN0NjdZSkNqU0VQZkd3NzF5NTBfbG5BcHBLdzIxRW1nWTMxdTVOcEIzbWNBbXE3UDZDalZzbGItSEpwOHRfcnVRNFBIUm9YUy12TkRkdmlYZHdDcnVsQVBXS0VOTXhaTVBJQVR2MlNUem5lZVEwN1Q3WTdn?oc=5",
+   "veiculo": "Exame",
+   "trecho": "",
+   "data": "2026-12-29T13:42-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Exame, o prazo para a inscrição no CNPJ técnico foi adiado no contexto da reforma tributária. A publicação também indica que há diretrizes específicas sobre quem precisa realizar esse cadastramento.",
+   "pratica": "Na prática, profissionais e empresas que se enquadram na exigência ganham mais tempo para realizar a inscrição no CNPJ técnico, devendo verificar se estão obrigados ao cadastro.",
+   "termos": [
+    {
+     "termo": "CNPJ técnico",
+     "explicacao": "Inscrição no Cadastro Nacional da Pessoa Jurídica voltada a atender exigências técnicas específicas da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a84060d7cdac4a63",
+   "titulo": "CNPJ técnico: Receita amplia prazo até fevereiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TTHIwVUZ4VUhPMGFCYWJEQTVmWTVVNXBDdkl3SmpoUEtMcTVHSE5fTVpESW9McXl2XzdXcXA2OXdZU0NsTi1sbDhLRXc5bmY4YWNpbkozOHYwYVZBajRRelI4NWRid3JULXFVMlcxbzZyUXFRMm9JZXp2bw?oc=5",
+   "veiculo": "Seu Crédito Digital",
+   "trecho": "",
+   "data": "2026-12-29T13:00-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal ampliou o prazo relativo ao CNPJ técnico até fevereiro de 2027. A medida concede um fôlego temporal adicional para os contribuintes se adequarem às exigências do órgão.",
+   "pratica": "Na prática, empresas e profissionais ganham mais tempo para realizar as adaptações necessárias e evitar eventuais sanções ou irregularidades cadastrais.",
+   "termos": [
+    {
+     "termo": "CNPJ técnico",
+     "explicacao": "Registro perante a Receita Federal associado a procedimentos e exigências específicas da administração tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7f75fb6d2d573a5e",
+   "titulo": "Fim do benefício do ICMS pode inviabilizar revendas de carros usados",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3NObnNHT1VnczkxLVJNaU1TSEVFaFlrWHJQZU5Xb3R0RDVuMDAtZ09DbklodHpWdEdqaFhTWEk4cUpiRlZ2TWlCWnk3NXJ4SlR6bGpULXIyWjJlQzREZmpUcmZkYlNuUHdRQ2lmQTZZSlpJUGNTajVManFhTV9MY2VHd0lGdUFPaGxhZ1JkZVJ0Vl9CZUF3dXJySWJpNE1fRnJwRktjQ3YyUQ?oc=5",
+   "veiculo": "FecomercioSP",
+   "trecho": "",
+   "data": "2026-12-29T12:44-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete da FecomercioSP de dezembro de 2026, o fim do benefício do ICMS pode inviabilizar as atividades de revendas de carros usados. A discussão envolve os impactos econômicos e tributários decorrentes da possível extinção dessa vantagem fiscal para o setor automotivo.",
+   "pratica": "Na prática, advogados, contadores e empresários do setor de revenda de veículos devem monitorar o cenário regulatório e tributário para avaliar riscos de aumento na carga fiscal e repensar o planejamento financeiro e de compliance caso o benefício seja encerrado.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre a Circulação de Mercadorias e Serviços, de competência estadual."
+    },
+    {
+     "termo": "benefício fiscal",
+     "explicacao": "Medida que reduz ou elimina o pagamento de um tributo para estimular um setor."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "23dd9b18cde12708",
+   "titulo": "Receita Federal cancela Selo Sintonia de quatro empresas",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDdWaTFidC1Xa0RJRXJnTDhWRXd2dG9Pc1lNbS16QWs5ZWVXU3lERFFrN2xxUG5CLXRrT0liNVEzNEhYazktY2tTWTREWWF6V0VBZ2hfcG9ZSkREci1Yc2pfY0J6SXVSd2xLOTdzaDh5QVJ5YTlVVXRBUi1vbmd2TU5ZZ0syOXlGcUJKekJKa0VNeDhnNXBnaGFjNVRTamE5djYxZQ?oc=5",
+   "veiculo": "O Tempo",
+   "trecho": "",
+   "data": "2026-12-29T12:32-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal cancelou o Selo Sintonia de quatro empresas. A medida indica uma atuação direta do Fisco sobre certificações ou programas relacionados a esses contribuintes.",
+   "pratica": "Na prática, as empresas afetadas perdem os efeitos ou o reconhecimento associado ao Selo Sintonia, o que exige acompanhamento jurídico para verificar os reflexos dessa desativação na conformidade fiscal.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão do Ministério da Fazenda responsável pela administração dos tributos federais."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "afbd2a7554a818f3",
+   "titulo": "Heleno Torres Advogados encerra 2026 com reconhecimentos no Brasil e no exterior",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnFVUUMwMG5MX2d5cXAtNl84ZXdKel82aWpKOXBxTGVIMlNiX2JxYXFIeXhwMTMzdVVCVmJnNzIyN3ZSaUJtTVZfaVd2SDNubHlUSzExWHh2czB4X2JmTkx2TDEyQjBwMXk5THE5Z3RQSGE2R19STmRXdkZLYUxsSHQtaGFiQWQ5RHhaeHdpNEhWVUhHLWVDTkdhRjdiSzZ1a2c3N0VURmV6MmpGOVJLT09xeTZZZFQtbTBOcA?oc=5",
+   "veiculo": "Jurinews",
+   "trecho": "",
+   "data": "2026-12-29T12:27-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o escritório Heleno Torres Advogados encerrou o ano de 2026 acumulando reconhecimentos tanto no Brasil quanto no exterior. A notícia destaca a atuação de destaque da banca na área jurídica.",
+   "pratica": "Na prática, a notícia evidencia o prestígio e a consolidação de bancas especializadas no cenário jurídico nacional e internacional, servindo como referência para o mercado.",
+   "termos": [],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c1b369b0f5db7ecf",
+   "titulo": "Setor de tecnologia alerta para 37 pendências críticas na reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVM2RkJHV011ZHBXTWRxT2tWd01OenJyUmVuUmt5ZUVRUk1XWThrVFNpNzBGdTNhZGxxcnBVbWhfaFhRNGlWR0R5TUQ5bW51NmVyeGdTTGVwMEFGN2JOdG9sMFVseGlzZVF6NVFvLURJak5SZ2RYekJTQWk0Z2w0Rzdkc284bjJKYTRXeFhWRlgtQUw0N0ZZRFNxR2NtakVscHNvYU1RMTNObS1wNUlPOFY3Z2h5czJzRUM5OU8zZw?oc=5",
+   "veiculo": "www.plantaobrasil.net",
+   "trecho": "",
+   "data": "2026-12-29T12:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o setor de tecnologia emitiu um alerta apontando a existência de 37 pendências críticas relacionadas à reforma tributária. Como o trecho da notícia não foi fornecido, restam apenas as informações gerais do título sobre a mobilização do setor tecnológico.",
+   "pratica": "Na prática, empresas e profissionais da área devem acompanhar as negociações legislativas para antecipar eventuais impactos na tributação do setor de tecnologia.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "67155c695d97109e",
+   "titulo": "Instrução Normativa SEF Nº 96 DE 28/12/2026 - Estadual - Alagoas",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NSk11N212VDN2LXlFUlZHV21Ea3JJa21LcUxUWFhvRk5yX19PeVQxUGVJM04xbWJvNGRJeFRNbjZUN0hmRlZmRXJpRDM4UkhvdV9iNWVvUmRuNElvQ3c?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-29T12:24-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Sefaz-AL",
+   "resumo": "Segundo a manchete, foi publicada a Instrução Normativa SEF nº 96 em 28 de dezembro de 2026, pelo Estado de Alagoas. Como não há trecho detalhado disponível, o ato normativo estadual refere-se a disposições tributárias de competência da Secretaria da Fazenda local.",
+   "pratica": "Empresas e contribuintes com operações em Alagoas devem verificar o teor completo da norma junto ao veículo oficial para identificar eventuais impactos nas suas rotinas fiscais.",
+   "termos": [
+    {
+     "termo": "Instrução Normativa",
+     "explicacao": "Ato administrativo expedido por autoridade fiscal para detalhar a aplicação de leis tributárias."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6fc9b649c64c5b71",
+   "titulo": "Exames bastam para garantir isenção de IR por câncer",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmh6U2tJcGVHcWMycnFERXRHQXBmbzRUNm44YkN6NnJSQkE0WHJjZk1famI0TDhWMXVGZGZYZ25xcFJwNnFveVFIaUh1VkU3OGRLZWIzckRHbF9TZG01TDZaTmM4SllaRXMzNE5TSW01bzFQUjd6aWRrVEFWRzEySnRfTzZ0NDhqeW0waWZNMUs?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-29T12:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, exames médicos são suficientes para garantir a isenção do Imposto de Renda no caso de portadores de câncer. A notícia aborda o entendimento sobre os requisitos probatórios para o benefício fiscal.",
+   "pratica": "Na prática, pode facilitar a comprovação da doença por contribuintes que buscam a isenção do IR, dispensando exigências burocráticas excessivas além dos exames médicos.",
+   "termos": [
+    {
+     "termo": "isenção de IR",
+     "explicacao": "Dispensa legal do pagamento do Imposto de Renda para determinadas situações previstas em lei."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ee2bce78c8b4a599",
+   "titulo": "Novo sistema tributário inicia cobrança de impostos em 1° de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONF8weUlIRFFoZDB3YVZrV3k4ZFFGNjRhVmMzZGE2blhsQUVjQW41dGgxa012X2FibzBJRDhSQWtCWUluaTllUFBrNGRnd3czYWJrT3VfWUVmSVZNSUdVckM1V1Azc3lrbzAweEFVTXhrTVczRV9qS1dXWmhZS09XQjBuRFVRdlN3cUpGbTVGNmVLVnVQTTVXZXBQRk14T1VWazlaSWNibGxSVmNj?oc=5",
+   "veiculo": "oacreagora.com",
+   "trecho": "",
+   "data": "2026-12-29T12:17-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o novo sistema tributário iniciará a cobrança de impostos em 1° de março de 2027. A informação aponta a data oficial para o início da arrecadação sob as novas regras do sistema.",
+   "pratica": "Na prática, as empresas e profissionais devem se preparar para a adaptação de seus sistemas e rotinas contábeis até a data de início da cobrança. O planejamento preventivo é essencial para cumprir as novas exigências do sistema tributário a partir de março de 2027.",
+   "termos": [
+    {
+     "termo": "sistema tributário",
+     "explicacao": "Conjunto de regras, órgãos e tributos que regulam a arrecadação de impostos pelo Estado."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "667421a0215b5efd",
+   "titulo": "Receita Federal veta vigilância em massa por inteligência artificial",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONllTajNSdXp2YW1IVE5BY1RBY00xOTNBVURiT2pIeFYza2VQa0lMR0dydHBlcWdEV3daZFVyQnBNM1o4RDNYcXZxRklFelAzd3RwMTFwNllRMU1YcDlBdXBzS3l1OERQTDlHeHBRWC1WbjlMcktrb2xxQUw4R1BlV20wV3gwbWJrOW1LakdVWkNvMXdrbkJMY2FVR0cxX2N5SkhQNmc3X3hqMTQ?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-12-29T12:11-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal vetou o uso de vigilância em massa por inteligência artificial. A medida impacta a forma como o órgão fiscalizador monitora os contribuintes.",
+   "pratica": "Na prática, a restrição pode limitar métodos automatizados e massivos de fiscalização eletrônica utilizados pela administração tributária.",
+   "termos": [
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão responsável pela administração dos tributos federais e fiscalização aduaneira."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b85eb921f2310ef5",
+   "titulo": "Reforma tributária: 60 dias que podem não ser 60 dias",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSTU1anNFbGhxdndrNG5GS3pFblRwNXFWZlBjLUNpcHdqVF84aXlYbkEtRm1VYmJsdURmRjJoUlBoM1F3c0p4QXI3UEdOWEVBaDBTWmlzYndPZEx5NzZ6WGVOajl6QjJMbEd4SGxCRERNcXRrVzBjckJmckc0akdLNktHeXJqQ3FoRS10YU1vMXBVY1E?oc=5",
+   "veiculo": "O Antagonista",
+   "trecho": "",
+   "data": "2026-12-29T12:11-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, discute-se o prazo de 60 dias relacionado à regulamentação ou aos trâmites da Reforma Tributária. A notícia alerta que esse período pode não se confirmar na prática, gerando expectativas e incertezas jurídicas.",
+   "pratica": "Na prática, advogados e contadores devem manter cautela e acompanhar os desdobramentos legislativos, pois alterações nos prazos podem impactar o planejamento e a adaptação das empresas às novas regras.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redefinem o sistema de tributação sobre consumo no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ede72abea36685b7",
+   "titulo": "'Imposto do Pecado' entrará em vigor em março; veja produtos e alíquotas",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUHhzQXJrOW9oMWEwX2dDZXB5NVV3b1NXcVRwTHNCUjVpTEZiRWlmNFhzZlJaSlNka1pEeDNvdTFaX0FMakxORlk3bl9mdURSWVJHa2Z4d0NsMVRnZVRvRTVSUzA2bTk3TTJuSXlvVi05NmJzak1EYXFHQ2FjSnBLeUR1T3pRR2kxdkRkNVFsTGFVOEdaZlNnRQ?oc=5",
+   "veiculo": "UOL Economia",
+   "trecho": "",
+   "data": "2026-12-29T11:54-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do UOL Economia de 29/12/2026, o chamado 'Imposto do Pecado' entrará em vigor em março. A publicação indica que a medida trará repercussões sobre produtos específicos e suas respectivas alíquotas.",
+   "pratica": "Empresas e contribuintes que lidam com os produtos afetados devem se preparar para a incidência das novas alíquotas a partir de março. Profissionais da área devem monitorar a regulamentação para garantir a conformidade.",
+   "termos": [
+    {
+     "termo": "Imposto do Pecado",
+     "explicacao": "Apelido dado a tributos sobre produtos considerados nocivos à saúde ou ao meio ambiente."
+    },
+    {
+     "termo": "Alíquotas",
+     "explicacao": "Percentuais aplicados sobre a base de cálculo para definir o valor do imposto devido."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0b77b20a51d507bc",
+   "titulo": "Receita Federal publica agenda tributária de janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnNFb0JyVWloczJKLXlka21yUHZHZ0loOUNhcW9sZnNkTGd4eDZXZDlRdjY3OVl5amNWUDNuel9SYVhkc3lBUlg5MEFpdjRPRFYzU19malpEbnV0VjFFd0hUc0VfMGZFLXowbHdPM1dla3kzVDhjOTFkZDVuaFd4bEFGaHVvZUdUb0FGQlZXNW9PMHZwNUE?oc=5",
+   "veiculo": "Martinelli Advogados",
+   "trecho": "",
+   "data": "2026-12-29T11:50-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal publicou a agenda tributária referente ao mês de janeiro de 2027. O material orienta os contribuintes e profissionais da área sobre as obrigações e prazos fiscais previstos para o período.",
+   "pratica": "Na prática, a divulgação permite que advogados, contadores e empresas organizem seus cronogramas de cumprimento de obrigações acessórias e recolhimento de tributos para o início de 2027.",
+   "termos": [
+    {
+     "termo": "agenda tributária",
+     "explicacao": "Cronograma oficial com os prazos de vencimento de tributos e entrega de obrigações acessórias."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "06b0dc4a2497c723",
+   "titulo": "Prefeitura de Criciúma define como será a cobrança do ISS durante a transição da Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXlHeHJYMllMYzlzSDliekhMcHpaa1RRZWNBaWpVc3pvTS14WGFjV0RlQ01hTG0zUVJqM2JVWXlnMjJuMjNVWGxzeEJsX3hRcmVydUI2QW9Rb2lPLWlrSUxTOGhzMzJGY0VvMWJTb25DejV4R21QdFZZS19LSExRRVJLOU5vMzB3Q1BrU0R0SXpoNUNKYWxaY2JDU0ttQmVoWTkza0FwODFyUERXemc?oc=5",
+   "veiculo": "Portal Engeplus",
+   "trecho": "",
+   "data": "2026-12-29T11:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Prefeitura de Criciúma",
+   "resumo": "Segundo a manchete, a Prefeitura de Criciúma definiu como será realizada a cobrança do Imposto Sobre Serviços (ISS) durante o período de transição da Reforma Tributária. A medida municipal busca organizar a dinâmica de arrecadação do tributo municipal frente às novas regras constitucionais.",
+   "pratica": "Na prática, a definição orienta os contribuintes e profissionais da região sobre os procedimentos municipais aplicáveis ao ISS durante a mudança do sistema tributário.",
+   "termos": [
+    {
+     "termo": "ISS",
+     "explicacao": "Imposto sobre Serviços de Qualquer Natureza, de competência dos municípios."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que remodelam o sistema de tributos no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1561efc125fddb1d",
+   "titulo": "Empresa poderá quitar débitos fiscais com crédito judicial de terceiro, decide Justiça Federal",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN01LRGFkMllBS3ZxT2d3R19DSU1ZN09xaGNpdHRDZHJrelczTUhaSHAzNkFqS19IcGxLdEcxX05MUkVHT1NEX1ctRWdvaE1xeEdKU2IwYXZzMnJYaHhmc3laYkJtUWgxc3JfQVNqbU45UkJPX2RkdXpYeDFTUHFFV1BQZFZSajNWeFpPV1VJdw?oc=5",
+   "veiculo": "Portal Juristas",
+   "trecho": "",
+   "data": "2026-12-29T11:38-03:00",
+   "tipo": "Julgamento",
+   "tema": "Transação e dívida ativa",
+   "orgao": "Justiça Federal",
+   "resumo": "Segundo a manchete, a Justiça Federal decidiu que uma empresa poderá quitar seus débitos fiscais utilizando crédito judicial de terceiro. A medida abre espaço para novas formas de extinção de obrigações tributárias com o uso de títulos judiciais de outras partes.",
+   "pratica": "Na prática, a decisão pode viabilizar que contribuintes utilizem créditos judiciais de terceiros para liquidar débitos fiscais, oferecendo uma alternativa de quitação perante o Fisco.",
+   "termos": [
+    {
+     "termo": "crédito judicial",
+     "explicacao": "Direito reconhecido por decisão da Justiça que pode ser utilizado para satisfazer obrigações."
+    },
+    {
+     "termo": "débitos fiscais",
+     "explicacao": "Dívidas de tributos que o contribuinte possui perante o Estado."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c14883b4c20bdb54",
+   "titulo": "Imposto do Pecado começa em março de 2027; veja quais produtos serão taxados",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGVDM05TNDM5clowVXRrbVJaOGVpdzFQLTdsZVB6dURJMHRaZkRuMThac1RFNFlWMVB6QmdPSUoxc3VoU29Ja1FBWWlyS0ZIelptMkhLZUFqTHd2Yi1Ja21rWmFubTN0ZEtCWjZlWnFnTFR2dVJ6NWNBalhyTnhOOVBKSlRHYkduYTEwejZKOFZGWmF3WmwtbkRlYnN1UlByMW5GTjZaclFqc0hjdGNZQmM2WQ?oc=5",
+   "veiculo": "Jornal Folha do Progresso",
+   "trecho": "",
+   "data": "2026-12-29T11:13-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Jornal Folha do Progresso, o chamado Imposto do Pecado terá início em março de 2027. A publicação indica que a medida definirá quais produtos serão taxados, conforme a novidade veiculada no final de dezembro de 2026.",
+   "pratica": "Na prática, empresas e contribuintes que fabricam ou comercializam os produtos afetados devem acompanhar a regulamentação para adequar seus planejamentos e sistemas até a data de início da cobrança.",
+   "termos": [
+    {
+     "termo": "Imposto do Pecado",
+     "explicacao": "Denominação popular dada a tributos que incidem sobre produtos considerados prejudiciais à saúde ou ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7664106b09b26d6a",
+   "titulo": "Decreto Nº 1636 DE 28/12/2026 - Estadual - Sergipe",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wNzBrOU5DYzBvczlkOUZuSFR0Mzg5c0V4SkRTdE9TdDVVZHVLY0ZJZlQ0NlVEYmprVFVJTUdBajgwV28yd1dDcnY1QkZMR1h3blE5cVdmQ1VselZhTUE?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-29T11:09-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Sefaz-SE",
+   "resumo": "Segundo a manchete, foi publicado o Decreto Nº 1636 no dia 28 de dezembro de 2026, no âmbito do estado de Sergipe. Como não há texto detalhado disponível, o ato normativo refere-se à legislação tributária estadual.",
+   "pratica": "Empresas e contribuintes com operações em Sergipe devem verificar o teor completo do decreto para avaliar eventuais impactos em suas rotinas fiscais e obrigações tributárias.",
+   "termos": [
+    {
+     "termo": "Decreto Estadual",
+     "explicacao": "Norma jurídica expedida pelo Poder Executivo estadual que regulamenta matérias de competência do estado, incluindo tributos como o ICMS."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2b4b971852c2be1e",
+   "titulo": "Impactos da Reforma Tributária e da CBS no Cotidiano do Cidadão em 2027",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQm1xaFpTUmVoUjBOTTVnT1N5WExQaWx6aGNJRnRPV1o0OWdDQU12WVNnWDEzZm1YVng1OEdlWnFaUnhTU3FUUnItcTVyM1pxM2lnYWNRNlF2RDRpU0RjNVduMVZidlBTNnhvTXZtOXVNanlCZzMwNXVaQTJsNU8zVXJYVWdXMjk4SUg1UVpkM2JDbEpVU0gtbG9QbjJTUQ?oc=5",
+   "veiculo": "Metrô News Jornal",
+   "trecho": "",
+   "data": "2026-12-29T11:04-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, discute-se os impactos gerados pela Reforma Tributária e pela implementação da CBS no cotidiano do cidadão a partir do ano de 2027. O tema evidencia a preparação e os debates sobre as mudanças no sistema de consumo previstas para os próximos anos.",
+   "pratica": "Na prática, profissionais e contribuintes devem começar a acompanhar os desdobramentos da Reforma Tributária para entender a adaptação operacional exigida com a chegada da nova contribuição.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da Reforma Tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c7dbf84064abcec3",
+   "titulo": "FIESC debate crédito de ICMS sobre produtos intermediários",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTmJRdlJ6UFlKSnFCWGlmaDFzQXZULVQzODMxMDVhSFFCSmxXWnNWTUozYU1IZi04NTljSm5lRmN0aFZoeTJZa3hPRzVYcUtwTk9MTXNwYUpub0JhajhzNVp0Q3BxWTNUZ0VBbGNXSWEwbi1EV0NzZjRjaWpjRWNoLW9vQmRFeVNBaThqcm5WZ1BBOHFyUl9sUnp1SDU?oc=5",
+   "veiculo": "Jornal O Celeiro",
+   "trecho": "",
+   "data": "2026-12-29T11:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "FIESC",
+   "resumo": "Segundo a manchete, a FIESC promoveu um debate focado na discussão sobre crédito de ICMS aplicável a produtos intermediários. Trata-se de uma questão central para a apuração do imposto estadual e para a cumulatividade da cadeia produtiva.",
+   "pratica": "Na prática, o tema impacta o cálculo e o aproveitamento de créditos fiscais pelas indústrias, exigindo atenção dos profissionais quanto aos insumos que geram direito ao creditamento.",
+   "termos": [
+    {
+     "termo": "crédito de ICMS",
+     "explicacao": "Valor do imposto pago nas etapas anteriores que o contribuinte pode abater do que deve ao fisco."
+    },
+    {
+     "termo": "produtos intermediários",
+     "explicacao": "Itens consumidos ou integrados no processo de industrialização que geram direito a crédito segundo a jurisprudência."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fc787339c85b8289",
+   "titulo": "Reforma tributária e fim da escala 6x1 devem encarecer o frete em 2027; veja o que muda",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeEVPc1dnYzVjX3Uxd2ZFR2hYRWpRWEg5bS1NNWhlZmY0TnJiQnplSjhnQTZnaVY0ZFNSQ1JSTDY5Ml9jNXdadno0eTZWbVNZYzkzaF9ab2VNaGdHb182OWdrMGpuNHJUMVhiMTZVMHFzMU1kTWFBZlhVcjZkYUxmWjUzS0NxbTg0MUpUM0JuUWVwQUNjOVplSm1ralFxMFdwLWhVZFJsT1ozeHZUcjJkNDByaGlqVWFSWTJVRDhSUE5ZaGFGLTJ6YnVzUHkzaFM2NDVieTVB0gHbAUFVX3lxTE5aR3JaUG5qdXRaQ3QwNk43Y3FINlZkeExrdC1PcnRCaWk4c3g2cGR6LWZvd2dJMXF1MDNwdFZLQWJET1U5c01MbW5iZWpYWFZFRUNjNkc4N2NZZ0NFdjlMMktfVDFiZ2dOdnRQWmlfTzZyMEd2VElobXRCNC1TMmRhYzlwVDdsQWhWSmhYYUYyaUstSWZuT21neXRwMkxmZmJnSHFPVDRucGRMem5ScmdnOTR0SWVNeXdLVjFzNTdFVzdDVDB1N0xseDA0YXQtZ3VIODZUU0RTQVNSMA?oc=5",
+   "veiculo": "Estadão",
+   "trecho": "",
+   "data": "2026-12-29T11:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a reforma tributária e o fim da escala 6x1 devem encarecer o frete a partir de 2027. A notícia aponta mudanças relevantes no setor logístico em decorrência das novas regras fiscais e trabalhistas.",
+   "pratica": "Empresas e profissionais da área de logística devem se preparar para o aumento nos custos de frete e revisar seus planejamentos operacionais e tributários para 2027.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a6e0459703087dc4",
+   "titulo": "Transportadoras podem compensar CBS com créditos de PIS/Cofins em 2027",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS2lhaFdKSmxlV3BjSktCWXlSMzIweUNkS044Um01VkdzS3NjZ2tsMWsyOG04SlItN1U1d1UyWGFYTjFMbWRQNXlKU0FxUTFmaHF5M1lzRkIzNHFvNlhzbFdDemw0UkJ4Q3ZxNm1raDBWUFhEMWNqa3Z0NHF1TUF5YlVmcGZyYndHNlAwV0lUckJjVzJIbmFmUA?oc=5",
+   "veiculo": "Brasil do Trecho",
+   "trecho": "",
+   "data": "2026-12-29T10:59-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, transportadoras poderão compensar a CBS com créditos de PIS/Cofins no ano de 2027. A informação indica uma diretriz de apuração e aproveitamento de créditos tributários para o setor no contexto da transição fiscal.",
+   "pratica": "Na prática, as empresas de transporte devem monitorar essa possibilidade para planejar seu fluxo de caixa e a gestão de créditos tributários a partir de 2027.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária."
+    },
+    {
+     "termo": "Créditos de PIS/Cofins",
+     "explicacao": "Valores apurados em etapas anteriores que podem ser abatidos do tributo devido."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fe6e889b67422b9e",
+   "titulo": "Estudantes da Clínica de Direito Tributário da FGV Direito SP produzem nota técnica sobre fundo de reparação racial",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3ZDNldONWNEVDhoWTFsQ1dkMGJJcHBCWGtsUG4yVnhrNk1jNUxqSW5nVTNmRFpkcDVLN0daaTlmQmJOVGUyRWVybm9xcU4zeVFwelNYanlxSXpsd00wUXUwVUU3ZGpnMTVmY1dBaUhwN1haWW8yTzY4VG1VZGRWZ0czTm56Q295U0lKMmRaeWQyZ3I1cEVDYzUzQnN6VzNtWllSQ1ZhY1pDd29wekxrRlg5Rl9PQ1o1ZV80QVlrM1pnY2V2ODhrdjRB?oc=5",
+   "veiculo": "Fundação Getulio Vargas",
+   "trecho": "",
+   "data": "2026-12-29T10:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "FGV Direito SP",
+   "resumo": "Segundo a manchete, estudantes da Clínica de Direito Tributário da FGV Direito SP produziram uma nota técnica sobre fundo de reparação racial. A iniciativa acadêmica aborda aspectos jurídicos tributários relacionados a essa temática.",
+   "pratica": "Na prática, o tema serve de base para debates acadêmicos e profissionais sobre a intersecção entre o direito tributário e pautas de reparação social.",
+   "termos": [
+    {
+     "termo": "Clínica de Direito Tributário",
+     "explicacao": "Espaço acadêmico prático onde estudantes analisam casos e produzem estudos sobre a legislação tributária."
+    },
+    {
+     "termo": "Nota técnica",
+     "explicacao": "Documento formal com análises aprofundadas sobre determinado assunto jurídico ou técnico."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1b66e01f841d8dd8",
+   "titulo": "PIS e Cofins deixam de existir em 1º de janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONXh0Vl9BWVRsR0ZMZGdCVENUQW5GSHotR3NBZTR0MVQxaHEtMS00X1lJMHkxaEIyRHB0blp4dVJGUXJMSzZOemNPZTJMUF91YmdWd080M20zNzZab2J5Snlsb1dmMDA4R1FqMXltNXZzQUlMYWs0dVJqbS1oQ0ZGVDA1ME5RMExQS1NJTVdUZXI2NkRxcHB0OWxn?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-12-29T10:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o PIS e a Cofins deixarão de existir a partir de 1º de janeiro de 2027. Como o trecho original não foi fornecido, trata-se de um resumo prudente baseado exclusivamente no título da notícia.",
+   "pratica": "Na prática, a extinção dessas contribuições exigirá que empresas e profissionais acompanhem as novas regras de transição e substituição tributária decorrentes da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "PIS",
+     "explicacao": "Contribuição social federal incidente sobre o faturamento das empresas."
+    },
+    {
+     "termo": "Cofins",
+     "explicacao": "Contribuição para o Financiamento da Seguridade Social devida pelas pessoas jurídicas."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6f08c41d1d26f712",
+   "titulo": "Prefeitura de Criciúma orienta sobre inscrição no CNPJ para pessoas físicas a partir de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOXzRYZGtnMDU2WkltMl8yVzVSTDM4SkR1V2RXeWxHckxZalVSbU1ueTNnM1VXbXA0Rm9OV3hBSlhzRmJNVUZIUzhLQmZPalg0LW9zRzlmRk1mWUZiQzRqSzMzMXpKcHE3clNCclZSV2dSTXZTMk9OT1VGQmJ2NFBScnRaWUdWeEVnYWtxdy10bVFBbHB5cGkyTVFOVmJ6WHdVTHdjUWZ6VlJ4MEtsXzZDbUFpcUFOc1hzUkxEY0N0V1pndXFlSVR0V1Fn?oc=5",
+   "veiculo": "Ligado no Sul",
+   "trecho": "",
+   "data": "2026-12-29T10:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Prefeitura de Criciúma",
+   "resumo": "Segundo a manchete, a Prefeitura de Criciúma emitiu orientações direcionadas às pessoas físicas a respeito da inscrição no CNPJ com vigência a partir de 2027. A notícia aborda procedimentos cadastrais com reflexos na relação entre o contribuinte e o fisco municipal.",
+   "pratica": "Na prática, as pessoas físicas do município devem ficar atentas às novas exigências cadastrais para evitar óbices na regularidade fiscal e no cumprimento de obrigações perante a administração municipal.",
+   "termos": [
+    {
+     "termo": "CNPJ",
+     "explicacao": "Cadastro Nacional da Pessoa Jurídica, registro administrado pela Receita Federal que identifica entidades e, em alguns casos, pessoas físicas em situações específicas."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6b7c7e1bd215e5a4",
+   "titulo": "JJ: CBS mudará nota fiscal, preços e rotina de pequenos negócios",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTE1RDRkN2JLdFhnQk54cFViOGV2VGhqSTNkVEtHdkVhY0Z2Z09uRFloU013ZGdmNFFZX0N5aWxlVE5TOFJ3OVA4OHpiYklTZlV5bjBjTU5LUENDOFBZVC04RThpcHptTmhEaG84UmFMWkdKeVBVbHl0aGFDNmlvanZKczREMW5tMmFjWXhPbXg2R0ZzMm92SkpMNUFzOVVtU3U0Vk83VG0tS2E3UndXVmljbmRjWXduRV9TbjN3?oc=5",
+   "veiculo": "sampi.net.br",
+   "trecho": "",
+   "data": "2026-12-29T10:22-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a implementação da CBS trará impactos significativos para os pequenos negócios brasileiros. A mudança afetará diretamente a emissão de notas fiscais, a formação de preços e a rotina operacional dessas empresas.",
+   "pratica": "Na prática, contadores e advogados que atendem pequenos negócios precisarão se preparar para adaptar sistemas de emissão de documentos fiscais e reajustar estratégias de precificação diante do novo tributo.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista no contexto da Reforma Tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9b0ca9b0b1b9945a",
+   "titulo": "Subsídio da tarifa social sai do ICMS, mas STF barra devolução do imposto pago",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUXhLTkQ2SzRLaEdEUjBhNmdzcEc5anQ0bjBSdXU3UDdNWDdEREJyNGVKd3M5TWIwd0RUejFtOU5uN243d1o2WC1sc2szRWpabXhzV3lESVFweEM3X0h4TExiWGtYSEhIWjNheFdYYWxtRFJ1dndVdV9TVUFCa0NFMC1RRkVtZGlwUzd1a2swWGtfV2M5WkJ0LUJBZUxEUHVIN2EyTVJ5QzFKZGFCQkRGNW84NmhobjY3bTJ4UVc0a2FRaHBsa1VCZ2Y2eE1qaUFCWWZxbWI3SQ?oc=5",
+   "veiculo": "Movimento Econômico",
+   "trecho": "",
+   "data": "2026-12-29T10:12-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o subsídio da tarifa social foi retirado da base do ICMS. No entanto, o Supremo Tribunal Federal barrou a devolução do imposto que já havia sido pago anteriormente.",
+   "pratica": "Na prática, a decisão afeta a forma de apuração do tributo sobre a tarifa social, impedindo que empresas ou consumidores recuperem valores de ICMS pagos no passado.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre circulação de mercadorias e prestação de serviços."
+    },
+    {
+     "termo": "Subsídio da tarifa social",
+     "explicacao": "Desconto concedido em tarifas públicas para populações de baixa renda."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "72962539fbe86430",
+   "titulo": "Simples Nacional em 2027: novo estudo mostra quando trocar de modelo pode valer a pena",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNUFwZFNfOXdEZ2RYXzJFUU5malBHYUhMRGFOejhvd0RENVEzanRWeDhyRU1XZGNjQzBjc1BEamhLd2ZseXhYQ0FndHRzSXdodVZKYXhpX0R6NTQxTHRueWI4Sk53Szk3UTI2d1Z6NXZqWkd4cmJlaXRvektPUVN1dkVYNzVlZkRlcVpnM0JKN0FqMVV2anRYcHN0MjV5RndiTDZCN3FhLXdQUEFjT3RJbWFCcl8xXzJYRHp1ank2WVFxYkJYZ1hn?oc=5",
+   "veiculo": "bra1.com.br",
+   "trecho": "",
+   "data": "2026-12-29T10:07-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um novo estudo aponta quando pode valer a pena trocar o modelo tributário do Simples Nacional a partir de 2027. A análise discute a vantajosidade de permanência ou migração para outros regimes de apuração.",
+   "pratica": "Na prática, profissionais da contabilidade e da advocacia tributária devem utilizar projeções econômicas para orientar clientes sobre o momento adequado de transição de regime.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ec9330a25955a438",
+   "titulo": "Reforma tributária: o que muda no seu bolso a partir de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTNzQnFBS05kd1hJbEtoS0h3aTJhR1RlUGpwLU41SjNfUEJRc3ZLY3Q2YzJrSElVc0pNbl9obGppTkZ3WVdXM0VUYVZ2Mzg5NTF6ZEVuUGtzdUdySUJBWGtjMGNQT2F2S3plc3dwa0dSMXE2dnR0eXhUaTU0UHRkUGNGM0h1NEE5V2xqeXYxMDVnMW1lcHJNUmZRcWJHUW5oVUY1cGVPeHM2SU85ZlBwXw?oc=5",
+   "veiculo": "bra1.com.br",
+   "trecho": "",
+   "data": "2026-12-29T10:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se o impacto da reforma tributária no bolso dos contribuintes a partir de março de 2027. O título aponta para a chegada de mudanças práticas decorrentes da nova legislação fiscal.",
+   "pratica": "Na prática, profissionais e contribuintes devem se preparar para as alterações financeiras e operacionais previstas para março de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de mudanças nas regras de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a69d8254cde32a86",
+   "titulo": "Reforma tributária foi adiada para março, mas empresas precisam contar estoque até 31 de dezembro",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSGpRNV9tSmRLVGNkV2lrRTFYSXdyZ2FSUUp5dmN5MjRQay11WElWSnhrMm5BNlhYc2xvUFMwSkwwUUt0MzR2ZktUbkxqOG5ld0VnZFJzeDhydjNMVlR2SFZMQkNGaTZNYVFXSF9PU2pRbVgtQXYwM05JVzltWHluc2FQaFlPLWctOHd1LXNPNkRRMmsydEVZazJoNjZ4RmMxVzZHdUJQTVo3XzdqdnhHY0FLX0VUVnZjdDZPTW9aYmhqd1pNWm0tN3dwNllGVWFrdENsdnZLOFk1X0ZpczlLS0pR?oc=5",
+   "veiculo": "NSC Total",
+   "trecho": "",
+   "data": "2026-12-29T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a reforma tributária foi adiada para março. No entanto, as empresas precisam realizar a contagem de estoque até o dia 31 de dezembro.",
+   "pratica": "Na prática, os contribuintes devem se atentar ao prazo de 31 de dezembro para a contagem de estoque, apesar do adiamento da reforma para março.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Alteração nas regras de tributação do país."
+    },
+    {
+     "termo": "estoque",
+     "explicacao": "Conjunto de mercadorias guardadas pela empresa."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c7681a24107ed88f",
+   "titulo": "Como a CBS vai impactar o cidadão em 2027?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFdYaXFNV2drVnR0cGE3bzBiaTRFS3lyRzZHVFVPbWQ5ZmRjakEwbWtJUnpNcWFaT2tYQnRBM1JmNlNhWl9EZUtaUEFBdTAzWkJxTWZuLXNKaGlMX1l4WjNkYkZuUlZZUWxjREwxZHBFWHNMd1BKZFZISm1HYkFYOWRjSEVjOGJVTlp1U3FXVDJEbDVFblV5alZaS0Y1VUk?oc=5",
+   "veiculo": "Senado",
+   "trecho": "",
+   "data": "2026-12-29T09:49-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete veiculada pelo Senado, discute-se o impacto que a Contribuição sobre Bens e Serviços (CBS) trará para o cidadão a partir do ano de 2027. Trata-se de um debate institucional relevante sobre a implementação dos novos tributos decorrentes da reforma.",
+   "pratica": "Na prática, advogados, contadores e empresas devem começar a monitorar e se preparar para as mudanças na carga tributária e nas obrigações acessórias decorrentes da CBS.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3f41a4930580c915",
+   "titulo": "Reforma tributária: o que muda para o consumidor a partir de 2027",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWdqTy02QlRDb0N2WFdyTkltN0JoR2I5TlBYbjA3RWlfMDFyWDBKS3JpRVl2YUFKMHJjb1NQYXVhUDIzd3l2NUJ3R0ZXY3I0Z1JnLTBlajRLZVJIRV9sdzRuUDY5WFloYzh5SF85djRoakpXMnBoSFRWdEJNYkl2VUpjTzJfUDJJdkt2WVhvaDM4STFTeElrd25GTzZPM2JFMUQxMmQ1VC1PTERPZDhXWWk1VjF1WWZzbXpFNHZJTWZibjczZHBJ?oc=5",
+   "veiculo": "Tribuna do Agreste",
+   "trecho": "",
+   "data": "2026-12-29T09:49-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a reforma tributária trará mudanças específicas para o consumidor a partir do ano de 2027. O tema desperta grande interesse prático e acadêmico sobre a reconfiguração dos tributos sobre o consumo no Brasil.",
+   "pratica": "Profissionais e empresas devem monitorar a transição das novas regras para adaptar o planejamento fiscal e a comunicação dos preços ao consumidor.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "88055070ddbfab3c",
+   "titulo": "Prefeitura de Criciúma exclui IBS e CBS da base de cálculo do ISS na transição da Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnFscW9MaFBLd3M5NnRvVkdheFEyRi0wWVhNZm1XX3BBWHhKS2pnTVFzQml6eDhpUXp4eG0wdk1NTXdhR2xDZjN4czJieERtSDgyY193VmVYNk56ZUl4TnZubWxJUHU3SjlIeFNtbzg0T0RNSFNZR2kzTUhnSnhsY05QaGFMbzVocVFrcUdVbTg1aGxWMW96Wklzb19iQTBCLUJuUkRWUHZ1LVpkTHNCN3hnbmNVSklRVVJGVlh6Q2tpNHV3a1U2SGtSQ3I?oc=5",
+   "veiculo": "Portal Upiara",
+   "trecho": "",
+   "data": "2026-12-29T09:48-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Prefeitura de Criciúma",
+   "resumo": "Segundo a manchete, a Prefeitura de Criciúma decidiu excluir o IBS e a CBS da base de cálculo do ISS durante o período de transição da Reforma Tributária. A medida municipal impacta a apuração do imposto municipal frente aos novos tributos federais e dual. A notícia reflete os debates locais sobre a incidência tributária na fase de transição do sistema.",
+   "pratica": "Na prática, a medida pode reduzir a base de cálculo do ISS para os contribuintes do município durante a transição, exigindo atenção de advogados e contadores locais.",
+   "termos": [
+    {
+     "termo": "ISS",
+     "explicacao": "Imposto sobre Serviços, de competência municipal."
+    },
+    {
+     "termo": "IBS e CBS",
+     "explicacao": "Novos tributos criados pela Reforma Tributária sobre bens e serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "17427f0cdc92d29e",
+   "titulo": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOckt5VDRYVnF1bkdzUGFFREVWa1h1ZHB2MEM5NkFlaW44VDh2a0FuNnVSaGhUcXRlV1dRSzVxYWpDOHh1eW1Dc0VIWmcwcWNTUEFkMENLZFE1Vkx6Z1kzeDdlSFRKbm50dzBfX1V5N2FMMURIdVFGRXRQNXdvdXh2dFo2c1piZkw4VmhGSkltOGlZUy1sUDR5LWFFaVVyQ04zOGtsaGJkcTFpM1p40gGyAUFVX3lxTE9PbEhlOXhrdVE3bFBkX0JvUUtpd256c3JxLTYxb2J4UnprcmhvcjJxYW5DSENiUTdUU2NNX1FRd0FtdlhMemNRUXRWUVBCRzlZM29ubEluMTYybDhhQXJCeTlRU1NLeFByNTJ0WGhVVndMV0dYTkhpTDRSc0R6YjdnZFJKTUR0QWMxQjRPS2VvcmVTYlNTSGlkbEJLNFZwXzVaOUM4WEVKTTNWM1o4aTJqbmc?oc=5",
+   "veiculo": "Jornal Contábil",
+   "trecho": "",
+   "data": "2026-12-29T09:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a nova tabela do IBS e da CBS incluiu oito códigos de classificação tributária. A atualização indica ajustes operacionais para a adaptação dos novos tributos previstos na Reforma Tributária.",
+   "pratica": "Na prática, empresas e profissionais da contabilidade devem atualizar seus sistemas e rotinas para contemplar esses novos códigos de classificação.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços, criado no âmbito da Reforma Tributária para substituir tributos estaduais e municipais."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços, tributo federal instituído pela Reforma Tributária para unificar contribuições sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "d1bbad6e6c4ac241",
    "titulo": "SINAPRO-SP CONQUISTA DECISÃO FAVORÁVEL ÀS AGÊNCIAS REFERENTE A ISS, PIS E COFINS",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTDdxVHpqMzBTVGVNdWlONmtMTFgwdExtd09VdG1LWjNuUEVIalA0c0l0U0twQTI0cU4zOUtnWDlmZVpKMXMtN2NWOUk1UXU5U1JSQXlWNlRLQ19ISnUwRWtON3N4Y29QbHRZR01qZ0JSUV9WSnU3dnBsZEViWF9GTklsa2M2NDlKaFhtYlBoYjFjR3E0MUQtZVRpN2VLdTNOVDFXNXFibDEydVJyZVJjYThn?oc=5",
@@ -47568,7 +48320,8 @@
   "2026-12-25": "Nesta edição, destacamos o adiamento do início da cobrança da Reforma Tributária para março de 2027, formalizado por acordo homologado pelo STF e repercutido por órgãos fazendários estaduais, marco fundamental para a exigibilidade da CBS e do IBS e para a adaptação de documentos fiscais e regras operacionais das empresas. Outro destaque é a modulação de efeitos realizada pelo STF na decisão que afastou o ICMS sobre a tarifa social de energia elétrica, medida essencial para definir o marco temporal e mitigar impactos financeiros. Por fim, registra-se a decisão do STF que derrubou a idade mínima para a aposentadoria especial, afetando os critérios para a concessão do benefício previdenciário.",
   "2026-12-26": "Nesta edição, destacam-se três importantes movimentações no cenário tributário nacional que exigem atenção dos contribuintes. No âmbito judicial, o STF anulou regras e o adicional de ICMS em Sergipe voltado ao combate à pobreza, impactando a estrutura estadual de cobrança. Já o STJ decidiu que empresas do Simples Nacional podem reaver ISS indevido sem precisar comprovar que arcaram com o custo financeiro. Por fim, no debate sobre a Reforma Tributária, a OAB protocolou pedido no STF visando o adiamento dos novos tributos para 2028 devido a riscos à segurança jurídica, enquanto o Imposto Seletivo teve sua regulamentação estendida para incluir veículos elétricos e híbridos a partir de 2027.",
   "2026-12-27": "O boletim de hoje destaca três assuntos centrais do cenário tributário nacional. Primeiramente, o Supremo Tribunal Federal invalidou regras relativas ao adicional de ICMS para combate à pobreza, decisão que impacta a estrutura de cobrança desse tributo estadual e inclui a invalidação de regras específicas em Sergipe. Em segundo lugar, o STF determinou a exclusão do ISS da base de cálculo do PIS e da Cofins, garantindo às empresas o direito de recuperar créditos tributários anteriores. Por fim, o STF e o governo federal decidiram adiar a cobrança da Reforma Tributária para 1º de março de 2027, alterando o cronograma de transição das regras fiscais e gerando expectativas no setor empresarial e em diversos estados.",
-  "2026-12-28": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, impulsionados pela adaptação operacional das empresas: 80,3% das notas fiscais já realizam o destaque da CBS, mesmo com o adiamento da reforma e a manutenção da cobrança de novos impostos para janeiro de 2027. O tema importa porque reflete a intensa movimentação e o avanço na adequação dos emissores ao novo modelo. Além disso, o STF limitou os efeitos de decisão que havia afastado o ICMS sobre a subvenção de energia para pessoas de baixa renda, definindo o alcance temporal ou espacial da medida estadual. Por fim, registra-se a prorrogação, pelo Estado, de benefícios fiscais de ICMS para a indústria até o final de 2027, estendendo incentivos relevantes para a atividade produtiva."
+  "2026-12-28": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, impulsionados pela adaptação operacional das empresas: 80,3% das notas fiscais já realizam o destaque da CBS, mesmo com o adiamento da reforma e a manutenção da cobrança de novos impostos para janeiro de 2027. O tema importa porque reflete a intensa movimentação e o avanço na adequação dos emissores ao novo modelo. Além disso, o STF limitou os efeitos de decisão que havia afastado o ICMS sobre a subvenção de energia para pessoas de baixa renda, definindo o alcance temporal ou espacial da medida estadual. Por fim, registra-se a prorrogação, pelo Estado, de benefícios fiscais de ICMS para a indústria até o final de 2027, estendendo incentivos relevantes para a atividade produtiva.",
+  "2026-12-29": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, com ênfase na transição para o novo sistema que prevê o início da cobrança e a entrada em vigor do \"Imposto do Pecado\" em março de 2027, além da extinção de PIS e Cofins no início do ano. Outro assunto de grande relevância é a ampliação do prazo, pela Receita Federal, para a inscrição no CNPJ técnico até fevereiro de 2027, concedendo fôlego aos contribuintes. Além disso, registra-se a decisão do STF que barrou a devolução de ICMS pago sobre o subsídio da tarifa social. Esses temas importam porque exigem atenção imediata das empresas e cidadãos quanto ao compliance, apuração de créditos e adaptação às novas regras de consumo."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -48541,9 +49294,17 @@
   "Contratos": "Acordos de vontade que podem sofrer reflexos econômicos e tributários com as novas regras fiscais.",
   "agenda tributária": "Cronograma oficial com prazos e datas de vencimento de tributos e obrigações acessórias.",
   "RICMS": "Regulamento do ICMS, decreto que consolida as normas do imposto em cada estado.",
-  "Retenção de impostos": "Mecanismo em que a fonte pagadora desconta o tributo devido diretamente do valor a ser pago ao prestador do serviço ou fornecedor."
+  "Retenção de impostos": "Mecanismo em que a fonte pagadora desconta o tributo devido diretamente do valor a ser pago ao prestador do serviço ou fornecedor.",
+  "sistema tributário": "Conjunto de regras, órgãos e tributos que regulam a arrecadação de impostos pelo Estado.",
+  "crédito judicial": "Direito reconhecido por decisão da Justiça que pode ser utilizado para satisfazer obrigações.",
+  "débitos fiscais": "Dívidas de tributos que o contribuinte possui perante o Estado.",
+  "Decreto Estadual": "Norma jurídica expedida pelo Poder Executivo estadual que regulamenta matérias de competência do estado, incluindo tributos como o ICMS.",
+  "Clínica de Direito Tributário": "Espaço acadêmico prático onde estudantes analisam casos e produzem estudos sobre a legislação tributária.",
+  "Nota técnica": "Documento formal com análises aprofundadas sobre determinado assunto jurídico ou técnico.",
+  "Subsídio da tarifa social": "Desconto concedido em tarifas públicas para populações de baixa renda.",
+  "estoque": "Conjunto de mercadorias guardadas pela empresa."
  },
- "atualizado_em": "2026-12-28T16:37-03:00",
+ "atualizado_em": "2026-12-29T13:57-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
