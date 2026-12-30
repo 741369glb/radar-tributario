@@ -1,6 +1,853 @@
 {
  "itens": [
   {
+   "id": "af977c8a8fe7edf6",
+   "titulo": "Receita amplia prazo do Programa Nacional de Conformidade Tributária",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYW9zc1U2YlJjd1BMQWh1YmZPVE4tSjNHSU1YZUN4MlVaTE91WUxkS3l2LXNnTC1ZOFBneXdXc21ZVnZwdGNKM29RTzV1U0ZuSUg0bmFYRzJnOFliV0NETjlDSXNRSXNnWi1BbmRtM0stM00xaklEYS1hdy02TU5abmRueE1xLXFJbGd0SFJhbUpfenRsUTFRQ2FlV0Y3VFE0ckRwMnh0YnZvblFWdm1HVw?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-30T15:01-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal ampliou o prazo do Programa Nacional de Conformidade Tributária. A medida afeta o cronograma e as regras voltadas para a regularidade fiscal dos contribuintes.",
+   "pratica": "Na prática, as empresas e profissionais ganham mais tempo para se adequar às diretrizes e exigências do programa de conformidade da Receita.",
+   "termos": [
+    {
+     "termo": "Programa Nacional de Conformidade Tributária",
+     "explicacao": "Iniciativa voltada para incentivar a regularidade fiscal e o cumprimento das obrigações pelos contribuintes."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "52583b154bc28e83",
+   "titulo": "Recolhimento pelo adquirente: Contribuinte a serviço do Fisco",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFZuRVZhZTRDVUJMMVJwUG1XX2RiZUZITU9BWjlhSUtwV1d3WHlLNlBhRVN1bFZCajVxeGVsWHRyQVVuMXVRWU1UUzh6S1lBYkRrSl9leUZGRkVLUGhWdGJ3dWY4TnJDeXdZZ1hJTlE0eUdZYzF3RXpMWGVNZWtLb2otWGxMRzVHVml4NmlOWDRxWmZpbWtoUDZEdHpZbTVjLUQ0OQ?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-30T15:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete do portal Migalhas, o tema em debate aborda o recolhimento de tributos efetuado pelo adquirente. A discussão coloca em foco o papel do comprador na retenção ou pagamento de obrigações fiscais.",
+   "pratica": "Na prática, profissionais da área devem atentar para as responsabilidades e os riscos atribuídos ao adquirente na cadeia de recolhimento dos tributos.",
+   "termos": [
+    {
+     "termo": "Recolhimento pelo adquirente",
+     "explicacao": "Situação em que a lei atribui a quem compra a mercadoria ou serviço a responsabilidade de pagar o tributo devido."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7033de568ab5f739",
+   "titulo": "Lei Nº 7997 DE 29/12/2026 - Estadual - Distrito Federal",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MTzQwM0RpeGM4OXNyV2dCemdwLTgzRmNjU1hkdFFrTElIVWtkblRlam9pZXhVUV9Ib2RlTE8yRDVha283NGdqbkFkVmJmLVBpUGJXZTBnSFNLRjBWTFE?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-30T14:59-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Distrito Federal",
+   "resumo": "Foi publicada a Lei nº 7.997 de 29/12/2026, de âmbito estadual do Distrito Federal. Segundo a manchete, trata-se de nova legislação editada pelo ente distrital.",
+   "pratica": "Empresas e contribuintes com atuação no Distrito Federal devem atentar para a publicação desta nova lei para verificar possíveis reflexos em suas obrigações.",
+   "termos": [
+    {
+     "termo": "Lei Estadual",
+     "explicacao": "Norma jurídica aprovada pelo Poder Legislativo com eficácia no âmbito do respectivo estado ou Distrito Federal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a641955db7c72897",
+   "titulo": "ICMS em Sergipe: benefícios fiscais prorrogados até 2028",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa0p6RWQtV3VIVzhERWJWVzVYUkdyNDFhX1I5ank5TzBjTkl1aV8yNE1oZGg2RV85WnROcUxoeVlaTE5tUlVDSkpKeW9yM0hLVHpxMTJmbm83Q0xVM3hiMEExcDJsbmpuTEtjWEV1V0dXVjd6RXdQNC1JNVJFQndHeWFR?oc=5",
+   "veiculo": "Imprensa 24h",
+   "trecho": "",
+   "data": "2026-12-30T14:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Governo de Sergipe",
+   "resumo": "Segundo a manchete do veículo Imprensa 24h, os benefícios fiscais de ICMS no estado de Sergipe foram prorrogados até o ano de 2028. A medida impacta o cenário tributário estadual ao estender a vigência de incentivos às empresas locais.",
+   "pratica": "Na prática, contribuintes e empresas com atuação em Sergipe ganham segurança jurídica adicional para planejar suas operações e aproveitar os incentivos estaduais por um período mais longo.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e serviços."
+    },
+    {
+     "termo": "Benefícios fiscais",
+     "explicacao": "Vantagens legais, como reduções de alíquotas ou isenções, concedidas para estimular a economia."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6b7181d4d448e92e",
+   "titulo": "STJ vai decidir se incidem contribuições e Imposto de Renda sobre pagamento por intervalo suprimido",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZl9MR1F3bERHcTgwSk9BQ2NObzlWb19mcko3WXJ3WHdPdVppR0FQRW9HZTl3Rm5mdVo3Q3l6RVlRWGxVbTRuVjNqQlVnWjMzdXYzZ2t5S3ZvNWJVamMteGtPNVFPMTlLU0tOUlU0V0VQd2s4NTE2Uy1ZaE5Hck84TEF2ZXhBQnIz?oc=5",
+   "veiculo": "ClickPB",
+   "trecho": "",
+   "data": "2026-12-30T14:46-03:00",
+   "tipo": "Julgamento",
+   "tema": "Imposto de Renda",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete, o Superior Tribunal de Justiça vai definir a incidência de contribuições e de Imposto de Renda sobre os pagamentos decorrentes de intervalo suprimido. Como o trecho não traz maiores detalhes, aguarda-se a definição dos parâmetros do julgamento pela Corte.",
+   "pratica": "Aguarde a definição do entendimento pelo STJ para orientar clientes sobre a retenção ou o recolhimento de tributos sobre essas verbas trabalhistas.",
+   "termos": [
+    {
+     "termo": "Intervalo suprimido",
+     "explicacao": "Indenização paga ao trabalhador quando o intervalo para descanso e refeição não é concedido integralmente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "76d26a5480894892",
+   "titulo": "PGFN firma transação tributária histórica com Grupo Pão de Açúcar e encerra litígios de mais de duas décadas",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWGg4SVZUTGc0M2Z1NXhwTXNBYm9EMjZ1TzJnVmRtek9lVnZ6OTc0czBRMDAzbjF0LVI2WEhLWnBMNUtPNE81OXdsQ1RITUtMZFQwSktZaHNodmdHdUNnbW84a2oxOGF1UG1yRkh4UlR2MkRmS3AtZlhnZHk0YTVKVDFrMG1teVdLeldDeVVEM3NZMVN6bXhrTnI2QlpDd3gtX0tDS2t2Q3VUV0hSdnZVdDB6WW9FdXA5eU5SYXlYMVJseDlRUWUyMmxwbHhqdm5PR1pNZHZmbUttcjZxdFdobFRQM3FaZ1dKOFBLTnBXeUF4Qzg?oc=5",
+   "veiculo": "Governo Federal",
+   "trecho": "",
+   "data": "2026-12-30T14:44-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "PGFN",
+   "resumo": "Segundo a manchete, a Procuradoria-Geral da Fazenda Nacional firmou uma transação tributária histórica com o Grupo Pão de Açúcar. O acordo resultou no encerramento de litígios fiscais que se estendiam por mais de duas décadas.",
+   "pratica": "Na prática, demonstra a viabilidade de acordos de longa duração e alta materialidade na via administrativa, servindo de precedente para a resolução de conflitos tributários complexos de grandes contribuintes.",
+   "termos": [
+    {
+     "termo": "transação tributária",
+     "explicacao": "Acordo entre o Fisco e o contribuinte para a quitação de débitos mediante concessões mútuas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3be3933c769a2cc3",
+   "titulo": "Funcep: adicional de ICMS volta em abril de 2027 em SE",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ySkhDWFZoQkZaZDl2WlN0ZnhSay15eUpMVVdjeHR4OF93NmoxZjd4SGUwcjE4VFhUZTdMSlJTWW56bGVLZklzLUlUczZXVlF6VzExdExib2NnWVp6QUNBOUMxTmYwVE9IVDBWNlZfd2lfVEJCZFZhQl83Rlg0M00?oc=5",
+   "veiculo": "Imprensa 24h",
+   "trecho": "",
+   "data": "2026-12-30T14:44-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Fundo de Combate e Erradicação da Pobreza (Funcep) voltará a ter o adicional de ICMS em abril de 2027 no estado de Sergipe. A informação indica uma futura retomada dessa cobrança tributária específica no âmbito estadual.",
+   "pratica": "Na prática, contribuintes e profissionais contábeis em Sergipe devem se preparar para a futura incidência do adicional de ICMS a partir de abril de 2027, impactando o planejamento financeiro e a precificação.",
+   "termos": [
+    {
+     "termo": "Funcep",
+     "explicacao": "Fundo de Combate e Erradicação da Pobreza, vinculado a um adicional de alíquota em tributos como o ICMS."
+    },
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a69599b240703af0",
+   "titulo": "Conselheiros do Tribunal de Contas do DF recebem mais de R$ 100 mil de salários",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd1UxejdwOXhUVWU4c0hMY0Y0YkxLTGZYaGJ3dFVlSjlhS0puM0c0UHVvbVhSR2FrSkduajdLendNUWtaRXFqWUVsbkQ5eS1iR0IxT3kyZjRkVi13WGJPd0hDc2RYOVdNOWRMS1k4T2dMdUtEWlNzbXpwTDhZRGlTSVdVUU5LXzZ1T0RQNElJUkpBYmRZajF3QldzdTdzVDFYbHNVZDhjZUFubXNfek9uU0MwY2FFMnpTemc0aU8tOGlJZU4tcXJSR3dKWWjSAdcBQVVfeXFMT25DeUM5NDAtMEM1ZlVCR2FNLWxkYjRxODJsTllUN3d0dUhXQU05VWFZT1o0QW5hUEJGUU5JMnJxU2ZNdXg5T3F4S0thYlNwRlFJbkxGaFZiMGhtcTdiX1ROU1M1TUk4ZElLeFR5WlUzOEVidU1TU0N1am45ZDI5WUNLSVlacmVDal8tdzlpUWRnY1hFaUg2Y3pOSDk1NGhiajUxSjVSbEstQUJQVWFBSkF0VlBYSDdhZzVEODZzVTY3cFU2c2hndFRHdERTdmR2cU5PRFFaYXM?oc=5",
+   "veiculo": "TNOnline",
+   "trecho": "",
+   "data": "2026-12-30T14:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Tribunal de Contas do DF",
+   "resumo": "Segundo a manchete veiculada pelo TNOnline, conselheiros do Tribunal de Contas do Distrito Federal receberam remunerações superiores a R$ 100 mil. Trata-se de uma informação relacionada aos gastos com pessoal no âmbito da administração pública distrital.",
+   "pratica": "Na prática, a notícia serve para monitorar o debate sobre o controle de gastos públicos e a transparência nas remunerações de órgãos de controle.",
+   "termos": [
+    {
+     "termo": "Tribunal de Contas",
+     "explicacao": "Órgão que fiscaliza a aplicação dos recursos públicos e a legalidade das despesas do Estado."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0bcc313cf4c93417",
+   "titulo": "GPA corta dívida de R$ 10,3 bi para R$ 2,47 bi com aval do Assaí",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZN2FNSFZpUTZKYkVpVVV5OVBnUzBDWW1PRE9MZEdoaTZJRXJXVkhudm9FMDMwQW44YTctZmZMRmp0eFE0c19laTJjS0VsSTFBdEdnUkdMYTlDRDcxVGpWbDc3MU11eHNrd2VISktfNWJSbW5iMlBjSGJhZVg3Zw?oc=5",
+   "veiculo": "Painel Político",
+   "trecho": "",
+   "data": "2026-12-30T14:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o GPA reduziu expressivamente o seu passivo financeiro e tributário, cortando a dívida de R$ 10,3 bilhões para R$ 2,47 bilhões. A operação contou com o aval do Assaí, indicando uma reestruturação societária ou financeira de grande impacto para o grupo.",
+   "pratica": "Na prática, reestruturações dessa magnitude evidenciam como a gestão estratégica de passivos e o apoio de empresas ligadas podem aliviar a carga financeira e fiscal de grandes corporações. Contadores e advogados devem monitorar os reflexos dessas renegociações na apuração de tributos e na regularidade fiscal.",
+   "termos": [
+    {
+     "termo": "Dívida",
+     "explicacao": "Obrigação financeira ou fiscal que a empresa possui perante credores ou o Estado."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a9782099357eba2c",
+   "titulo": "Resolução CGSN nº 200/2026 suspensão temporária das regras da Reforma Tributária aplicáveis ao Simples Nacional",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQamdBaWNpNzE0em5MMUhjeXRkUEVxTFNXb2VTMFJORkUzVHhCc0R4bUdyU2Y5MDJVSnV0YXFMT2E5eE0ycV9XX0RUcllUSGoxWl9QWjVPRkpSWXlEQ1Y4UExyNmdYbWd3WkI0VFNXMC1ZcHlIaVdFcVd2aXA0ZmtVeEw4eUxfV2pZWTNVQXZlRnQ3UE5IbGFvT0ZjYU9MUkdVTEhnY053UDFCZ2NQWXA5RUVZWGFQQWQtYXUtQWNNN3oxNndUV2tpeXRXc1B6LWhGOXdyaTZPRQ?oc=5",
+   "veiculo": "HONDATAR Advogados",
+   "trecho": "",
+   "data": "2026-12-30T14:17-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "CGSN",
+   "resumo": "Segundo a manchete, foi publicada a Resolução CGSN nº 200/2026, que determina a suspensão temporária das regras da Reforma Tributária aplicáveis ao Simples Nacional. A medida impacta diretamente o regime simplificado de arrecadação frente às novas normas tributárias.",
+   "pratica": "Na prática, a suspensão traz um alívio temporário ou indefinição para as empresas do Simples Nacional, exigindo que advogados e contadores acompanhem os desdobramentos sobre como o regime será afetado pelas mudanças da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    },
+    {
+     "termo": "CGSN",
+     "explicacao": "Comitê Gestor do Simples Nacional, órgão responsável por regulamentar o regime."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ac2ed3ae7e9da5eb",
+   "titulo": "Reforma Tributária exige adaptação tecnológica das empresas e mobiliza infraestrutura digital em todo o país",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjg5OWhNWTFaMUs4S2hWLTIxTm5GeXpzMjd6TmJUNzRKam9mLU9GMGg3X2twRGIyRno3akhzUkdzcUNTTFRkckxDR1lQakxUX0I4QUsxbTBWenFFTk1ES28zbFN1ZHRvT0QtdGNvckpaVlNTR3hEZi1WSm5fekwwYW9Pa200M2otcjNDQURXSTVJMmhYV01Z?oc=5",
+   "veiculo": "www.guairanews.com",
+   "trecho": "",
+   "data": "2026-12-30T14:13-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária exige adaptação tecnológica das empresas em todo o país. O processo mobiliza a infraestrutura digital nacional para atender às novas exigências.",
+   "pratica": "Na prática, as empresas precisam revisar e atualizar seus sistemas tecnológicos para se adequarem às novas regras da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Mudança estrutural no sistema de arrecadação de tributos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3d32cef6ef983223",
+   "titulo": "Reforma tributária: empresas devem contar estoque",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEJFajBtdUxhWUFsWW9jVmFoU3BSd2dFMFRaaF80NTFvc1dIaUpUaTV1Um1mcE9pNFh2YUJIa3htYk9qdjRwWlNqUjBoT0xqaHpkNlhRQ3pGSVpuVUlWR09QUDBicUx1M1FGd0lXRjY4QmZxUDBHaTRUdEZDWUliQ2dNTlpsak92SE80?oc=5",
+   "veiculo": "Seu Crédito Digital",
+   "trecho": "",
+   "data": "2026-12-30T14:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a reforma tributária exige que as empresas realizem a contagem de estoque. Trata-se de uma orientação voltada ao contexto das novas regras trazidas pela reforma no sistema de tributos sobre o consumo.",
+   "pratica": "Na prática, os contribuintes precisarão organizar e inventariar seus estoques para atender às exigências trazidas pela reforma tributária, conforme indicado pela notícia.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Mudança estrutural na legislação dos impostos do país."
+    },
+    {
+     "termo": "Estoque",
+     "explicacao": "Conjunto de mercadorias mantidas pela empresa para comercialização ou produção."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f916cf3e92402733",
+   "titulo": "GPA fecha acordo de R$ 10 bi com PGFN, com aval do Assaí e encerramento de arbitragem",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM0dXNUlxc3hERE9XLVRjRnRQV0lBTGRRbUJFckwxeko4elFaV1ZuLW5HMG9kd3BzNEVCR2pEeWZYWEFtaGxqSnMxSXhuZDBLNmVIeEJfRElnN2R1cXJ6VERXR25zU0JxQzVEQWwtdDlPdkVWanFZZy0xbVZGQjlhN0k0LU9vSkx3UFE4dGdfOWR1RVFMU2NTenUxLVYtc1g2UVJxSFA0cG90Ym1VdnNVS0plM053Z3J6Y1dLMERlb3haRFR4ZmZ1YUNpbUp2WDgwX1RaQ2pHaVHSAecBQVVfeXFMT040YXdsVmVnOFAzdkp4eWZiNVhEcjVBdFU0UE1selhJdDZZYTFnTE5iNHJ3aDZmdnkwT19aMTRBc3FmUzZGWXFGR1RMdHlXTW5IdmdNRm41VF9sMXFNWnlNMS1pb2RXeHFrUC1DRmlNbmplM0cwZVpBel85N3MxNWtoTWxQTHVIQzJtbldsMW4tM196WTg0cHN2c0JYbzZuU20wcWs2VGdDRXdiZ3kzdEhkVTh4aTRZVjRiWlpfNVRsekI3TFN5Z05YemhnZzRJTjNkX1JSbFVPTWhZVHpmbWpIWThyMnpR?oc=5",
+   "veiculo": "Valor Econômico",
+   "trecho": "",
+   "data": "2026-12-30T13:57-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "PGFN",
+   "resumo": "Segundo a manchete, o Grupo Pira (GPA) fechou um acordo de R$ 10 bilhões com a Procuradoria-Geral da Fazenda Nacional (PGFN). A operação contou com o aval do Assaí e envolve o encerramento de arbitragem.",
+   "pratica": "Na prática, demonstra a movimentação de acordos de grande vulto envolvendo a dívida ativa federal e empresas de grande porte, com impactos na resolução de litígios.",
+   "termos": [
+    {
+     "termo": "PGFN",
+     "explicacao": "Órgão responsável por representar a Fazenda Nacional na cobrança e regularização de créditos tributários e não tributários."
+    },
+    {
+     "termo": "Arbitragem",
+     "explicacao": "Método de solução de controvérsias fora do Poder Judiciário por meio de árbitros escolhidos pelas partes."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "26fbfd0d91095352",
+   "titulo": "Contas públicas e reforma tributária estão entre os desafios de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOXJHc0UxdllTSzJKSU1VZlJsQUpXak95QWlpdHE0ejloamM3SlpGSENYNWsxcXlvLWJtclBUZEtxQnRCZWRqTjBVY2lLR3Yxazd4enZHZ2ZvNjQ5WDduMWVtSFM0NURUVWdfbFJ4djdkbW1kY285ajVLWVFmdWZZOFRQclBoVXNabzU0b3Z5QklyQjNvRDdBb1p3bjVqOThhRGFJVGRjcUlQYzNkNjdjcHktZVZ6bGY5WnJNaFpZQzN2UHBUTVVjdw?oc=5",
+   "veiculo": "Tribuna do Agreste",
+   "trecho": "",
+   "data": "2026-12-30T13:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, as contas públicas e a reforma tributária figuram entre os principais desafios previstos para o ano de 2027. O tema evidencia a relevância contínua da agenda fiscal e das mudanças no sistema tributário brasileiro para os próximos anos.",
+   "pratica": "Na prática, profissionais e empresas devem se manter atentos aos desdobramentos da reforma tributária e à gestão fiscal, antecipando impactos estratégicos no planejamento tributário.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam a estrutura de cobrança de impostos no país."
+    },
+    {
+     "termo": "contas públicas",
+     "explicacao": "Conjunto de registros e controle das receitas e despesas do Estado."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6dbe519ec443f588",
+   "titulo": "Split payment sem o ato que a lei pede: O crédito da CBS em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXY5MEdDVEdTMFFfSEtCMko5S2IzdjFEZng5cjdMZ3B2ZEkxMkt0a3pVVnlEd3F0aDZpWjZyX3JkN0hTdnR5Q0hyRzktNlZjQjE0Z3NjNU9EWS1nRFlVc01aZVl0WmhVQTdnUlhnZXpHc3RJTEh3ejdYYWFqZC1Jem9vUTA1MzVNWnl2OWRZUUZxazJVR09zM08xVDRSUEhpbkE4RVl1NWk?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-30T13:35-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se a questão do split payment sem o ato exigido pela lei e o impacto no aproveitamento do crédito da CBS em 2027. O debate aborda os desafios normativos e operacionais da nova tributação sobre o consumo prevista na Reforma Tributária.",
+   "pratica": "Na prática, a indefinição sobre atos normativos e o split payment exige cautela redobrada de advogados e contadores na gestão de créditos tributários e na adequação dos sistemas das empresas para 2027.",
+   "termos": [
+    {
+     "termo": "Split payment",
+     "explicacao": "Mecanismo de recolhimento automatizado do imposto no momento da liquidação financeira da transação."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da Reforma Tributária para substituir o PIS e a Cofins."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "739a04d6034e2cc2",
+   "titulo": "Fato relevante GPA (PCAR3): o acordo que reduz dívida tributária e mexe com o caixa",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGdvU1FnWkViMGV4OUxOblVieGJueTFpVS1TVWJFLXdCdWZ2ZGUzWlhqNHFIVEJfVEF6V1hwb01LYjF5dGpfb0NsNkhsQjBzbkZzLVJSaGQ2THkwT3MzUG1VVXVCbEdkYTBFcW1ERVUxczdUNDFOakNSdUhlaURmRUQzSFQ3T29pVGJsQ1BXaXJaLWtzNndQUFFMZnoyeGdkOGgwMnFnMnc4STNSMTZWbEhMWWNWdHFSNzUyUjJMVm1sSU5ocmc?oc=5",
+   "veiculo": "ativovirtual.com.br",
+   "trecho": "",
+   "data": "2026-12-30T13:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete do veículo Ativo Virtual de 30/12/2026, o GPA (PCAR3) divulgou um fato relevante sobre a celebração de um acordo voltado à redução de sua dívida tributária. A negociação impacta diretamente o caixa da companhia, conforme indicado no anúncio oficial.",
+   "pratica": "Na prática, a notícia ilustra como grandes empresas utilizam acordos de transação para enxugar o passivo fiscal e reorganizar o fluxo de caixa, exigindo atenção de advogados e contadores aos impactos contábeis e jurídicos dessas avenças.",
+   "termos": [
+    {
+     "termo": "Dívida tributária",
+     "explicacao": "Montante de tributos devido pelo contribuinte ao Estado que pode ser objeto de negociação ou cobrança."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "cfb33d634bd31168",
+   "titulo": "Exportadoras: suspensão de IBS e CBS vale até 31 de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclF5QmZNSVg4LUFoZF8tbnJBWnhUTmpjTEM5eVNoN3l0VEo5UGdRZHBIWmlJQ2NqS0t4QWx4ODlwQkV4NGRhNWtLWDJZVHQxX284Sm94SXpBREFCUDlRNmNYRjJybnc3LWpPdG5hcXYwUUdqMEZlcVlPcjVXUXpUdA?oc=5",
+   "veiculo": "Imprensa 24h",
+   "trecho": "",
+   "data": "2026-12-30T13:07-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a suspensão do IBS e da CBS para empresas exportadoras tem validade assegurada até 31 de março de 2027. A medida impacta diretamente o regime de transição e o fluxo de caixa das companhias que atuam no comércio exterior.",
+   "pratica": "Na prática, as empresas exportadoras devem observar o prazo limite de 31 de março de 2027 para a aplicação da suspensão do IBS e da CBS, organizando seus procedimentos fiscais de acordo com a diretriz.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços instituído pela Reforma Tributária."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada para substituir tributos federais na Reforma Tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a05163f9a12430b3",
+   "titulo": "Reforma tributária só será cobrada em março de 2027 e contadores pedem ajustes em 20 pontos",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWUV3YkRJLTNnNFF3eFk0Q1V3Yzc1TUtFWXVpX3pYMHNLMmtzY2I5UE95bFpnTFNVczUzRTIwRlJlRkZ0Tld0VVhnY0htMjdJX1pHa0t5UW9fR2Rlb0s1M1RVMUtCUGZwUDJOZ0l6SE9SS29nUzc3Q1k1bzJ2VW51c2RDVTFmcEtrTVJKeGctc0pqWVU?oc=5",
+   "veiculo": "A Crítica de Campo Grande",
+   "trecho": "",
+   "data": "2026-12-30T13:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a cobrança decorrente da reforma tributária terá início apenas em março de 2027. Em decorrência disso, contadores solicitaram ajustes em vinte pontos específicos da normativa.",
+   "pratica": "Na prática, a dilação do prazo abre uma janela para que empresas e profissionais acompanhem os pleitos de ajuste técnico e preparem seus sistemas para as novas regras.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Modificação estrutural nas regras de cobrança de tributos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d411d7aab2db668f",
+   "titulo": "Reforma tributária vai mudar os preços das empresas em 2027 e gera alerta no mundo dos negócios",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXo3ZThsdWFJcEJCeGFWbHNRcWZXQlpndlBPaU5kdDJhYzRRRzVOLTdxUGZ5ZmxmSDZnM3lEY0hDTUlVVGljVjlhelAweDZRR09jZzB3eE1wd0tqS04wTHRwMS1Gd082WjJCenBzVkdnaFdVM0hHN1gwRHU4S3BIcTUtazA0SjB1cl8yWVNxdUV6ajVQQ2JfYmtYTF8tcTJUcXZsbm4tVEt0VHpwR0ptTjhqUmNPandNdDh3ZGNxYXp3LU85Y2FmRklsU2c0NGQ4MHBpNA?oc=5",
+   "veiculo": "bra1.com.br",
+   "trecho": "",
+   "data": "2026-12-30T12:51-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a reforma tributária provocará mudanças nos preços praticados pelas empresas a partir de 2027. O cenário tem gerado forte alerta no ambiente corporativo e no mundo dos negócios diante das futuras alterações sistêmicas.",
+   "pratica": "Na prática, as empresas precisam antecipar o planejamento estratégico e operacional para absorver as futuras alterações de preços e adequar seus sistemas à nova realidade tributária a partir de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de mudanças estruturais na legislação dos tributos sobre o consumo e a renda no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "74a47947f3a28848",
+   "titulo": "STF limita efeitos do fim do ICMS na Tarifa Social",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXA1S0hLbGlJLTVzY2V3V2V4TzYxN3dqcHZzUTR6dFBqZmlWQUNOZ0R6XzIwLWg5cUlIZUdEMnlVZ255dE5sQmRGakVFNmtucmdlaDlLZHNuRGwtQ192czJxNzBLTTNQeGpua1AyLUxjVDFzZ1ZZeFZ0OVd6bktzNjFB?oc=5",
+   "veiculo": "Imprensa 24h",
+   "trecho": "",
+   "data": "2026-12-30T12:45-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal impôs limitações aos efeitos decorrentes do fim da incidência do ICMS sobre a Tarifa Social. Trata-se de uma definição importante sobre a modulação ou alcance temporal e prático dessa desoneração tributária.",
+   "pratica": "Na prática, a decisão orienta contribuintes e empresas quanto aos reflexos financeiros e contábeis da exclusão do ICMS na Tarifa Social, exigindo atenção aos marcos temporais estabelecidos pelo Tribunal.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre a Circulação de Mercadorias e Serviços, de competência estadual."
+    },
+    {
+     "termo": "Tarifa Social",
+     "explicacao": "Desconto na tarifa de serviços essenciais concedido a consumidores de baixa renda."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "47d8f75e0893849f",
+   "titulo": "Bahia prolonga incentivos fiscais para ônibus e companhias aéreas até 2028",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVJTMDE5ZTAtemc4QUtPcTJYanhDNGxTbWJPcS1KQ0N1bUdHaFZQX19oU1o5VHlNUmdsaWhIamhnMU9aNVVUZEw4WXFKY0EteDVGOUc1SF8wajk4eU5CanZXZThBQk5Xdmk3cTJJVXQySENESVNQRVFkUDNWWFZsZC0yaVJkR0twTDhDcnFJckh0UVhIMHFoeFdTUmN3UHZQQmhBcnVXTFM?oc=5",
+   "veiculo": "deolhonacidade.net",
+   "trecho": "",
+   "data": "2026-12-30T12:44-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Governo do Estado da Bahia",
+   "resumo": "Segundo a manchete, o Estado da Bahia prorrogou incentivos fiscais voltados para o setor de transporte, abrangendo ônibus e companhias aéreas, com vigência estendida até o ano de 2028.",
+   "pratica": "Na prática, a medida traz maior previsibilidade e redução de custos tributários para as empresas de transporte rodoviário e aéreo que operam no estado até 2028.",
+   "termos": [
+    {
+     "termo": "incentivos fiscais",
+     "explicacao": "Benefícios concedidos pelo Estado para reduzir a carga tributária de determinados setores econômicos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4995a6d1511761d2",
+   "titulo": "Venda de participação societária gera presunção de 32% para IRPJ e CSLL",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFpQQjdseGJwdGVvN0JFVmJVV3RxUlRrbnNNWC1DNUxwTVVOWi1acktvc2F1d3BXSFhwM0lndmhrQlRWcVIyZXhFQXBPZnRCdzI2ZDZRal9OZFdRYkhiYVRaRE5ldk8wWElWdTVid3dIUGZxWjE3ekk0c1ZvRU1JMmVYaUtfeEExWnlUcEVKV3A1ZXhFOTdYTnZpNDQwMW5WOEZNaGN5Ui0?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2026-12-30T12:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete do portal Consultor Jurídico, a venda de participação societária gera uma presunção de 32% para fins de apuração do IRPJ e da CSLL. Como não há um trecho detalhado disponível, o resumo baseia-se estritamente na premissa indicada no título da matéria.",
+   "pratica": "Na prática, profissionais da contabilidade e do direito tributário devem redobrar a atenção ao apurar IRPJ e CSLL em operações que envolvam a alienação de participações societárias, conforme a orientação noticiada.",
+   "termos": [
+    {
+     "termo": "IRPJ",
+     "explicacao": "Imposto de Renda da Pessoa Jurídica, tributo federal incidente sobre o lucro das empresas."
+    },
+    {
+     "termo": "CSLL",
+     "explicacao": "Contribuição Social sobre o Lucro Líquido, destinada ao financiamento da seguridade social."
+    },
+    {
+     "termo": "Presunção de 32%",
+     "explicacao": "Percentual aplicado sobre a receita bruta para determinar a base de cálculo presumida do imposto."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f5682c977a363c9a",
+   "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subsídio de luz",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzgxRWdaMG40YW9uSEh4dWNtNzZyYVpieVZWRkZNWHFrekVIUWxXUU5LeHViQnk1T1JzeWZWZWhLanJyb3dEQ1l1UnNndU5wQkFudDEzSnJ2T04waG1Pejk4UnZlMTlPc0ZtSEk0S3kwZXNHVTZCNENBdUxUSHF4UTFJN0JCSmtKNk5FRWg3RElmWG1IUXRycm1leHdSOXNRNnFDSzVZYndFMUJuNlY3aQ?oc=5",
+   "veiculo": "Migalhas",
+   "trecho": "",
+   "data": "2026-12-30T12:00-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal limitou os efeitos de uma decisão que havia afastado a cobrança de ICMS sobre subsídio de energia elétrica. A medida define o alcance temporal ou material desse entendimento no âmbito da Corte.",
+   "pratica": "Na prática, a limitação de efeitos exige que advogados e contribuintes revisem o alcance de seus pedidos e o risco de cobrança de valores passados relacionados ao subsídio de luz.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência estadual."
+    },
+    {
+     "termo": "Modulação de efeitos",
+     "explicacao": "Técnica usada pelo STF para limitar o alcance temporal de suas decisões, geralmente visando à segurança jurídica."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "199aa25c26634d84",
+   "titulo": "Adiamento da reforma tributária é segunda chance para adequação",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlFtd1BCUWxLU3ZpSkRnbG1VNG02dlRDTnlXQk1rY2xsUVlyQmRROG80ZzBDTTVoSHBmcHZNMG9jSl8tbzF5Z281UXM5SEN0VVpQMlB0OHdtcUZfVlJCWXpqNDA4dzAzUzlDc2lKWTVVSGplYnRPUmlFNWZrc0o1YW44RnVpSC1xRnlFeXlIMXNuVlVGUzV2V1gtWUozRG04ekE?oc=5",
+   "veiculo": "Panorama Farmacêutico",
+   "trecho": "",
+   "data": "2026-12-30T12:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do Panorama Farmacêutico, houve o adiamento da reforma tributária. A publicação aponta que essa prorrogação funciona como uma segunda chance para que os contribuintes realizem a devida adequação.",
+   "pratica": "Na prática, a dilação do prazo concede mais tempo para que advogados, contadores e empresas revisem seus processos e estoques, preparando-se com maior cautela para as novas regras do sistema.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais que alteram a estrutura de cobrança dos tributos no país."
+    },
+    {
+     "termo": "adequação",
+     "explicacao": "Processo de adaptação operacional e contábil das empresas às novas exigências legais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bc02f2549a89dcbc",
+   "titulo": "ZFM vira ano com novo regime",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GNFFlWmFESG1MWjhXZWRSRUxjbnVtMWw2LVY2aTM3Tm5OeFZTT2lHNm81SVhMRjhuUXJBcWo2Sjd0ME52QlQzMVRuTUxSak5JTU8xTXZORTFTanQ4emNCYWpXR2g1ekk?oc=5",
+   "veiculo": "SIMMMEM",
+   "trecho": "",
+   "data": "2026-12-30T12:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Zona Franca de Manaus (ZFM) inicia o ano de 2027 sob a vigência de um novo regime jurídico. A informação indica mudanças estruturais nas regras aplicadas à região incentivada.",
+   "pratica": "Empresas e profissionais que atuam com operações na Zona Franca de Manaus devem revisar seus procedimentos para se adaptar às exigências do novo regime de virada de ano.",
+   "termos": [
+    {
+     "termo": "ZFM",
+     "explicacao": "Zona Franca de Manaus, área de incentivos fiscais na região norte do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ccdcd41eea49cfe5",
+   "titulo": "Reforma Tributária: 5 pontos de atenção para as empresas em 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmZxSzlMU1RReTZGZXB5aTZHTi1aOWU3QnUzazVXTjVyQUJJS0h6R1FBbHFfOXVORE5ZaUk3MU5INjlRYUdNTmdlSjE4cFFkSDNidW15RkFCZHFxb3lKV1NhQnRrYnNCdzF0Sl9QelpSODc4TlBUNTZEUXBpUktyRjNiTnBQNXZxODNFbWg1V3lSQ0dwcDNWc2ZR?oc=5",
+   "veiculo": "Guia da Farmácia",
+   "trecho": "",
+   "data": "2026-12-30T11:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Reforma Tributária apresenta cinco pontos de atenção para as empresas no ano de 2027. O tema envolve o acompanhamento das novas diretrizes trazidas pelas mudanças constitucionais e legais na tributação.",
+   "pratica": "Na prática, as empresas devem monitorar e se preparar para as exigências e impactos trazidos pela reforma a partir de 2027.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "fff96a9cd8e62b7d",
+   "titulo": "ICMS sobre diesel sobe 11,1% em fevereiro de 2027 e ameaça elevar fretes e custos do agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjdXQjNjVDROQzV6YWVxUnJsNlZMSm9BandSRm53NHRSSUhnZF94XzhpVmhYc2dNVzZieUFvWjFuWG1qSmZ2ZDZJS1VlVEExUmpQeGpUaS1BU1M0ZkVzaDZBcWRDUVozcndLY2tybTVvRFZSQXRXTmlyVnFqY1p5UnNEMlVGVV9QRW0zeFRXU01kQ0VJV3JoZHppNXVQcGRTRkZ0MWFIUEg4dURTLTZJeVJOXzdUM1JWcVBkNzR3RkNnZlNNeXl4N3dyZDBCbWFTaGRrck05R2hJNDZrZno3bHc4eHVRb1Qxa3BnY082Ull5UzZ6UVZHWmtaajlaMTUtT2NrdmVB?oc=5",
+   "veiculo": "Portal do Agronegócio",
+   "trecho": "",
+   "data": "2026-12-30T10:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o ICMS sobre o óleo diesel sofrerá um reajuste de 11,1% em fevereiro de 2027. A alteração gera preocupações quanto ao potencial impacto inflacionário, ameaçando elevar os custos dos fretes e do setor do agronegócio.",
+   "pratica": "Na prática, transportadoras e empresas do agronegócio devem se preparar para um aumento nos custos operacionais logísticos a partir de fevereiro de 2027, exigindo revisão de orçamentos e planejamento financeiro.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual que incide sobre a circulação de mercadorias e serviços de transporte interestadual, intermunicipal e de comunicação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e30ffcb1472ce280",
+   "titulo": "IPTU 2027 terá desconto de 6% em BH",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oOVNSNndsc2M2V2RtZnVtVFZ1NWpteFNpd1Nna3lKTnZXLTFuUGdHTGxWbjYwTkxFbExHbjUybGRBdG5zdHdoaFR6UnZ4V2JyUzFWWmwwMFo4bEY5aWtYLUhCSXAxTzJiSllzblU3V3FIOTlINWRv?oc=5",
+   "veiculo": "n3news.com.br",
+   "trecho": "",
+   "data": "2026-12-30T10:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Prefeitura de Belo Horizonte",
+   "resumo": "Segundo a manchete, o IPTU de Belo Horizonte para o exercício de 2027 terá um desconto de 6%. Trata-se de uma novidade divulgada no final de dezembro de 2026 sobre a tributação municipal da capital mineira.",
+   "pratica": "Na prática, a medida sinaliza um incentivo fiscal para os contribuintes de Belo Horizonte que se programarem para o pagamento do imposto municipal no exercício de 2027.",
+   "termos": [
+    {
+     "termo": "IPTU",
+     "explicacao": "Imposto Predial e Territorial Urbano, de competência municipal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "33bc6671c7be992a",
+   "titulo": "Você paga o déficit do fundo de pensão da PETROS? E imposto sobre ele? :: Por Tarcísio Matos",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTEtyR2RQRDM4eTRFX2QzYy1OdzFhRGFrMm1pSDUySms5LUtpMUhLdC1PTDJCc2Vza19XMXpKdi1jaWVmcXpvY2VzVHd2RWk0aVdlTVgxMmdWV0FUQ2NmbjE5Y01Zdl9ObFRzSnA5UjdlMXpldVhNYXM0V2lxSjBLLW5aTFJrQlRCczJVZ1R6MnZTMXUwRmRWREFtOHMwQlpEdFBadnV3SFZ1a0dFczVnc3lKVlhmMEJNUXQ3bmlUTmR4RFF2TFNxR25LV1Y0R3U4NG1lMm1NSTN6dGFnMHBRMTJWZw?oc=5",
+   "veiculo": "Click Sergipe",
+   "trecho": "",
+   "data": "2026-12-30T10:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se a incidência de imposto sobre o déficit do fundo de pensão da Petros. O debate propõe analisar a relação tributária envolvendo os valores suportados pelos beneficiários em fundos de pensão fechados.",
+   "pratica": "Na prática, a discussão convida advogados, contadores e contribuintes a revisarem a tributação incidente sobre aportes ou encargos relacionados a déficits de previdência complementar.",
+   "termos": [
+    {
+     "termo": "Fundo de pensão",
+     "explicacao": "Entidade fechada de previdência complementar que administra planos de benefícios para empregados."
+    },
+    {
+     "termo": "Déficit",
+     "explicacao": "Saldo negativo nas contas do fundo que pode exigir aportes extraordinários dos participantes."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8d95c77789e21c6f",
+   "titulo": "Reforma Tributária deve pressionar custos do agronegócio em 2027, aponta programa",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNandjNXkzSzM4ek9Na28xNGloSW1TckZ4MTQzdTRXWFE1VHpVWEplcFV2TmoxLU9mdTVFZEI3MVA4T1NMWDFnZzdKV1pEVUFyQnlDVDZZMWsxeVRQUktWYlhqTkx3dWliOEdTV3Bvc3lkYWQ3WmR5ajNiUFNfTUJnZmR2Z3BvN2VUSlphazdFT2tfUFJQTlY1U1ZEZGtUU0xxWmVKRkVUTzFrVUNURnpSbA?oc=5",
+   "veiculo": "sentidohorario.com.br",
+   "trecho": "",
+   "data": "2026-12-30T10:28-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, um programa aponta que a Reforma Tributária deverá pressionar os custos do agronegócio a partir do ano de 2027. A análise levanta debates importantes sobre o impacto financeiro das novas regras para o setor produtivo.",
+   "pratica": "Na prática, profissionais e empresas do setor devem redobrar o planejamento tributário e a análise de custos diante das futuras mudanças na carga fiscal.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "33b537c1597b7793",
+   "titulo": "Guias da PGFN vencem hoje: prazo de pagamento",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OeHJzTmtMMDlyTVlMYkpEcFNtdE1GZzFHNkRRMUstcVpTQTMycUhEdnFuNE5zNDlVTTZadHUzVTJHWmVaZzVJdUx3SG45YXdRRWNtOTZ5UnE5N0ZwcU1fWklrdEtHRW1oTHZfQkdGSnpSRUU?oc=5",
+   "veiculo": "Relata Bahia",
+   "trecho": "",
+   "data": "2026-12-30T10:27-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "PGFN",
+   "resumo": "Segundo a manchete, hoje encerra-se o prazo para o pagamento das guias de débitos da Procuradoria-Geral da Fazenda Nacional. A notícia serve como um lembrete importante para a regularização fiscal dos contribuintes vinculados ao órgão.",
+   "pratica": "Advogados, contadores e contribuintes devem verificar imediatamente a situação de seus pagamentos junto à PGFN para evitar a perda de acordos ou a incidência de encargos por atraso.",
+   "termos": [
+    {
+     "termo": "PGFN",
+     "explicacao": "Procuradoria-Geral da Fazenda Nacional, órgão responsável por representar a União em cobranças fiscais e dívida ativa."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "35cf629c95db9e5b",
+   "titulo": "CBS: tributo federal que substituirá o PIS e a Cofins — entenda como vai afetar o consumidor em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ1pKZjdQNG8wdXFucm5pNW9tYUE5NGhRUlE4N0k4Sktqdl9zaV9yd2U1YWpjUzVVWWRJaUczS1pXMUlyX3lQOGZXSzB2eml1bEZyaDZfM3pMVGJxZ2JMSlNLVFhJRnU1RzVBVzNSYXBKOS1KT2dxbWxCRlNjZXNldTZQN2dxd3d2T19ZanBBQkpYWm80UmhERGpQOVV5TEEybjVpb3JrdHpodXlLcUFRd25EVDVqLUd0Ri1NVHJaSWhSYUZwQ0xub1Z5TS1UVW5XcTN2MktNc2xRcjVVVXZwbU9LSnkxTGhqcGVF?oc=5",
+   "veiculo": "Click Sergipe",
+   "trecho": "",
+   "data": "2026-12-30T10:17-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a CBS é um tributo federal instituído para substituir o PIS e a Cofins. O debate aborda como essa alteração na tributação impactará diretamente o consumidor a partir do ano de 2027.",
+   "pratica": "Na prática, advogados, contadores e empresas devem começar a se preparar para a substituição de dois tributos federais por um novo modelo de contribuição a partir de 2027.",
+   "termos": [
+    {
+     "termo": "Contribuição sobre Bens e Serviços, tributo federal previsto para substituir o PIS e a Cofins."
+    },
+    {
+     "termo": "Contribuições federais atualmente incidentes sobre a receita das empresas que serão substituídas pela CBS."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "abb0815ffc868e6e",
+   "titulo": "Governo mantém ICMS zerado no transporte e incentiva aviação até 2028",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWDZ2ZHNjdXItSDZoa2Y4ZUZ4ZWw5QUExc3lDX3hsdFZZYkVXZjkzc2UtZUc1YVlhYXNKdTg2ckZxWnJNLWhXZzBKSU5VNXd1N0hJX0hMTG9jQ2xJczNUOG1HREktM0lyV3J1ZE1uSksxV2ZxXzZwQ1BIR3h2TkVaU3VvY2NOak1GMVBfVkk3ekZzNlh5QUhWcWNoWTE?oc=5",
+   "veiculo": "bahia.ba",
+   "trecho": "",
+   "data": "2026-12-30T10:17-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo decidiu manter o ICMS zerado no setor de transporte. Além disso, a medida prevê o incentivo à aviação até o ano de 2028.",
+   "pratica": "Na prática, a manutenção da alíquota zero de ICMS preserva a desoneração tributária para as atividades de transporte e para o setor aéreo até 2028.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e serviços de transporte interestadual, intermunicipal e de comunicação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "eb38457c0790e057",
+   "titulo": "Restituição: Receita paga lote da malha fina de dezembro nesta quarta",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWkF2aDhxLTBJVFFidTZqTmdmb3h6amh4bE1pU0NqMl9JcWpKNGtfV3BPLUVCTVlqcGtycWViRllwMmRlWmhHamp3UUxKaTZJSXRCdlU0djRzQ3YzcjNvTEhhNEpDQVZRakVQYUtiTVhRU3ZBQW13YUdkWUZlQkpKZFA5STNGVUFoWnNuUlMxVHpmRFpITUhzdlp4bGVJOU1ELWdPWmJ3blfSAbABQVVfeXFMTVBhOG13MUdrcHlCQmREMlRnY0dVVXR5c09VR2FDYWpfSlNzNWhtdThPRmstTEJ1NGR4bzNoM3dMczVkRml0aGg0UUllV3Fscm5waDNWNnA5UHV3U3h2LU1kbHF5bzJrR081cE9rWExSV0hVX0d1bUJ5ZEhxR181cU9CaWZuckFsaW1QVXd5cFR0d1lSQkJqZEw3VV82X2drcWtsdzlrSGYzaVhrWFEwdUk?oc=5",
+   "veiculo": "A TARDE",
+   "trecho": "",
+   "data": "2026-12-30T10:11-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal realiza o pagamento de um lote de restituição da malha fina referente ao mês de dezembro nesta quarta-feira. A medida contempla os contribuintes que regularizaram suas declarações junto ao Fisco.",
+   "pratica": "Na prática, contribuintes que estavam retidos na malha fina e foram liberados devem verificar o crédito em suas contas bancárias para confirmar o recebimento dos valores.",
+   "termos": [
+    {
+     "termo": "Malha fina",
+     "explicacao": "Processo de revisão em que a declaração do contribuinte fica retida devido a inconsistências nas informações."
+    },
+    {
+     "termo": "Restituição",
+     "explicacao": "Devolução de valores pagos a mais pelo contribuinte ao longo do ano fiscal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3bed89b00a23dd01",
+   "titulo": "Toffoli adia cobrança de novos tributos da reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObjQ0T2JCYUpsTjIwMmhJeWpmbE1rOGJISzNjVlNSZWlsX0hwcnJOUG1YbUh3NWNzNGpSX1g5NEo3azQzaWFueE9FMmlEQTRpVHk4WU42enR4Z1BEX3RaQjVjbmtuOVhZUU1WeUctcjVZd1B4QmkwbWRfQ2M1REUtLTBxMlVCbG1LdzV3VUtzc0NaeTRtWldoQnFJVkpQVjREaWRCRVpXcXZhZUE?oc=5",
+   "veiculo": "Em PG é Assim",
+   "trecho": "",
+   "data": "2026-12-30T10:08-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o ministro Dias Toffoli adiou a cobrança dos novos tributos decorrentes da reforma tributária para março de 2027. A medida impacta o cronograma de transição e exigibilidade das novas exações previstas pelo novo sistema.",
+   "pratica": "Na prática, os contribuintes e as empresas ganham um fôlego adicional no cronograma de adaptação às novas exigências fiscais da reforma tributária. No entanto, é prudente acompanhar os desdobramentos formais da decisão para ajustar o planejamento de compliance tributário.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que reestrutura o sistema de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "tributos",
+     "explicacao": "Prestações pecuniárias compulsoratórias instituídas em lei e cobradas pelo Estado."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "656ce1373d36bf21",
+   "titulo": "Adiamento da reforma tributária amplia prazo e exige planejamento das empresas",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTBWV2lpZmlCYlZ1ZUNKVnNxZ3U3dk1VLUI0dWZzQmJzSDBKbC1QM1VacTg0QU1ZWDJlOWRWdEMxbEQ3YVJlYmJDTXJwbkRRc2JzOXpESFRkR3YySkI3UDQwT0I5QlE3c0Z6bXU3bGtaVjFHTURBcEszbl92cHRfMDNQVlZEbEZyODg3b0duaEFNUTBaUXQzVHVMX0dZSG5Kbkc3dVktWDgtNGhDbDRyONIBtAFBVV95cUxQWmhVMmd2VzBwdHJONURQVmdmSklkM05YbFQzc0RXZE1SWF83Z0FUcklfemtFQlNDZjdNalpBcmRYcFlURHl0Zk9abjZYZmdzSU5vemFCSFdXYWgwZ2dnZjJZQ1prOUdoR2FjR0hQdXJ2Z3JVNWtFOWJmTEJIZVFsZ3lHTmhaU0g3dHNtZi1tTWdmR1JtdnN2alJqaWFTY3g0T1lRVGR5aXAyRjhOcml4QlNPZFc?oc=5",
+   "veiculo": "Folha de Pernambuco",
+   "trecho": "",
+   "data": "2026-12-30T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o adiamento da reforma tributária amplia o prazo para adaptação das empresas. A situação exige maior atenção e planejamento estratégico por parte dos contribuintes.",
+   "pratica": "Na prática, as empresas ganham tempo para revisar seus processos internos e se preparar para as novas regras fiscais. É recomendável utilizar o período para estruturar o planejamento tributário.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural na legislação de impostos do país."
+    },
+    {
+     "termo": "planejamento das empresas",
+     "explicacao": "Organização prévia das atividades para otimizar a carga tributária de forma legal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0d723e921b1fe363",
+   "titulo": "Decreto Nº 16821 DE 29/12/2026 - Estadual - Mato Grosso do Sul",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yYzJCNWltTWlwRGdFbVZYSWRibjgyamozd2hwcmRxTWVDRW5mT2lDbG1XNVJhV0pVVlRKVFJ2NF9oRHJCei1qT21NY3k2UVVkZVlIOXAxdzRTNmpPR2c?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-30T09:49-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Mato Grosso do Sul",
+   "resumo": "Segundo a manchete, foi publicado o Decreto nº 16821 em 29/12/2026 pelo Estado de Mato Grosso do Sul. Como não há texto detalhado disponível, trata-se de um ato normativo estadual com potenciais reflexos na legislação tributária local.",
+   "pratica": "Empresas e profissionais que atuam no estado devem verificar o teor completo do decreto para identificar eventuais alterações nas normas tributárias aplicáveis.",
+   "termos": [
+    {
+     "termo": "Decreto Estadual",
+     "explicacao": "Norma jurídica expedida pelo Poder Executivo do Estado para regulamentar leis ou dispor sobre matérias de sua competência."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
    "id": "7e2103f388546e41",
    "titulo": "Gasolina pode ficar R$ 0,14 mais cara em cada litro no começo de 2027",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yQWQtak5XX2Q1XzVNOUMzcEFJU25aVG1qLVMwTHdOS0Y3LWNTYnZxMXZaVzNncmxPNTYyS2F5RFJ0WlY4d2ZzS3JMaG1taGlUMmdPV2dUSnZsOUJpb1pSMHhLZmFVMFkyTkpUV05aU1BMNDZCWkh6cVRn?oc=5",
@@ -48321,7 +49168,8 @@
   "2026-12-26": "Nesta edição, destacam-se três importantes movimentações no cenário tributário nacional que exigem atenção dos contribuintes. No âmbito judicial, o STF anulou regras e o adicional de ICMS em Sergipe voltado ao combate à pobreza, impactando a estrutura estadual de cobrança. Já o STJ decidiu que empresas do Simples Nacional podem reaver ISS indevido sem precisar comprovar que arcaram com o custo financeiro. Por fim, no debate sobre a Reforma Tributária, a OAB protocolou pedido no STF visando o adiamento dos novos tributos para 2028 devido a riscos à segurança jurídica, enquanto o Imposto Seletivo teve sua regulamentação estendida para incluir veículos elétricos e híbridos a partir de 2027.",
   "2026-12-27": "O boletim de hoje destaca três assuntos centrais do cenário tributário nacional. Primeiramente, o Supremo Tribunal Federal invalidou regras relativas ao adicional de ICMS para combate à pobreza, decisão que impacta a estrutura de cobrança desse tributo estadual e inclui a invalidação de regras específicas em Sergipe. Em segundo lugar, o STF determinou a exclusão do ISS da base de cálculo do PIS e da Cofins, garantindo às empresas o direito de recuperar créditos tributários anteriores. Por fim, o STF e o governo federal decidiram adiar a cobrança da Reforma Tributária para 1º de março de 2027, alterando o cronograma de transição das regras fiscais e gerando expectativas no setor empresarial e em diversos estados.",
   "2026-12-28": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, impulsionados pela adaptação operacional das empresas: 80,3% das notas fiscais já realizam o destaque da CBS, mesmo com o adiamento da reforma e a manutenção da cobrança de novos impostos para janeiro de 2027. O tema importa porque reflete a intensa movimentação e o avanço na adequação dos emissores ao novo modelo. Além disso, o STF limitou os efeitos de decisão que havia afastado o ICMS sobre a subvenção de energia para pessoas de baixa renda, definindo o alcance temporal ou espacial da medida estadual. Por fim, registra-se a prorrogação, pelo Estado, de benefícios fiscais de ICMS para a indústria até o final de 2027, estendendo incentivos relevantes para a atividade produtiva.",
-  "2026-12-29": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, com ênfase na transição para o novo sistema que prevê o início da cobrança e a entrada em vigor do \"Imposto do Pecado\" em março de 2027, além da extinção de PIS e Cofins no início do ano. Outro assunto de grande relevância é a ampliação do prazo, pela Receita Federal, para a inscrição no CNPJ técnico até fevereiro de 2027, concedendo fôlego aos contribuintes. Além disso, registra-se a decisão do STF que barrou a devolução de ICMS pago sobre o subsídio da tarifa social. Esses temas importam porque exigem atenção imediata das empresas e cidadãos quanto ao compliance, apuração de créditos e adaptação às novas regras de consumo."
+  "2026-12-29": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, com ênfase na transição para o novo sistema que prevê o início da cobrança e a entrada em vigor do \"Imposto do Pecado\" em março de 2027, além da extinção de PIS e Cofins no início do ano. Outro assunto de grande relevância é a ampliação do prazo, pela Receita Federal, para a inscrição no CNPJ técnico até fevereiro de 2027, concedendo fôlego aos contribuintes. Além disso, registra-se a decisão do STF que barrou a devolução de ICMS pago sobre o subsídio da tarifa social. Esses temas importam porque exigem atenção imediata das empresas e cidadãos quanto ao compliance, apuração de créditos e adaptação às novas regras de consumo.",
+  "2026-12-30": "Bem-vindo ao boletim de direito tributário. Os destaques de hoje concentram-se nas mudanças trazidas pela Reforma Tributária e em relevantes negociações na esfera federal. Primeiramente, destaca-se o adiamento da cobrança dos novos tributos da reforma para março de 2027, medida que altera o cronograma de transição e impacta diretamente a adaptação tecnológica, a contagem de estoques e a formação de preços pelas empresas. No âmbito da transação e da dívida ativa, ganha forte repercussão o acordo histórico de cerca de R$ 10 bilhões firmado entre a Procuradoria-Geral da Fazenda Nacional e o Grupo Pão de Açúcar, com o aval do Assaí, encerrando litígios de mais de duas décadas e arbitragens. Por fim, o STF limitou os efeitos de decisões relacionadas ao ICMS sobre a Tarifa Social e sobre subsídios de energia elétrica."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -49302,9 +50150,25 @@
   "Clínica de Direito Tributário": "Espaço acadêmico prático onde estudantes analisam casos e produzem estudos sobre a legislação tributária.",
   "Nota técnica": "Documento formal com análises aprofundadas sobre determinado assunto jurídico ou técnico.",
   "Subsídio da tarifa social": "Desconto concedido em tarifas públicas para populações de baixa renda.",
-  "estoque": "Conjunto de mercadorias guardadas pela empresa."
+  "estoque": "Conjunto de mercadorias guardadas pela empresa.",
+  "Recolhimento pelo adquirente": "Situação em que a lei atribui a quem compra a mercadoria ou serviço a responsabilidade de pagar o tributo devido.",
+  "Lei Estadual": "Norma jurídica aprovada pelo Poder Legislativo com eficácia no âmbito do respectivo estado ou Distrito Federal.",
+  "Funcep": "Fundo de Combate e Erradicação da Pobreza, vinculado a um adicional de alíquota em tributos como o ICMS.",
+  "Tribunal de Contas": "Órgão que fiscaliza a aplicação dos recursos públicos e a legalidade das despesas do Estado.",
+  "Estoque": "Conjunto de mercadorias mantidas pela empresa para comercialização ou produção.",
+  "Arbitragem": "Método de solução de controvérsias fora do Poder Judiciário por meio de árbitros escolhidos pelas partes.",
+  "Tarifa Social": "Desconto na tarifa de serviços essenciais concedido a consumidores de baixa renda.",
+  "incentivos fiscais": "Benefícios concedidos pelo Estado para reduzir a carga tributária de determinados setores econômicos.",
+  "Presunção de 32%": "Percentual aplicado sobre a receita bruta para determinar a base de cálculo presumida do imposto.",
+  "adequação": "Processo de adaptação operacional e contábil das empresas às novas exigências legais.",
+  "Fundo de pensão": "Entidade fechada de previdência complementar que administra planos de benefícios para empregados.",
+  "Déficit": "Saldo negativo nas contas do fundo que pode exigir aportes extraordinários dos participantes.",
+  "Contribuição sobre Bens e Serviços, tributo federal previsto para substituir o PIS e a Cofins.": "",
+  "Contribuições federais atualmente incidentes sobre a receita das empresas que serão substituídas pela CBS.": "",
+  "Malha fina": "Processo de revisão em que a declaração do contribuinte fica retida devido a inconsistências nas informações.",
+  "planejamento das empresas": "Organização prévia das atividades para otimizar a carga tributária de forma legal."
  },
- "atualizado_em": "2026-12-29T13:57-03:00",
+ "atualizado_em": "2026-12-30T15:23-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
