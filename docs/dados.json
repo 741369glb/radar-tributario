@@ -1,6 +1,772 @@
 {
  "itens": [
   {
+   "id": "606255cdac7ac41f",
+   "titulo": "Estado do Rio vai cobrar até 8% sobre herança e doação no exterior",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd05KWUViUnY5RVd1eXFuZkVtZXNzckFYdjFmdjJjNTZiQk91MUlORVdJSElhT0lxcTRSRkgtNTExSTZYQmM0dWxySWo1d1FYc1F0bW1ud1VHMXU5OEk2SXNHQTdwS1VQLXE3RWJjSGFDMmk1aXVqMzNCaUZtLTFxbDdMLVp6aGp4TjNnTWdMMy04RUlw?oc=5",
+   "veiculo": "Ururau Notícias",
+   "trecho": "",
+   "data": "2026-12-31T13:36-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Estado do Rio",
+   "resumo": "Segundo a manchete, o Estado do Rio de Janeiro passará a cobrar uma alíquota de até 8% sobre heranças e doações envolvendo bens ou valores no exterior. A medida repercute diretamente no planejamento sucessório e patrimonial de contribuintes com conexões internacionais.",
+   "pratica": "Na prática, contribuintes e planejadores patrimoniais devem reavaliar os custos fiscais associados à transmissão de bens situados fora do país vinculados ao Estado do Rio. A incidência de alíquotas elevadas exige atenção redobrada na estruturação de doações e inventários internacionais.",
+   "termos": [
+    {
+     "termo": "Herança e doação",
+     "explicacao": "Transmissão de bens causa mortis ou por atos de liberalidade entre vivos, fato gerador do ITCMD."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "dfc679b755e6b974",
+   "titulo": "União acumula derrotas de R$ 82,2 bilhões no STF e STJ em 2026",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlY0SkZsZmU2OWh5cXdKMjRYdExtM3hjNDRlMkJDU0h6M1NfVFJDY1huZ1hDLWxEeGdFa3M1VG9aaUlkelF2TkJ6OE5wV2hmU05fRmFJV1RPMnQ2bkFpVTFhVkN6Z3M5bVNTMWxlcVRnc1BVci1TY3ZCclhlakw4cURJNXdfZUd5MkdWdFJFdkNvMWdsbFc4TU1iMA?oc=5",
+   "veiculo": "Vero Notícias",
+   "trecho": "",
+   "data": "2026-12-31T13:21-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a União acumulou derrotas expressivas no Supremo Tribunal Federal e no Superior Tribunal de Justiça no ano de 2026. O montante envolvido nessas decisões desfavoráveis aos cofres públicos federal atingiu a cifra de R$ 82,2 bilhões.",
+   "pratica": "Na prática, o volume expressivo de derrotas indica cenários de alívio para contribuintes em litígios estratégicos de grande impacto financeiro perante os tribunais superiores.",
+   "termos": [
+    {
+     "termo": "STF",
+     "explicacao": "Supremo Tribunal Federal, corte máxima do Poder Judiciário brasileiro."
+    },
+    {
+     "termo": "STJ",
+     "explicacao": "Superior Tribunal de Justiça, responsável por uniformizar a interpretação da lei federal no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d9e60dd8c6e6e76a",
+   "titulo": "Novo tributo federal tem cobrança adiada, mas notas fiscais mudam nesta sexta-feira",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYXczcUQ0elVENGRJM3R3UTFUWFBmYXh1QkZGZ0hYelRHaGlyMW4yN1JBaHh1OU9TNE05RDIwdnlLaVZpT1lhanpUdEloNXM2WVVmQlltSHJyc1Y5bm9GZXF5bkJPbWpORlhmWVBkdDl1a01KQ1FDVnlSNFNEYTVwZ1d3aTRTb1ZHV1lwWHRvdUJGZ3FaajRNSkU3b3EzS0tzLW5aNmQwYU1hazRKeVoxY3FsZ05WTmc?oc=5",
+   "veiculo": "Notícia Já",
+   "trecho": "",
+   "data": "2026-12-31T12:32-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a cobrança de um novo tributo federal foi adiada. Apesar disso, as notas fiscais passam por alterações já nesta sexta-feira.",
+   "pratica": "Na prática, as empresas e profissionais da área contábil devem atualizar seus sistemas de emissão de notas fiscais imediatamente, mesmo com o adiamento da cobrança do tributo.",
+   "termos": [
+    {
+     "termo": "Notas fiscais",
+     "explicacao": "Documentos eletrônicos obrigatórios que registram as operações mercantis e prestações de serviços para fins de apuração de tributos."
+    },
+    {
+     "termo": "Tributo federal",
+     "explicacao": "Imposto ou contribuição instituído pela União cuja arrecadação é destinada aos cofres públicos federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "46dc81fc872849cc",
+   "titulo": "Receita Federal atualiza perguntas e respostas sobre a reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUdWeDRRdzA3LXFFMzQ2ZG1vYWtxQnpIS3N6XzlPSk12b3Y0U1lfWFIxOG5DMVpUclh3cEV6WWs4YjFlamZJdTBpaHRhS2s5Z0VSeFNPR0dZSEgyYWxiU05qRW4yQ1Y5QTRQRndLbGwxSllSMjhGYmZmWHdDWDBsSmVkQjYySGRadUQ5WXhZc2s3aFZseDJFY2NYd3BsQ2U0RjViRzJOckwzbUtGalZhclR5VQ?oc=5",
+   "veiculo": "Canal Rural",
+   "trecho": "",
+   "data": "2026-12-31T12:29-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal atualizou o seu conjunto de perguntas e respostas sobre a reforma tributária. A medida visa orientar os contribuintes sobre as novas regras decorrentes das alterações constitucionais e legais na matéria.",
+   "pratica": "Na prática, a atualização serve como guia para que profissionais e empresas consultem os entendimentos oficiais do Fisco sobre a implementação da reforma.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "f79e091da175f9ea",
+   "titulo": "Decreto Nº 49350 DE 30/12/2026 - Estadual - Minas Gerais",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fbWhMUjBjekw1aU52aHl4RDNCMGEtLVNaSUpMSmkwdlgzcmQ0MzVDaUVSTDU0YW5qTGp6NGwtV3ZHRVZVWldRbGNiWW5TR0VOcm0zR0JCYVJCWThIckE?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T12:19-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Sefaz-MG",
+   "resumo": "Segundo a manchete, foi publicado o Decreto nº 49.350, datado de 30/12/2026, no âmbito do Estado de Minas Gerais. A norma estadual passa a integrar o ordenamento jurídico tributário mineiro, conforme indicado pelas informações oficiais.",
+   "pratica": "Na prática, advogados e contadores que atuam no Estado de Minas Gerais devem verificar o teor integral da nova norma para avaliar eventuais impactos nas obrigações fiscais de seus clientes.",
+   "termos": [
+    {
+     "termo": "Decreto Estadual",
+     "explicacao": "Norma jurídica expedida pelo Chefe do Poder Executivo estadual para regulamentar leis tributárias."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8202300ed342f95b",
+   "titulo": "IPTU/Palmas: Prefeitura de Palmas publica atualização da Planta de Valores Genéricos para o IPTU 2027",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aVkd1M2ZYMGV6aktJd2NYSThvRG1OUVpsODFTeTdnQmZFczM4Uk51dElZTzR1NkZ3aUhWYlhlcFNZam1NWkxKOW8ydDhOMHFKc212X3JObGM?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T12:15-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Prefeitura de Palmas",
+   "resumo": "Segundo a manchete, a Prefeitura de Palmas publicou a atualização da Planta de Valores Genéricos para o IPTU de 2027. Trata-se de um ato do Executivo municipal voltado à base de cálculo do imposto imobiliário.",
+   "pratica": "Na prática, a atualização dos valores genéricos impacta diretamente o cálculo da base de incidência do IPTU para o exercício de 2027 no município, exigindo atenção de contribuintes e profissionais da área imobiliária.",
+   "termos": [
+    {
+     "termo": "Planta de Valores Genéricos",
+     "explicacao": "Documento legal que define o valor venal dos imóveis para fins de cálculo do IPTU."
+    },
+    {
+     "termo": "IPTU",
+     "explicacao": "Imposto municipal incidente sobre a propriedade predial e territorial urbana."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "35c52d2879474508",
+   "titulo": "ICMS/SE: Governo de Sergipe publica decreto que prorroga benefícios fiscais de ICMS previstos em convênios do Confaz",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mMS1mSElqSUNlVWkxdXVlM2FiNGFIRDFMYWtHV2RkNkExdW4tNVlJLWlvTzlaQlJNMklQd284Z1dXblp2VDBfaXM0X01RMjNWSjBGT1VCQl8?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T12:09-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Governo de Sergipe",
+   "resumo": "Segundo a manchete, o Governo de Sergipe publicou um decreto prorrogando benefícios fiscais de ICMS que estavam previstos em convênios do Confaz. A medida impacta diretamente a política de incentivos fiscais do estado.",
+   "pratica": "Na prática, as empresas beneficiadas por esses incentivos no estado de Sergipe poderão continuar aplicando as regras de desoneração do ICMS conforme a prorrogação estabelecida.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Circulação de Mercadorias e Serviços, de competência estadual."
+    },
+    {
+     "termo": "Confaz",
+     "explicacao": "Conselho Nacional de Política Fazendária, que reúne representantes de todos os estados e do Distrito Federal."
+    },
+    {
+     "termo": "Benefícios fiscais",
+     "explicacao": "Vantagens legais que reduzem ou eliminam o pagamento de tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "336ebcc2983b9abe",
+   "titulo": "Receita declara que CPC 51 não altera tributos federais e fixa regra de demonstrações no lucro real e presumido",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlVSbEZaV1V2bWZWSktyWXh4RjB1NFRzZzRMdnhwNWRmcGltN0ZXOWx6VG1EdjVDTU1wTFZYQTZIajdJbENjbmQ3eVMzTFIwdjRSU3QzQUE3TjNnbjhTRUJlX1g0OU1LRTQ2MUVrZjFvWDhod21Scy1pT1pkSElYR3VpRHFaYl9tdXpIWVJFb08yUzNvS2cyanhueWhmMUdrTkc0?oc=5",
+   "veiculo": "atlaspublico.com.br",
+   "trecho": "",
+   "data": "2026-12-31T12:04-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Imposto de Renda",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal declarou que o CPC 51 não altera os tributos federais. Além disso, o órgão fixou regra sobre demonstrações aplicáveis ao lucro real e ao lucro presumido.",
+   "pratica": "Na prática, a manifestação orienta empresas e profissionais sobre o tratamento contábil e fiscal exigido pela Receita, evitando distorções na apuração do lucro real e presumido.",
+   "termos": [
+    {
+     "termo": "Lucro real",
+     "explicacao": "Regime de apuração do Imposto de Renda baseado no lucro contábil ajustado por adições e exclusões legais."
+    },
+    {
+     "termo": "Lucro presumido",
+     "explicacao": "Regime de tributação em que a base de cálculo do imposto é estimada por meio de percentuais aplicados sobre a receita bruta."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1841441acbb728fb",
+   "titulo": "STF adia cobrança da reforma tributária; empresas não podem parar adaptação, alerta especialista",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVNETVA5eUVLZ1dOY1FMZi0wTjdHU0NRWlQ2X05DdEpoN1pjSFdqZGRXQ0YwMllaRUI4UWVHaTFTUl9fRTFjX1BvSW9KLU9JcS1iaXF6eHJZVlRoanVWVkZIWTM2a1h2cHloV3oxMDB4Smh2VFF4eWFZRG5VTWtwQ3BrelRpYkhpa2U5N3VRbFh3ZFMxNmtDRXUtUnlLQloxdUV1ZldwM0EyRkdKOE1vUGJmdVhWeDZfa2U1R1VhLUgtWjlucnh2V3lVR21Qa3RXRm1r?oc=5",
+   "veiculo": "www.bra1.com.br",
+   "trecho": "",
+   "data": "2026-12-31T11:51-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal adiou a cobrança relacionada à reforma tributária. Apesar da suspensão temporária, especialistas alertam que as empresas não devem interromper o processo de adaptação às novas regras.",
+   "pratica": "Na prática, os contribuintes ganham um fôlego temporal, mas devem manter os investimentos em compliance e reestruturação interna para evitar gargalos futuros.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural na cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e8edf598622d1e42",
+   "titulo": "Imposto Seletivo para carros começa a ser cobrado em março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUlU2bkVRZG1LQ0dEQVI2dkZ3NnFnbi1QT0lzR1RTUmNBcXItWmh2Um1JcTFRV2ppVWpHRjlNZkp0TWRVc1ppeU5fSzB6MThuUjRKclVYR2wtTWVMS3ZZRlhxZ1Jzc2lwREdNZmtyZFFaM0ItWFdsOWVsQVZaMkJ0QnF4MHNNUW1JZHhObzNJbkVHTU5NMF9nN2NUMWUzd0V2c0NBcWdWdnE?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-12-31T11:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Imposto Seletivo incidente sobre veículos automotores terá sua cobrança iniciada em março de 2027. A informação aponta o marco temporal para a exigibilidade dessa exação no âmbito do novo sistema tributário.",
+   "pratica": "Na prática, montadoras, importadores e o setor automotivo devem se preparar para a adaptação contábil e de precificação até a data estipulada. Contissionais e empresas da cadeia automotiva devem monitorar o cronograma para fins de planejamento e compliance.",
+   "termos": [
+    {
+     "termo": "Imposto Seletivo",
+     "explicacao": "Tributo previsto na Reforma Tributária com foco em desestimular o consumo de produtos nocivos à saúde e ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "30bacf26299bfc1a",
+   "titulo": "Pix em 2027: entenda o que a Receita pode fiscalizar e quando há incidência de imposto",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOERUdVlObTZSUGV1MEw5em11WjFxQ25ZYlNxOEN4V3B5VkZzUjE5Mm1YM1JQQjBLM1JKazNUMURaV2tRU2lERWdNMS0zaWdsbE5sbWtITVNHczc5a1czSFFWUnYxTFhPV2dwVjVrOHpjd0VsYkRadE1SelZLZnVhazl0YVRKQU1sMXl3NGxZZDlyRFdISEd2Q21NbzVWN2FNajNyLVJfa0l0MmlERm1BRkRidkpmbnY1OERaVHhjN1dTR0ZjVUxiM0J6aEpWY0FzdG03Z3NGN2FyNUpya0xWSURhV2FLc0wyWVE?oc=5",
+   "veiculo": "Termômetro da Política",
+   "trecho": "",
+   "data": "2026-12-31T11:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, o ano de 2027 traz expectativas sobre o escopo de fiscalização do Pix pela Receita Federal e as hipóteses de incidência de imposto. O debate aborda o cruzamento de dados financeiros e o cumprimento de obrigações tributárias pelos contribuintes.",
+   "pratica": "Na prática, a atenção ao compliance fiscal nas transações via Pix deve aumentar, exigindo maior cuidado na conciliação contábil por empresas e profissionais.",
+   "termos": [
+    {
+     "termo": "Pix",
+     "explicacao": "Sistema de pagamentos instantâneos cujas movimentações financeiras são monitoradas para fins de fiscalização tributária."
+    },
+    {
+     "termo": "Incidência de imposto",
+     "explicacao": "Ocorrência do fato gerador que obriga o pagamento de tributo sobre uma determinada operação financeira."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "23dc3542b8451023",
+   "titulo": "PGFN abre consulta pública para ouvir cidadãos sobre Cadastro Positivo Fiscal",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRzM5Unc3b01oNF9udUpaUEhZeGVBSlF6ajdfNEhBVi1WYmpfOXZvaVJVaTdYUnVIRFZNWmpHUExsZUljcl9OZEdLc3I5a1FUMG9NMkI1MW1RMjNQREd4V1I1YVJXdS1Mc0N2Z080eHdmeVNpcFlVRzEyQnUzZmdfUFM0QlhBODdVUUN1c3FqQ1ZHdG85ZXZyZkRWdzN6NGJkNGg0QXB6ZDdhTnppNmhNYi11N1JELWpYMUlGTzJGMm5xT3Zta2w5bEF3?oc=5",
+   "veiculo": "Governo Federal",
+   "trecho": "",
+   "data": "2026-12-31T11:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "PGFN",
+   "resumo": "Segundo a manchete, a Procuradoria-Geral da Fazenda Nacional abriu uma consulta pública para ouvir a sociedade sobre a implementação do Cadastro Positivo Fiscal. A iniciativa busca a participação de cidadãos e interessados no tema relacionado à gestão e conformidade fiscal.",
+   "pratica": "Na prática, a abertura da consulta permite que contribuintes e profissionais acompanhem e participem da construção de novas diretrizes de relacionamento com o Fisco no âmbito da dívida ativa e conformidade.",
+   "termos": [
+    {
+     "termo": "PGFN",
+     "explicacao": "Órgão responsável por representar a Fazenda Nacional em matéria fiscal e cobrar a dívida ativa da União."
+    },
+    {
+     "termo": "Cadastro Positivo Fiscal",
+     "explicacao": "Mecanismo voltado a reconhecer o bom comportamento e a adimplência dos contribuintes perante o Fisco."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6712f58758d5605b",
+   "titulo": "Receita Federal fixa 31 de dezembro para entregar a DOI de novembro",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQWZJcU9uVnFSVi00MHR5dVJteDhLc0lmYVE4eG11S2I0cWxOVU01TFJSZXZhanJQbzRQdUlCX3NwTGpVekVUQUNHbGY2UTJzZ2hINXg2blhJajlRYUNiNUxhbVVRQjBRMlBBTkZmbFB4bDdpT1Q0NGRiRTVybGlLZFRfdHAyczZ0ZlFKeFJ2ZTRZZzNiZ3pJN0VTMnMxUHE1ZURWTDV5U0RyZw?oc=5",
+   "veiculo": "Mix Vale",
+   "trecho": "",
+   "data": "2026-12-31T11:38-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Planejamento e compliance",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal fixou o dia 31 de dezembro como prazo para a entrega da Declaração sobre Operações Imobiliárias (DOI) referente ao mês de novembro. A medida estabelece o cronograma oficial para o cumprimento desta obrigação acessória perante o Fisco.",
+   "pratica": "Na prática, os profissionais e cartórios responsáveis devem atentar-se ao prazo estipulado pela Receita Federal para evitar autuações por atraso no cumprimento de obrigações acessórias.",
+   "termos": [
+    {
+     "termo": "DOI",
+     "explicacao": "Declaração sobre Operações Imobiliárias exigida pela Receita Federal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "34132665a3639624",
+   "titulo": "Protocolo ICMS Nº 165 DE 30/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uSmVNSlc4T1FVWWZJZWhCRDVnY21kU0pISUdtLVRvZnlQQzRaaXFyWHRMVGZveDUwWFlHdW84X0RDc2Q0eEkzRkEyQTdYX3pOYjllU2txYkdPT3hnR3c?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T11:35-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "CONFAZ",
+   "resumo": "Foi publicado o Protocolo ICMS nº 165, datado de 30 de dezembro de 2026, conforme divulgado pelo portal LegisWeb. Segundo a manchete, o ato normativo trata de disposições relativas ao Imposto sobre Circulação de Mercadorias e Serviços. Como o texto detalhado não foi fornecido, trata-se de um registro formal da publicação desta norma tributária.",
+   "pratica": "Empresas e profissionais da área devem verificar o teor integral do protocolo para identificar possíveis alterações de convênios, substituição tributária ou obrigações acessórias aplicáveis aos seus setores.",
+   "termos": [
+    {
+     "termo": "Protocolo ICMS",
+     "explicacao": "Acordo celebrado entre os estados no âmbito do Confaz para harmonizar regras relativas ao ICMS."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "adf73ee27bdb2ca2",
+   "titulo": "Protocolo ICMS Nº 163 DE 30/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tVkxhRmtRR0hDOFd6TmdPQzc2OEVzT2VjOVNTX005TXIxYWlVVV9ZUmdhbFFWN3RFNnprT1lBUjkxMmFJYklxR3oybVBhOWFYRFZBeVlKcU9idWJLbHc?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T11:35-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "LegisWeb",
+   "resumo": "Segundo a manchete, foi publicado o Protocolo ICMS nº 163 em 30 de dezembro de 2026. Tratando-se de um protocolo, a norma afeta as regras e convênios relativos ao ICMS entre os estados.",
+   "pratica": "Na prática, profissionais e empresas devem aguardar a divulgação do teor completo do protocolo para verificar possíveis alterações em obrigações ou procedimentos relativos ao ICMS.",
+   "termos": [
+    {
+     "termo": "Protocolo ICMS",
+     "explicacao": "Acordo celebrado entre os estados para harmonizar procedimentos relativos ao imposto."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "38259a95210b4a40",
+   "titulo": "Protocolo ICMS Nº 166 DE 30/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yRDJzN09IbWQxS0tBVVljaDBDaWJnSnFCMEJ4QnVsQ0tUR2ZlOUNlcFFseVRSRkVRMHhtck1FVzlJS04wTUJjcmk3ZktyNi1zYjBRSjBDMGJzWDFKNmc?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T11:34-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "CONFAZ",
+   "resumo": "Segundo a manchete, foi publicado o Protocolo ICMS nº 166, datado de 30 de dezembro de 2026. Trata-se de um ato normativo que envolve as regras relativas ao Imposto sobre Circulação de Mercadorias e Serviços.",
+   "pratica": "Empresas e profissionais da área devem verificar o teor específico do protocolo para identificar possíveis alterações nos procedimentos de ICMS aplicáveis aos seus setores.",
+   "termos": [
+    {
+     "termo": "Protocolo ICMS",
+     "explicacao": "Acordo celebrado entre os Estados para harmonizar procedimentos relativos ao ICMS."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1f8f856539d34790",
+   "titulo": "Acordo no STF empurra prazo do CNPJ técnico da reforma tributária para 28 de fevereiro",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWlsam5HR0FCVzQ3T1ZBVWdTVlkwLVRMdzdwMkhQWkNZaWdEODFORlU3QlpXNm5lTWhWSnFYLTViVnpGX2NlblVONjB0c2o0dmYwWVdJT1VTd0lrdEpTWWJuUEpFR2ZDTTA3ZERYajU3ZDh0T1FISXY3WjFmdmZEQjJpY0VmOGc5QTNhTkhnN1FKMjhOektKMW5jTGJubFVDaWNESVZLbUhtNkFDSGpEQlRBTDVlVkZQZFpJZmFISmE2RVnSAcgBQVVfeXFMTTdiXzJzSWwxc1hlRlRkUEI0b01mNWEzX1YwNFpXcGNZNmlvYXIwczE3UmNuVlhvYTY4T0RzakRfODRkc2toVkNkRHRibkVVNXMwVU1nQzRLdDFtNVNLeVIzc1k5enJNLXhEY29qbC1aXzNwbmtWX1loUHJBSmkxQWctbFB6WGZYUk1tQUV1Z0pzR0tmRVpWLXhGdGNJcHdsYWJJOHhIOVV5TGJGM3dpYVFSM1RlZVlLVVAwSnF6ZlU3ZjU0TWV4Z2U?oc=5",
+   "veiculo": "O Cafezinho",
+   "trecho": "",
+   "data": "2026-12-31T11:15-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, um acordo firmado no STF resultou no adiamento do prazo do CNPJ técnico relacionado à reforma tributária para o dia 28 de fevereiro. A medida impacta o cronograma das exigências técnicas decorrentes da nova estrutura tributária.",
+   "pratica": "Na prática, a dilação do prazo concede mais tempo para que empresas e profissionais adequem seus sistemas e cadastros às exigências técnicas da reforma.",
+   "termos": [
+    {
+     "termo": "CNPJ técnico",
+     "explicacao": "Identificação cadastral de natureza técnica exigida no âmbito da nova legislação tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7686877bc8c9b288",
+   "titulo": "PGFN abre consulta sobre Cadastro Fiscal Positivo de bons pagadores",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmlZSmFja1haZ2RoU3pJTmItMC0ySFkzcHZCTHg2RlpBcnVaZ3BxVXZRalRLazhsY1YtTzhBZHI3bm82eExXRlBiV2o3MXc0Sm9sOThZSVBWVmFYNFZNNm1PelVZaUxjcjN2MHpFVUR1ZmIxVTBwdGZEaUstb0E4MklnLXBBbE1nT1RQNTBtNA?oc=5",
+   "veiculo": "Blog do Esmael",
+   "trecho": "",
+   "data": "2026-12-31T11:12-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "PGFN",
+   "resumo": "Segundo a manchete, a Procuradoria-Geral da Fazenda Nacional abriu uma consulta pública voltada ao Cadastro Fiscal Positivo. A iniciativa é destinada aos chamados bons pagadores, buscando estabelecer critérios ou debater regras para esse grupo de contribuintes.",
+   "pratica": "Na prática, a abertura dessa consulta permite que advogados, contadores e contribuintes acompanhem e participem da formulação de diretrizes que poderão beneficiar empresas com regularidade fiscal.",
+   "termos": [
+    {
+     "termo": "Cadastro Fiscal Positivo",
+     "explicacao": "Registro que reúne contribuintes considerados adimplentes e com boa situação fiscal perante a administração tributária."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3b81750376177947",
+   "titulo": "Receita adia a março prazos do IBS sobre imóvel, seguro e carro PcD",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbV9YdUZpcFBIbXdNbGM4VU1DMS1QYTNZOVJSSTBBTDl1TldwcERWM0Z5UzUtNGRZdWpTMHhkMmU0cnRuTTNkQlhHU29CNHI4Rzk0aU9MZGJLdnhRcGkwVHotM2dXM29QS05KNFVncm8wcFFCM19lSGpiejZWQk9iM0ptY2Frakw0STJHV3dDbjB2UQ?oc=5",
+   "veiculo": "Blog do Esmael",
+   "trecho": "",
+   "data": "2026-12-31T11:11-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal adiou para março os prazos relativos ao IBS incidente sobre operações com imóveis, seguros e veículos adquiridos por pessoas com deficiência (PcD). A medida altera o cronograma original de cumprimento de obrigações tributárias para esses setores específicos.",
+   "pratica": "Na prática, a decisão concede um fôlego temporal aos contribuintes e profissionais da área para se adequarem às exigências do IBS nessas operações específicas até o mês de março.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços instituído no âmbito da reforma tributária para unificar tributos sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "75171c0e4c20236b",
+   "titulo": "Reforma Tributária: Adiamento da Reforma Tributária - Adequações",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxUm42Ul9YS3pZSXlrSHUwbkQ5S09LbURaR1VGakJUcG9FQml5QnktMkhfRE85NEtBZFRibGpEQ1ZZT3BjWHJ4aUNRV0xQMUdMenlROHM4dXA?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T11:09-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, discute-se o adiamento da Reforma Tributária com foco em adequações necessárias. O título aponta para mudanças no cronograma e ajustes na implementação das novas regras tributárias.",
+   "pratica": "Na prática, profissionais e contribuintes devem acompanhar possíveis mudanças nos prazos de transição e adaptação exigidos pela Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações legislativas na estrutura de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2603853ef5a4dc3f",
+   "titulo": "Mesmo após aval do STF, taxa de incêndio continua sendo contestada na Justiça do Rio",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa0FxazRIdlBJLXFUYlZ6d0ZsTktzWkpQUTlyZ1JLVHFyWE9rRS1nZTNneERZVEFmZ3llcEMxWHdQZFFwYkYzbFFpeE9CVDF0aVRsOTVYb0twZzN1RDNBREFmYU12eVNNb2hNUk05TVZYTDZ1eEVKTEphcV9oamVXSjQ4TTRBNmF1T0lTajVVSGduWWFEQ0NQR3hyMDk3THljM3BROXJtRTZXanAtRjY2OUJFa2RFRGR1QUNxcWNCWHVyVlBfSmNqbXFqWXg?oc=5",
+   "veiculo": "Diário do Rio",
+   "trecho": "",
+   "data": "2026-12-31T11:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a taxa de incêndio do Rio de Janeiro continua sendo alvo de contestações judiciais, mesmo após ter recebido aval do Supremo Tribunal Federal. A notícia reflete a persistência de debates sobre a validade e a cobrança dessa exação estadual.",
+   "pratica": "Na prática, contribuintes do estado continuam avaliando medidas judiciais para questionar a cobrança, exigindo acompanhamento atento por parte dos profissionais do direito tributário.",
+   "termos": [
+    {
+     "termo": "Taxa de incêndio",
+     "explicacao": "Cobrança instituída pelo Estado relacionada à prestação de serviços de prevenção e combate a incêndios."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "94d97507fa132c20",
+   "titulo": "Resumo das Legislações Oficiais da Reforma Tributária - Dezembro/2026",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hZmFIM2kza2dBcmhvYUc3M3NSNUM5T3otbEFnYnV3VHdMMGRSSmt1b3R0U1ptSW1qTi1wMVdBMkZ0a3RTU3VGZ0dmWHVTSkFSTDJJQTdSdEg?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T10:35-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, foi publicado o resumo das legislações oficiais referentes à Reforma Tributária em dezembro de 2026. A consolidação compila as normas editadas no período para orientar os operadores do direito sobre as novas regras do sistema tributário.",
+   "pratica": "Na prática, a compilação serve como guia para que advogados, contadores e empresas acompanhem de forma concentrada as atualizações normativas da Reforma Tributária. Permite maior segurança na consulta e na adaptação aos novos normativos que entram em vigor.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que reestrutura o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9778f6781515c9cd",
+   "titulo": "Receita Federal extingue fator de ajuste para regularização de obras de construção civil",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTmdqb21LWVVjMXl0S3RSLWJWZVR3RXdFVk5ySWlHQlRSMi1VcXlOTUxBQXhzZVFLWmgtY0dDQl9yNzdGaUdYLVExa29oN2FVM1NWUGNFTlJHV3dKak1EdEdTMnRLYWpyN2xVMkFzWTY4c1Zta2ZxWHFrRlE0T1pRUDNyS3VjQjF5MklNcEcyUVA2a0o2MGs5a1JiN2xaMl9QWDlGUGY1WFRKWFMxcUxhRkN2N0pHRFRpTjhid1VZdWZJb3F1YU9fWk5NajI5RVNFbVdrMmc4cFk0dGJoMEJKVnBlS0xCbE8yNXdHYW1pSkVPdw?oc=5",
+   "veiculo": "Governo Federal",
+   "trecho": "",
+   "data": "2026-12-31T10:31-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal extinguiu o fator de ajuste aplicável à regularização de obras de construção civil. A medida altera as regras administrativas para a regularização dessas construções perante o órgão federal.",
+   "pratica": "Na prática, os contribuintes e profissionais da área de construção civil deverão observar a extinção do fator de ajuste ao calcular e promover a regularização de suas obras junto à Receita Federal.",
+   "termos": [
+    {
+     "termo": "Regularização de obras",
+     "explicacao": "Procedimento necessário para acertar a situação de construções perante a Receita Federal e obter a certidão negativa."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ec41d3ae488fcbae",
+   "titulo": "Prefeitura de Palmas reajusta em 4,82% os valores de referência para cálculo do IPTU de 2027",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYl9Uak1kLTQzdm1BellNZjFvQUxxU3lVS3pBWjFYYmtIcFdpNW41R2FzR0dDT25JVWdSRHlaSVBwYzQ0UGVySlhpRW1xXzVTUGFFMFM0VnNPdHBBOTdpdXNDM29jZ01iQVItY2M1cnVPLTR3UWJPZ3Qzc0t5OEJLNmFNWGR1RkJYekxNcEdPWkczRWdUYlZPazRUNXZxd2xOYXVMUEtRLV8tRDFfTnIzVmo3eC1acmJhT2U4UmlhMTZuNUk20gHKAUFVX3lxTE1sRjdkamdUVHVoUDZwOHlFNE5QMFpUd25JV3RJZ2RESWVRVFRwYWtnU3RxY05ZXzlBTkNPa1hBU1FtMVRhdmVWckFOcmtHaVhxNkxTVXl2SFhqVllaQjBSMmh1dUtMZ1RGZ2dRYnFJM3pQYS01aFBHVm95ckJsVUlsNEVOYktFVzBKOXYzTnd6OUVUSDVHWGtQcTNlTE5OWjhCdUdNa0dXRVg0OHlmZW9qWWdSZVRGU1czYUtKYUtRUE9tdm56b2dlVFE?oc=5",
+   "veiculo": "Jornal Primeira Página",
+   "trecho": "",
+   "data": "2026-12-31T10:26-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Prefeitura de Palmas",
+   "resumo": "Segundo a manchete, a Prefeitura de Palmas reajustou em 4,82% os valores de referência para o cálculo do IPTU do exercício de 2027. A medida atualiza a base de cálculo do imposto municipal para o próximo ano.",
+   "pratica": "Na prática, os contribuintes da cidade devem esperar um acréscimo proporcional no valor venal dos imóveis considerado para a cobrança do IPTU em 2027.",
+   "termos": [
+    {
+     "termo": "IPTU",
+     "explicacao": "Imposto municipal cobrado anualmente de proprietários de imóveis urbanos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8127bd03b991bb32",
+   "titulo": "Quem é aposentado e tem doença grave pode parar de pagar Imposto de Renda e pedir de volta os últimos cinco anos sem passar antes pelo INSS, decidiu o STF",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOa0dxU1Rta3c2N1hHRHVDMnpfeTBQVlBObk9UaXhsMHhuMFhMWEVzUXpLblFUMjk2dnB5MzNwSWFtZlJTdkJnWC1yYnFXYmJad2c1ZzduS0ZyWTFWSTA5MEo0MXN3S252V29Rc2xnSVByZEJpRmY1b2N6QzFncmQzcGhxdU84NVlNNGJfSGNheHpxTzRXMFNXU0h0S0FhdXp5bjFTYTNFaUNmd3o5aXdoWTVaOEhCOFFQeEVsTW40WEcwVWtjTzRtSjdaU21mQ2FkQk5JVGJ2MWhOSDF6Q0JOV1RCa3MyaGlwdnQ2UERVejhFV3M3UU16QS1RTkUtcGFjX1hCRkc1amZPR2dOem1BNVpvR0NuWjQ?oc=5",
+   "veiculo": "Portal 6",
+   "trecho": "",
+   "data": "2026-12-31T10:25-03:00",
+   "tipo": "Julgamento",
+   "tema": "Imposto de Renda",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal decidiu que aposentados portadores de doença grave podem cessar o pagamento do Imposto de Renda e solicitar a restituição dos valores pagos nos últimos cinco anos. A publicação destaca que o entendimento dispensa a necessidade de passar previamente pelo INSS para obter o direito.",
+   "pratica": "Na prática, a decisão simplifica o caminho para contribuintes com doenças graves buscarem a isenção e a repetição do indébito tributário diretamente, sem a exigência de prévia via administrativa no INSS.",
+   "termos": [
+    {
+     "termo": "Imposto de Renda",
+     "explicacao": "Tributo federal incidente sobre a renda e os proventos de contribuintes."
+    },
+    {
+     "termo": "Repetição do indébito",
+     "explicacao": "Direito de pedir de volta valores de tributos pagos indevidamente aos cofres públicos nos últimos cinco anos."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7ccb88b4708bd816",
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5acHRBQ3FsLWxnMVdyZGZYV05BNDhaRmhKOHNnMUwxbEZHMGt6ODZhaTBLVmN4VmhiZUZJbTVzNFYzZWhmM05wWUZpMzVBYUkzZVZJQmtXZVk?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T09:44-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal e o Comitê Gestor do IBS anunciaram a implementação gradual do sistema de split payment com início previsto para 2027. A medida está inserida no contexto das mudanças trazidas pela Reforma Tributária no sistema de consumo.",
+   "pratica": "Na prática, as empresas e profissionais da área contábil e jurídica devem se preparar para adaptar seus sistemas de faturamento e pagamento a essa nova modalidade de retenção e repasse de tributos. Como o trecho é ausente, os detalhes operacionais específicos ainda dependem de futura regulamentação.",
+   "termos": [
+    {
+     "termo": "split payment",
+     "explicacao": "Mecanismo tecnológico de pagamento em que o tributo é separado do valor da venda de forma automática no momento da liquidação financeira."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços, criado pela Reforma Tributária para substituir o ICMS e o ISS."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e1aa517a8ccac632",
+   "titulo": "STJ reafirma incidência de contribuição previdenciária sobre horas extras pagas por empresas privadas",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNThGYXhjMndHMThGX01vN3V6eEY1Wl9ON2RHWERVSV9Tbk5TZ1FzcTJ3dWtQRGtfUjRCeDQxdzdzM2FYT01hbDZRbHFMY2V1b0NuLVFZUXQ0ekJacUNzZExzMldtRkFxVTlVX3ZQWWNLNmhDQ1VCR1JXakF6YTdYYzY3SU14Y0ZTNHc2aWVtMnlldThDa01OSk5OcDFwWG4tS08xTlgzS2lXQ1A0NVlHajZ6cjJmdWFlV3ZHSlNYMFpqQ3FJQ0NVbE1fY2ZMUVdp?oc=5",
+   "veiculo": "Portal Juristas",
+   "trecho": "",
+   "data": "2026-12-31T09:33-03:00",
+   "tipo": "Julgamento",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete do Portal Juristas de 31/12/2026, o Superior Tribunal de Justiça (STJ) reafirmou a incidência de contribuição previdenciária sobre as horas extras pagas por empresas privadas. A publicação indica a consolidação do entendimento da corte sobre a exigência do tributo nessa verba trabalhista.",
+   "pratica": "Na prática, a confirmação do entendimento pelo STJ reforça a obrigatoriedade do recolhimento da contribuição previdenciária sobre as horas extras pagas aos empregados, mantendo a rotina de apuração das empresas privadas.",
+   "termos": [
+    {
+     "termo": "contribuição previdenciária",
+     "explicacao": "Tributo destinado ao financiamento da seguridade social."
+    },
+    {
+     "termo": "horas extras",
+     "explicacao": "Remuneração paga pelo trabalho prestado além da jornada normal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c6d6e76f675c1e48",
+   "titulo": "Prefeitura de Palmas atualiza valores de referência para cálculo do IPTU 2027 com correção de 4,82%",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUDhiVTMyOTFPYmVXWmZrV055V0d4TU0yTExhX1BiSVRzRllVSXhXbkdrYUwxWmZWRW5DaFlTTmp6YmYweGJQVWpueHRLVHIwQm5TUGtfdlZiQUUzYWQwRGRMeTJpZFk3cGUydTZrTWoweXdQZjdlU0E2LUJVc2Z5M1I0WFpERnhUNUFxLWVRYndJX2JTeUJ4NzBYOVU3X2R5UU9aampHZXhqR0w2eFh1MzZVb3MwQVc4c1ZKTlN5SVowSl9TTGlEcUhqajNfZnJO?oc=5",
+   "veiculo": "Agência Tocantins",
+   "trecho": "",
+   "data": "2026-12-31T09:33-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "Prefeitura de Palmas",
+   "resumo": "Segundo a manchete, a Prefeitura de Palmas atualizou os valores de referência para o cálculo do IPTU de 2027 aplicando uma correção de 4,82%. A medida define a base de cálculo para a cobrança do imposto municipal no exercício mencionado.",
+   "pratica": "Na prática, a medida orienta contribuintes e profissionais sobre o percentual de atualização da base de cálculo do IPTU aplicável na capital do Tocantins para o ano de 2027.",
+   "termos": [
+    {
+     "termo": "IPTU",
+     "explicacao": "Imposto predial e territorial urbano de competência municipal."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d7f1a6bc091b45f5",
+   "titulo": "GPA (PCAR3) reduz passivo de R$ 10,24 bi com desconto de 75,9%",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWZsSlhWZm1fQjd0WlY2dHhqcE5mb2RrbnlFVW9id1VpUzZRU3k4WURaWFNJcXJZU0ZPS3BPN1MzYVY3OVh5c1UtUGFNTnJXcmRPWE4xSHc1Mkw5VEJFRnQ2U1BnV3JtTG1rZVh4RzIxbFRreHpJdkpRQ2ViT3Z5YXpuc0JpNEhjbkx3UFJ0QXMyX081a1R3?oc=5",
+   "veiculo": "Guia do Investidor",
+   "trecho": "",
+   "data": "2026-12-31T09:29-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o GPA (PCAR3) conseguiu reduzir significativamente o seu passivo bilionário. A operação envolveu a aplicação de um desconto de 75,9% sobre o valor total da dívida original.",
+   "pratica": "Na prática, a notícia ilustra como a renegociação de passivos de grande monta pode aliviar a saúde financeira de empresas por meio de deságios expressivos. Contudo, sem o trecho detalhado, não é possível precisar a modalidade exata de transação ou programa utilizado.",
+   "termos": [
+    {
+     "termo": "Passivo",
+     "explicacao": "Conjunto de obrigações e dívidas de uma empresa."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ec9b13581a48ebbe",
+   "titulo": "Reforma Tributária: Split payment terá implantação gradual a partir de 2027 e deve alcançar instituições financeiras até 2028",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00bXo2Ml9ERVlIV2RaZmJZSVZRM1pKeHpxYWtlWG9kYzhwOTd4LWVYRkJmQ1dSTldhaEQ5bWQ0S3E1d0xDZ2JWSlNiaGhjTU1ibnBjMHhITm8?oc=5",
+   "veiculo": "LegisWeb",
+   "trecho": "",
+   "data": "2026-12-31T09:19-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o mecanismo de split payment da Reforma Tributária terá uma implantação gradual a partir de 2027. Além disso, a previsão é de que a medida alcance as instituições financeiras até o ano de 2028.",
+   "pratica": "Na prática, empresas e instituições financeiras devem se preparar para a adaptação tecnológica e de compliance exigida pelo novo sistema de recolhimento gradual.",
+   "termos": [
+    {
+     "termo": "split payment",
+     "explicacao": "Mecanismo de pagamento dividido que recolhe o tributo automaticamente no momento da liquidação da transação."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0a6c76f4f65a23d0",
+   "titulo": "Reforma Tributária: quem fica de fora, quando nasce e quanto vale",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2JTM0QtUm5Ma2Y2Q1o4bmZTaXh2SmtGd3hCc0tyR2RSdUdmd2pCNkw0cFZrXzhVM2VDRUhRYWJKSUU0WW1FOWptcVY3LVhIMlo2Q25Gam1OdlNfbFlXSjdOeHBHcEI4ZTNuci1uUG9QbWVIWi00M1JZXzFZSmtQLVE3b1dmd01xZXdndjAzWGQwOWtic2ZfT3gwNHZaM0VhNFp2elRR?oc=5",
+   "veiculo": "Últimas Notícias",
+   "trecho": "",
+   "data": "2026-12-31T09:11-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, foram divulgados aspectos centrais da Reforma Tributária, abordando quem fica de fora das novas regras, a data de vigência e a expressão financeira das mudanças. Como o trecho original não está disponível, a análise baseia-se exclusivamente nos tópicos indicados pelo título veiculado.",
+   "pratica": "Na prática, profissionais e empresas devem monitorar os detalhes normativos da reforma para entender os impactos práticos na carga tributária e nas futuras exigências de conformidade.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Modificação estrutural na legislação de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4013d739795bc262",
+   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTmloVmRWLW9NVFEzdWR6UzgyUThzR2lXN0IyOEMyQkJPcE5Lb05YNzZ5NmQ4ZGs3SWFuYlFYU01ZeHVtR1ZDTGxkSFFuNEJXbVN4aUwyakttLWZMSlROSF9XQTlmNTd0NzdXa3kzaDVQZVNuSnEyejZ6N3hRS3ZRUFlTN2l0UGNZSzZMWlRWaFRFTnVaNDBMd3BYcGhTQmZLeE1KeWZKZDlzWTZfM2RWbncwYlQ2R3JHajNzaUdYbk8tYjlDSWJjZjhHWHlCUDBHVFlDWlJZRlktWUtMR1NpU2Z3SjgwRGJ6TmpRRHlJQ2dlN2xVM2k0VDhMMG9lRnA4M2hBWmN3TUF5dDA?oc=5",
+   "veiculo": "Governo Federal",
+   "trecho": "",
+   "data": "2026-12-31T09:07-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Governo Federal",
+   "resumo": "Segundo a manchete, o Brasil instalou um comitê com o objetivo de unificar a interpretação dos novos tributos em todo o território nacional. A medida faz parte do contexto da Reforma Tributária.",
+   "pratica": "Na prática, a iniciativa sinaliza esforços para padronizar a aplicação das novas regras tributárias, o que tende a impactar a segurança jurídica na interpretação dos novos tributos.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Modificação estrutural no sistema de arrecadação e cobrança de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3d183e46b3ac9fbc",
+   "titulo": "Reforma Tributária: cobrança de CBS e IBS começa em março; veja o que muda",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVJ4dVRkc3hCUERvNE9MOXg3MndiTVZGLVZHb3A2dmk0V21qNUFVYkYxcHJwYUY1WXg0NE9PTGFoS0taWU1hRW1IWmV5VklKU2VxUXdVMUg2NHRsR3ZnZ2tmX0Y2TDU5clhkUUc3SXFtQ1lDcEVzcjNnbll0dlFGOElLdHpoRmktNHhBa00temVWSm5RVmVrSXFjamlybWY3LURBMjF6U0JPcHlz?oc=5",
+   "veiculo": "O Paraná",
+   "trecho": "",
+   "data": "2026-12-31T09:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do jornal O Paraná, a cobrança da CBS e do IBS no âmbito da Reforma Tributária tem início previsto para o mês de março. A notícia aborda as mudanças decorrentes dessa nova fase na tributação sobre o consumo.",
+   "pratica": "Na prática, as empresas e profissionais da área devem se preparar para as novas regras de apuração e recolhimento dos tributos que substituem modelos anteriores.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela Reforma Tributária para unificar tributos federais."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado para substituir tributos estaduais e municipais."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "27d1383136b3325f",
+   "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc0h1VVhHNHlqdGE5d252dlNDdG11alR2QTZoMGtnOHVJRGR1bWcyNjE5U0dLN0daZVNPeG9KOUFGaHJTd2lNN3JLWXlQSjNqb3JGTEstb01kd2czTzdwTGxlaENkb1czMUZtNHA2Y01MV2Q1TEJzUFJtREF3NzNPNWY2TVBaUkdSSWRSSVVhTWZIeUFRejRxZnlscnExZndQUXhJVWZ0WGp6VF9EVUItVFZtTTZJekNCRjE2b2w3OXFFN0NLbDJQcmdqNHpncUpPQlU3Q1d6YVcyQ1FEc0VGTUV1WQ?oc=5",
+   "veiculo": "Governo Federal",
+   "trecho": "",
+   "data": "2026-12-31T08:56-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal divulgou um novo documento de Perguntas e Respostas sobre a transição da Reforma Tributária. A publicação tem o objetivo de orientar os contribuintes acerca das regras de mudança do sistema atual para o novo modelo. Trata-se de um material orientativo essencial para o acompanhamento das diretrizes do Fisco.",
+   "pratica": "Na prática, a novidade serve de guia para advogados, contadores e empresas entenderem as diretrizes oficiais da Receita Federal durante o período de transição da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de mudanças constitucionais e legais na estrutura de cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "Receita Federal",
+     "explicacao": "Órgão do Ministério da Fazenda responsável pela administração dos tributos federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "af977c8a8fe7edf6",
    "titulo": "Receita amplia prazo do Programa Nacional de Conformidade Tributária",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYW9zc1U2YlJjd1BMQWh1YmZPVE4tSjNHSU1YZUN4MlVaTE91WUxkS3l2LXNnTC1ZOFBneXdXc21ZVnZwdGNKM29RTzV1U0ZuSUg0bmFYRzJnOFliV0NETjlDSXNRSXNnWi1BbmRtM0stM00xaklEYS1hdy02TU5abmRueE1xLXFJbGd0SFJhbUpfenRsUTFRQ2FlV0Y3VFE0ckRwMnh0YnZvblFWdm1HVw?oc=5",
@@ -49169,7 +49935,8 @@
   "2026-12-27": "O boletim de hoje destaca três assuntos centrais do cenário tributário nacional. Primeiramente, o Supremo Tribunal Federal invalidou regras relativas ao adicional de ICMS para combate à pobreza, decisão que impacta a estrutura de cobrança desse tributo estadual e inclui a invalidação de regras específicas em Sergipe. Em segundo lugar, o STF determinou a exclusão do ISS da base de cálculo do PIS e da Cofins, garantindo às empresas o direito de recuperar créditos tributários anteriores. Por fim, o STF e o governo federal decidiram adiar a cobrança da Reforma Tributária para 1º de março de 2027, alterando o cronograma de transição das regras fiscais e gerando expectativas no setor empresarial e em diversos estados.",
   "2026-12-28": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, impulsionados pela adaptação operacional das empresas: 80,3% das notas fiscais já realizam o destaque da CBS, mesmo com o adiamento da reforma e a manutenção da cobrança de novos impostos para janeiro de 2027. O tema importa porque reflete a intensa movimentação e o avanço na adequação dos emissores ao novo modelo. Além disso, o STF limitou os efeitos de decisão que havia afastado o ICMS sobre a subvenção de energia para pessoas de baixa renda, definindo o alcance temporal ou espacial da medida estadual. Por fim, registra-se a prorrogação, pelo Estado, de benefícios fiscais de ICMS para a indústria até o final de 2027, estendendo incentivos relevantes para a atividade produtiva.",
   "2026-12-29": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, com ênfase na transição para o novo sistema que prevê o início da cobrança e a entrada em vigor do \"Imposto do Pecado\" em março de 2027, além da extinção de PIS e Cofins no início do ano. Outro assunto de grande relevância é a ampliação do prazo, pela Receita Federal, para a inscrição no CNPJ técnico até fevereiro de 2027, concedendo fôlego aos contribuintes. Além disso, registra-se a decisão do STF que barrou a devolução de ICMS pago sobre o subsídio da tarifa social. Esses temas importam porque exigem atenção imediata das empresas e cidadãos quanto ao compliance, apuração de créditos e adaptação às novas regras de consumo.",
-  "2026-12-30": "Bem-vindo ao boletim de direito tributário. Os destaques de hoje concentram-se nas mudanças trazidas pela Reforma Tributária e em relevantes negociações na esfera federal. Primeiramente, destaca-se o adiamento da cobrança dos novos tributos da reforma para março de 2027, medida que altera o cronograma de transição e impacta diretamente a adaptação tecnológica, a contagem de estoques e a formação de preços pelas empresas. No âmbito da transação e da dívida ativa, ganha forte repercussão o acordo histórico de cerca de R$ 10 bilhões firmado entre a Procuradoria-Geral da Fazenda Nacional e o Grupo Pão de Açúcar, com o aval do Assaí, encerrando litígios de mais de duas décadas e arbitragens. Por fim, o STF limitou os efeitos de decisões relacionadas ao ICMS sobre a Tarifa Social e sobre subsídios de energia elétrica."
+  "2026-12-30": "Bem-vindo ao boletim de direito tributário. Os destaques de hoje concentram-se nas mudanças trazidas pela Reforma Tributária e em relevantes negociações na esfera federal. Primeiramente, destaca-se o adiamento da cobrança dos novos tributos da reforma para março de 2027, medida que altera o cronograma de transição e impacta diretamente a adaptação tecnológica, a contagem de estoques e a formação de preços pelas empresas. No âmbito da transação e da dívida ativa, ganha forte repercussão o acordo histórico de cerca de R$ 10 bilhões firmado entre a Procuradoria-Geral da Fazenda Nacional e o Grupo Pão de Açúcar, com o aval do Assaí, encerrando litígios de mais de duas décadas e arbitragens. Por fim, o STF limitou os efeitos de decisões relacionadas ao ICMS sobre a Tarifa Social e sobre subsídios de energia elétrica.",
+  "2026-12-31": "Nesta edição, destacam-se três temas fundamentais para o cenário tributário. Primeiramente, o STF decidiu que aposentados portadores de doença grave podem cessar o pagamento do Imposto de Renda e pedir a restituição dos últimos cinco anos sem passar obrigatoriamente pelo INSS, garantindo maior agilidade ao contribuinte. Em segundo lugar, o STF e o STJ acumularam derrotas somando R$ 82,2 bilhões desfavoráveis aos cofres federais em 2026, evidenciando importantes reveses para a União. Por fim, no contexto da Reforma Tributária, houve o anúncio da implementação gradual do sistema de *split payment* a partir de 2027 e o adiamento de prazos, enquanto especialistas reforçam que as empresas devem manter suas adaptações operacionais."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -50166,9 +50933,22 @@
   "Contribuição sobre Bens e Serviços, tributo federal previsto para substituir o PIS e a Cofins.": "",
   "Contribuições federais atualmente incidentes sobre a receita das empresas que serão substituídas pela CBS.": "",
   "Malha fina": "Processo de revisão em que a declaração do contribuinte fica retida devido a inconsistências nas informações.",
-  "planejamento das empresas": "Organização prévia das atividades para otimizar a carga tributária de forma legal."
+  "planejamento das empresas": "Organização prévia das atividades para otimizar a carga tributária de forma legal.",
+  "Herança e doação": "Transmissão de bens causa mortis ou por atos de liberalidade entre vivos, fato gerador do ITCMD.",
+  "Tributo federal": "Imposto ou contribuição instituído pela União cuja arrecadação é destinada aos cofres públicos federais.",
+  "Planta de Valores Genéricos": "Documento legal que define o valor venal dos imóveis para fins de cálculo do IPTU.",
+  "Lucro real": "Regime de apuração do Imposto de Renda baseado no lucro contábil ajustado por adições e exclusões legais.",
+  "Incidência de imposto": "Ocorrência do fato gerador que obriga o pagamento de tributo sobre uma determinada operação financeira.",
+  "Cadastro Positivo Fiscal": "Mecanismo voltado a reconhecer o bom comportamento e a adimplência dos contribuintes perante o Fisco.",
+  "DOI": "Declaração sobre Operações Imobiliárias exigida pela Receita Federal.",
+  "Protocolo ICMS": "Acordo celebrado entre os estados no âmbito do Confaz para harmonizar regras relativas ao ICMS.",
+  "Cadastro Fiscal Positivo": "Registro que reúne contribuintes considerados adimplentes e com boa situação fiscal perante a administração tributária.",
+  "Taxa de incêndio": "Cobrança instituída pelo Estado relacionada à prestação de serviços de prevenção e combate a incêndios.",
+  "Regularização de obras": "Procedimento necessário para acertar a situação de construções perante a Receita Federal e obter a certidão negativa.",
+  "horas extras": "Remuneração paga pelo trabalho prestado além da jornada normal.",
+  "Passivo": "Conjunto de obrigações e dívidas de uma empresa."
  },
- "atualizado_em": "2026-12-30T15:23-03:00",
+ "atualizado_em": "2026-12-31T13:55-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
