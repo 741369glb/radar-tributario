@@ -1,6 +1,802 @@
 {
  "itens": [
   {
+   "id": "c5b99ae899992609",
+   "titulo": "Governo Lula acaba com benefício que reduzia cobrança de INSS em obras e pode encarecer casa própria",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbk9UNzBUZzB0Y3NKOFhhclpXZy1EV0VTLTkxaVBJWV9JbDJ3Z3ZRRi1lYnNXOVRLdlo4ODA2RjhwcnRsdnNLbVdLUmRUMWFVNkpsVnhoTWpOSkFHbmZWcEZ4X0hqYmt3UTllWWJCVm5pMUFuTTRxYzFtYW5taVRpR05rTXgzVEoyalMzTzN1YlNTWGZNNm5rWkd0bWVid2h1WkE?oc=5",
+   "veiculo": "Portal CM7",
+   "trecho": "",
+   "data": "2027-01-01T12:52-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "Governo Federal",
+   "resumo": "Segundo a manchete, o Governo Lula extinguiu um benefício fiscal que reduzia a cobrança de INSS incidente sobre obras da construção civil. A medida pode gerar um impacto de encarecimento no custo da casa própria.",
+   "pratica": "Na prática, construtoras e incorporadoras devem recalcular os custos tributários de seus projetos, o que pode refletir nos preços finais dos imóveis para os compradores.",
+   "termos": [
+    {
+     "termo": "INSS",
+     "explicacao": "Contribuição social destinada ao custeio da seguridade social, cujas regras de incidência foram alteradas para o setor de obras."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7bb2e1c701dc90e7",
+   "titulo": "LCI e LCA terão imposto de renda em 2027: como ficam os investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWlBrVlRjTmlwSkRYSTlFLUd5UUVhYmtXR2dRQVFMc3FHN0d1VkFXTlVKZ3liYndJd2stRGJ2TUo5enkxZVF5NGIycV9oOTJYNHVWZGZ5eUR2cjV5VW5IcG5VRHQ2MWU2TGRoa0dXa0xyLWR0bm91R3IxREFsS0h0cWloU0VLR1I2bWtoTEk1NkhsMDhNSDhSazdzNnhkSW9mbHhMMTIzRk9ZN1lJWWxVVWZOUXNpOGpZZlhPdjIxMXV3Z3JUcF9BejE2cFdpNXhMOGp5MTBVQUhMUWwx?oc=5",
+   "veiculo": "Estadão",
+   "trecho": "",
+   "data": "2027-01-01T12:44-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Estadão, as Letras de Crédito Imobiliário (LCI) e do Agribusiness (LCA) passarão a ter incidência de imposto de renda a partir do ano de 2027. A notícia aborda o impacto dessa mudança na forma como esses investimentos serão tributados no futuro.",
+   "pratica": "Na prática, profissionais e investidores deverão reavaliar a rentabilidade líquida dessas aplicações a partir de 2027, considerando a nova carga tributária sobre rendimentos antes isentos.",
+   "termos": [
+    {
+     "termo": "LCI",
+     "explicacao": "Letra de Crédito Imobiliário, título de renda fixa emitido por instituições financeiras."
+    },
+    {
+     "termo": "LCA",
+     "explicacao": "Letra de Crédito do Agribusiness, título de renda fixa voltado ao financiamento do setor agropecuário."
+    },
+    {
+     "termo": "Imposto de Renda",
+     "explicacao": "Tributo federal incide sobre a renda e os proventos de contribuintes."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7605ae22f7a86a8b",
+   "titulo": "Isenção do IR até R$ 5 mil e reforma tributária mudam rotina em 2026",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXl2a0hYTDdXOWhNVHRISzZlZHZsS2RJRTFNeHZjeFpJY1RhSUVoRkVmY0ZQOE1kNG91R3hab2prZWRaNlVqTDhwZXpTOU9pcnlWZ3VyX0RYLWZvUGdseG1NUllCTGNZMmJLZXhOY00yMWJGckUxbHdLZm9jaTZGOGRtNDVYNFpXMXNsWThkbWczdGU3R0lsZXl1NTJ5RXFNZGlDNjJLUnZycnAzSVZCbTFhcnJaV0kxSWo3N05zTGNSdw?oc=5",
+   "veiculo": "Capital News",
+   "trecho": "",
+   "data": "2027-01-01T12:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a isenção do Imposto de Renda para quem ganha até R$ 5 mil e a reforma tributária passam a alterar a rotina a partir de 2026. A notícia aponta para mudanças significativas nas regras de tributação da renda e no sistema tributário nacional.",
+   "pratica": "Na prática, advogados, contadores e contribuintes devem se preparar para adaptar suas rotinas e planejamentos às novas exigências e faixas de isenção trazidas pelas mudanças normativas.",
+   "termos": [
+    {
+     "termo": "Isenção do IR",
+     "explicacao": "Dispensa legal do pagamento do Imposto de Renda para determinados contribuintes que se enquadram nos limites estabelecidos."
+    },
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de tributos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a47eabf630f4d400",
+   "titulo": "Perdão das dívidas do MEI começa a valer; veja como conferir o extrato",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSG9jS1dQV3p5cU13cTNlTDV4Q1d4QVJlNndaLUZQY2YyczBqMXNxeE1VQkxRd3BjZUJnMDAtWlJ0X1Uyd05fTUNramRSYlVKNU9zNjU4RXItTHJSVTlQSk9tNVdXZXBDSmo0WEVvdzM0RGlHak1Bd2hROHd4cmFvNE9R0gGHAUFVX3lxTE5qZkxGWUplMFoxWjJoZHNUXzRDV3A0SDBMOHNjRm9MTENQSndqbkpxSGFXaVI3c0VtNHRZRWxETHlRSWxlckEwWGZwOTBOYzlqblBfRVRyMDNmbG03Yk10SUN3alpsQzlkMGlUSHd0eFNkckE2QUQ4YjlUUllzMC1YRi1EN3ZHTQ?oc=5",
+   "veiculo": "InvestNews",
+   "trecho": "",
+   "data": "2027-01-01T12:09-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, entrou em vigor o perdão das dívidas para os contribuintes enquadrados como Microempreendedor Individual (MEI). A notícia orienta os interessados a verificarem o extrato para conferir a situação dos débitos.",
+   "pratica": "Na prática, os profissionais contábeis e advogados devem orientar seus clientes MEI a consultarem os extratos para confirmar a regularização fiscal decorrente do perdão.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos empreendedores."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c50dcadd2871584e",
+   "titulo": "Brasil começa 2027 com mudanças no salário mínimo, MEI, aposentadoria e licença-paternidade; confira",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM0h1dWtpS1BWRnNiVXFEYnBXelhmcTBBelhSS2F4OVdsM1drb0d3ZkdjZHVMRG10dGF3cG5oT1pybEZ1Vld2Y2lzWnVLcFhDS0R6VlZ3RnBlMG96bFVmSDN5OHZFcWFqWjRiR0k2b3FYRkc2ZHktd3J3Z3NmeGpQVmIzZHlZWUJRZEdHQXpZZWVGRlBuekFxanRLRVdIQ3ZkNmhBQVRINExCdHhfdk5DdVlFb0Z5X3lBUDdpbF85dTk0QVZic2JlaEZn?oc=5",
+   "veiculo": "SulBahiaNews",
+   "trecho": "",
+   "data": "2027-01-01T12:01-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Brasil inicia o ano de 2027 com diversas mudanças normativas e econômicas que impactam o salário mínimo, o regime do MEI, as regras de aposentadoria e a licença-paternidade. Essas alterações exigem atenção dos profissionais da área devido aos reflexos financeiros e trabalhistas previstos para o período.",
+   "pratica": "Na prática, contadores e advogados devem atualizar seus clientes sobre as novas regras de recolhimento e benefícios, revisando rotinas de DP e planejamento financeiro.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos negócios."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9ea9df0a52fecfb3",
+   "titulo": "Mudanças da Reforma Tributária no Simples Nacional são adiadas para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmhDaUgzdXNBdVRuNjkxc0hrZGE4UHhRaUY1VWR5TlphNGZFOFR1NlFhRHUtcU5tOWVzcGFSMnlGc05DRHR6cDE1VWRiM0YtZFhiMEFsSHlfRng2cFhKcXZMaWcyVmdIUnRjc25vR05saGw2UXQxbExFRjRFeWhwTlZsNFZIUk9COWlZQjh6QnNnWEFFcTBzaEpxWDFlQlpBUURMRkJEQU5TNmpH?oc=5",
+   "veiculo": "Portal UMBU",
+   "trecho": "",
+   "data": "2027-01-01T12:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, as mudanças trazidas pela Reforma Tributária que afetam o Simples Nacional foram adiadas. A nova data prevista para essas alterações passou a ser março de 2027.",
+   "pratica": "Na prática, as empresas optantes pelo Simples Nacional ganham mais tempo de adaptação, visto que as novidades da reforma para o regime foram prorrogadas.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    },
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de tributos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "5a27f2cd460bf764",
+   "titulo": "MEI: perdão de dívidas começa nesta sexta (1º); veja quem tem direito e como consultar",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOenRpM0oyMWdJcHhzZVF6d3J6cThveGJRSmpfd0RxVkN1em9tZm5jLXNxTFV6VEdmRFM1aDl6ZTdZWHpESHZqaTFnTVppcmpEQjI0emJkbGRIWVlxcGxTcHpUQlZYMDJpV21acG1PUk16bWRXNVZtcjhOYTdqa1ZCRmFodDkwc3JRbV9tRTZvTGpMU05SamZGUVZvWUxRQnpoYS1MQmdGdFNJREJHTS11VVdlTXJkUVZMNko4akdmdndLSDFPcDEzRThDbw?oc=5",
+   "veiculo": "Diario de Aparecida",
+   "trecho": "",
+   "data": "2027-01-01T12:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, tem início nesta sexta-feira (1º) o perdão de dívidas voltado para o Microempreendedor Individual (MEI). A publicação indica que os interessados devem verificar quem possui direito ao benefício e como realizar a consulta.",
+   "pratica": "Na prática, a medida pode representar a regularização fiscal de diversos microempreendedores, exigindo que os profissionais orientem seus clientes a verificarem a situação cadastral e de débitos.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos negócios."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "24540f4e95f69fb1",
+   "titulo": "Cobrança de CBS e IBS nas importações é adiada para 1º de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXlJZDBkZkpQQTN2b3RMbmJSQ3FMM2g5ZlFnRWYyN091YlFKbU9DYS1IdThPZzNwRW96cUpzNlBseUlpNU5XRk5XUFFmcGprVjdQdl9BY1hQMXZNYVZuaVM5M1pNWVRxZC00OV8zS2ZMLW5JTTA4c0g5SjZ4NTRVSHJ3?oc=5",
+   "veiculo": "Portal Rondon",
+   "trecho": "",
+   "data": "2027-01-01T11:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) incidente sobre as importações foi adiada. O novo marco temporal estabelecido para o início dessa cobrança passou a ser o dia 1º de março de 2027.",
+   "pratica": "Na prática, a dilação do prazo traz um fôlego temporal para que importadores e profissionais ajustem seus processos operacionais e sistemas de conformidade às novas exações da Reforma Tributária.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços criada no âmbito da Reforma Tributária para unificar tributos federais."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços instituído para substituir tributos subnacionais sobre o consumo."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "15d62267fc54fd39",
+   "titulo": "Reforma Tributária: novos impostos aparecem na nota fiscal, mas cobrança começa em março",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWVVybHNvRkFQRkxqZW1uRXlHZUpZakV0MGQ5MDRjSGRCdFpMd1N5N1kwTUNGbDNPZHBuLVRaTjBCUEw3NU1ZR1ZFZGRSLWEtRkdSOWdRUDFvQ3FQOU1uTnp3LVM3ZFRfVkttQ2FRcElMeGxaXzNpQV9nMUJEQ0p5N2QtUDYtNzRRTVFSTk5WeWJhNTFaLVBsZUVxMHVEZF83a2dhT1kyNXktYTEyNUh1SWdB?oc=5",
+   "veiculo": "A Onça",
+   "trecho": "",
+   "data": "2027-01-01T11:27-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, novos tributos decorrentes da Reforma Tributária já aparecem registrados nas notas fiscais, embora a efetiva cobrança e recolhimento tenham início previsto para o mês de março. A medida marca a fase de adaptação visual e operacional dos documentos fiscais para os contribuintes.",
+   "pratica": "Na prática, empresas e profissionais contábeis devem ajustar seus sistemas de emissão de notas fiscais para exibir os novos tributos informativamente, preparando-se para o início da cobrança em março.",
+   "termos": [
+    {
+     "termo": "nota fiscal",
+     "explicacao": "Documento auxiliar que registra a circulação de mercadorias e a prestação de serviços, agora adaptado para exibir os novos tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "24c090f42f0eae19",
+   "titulo": "MEIs podem ter dívidas perdoadas automaticamente a partir desta sexta",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0ZjYnhNZFlWUWdDRktvODJLcEFtNE43RzF6U21iTkNYUjE4cVB4WXQ3S1VMMUJsRklXUkREQ2p1VG13V3JDS3NuQjdYMEc3aEY1c3JxbHo4YTFoS1ljdG1tTUEwaDlZLUdjSlFKbXl1NVhVZzl3MTJaZ2dicGNhc0dvb3V4Ml92bUpwd05BYUNobFNieTRORmJKbU1JUjdvbFRGN3VMRXM?oc=5",
+   "veiculo": "Agora Laguna",
+   "trecho": "",
+   "data": "2027-01-01T11:27-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete veiculada pelo Agora Laguna, Microempreendedores Individuais (MEIs) poderão ter suas dívidas perdoadas de forma automática a partir desta sexta-feira. Como não há trecho detalhado disponível, a informação baseia-se estritamente no anúncio do jornal.",
+   "pratica": "Na prática, profissionais e contadores devem acompanhar a regulamentação para verificar quais débitos serão atingidos pelo perdão e se os clientes MEIs serão contemplados automaticamente.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos empreendedores."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9e99be2321ba2626",
+   "titulo": "Criciúma não vai cobrar ISS sobre IBS e CBS durante transição da Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUUFucVJHOVVfSjV6RUt5dDQweTNYdGNHTGJMVDh5S1ZjNzRjVi02Vkpsb1FUQlpCcTdRMzVfNmNVZzAwY19tOHRucEQyaDMxSUhwTTlJV2kzQlN4ajR5U0h6bV9MbXhHNEExMk1EcEd6T2dGb1g1UHpwc1BHTERkbThnYVFrSUxjV0tESFNNSk5EVU5ITXpUNXktQTVXSTEyN0FHZHFtR0VBLV91amc?oc=5",
+   "veiculo": "OCP News",
+   "trecho": "",
+   "data": "2027-01-01T11:12-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Criciúma",
+   "resumo": "Segundo a manchete, o município de Criciúma decidiu que não vai cobrar ISS sobre o IBS e a CBS durante o período de transição da Reforma Tributária. A medida aborda a incidência tributária na fase de transição para o novo modelo de tributação sobre o consumo.",
+   "pratica": "Na prática, a decisão municipal traz alívio para os contribuintes locais ao afastar a cumulação de tributos sobre a base de cálculo durante a transição, exigindo atenção de empresas e profissionais da área sobre a dinâmica local.",
+   "termos": [
+    {
+     "termo": "ISS",
+     "explicacao": "Imposto sobre Serviços de Qualquer Natureza de competência municipal."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços instituído pela Reforma Tributária."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços que substituirá tributos federais na reforma."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a7f62630f93868d9",
+   "titulo": "Dívidas previdenciárias do MEI têm perdão automático a partir desta sexta-feira (1º) e teto sobe para R$ 110 mil",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPczNpWjBEY2NqVEJXUmU3cVh2RDU0YmxsdFhPMU9nNU95S1NLZ29GekI5ZmNCZUpJTVRGb1VBNDBRUjJJWF93Nk1BS2VLQUZESHU3Z21HMjdlQWJtM1dVVDg3cXEtNmpINnRZTzByT2s1VWpoaGJvUVZYUU1RN2RFaXozQ0gzbE5XSjN6RlM2RGp6NU1uSlI2NlNBT2ZhZU1YT2Q5cEgwbGRmdTRUOHlyZ0dUWlRpVk9fVHRvS0ZRRUhLLTJFQjNXU3ZFRmZwTF9sZU5YQw?oc=5",
+   "veiculo": "Jornal S'passo",
+   "trecho": "",
+   "data": "2027-01-01T11:01-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "",
+   "resumo": "Segundo a manchete, as dívidas previdenciárias do MEI passam a contar com perdão automático a partir desta sexta-feira (1º). Além disso, a publicação indica que o teto foi elevado para R$ 110 mil.",
+   "pratica": "Na prática, a medida traz alívio financeiro para microempreendedores individuais com débitos previdenciários e exige atenção de profissionais para a nova regra de teto. Como o trecho original não foi fornecido, recomenda-se cautela na verificação dos requisitos legais aplicáveis.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos negócios."
+    },
+    {
+     "termo": "Dívidas previdenciárias",
+     "explicacao": "Débitos relativos às contribuições destinadas à Seguridade Social."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0976d64c121c70fe",
+   "titulo": "Imposto do Pecado começa a ser cobrado em março e pode atingir preços de diversos produtos",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazBHbl9BejRFZDNyUXBtTGRzZ05Yb0xtS0I5SlJlVksycFF3ZUljRzY4MGdZSDB1SFJuSng3QmlCbGtlYzczUS1BWjhNbllLMDk1cWdOUUxubGpoRUlURFBLci1tdXpBbW9rRWlhT3UtRHI1YWtaRTZyWW1MSzV5aEtwTThWRWxqczBvVGRLM1VtNmpIVVB0TmMtclRTaVZhbVZmRDliMHFwTWNlWHJBRVNzTUxXQUVUVlhn?oc=5",
+   "veiculo": "Rádio Mirador",
+   "trecho": "",
+   "data": "2027-01-01T10:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Rádio Mirador, a cobrança do chamado Imposto do Pecado tem início previsto para março. A medida pode gerar reflexos diretos nos preços de diversos produtos no mercado.",
+   "pratica": "Na prática, empresas e contribuintes devem se preparar para possíveis reajustes de preços e revisar o planejamento financeiro e de compliance diante da nova tributação.",
+   "termos": [
+    {
+     "termo": "Imposto do Pecado",
+     "termo_sem_acento": "Imposto do Pecado",
+     "explicacao": "Denominação comum dada a tributos incidentes sobre produtos considerados nocivos à saúde ou ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "299092a0aae6d26c",
+   "titulo": "CBS começa hoje e aposenta o PIS e a Cofins",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGt0dExCM01SMGVRcGpyQ0tfT1lfQi1kekkxeHJ6b3daOU5hWjRodklxRVc4QW9DYk15WXlXNTZ2dkhkQUJfTThFVmFTSUl3WnUxS2s2ZF9fSjQtb21KTE5aSU9lYjR5LUtQcG9tQ3BwM1JOSmlXRVhsSFBuTTVVMWV1b3ZMYXJBM1FySVdlV0VmdUthbUl6OUJnUXU5dTV6bnVCYjFBc2hFdUFG?oc=5",
+   "veiculo": "DF Soberano",
+   "trecho": "",
+   "data": "2027-01-01T10:14-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Contribuição sobre Bens e Serviços (CBS) tem início hoje, substituindo o PIS e a Cofins. A medida marca uma transição importante no sistema tributário nacional conforme divulgado.",
+   "pratica": "Na prática, as empresas e profissionais da área devem atentar para a substituição das antigas contribuições federais pela nova CBS na rotina de apuração e compliance.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída para substituir tributos federais como PIS e Cofins."
+    },
+    {
+     "termo": "PIS e a Cofins",
+     "explicacao": "Antigas contribuições federais sobre o faturamento que passam a ser aposentadas segundo a notícia."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "230cbd5c7c2899aa",
+   "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnJUai0wTm81ZGJuQlNTWTN1a1hHQmtIajk2QUY2dTNpYXoyS0Z5NWhZc3AtS1ljakNvOW9TNDM2TE5CU2h3bWZVNW84RmVTWlZEVnJjU2gzTjdDNzFOZ2tVX2xYMU0tR0VjTnVaYkYwX0pCR01CeW16Vk50eEFTQW96TWNQWVNRUXFHTURSTFdFblduN3FsZmtTWmx5aXBvQjUzNUJjeWVQUHpvb2dqUmJGWFJJLXdORXJ0X3lYX3BmRlNKdXlrdXR3?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2027-01-01T10:10-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "TJSC",
+   "resumo": "Segundo a manchete, o Tribunal de Justiça de Santa Catarina (TJSC) determinou a suspensão de processos judiciais que discutem créditos de ICMS sobre produtos intermediários. A medida afeta a tramitação de litígios envolvendo essa específica modalidade de creditamento tributário no âmbito daquele estado.",
+   "pratica": "Na prática, advogados e contribuintes com ações sobre créditos de ICMS de produtos intermediários no TJSC devem aguardar o desfecho da suspensão antes de movimentar seus processos. É recomendável mapear a carteira de clientes afetados pela paralisação temporária.",
+   "termos": [
+    {
+     "termo": "créditos de ICMS",
+     "explicacao": "Valores que o contribuinte pode abater do imposto a pagar, acumulados nas etapas anteriores da cadeia produtiva."
+    },
+    {
+     "termo": "produtos intermediários",
+     "explicacao": "Insumos consumidos ou utilizados diretamente no processo de industrialização, cuja cumulatividade gera debates sobre o direito a crédito."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "9660798fb17fc58b",
+   "titulo": "Simples Nacional tem novas regras a partir de 1º de janeiro de 2027 - Campos 24 Horas | Seu Jornal Online",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV2lmNmNrSDNBU1A3ek9RR0JDVXFWTllWUzhmRXJJSHhLdmVFbjBzNmVTcVg2S0FoRVhrUFQxRUxXenJGRzZpMTFFZWp0Y0V6UmVhSWljRGdzZlNTUVIxNXdYM21tRGU2bF9oNDBTN1F3amFKS1BobXV1eGVQWEZuRjcwaXdmTFI0eHhYeGl0YjE3MWQ4d2U3MXF4Y3hkb01OWDk2Vm9qQQ?oc=5",
+   "veiculo": "Campos 24Horas | Seu jornal na internet!",
+   "trecho": "",
+   "data": "2027-01-01T10:10-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o regime do Simples Nacional passa a contar com novas regras a partir de 1º de janeiro de 2027. A publicação indica alterações normativas importantes para o regime simplificado de tributação.",
+   "pratica": "Na prática, advogados, contadores e empresas devem acompanhar o teor das novas regras para adequar o planejamento tributário e a conformidade fiscal a partir da data informada.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos aplicável às microempresas e empresas de pequeno porte."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3760245db41f2fda",
+   "titulo": "Novas regras da Reforma Tributária podem dificultar venda de castanha e borracha por produtores do Acre",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWx2OVU1bUpFbWxFaVA3Y0VqcU9ScEpNMk1NRDlPMk5FSUxiQUNPbEU2MEpZNTE1SmhoTnFoRTFpRmRTNUpNN3o3YWJpelRrLW54NXZBM0hHdklPajJzTTloVlkyOGlMQkdRTkgtOWg4TTM5TzZKZ002UmJza3ZWM2ktbzVhenAxZ2RFTFE3djdoNWQxREZHdG1PdmxYRXh4VWFXUUM3b0JPUGhYMG14cmZhaVV4QVB5WWY4UUhCYWNaR0pCRGQ0NC1lRllJeW9adnZidg?oc=5",
+   "veiculo": "Portal Acre",
+   "trecho": "",
+   "data": "2027-01-01T10:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, as novas regras trazidas pela Reforma Tributária podem gerar dificuldades para a comercialização de castanha e borracha por produtores localizados no estado do Acre. A notícia aponta um potencial impacto negativo na cadeia produtiva desses itens regionais em decorrência do novo sistema tributário.",
+   "pratica": "Na prática, produtores e empresas que compram e vendem castanha e borracha no Acre devem redobrar a atenção e monitorar a regulamentação da Reforma Tributária para evitar maiores óbices operacionais e fiscais.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "29c018c4f5b8bffa",
+   "titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS0JwYlNhcWNxN2JYVFJaMmVpcnhaTmVtU1RrYzF6QUZzRjF2S1JUaE1ObjFVczhSMVFEV3FJT3BTdnNTX0dRd0FiX1NCTDl0MHFESXoxSE4tWmFQMVNOSmFvVVZuR0x5bnNhcjJ4cjdFOFoyd2VlWE41TEdfVG5lZ2plN0hfN19oNWdreVUtOGtNaWpsN3hqTDNwYnNFODhRcVF5NkRQVWJCZkEybGYtb0ZzZ1hCQl9WN2FKU3NSUVk0dmczaUM4MGxRMGlHdw?oc=5",
+   "veiculo": "O Mato Grosso",
+   "trecho": "",
+   "data": "2027-01-01T10:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo decidiu manter a desoneração tributária do etanol até o final de janeiro. Simultaneamente, houve a redução do benefício fiscal incidente sobre a gasolina no valor de R$ 0,10 por litro.",
+   "pratica": "Na prática, a alteração afeta a formação de preços dos combustíveis, exigindo que postos de revenda e distribuidores readequem seus cálculos de custos e tributos. Contribuintes e empresas do setor devem redobrar a atenção no planejamento financeiro de curto prazo.",
+   "termos": [
+    {
+     "termo": "desoneração",
+     "explicacao": "Isenção ou redução da carga tributária incidente sobre um produto ou atividade."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c48dceca99b9b02f",
+   "titulo": "Perdão de dívidas do MEI será automático a partir de 1º de janeiro. Saiba mais",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWtZRFNvZnpEQzN4YTdSb3k4eWdBY01WbWRvdGdjVmlEVE5kemh2dC1KLVAzRmczQ1lUQS1fSlRadEg1NlNwWDJhczJIUTJFVmZiZ0tyWTA1NHMxSThYMko1YlNsSkJVTmhZQ3Z6LS1Pa2FRRE95UVZTS2pkUjhJc1d1c3hZYWFSVlRJU0E4M0tUVHdsMHJyTzNqb2c?oc=5",
+   "veiculo": "Agência Gov",
+   "trecho": "",
+   "data": "2027-01-01T09:46-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete da Agência Gov, o perdão de dívidas fiscais para Microempreendedores Individuais (MEI) passará a ser automático a partir de 1º de janeiro. A medida impacta diretamente a regularização fiscal desse grupo de contribuintes.",
+   "pratica": "Na prática, os profissionais e contadores devem orientar seus clientes MEIs a verificarem a situação de seus débitos, que poderão ser perdoados de forma automatizada conforme a nova regra.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos empreendedores."
+    },
+    {
+     "termo": "Perdão de dívidas",
+     "explicacao": "Extinção de créditos tributários, dispensando o contribuinte do pagamento."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a2f7cdf2d116e6ab",
+   "titulo": "Como a reforma tributária pode mudar a negociação entre supermercados e indústria em 2027?",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOVVpSFVjLXZhZjc4QmRmdFlWcUlXY2prdmdCa1h4T0duLS10WGJUaHpKUjF0NG01QlIybFgyWW5FQ25vS2M5V0g4dW5RSGVjXzJtek1PZUx3a3V5d0pUQmg4RVFKZkpHVDFTanp3NXVkQ2Y3UF9UTkRkNlZSZkdrZHFOMEVmRmZaZ0FSSE9XZjZLVTUwRlE1RjNsZjN0RHdFT2xrRzQ1REZKMUhXTWV3TUV3S3dfS01RVm55T3JuaFZPelQwM0F3NQ?oc=5",
+   "veiculo": "SuperVarejo",
+   "trecho": "",
+   "data": "2027-01-01T09:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, debate-se como a reforma tributária pode alterar a dinâmica de negociação entre supermercados e a indústria a partir do ano de 2027. O tema envolve os reflexos das novas regras de tributação sobre as relações comerciais do setor varejista.",
+   "pratica": "Na prática, profissionais e empresas do setor devem monitorar os impactos das novas regras para adaptar suas estratégias contratuais e comerciais frente às mudanças da reforma.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a70a12ac12066494",
+   "titulo": "Receita extingue benefício que dispensava pagamento complementar de INSS em obras de pessoas físicas",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOEtzaWVzc3ZDNW96cDA4VGlGYzZFM01ESEpfbXdlVXNGV2dfSTFxZ3lhNDhRRmlJQkVRa3d3NGE2Y2lwUmRldi1jVWxWdTBLS0k3Z25mUGRRV2V0VGdRWVZEVmRzVlItN1Nkel9TdkpMNmN5ZVpadEhtYTYwa1JHYi1xSV9ubFVDNk5nRldTRk5sMkpVbEp5cDVrWWVwQ0FVc2tMeDdzdVJWUFlEV0JNdlRlSUtLbVN2NWZvcGlvQXJCZkFNT1BnYU01VU5ZUQ?oc=5",
+   "veiculo": "Rota Jurídica",
+   "trecho": "",
+   "data": "2027-01-01T09:12-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal extinguiu um benefício fiscal que dispensava o pagamento complementar de INSS em obras de pessoas físicas. A medida altera as regras aplicáveis a essa modalidade específica de construção civil.",
+   "pratica": "Na prática, contribuintes pessoas físicas que realizam obras deverão ficar atentos à nova exigência e ao possível encarecimento dos custos previdenciários relacionados aos projetos. Profissionais da área contábil e jurídica devem revisar os impactos dessa extinção nos cálculos das contribuições.",
+   "termos": [
+    {
+     "termo": "INSS",
+     "explicacao": "Contribuição social destinada ao custeio da seguridade social."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "969c93f255f1b91a",
+   "titulo": "Gasolina, diesel e gás de cozinha ficam mais caros em fevereiro: ICMS sobe até 13 centavos por litro",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONTRkeXZOTEtuUzZ6NWdyeXB4VEhRTXNGMHlYclpXY1VPRGRqVzQzbVB5bmpVelhwUE5DMWxkeHVxTzNidDRRRU8walpwd0g0SDBhTU5NVW9hR25pU3ZNN3RUVDM1MWozUkh2QUEtcWZSc0dScG13YlNxRUhfOGR4bHRLUlBMdjFSTFZkTDlscDg4S2dDREFaX1ZzaTMxRS1sdWx1QkNLaGstRG9hS1BDaUVfWlNoVmF5VnpiTDBuRQ?oc=5",
+   "veiculo": "Portal Remador",
+   "trecho": "",
+   "data": "2027-01-01T08:58-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, gasolina, diesel e gás de cozinha ficarão mais caros a partir de fevereiro devido a um aumento no ICMS de até 13 centavos por litro. A informação aponta para uma elevação na carga tributária incidente sobre esses combustíveis no início do mês mencionado.",
+   "pratica": "Na prática, a alta do imposto estadual eleva os custos de aquisição dos combustíveis para consumidores e empresas, exigindo revisão nos cálculos de logística e precificação.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual que incide sobre a circulação de mercadorias e serviços, incluindo combustíveis."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "230e2b45fbd00db4",
+   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa04xMUY2WkJ6SklOS3NOZXZtUUJaT0U0VFFsY3d4TVlFNmthczVMNHVZemFTeFlKYklZT2p4NDh0Z1RKLVdpM0tMaEpNeVl3TGZtdlJfWVI4UlYxcHMtY3VNVWxkZ0lwd3JMNTJrZUtpeXptamp4ZVJVZGxzSFZtcEZGNmpHREt0TTlSNFNCa0Rod3JXQnNPZU41ZUs?oc=5",
+   "veiculo": "Portal Veloz",
+   "trecho": "",
+   "data": "2027-01-01T08:46-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, há discussões sobre o perdão de dívidas do MEI que prevê a zeragem de determinados débitos no ano de 2027. O tema envolve a regularização fiscal de microempreendedores individuais.",
+   "pratica": "Na prática, a medida pode impactar a situação fiscal de microempreendedores, exigindo acompanhamento dos profissionais para verificar quais débitos serão efetivamente alcançados.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual sujeito a regras tributárias simplificadas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "12d4bc3c55932e77",
+   "titulo": "Quem ganhar na Mega da Virada precisará pagar Imposto de Renda sobre o prêmio?",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDM5OUp3Z0dHM0c1dkNZeVZXUVV1aEpyY0lMWk03ZU1wSS1OOUtlSklqRTM1ZmJSV2dhQkdzZVdBbEhldE43TnFuQ2F1NUllaGdlRS0zZjUxRkxnU3p2WThpTVlmN24wVkpMZ2NiaFh0RklFazdrYkY4RmZvUWdJWTZyRnBrZUJNRHpUbmJfSEl3TlVCQmx2b1RRZUpaV1ZyMENFQnppWlFRSHhtY0g1R2p1d3pXOXAy?oc=5",
+   "veiculo": "Coluna do Meio",
+   "trecho": "",
+   "data": "2027-01-01T08:24-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Imposto de Renda",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se a incidência de Imposto de Renda sobre o prêmio recebido pelos ganhadores da Mega da Virada. A análise aborda a tributação aplicável a premiações de loteria de grande repercussão.",
+   "pratica": "Na prática, o tema orienta contribuintes e profissionais sobre a necessidade de verificar a retenção ou o recolhimento tributário aplicável a prêmios de loteria. Como o trecho está ausente, cautela é recomendada na apuração.",
+   "termos": [
+    {
+     "termo": "Imposto de Renda",
+     "explicacao": "Tributo federal incidente sobre acréscimos patrimoniais e rendas."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "392f0a754250d507",
+   "titulo": "Receita elimina fator de ajuste na regularização de obras",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSGVva3REV0xjaF9wMkRJNVFWWjc2U1BFOG9RUVA0aHhUWVhsTExmRUZVNlA5T0JrbW9oVDI0Qk9CYkt4bUFqeWdIOXZRRnE5aXltS3lCMnAtejBaX2hTVWlsRXpCV0o4bWRQWV9KbmZDbmJjOXFWUFdHUU1MSHdqX1VB?oc=5",
+   "veiculo": "O Fluminense",
+   "trecho": "",
+   "data": "2027-01-01T08:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Receita Federal",
+   "resumo": "Segundo a manchete, a Receita Federal eliminou o fator de ajuste aplicável na regularização de obras. A medida altera as regras procedimentais para a regularização perante o Fisco.",
+   "pratica": "Na prática, profissionais e contribuintes devem atentar-se à nova metodologia sem o fator de ajuste ao regularizar obras. É recomendável revisar os procedimentos internos com base na nova diretriz da Receita.",
+   "termos": [
+    {
+     "termo": "regularização de obras",
+     "explicacao": "Procedimento perante a Receita Federal para acerto da situação fiscal de construções."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "24e1898e9751d68c",
+   "titulo": "Novo salário mínimo, jornada menor e reforma tributária: o que muda na economia em 2027",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWFMbEZncnZ3am11bEFZSlNGeUN4V25sOHB3TnBXdW8xQi11SldZLXVFWjFVVEZrZnFaaEJzVlh2MXRkWmRJckFvRGNWTndRQ0h5WmRqZjBSTml3LTJrUlFpLWxuaC1wV2pZX213TTMxZGFEV3BrTkdEQlVZU283X2VJMDk0MlZzendKLThNTXhGRDRobDRGMUNXcXdjQW9x?oc=5",
+   "veiculo": "Exame",
+   "trecho": "",
+   "data": "2027-01-01T08:02-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o ano de 2027 traz expectativas de mudanças significativas na economia brasileira, envolvendo o novo salário mínimo, uma jornada menor de trabalho e os reflexos da reforma tributária. O noticiário aponta que essas transformações macroeconômicas impactarão o cenário em que empresas e contribuintes operam.",
+   "pratica": "Na prática, profissionais da área devem monitorar como as novas diretrizes da reforma tributária e as alterações trabalhistas se desdobrarão no cotidiano empresarial e no planejamento fiscal.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d0c43d5cf1ce4d26",
+   "titulo": "Reforma tributária: mudanças do Simples Nacional ficam para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTZ6NExMMWtNa2VOdHF1RVNvcy1JZU5DeXB2OGlKQjFiUWFWSkFfR000dUREcnk5cWtrUThuWS1IUkJtMHVTQnZja0w5LWJ6dlM4MVJZU29PUGN0ZTJ2eTJBM3VOQVVzN2pQNUlPSy1kZ2lUdDVuU2VtWWhyaVRMZmpDdUN2TW5jeVdNMEpleUVIZ2l5anZEQTZtNC1tYWRQYkUyVW5YQQ?oc=5",
+   "veiculo": "Paraíba Business",
+   "trecho": "",
+   "data": "2027-01-01T08:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, as mudanças referentes ao Simples Nacional no âmbito da reforma tributária foram adiadas para março de 2027. A informação aponta um cronograma específico para a adaptação do regime simplificado às novas regras.",
+   "pratica": "Na prática, empresas optantes pelo Simples Nacional e seus profissionais ganham mais tempo para se adequar às futuras exigências da reforma tributária. Contadores e advogados devem monitorar o novo prazo para planejar a conformidade fiscal dos clientes.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime tributário compartilhado de arrecadação, cobrança e fiscalização de tributos para microempresas e empresas de pequeno porte."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "3377c7f70cf9d459",
+   "titulo": "Reforma Tributária: como se extinguem os débitos do IBS e da CBS",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcS1FOVpJX0xMV2JHM3hVdXA5blJ0MnNKZ1BRMFFZUGdkV0JWbFo4bDZJTDhaRnM3V21tTHVKQjBrRmtqd0JCMGdoR09DTFhYRnYzdW1JbEZ5T0ZXLU5UMzZaYTBoNUdWME1hLUQ5RE1wOVZfQzBaaUJheDJqWDdwTjBCVzE3eEdCX1FvQmJqS2VLblJ6WURqZGxQV2ZmQVkzZHl1cHF3?oc=5",
+   "veiculo": "Últimas Notícias",
+   "trecho": "",
+   "data": "2027-01-01T08:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se o mecanismo de extinção de débitos referentes aos novos tributos IBS e CBS trazidos pela Reforma Tributária. Como o trecho original não foi fornecido, os detalhes específicos sobre as formas de extinção não constam na análise.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar as regulamentações sobre a extinção de obrigações tributárias para se adequarem ao novo modelo de tributação sobre o consumo.",
+   "termos": [
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços criado no âmbito da Reforma Tributária para substituir tributos estaduais e municipais."
+    },
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída pela Reforma Tributária para unificar tributos federais sobre o consumo."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b2b3f9da2592c6b8",
+   "titulo": "Carf derruba contribuições previdenciárias sobre cessão de jovem aprendiz",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWFfakhXTlVQaThFZlBNUHZLN3dLRjhKZGRnTWxzT0FKdFhXc2xsY2dOanpheXRYeHFXNmN0dkRXQlUzRlJvM0hKemd5c3VvbTdoR0JKbnBxdEt1QUkzMWRreE54d0tuUzNzdlhuZWxyc0JxNHpPUlVUWXl0bUdyVDE1NTI3cC1LOG93bzd0Uk01bkhvcTVoclFobk8zb21XMTdvSnJmcw?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2027-01-01T07:11-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "CARF",
+   "resumo": "Segundo a manchete, o Conselho Administrativo de Recursos Fiscais (Carf) derrubou a cobrança de contribuições previdenciárias sobre a cessão de jovem aprendiz. A decisão afeta a exigência fiscal relacionada a essa modalidade de contratação específica.",
+   "pratica": "Na prática, a decisão representa um precedente favorável para empresas que utilizam a contratação de jovens aprendizes, podendo afastar a incidência de encargos previdenciários sobre essas operações.",
+   "termos": [
+    {
+     "termo": "Contribuições previdenciárias",
+     "explicacao": "Tributos destinados ao financiamento da seguridade social devidos por empresas e trabalhadores."
+    },
+    {
+     "termo": "CARF",
+     "explicacao": "Órgão administrativo que julga recursos de autuações fiscais federais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "680e011a47a0197f",
+   "titulo": "Imposto do pecado: nova taxa sobre produtos considerados prejudiciais à saúde começa a valer em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajRUcjBvN3Z3MElla0JkWHdvUmFTRVQ3WnR5X2s1ejd0THczM1FwVHlYQ0tLSjJUdHlVWnBtaEdWb1pVM0t4Uldrb0NISTdNTHlfbF8zM0oxT3hlQ2F2ZDhMRDhYcGxBMXEtclVic0hVQVpVT0djTUpYUVhVbUZxbGpRb3NxeVhuMHEtMkR4eEJXSW5tR1dkaF95X2VvU05TWWQ0Ul9NekNFNndnYlM3TmJjTjRyTDkzXzNqTXRiOUtwMjRJMnlwX0lRMmRFT3pxZXc?oc=5",
+   "veiculo": "NSC Total",
+   "trecho": "",
+   "data": "2027-01-01T07:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o chamado imposto do pecado, que consiste em uma nova taxa sobre produtos considerados prejudiciais à saúde, tem início de vigência previsto para o ano de 2027. A publicação destaca a implementação dessa nova exação tributária voltada a desincentivar o consumo de determinados itens.",
+   "pratica": "Na prática, empresas e contribuintes que fabricam ou comercializam produtos prejudiciais à saúde devem se preparar para a incidência dessa nova tributação a partir de 2027, exigindo adaptação contábil e de planejamento.",
+   "termos": [
+    {
+     "termo": "Imposto do pecado",
+     "explicacao": "Denominação dada a tributos incidentes sobre produtos que geram externalidades negativas à saúde pública."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "2f6f3412102160b5",
+   "titulo": "Reforma tributária: Veja sobre quais produtos incidirá o CBS",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ2JWMVQzaVJnclhOaUNObzg3Q1puMkM0NkhKcDlHMW5odWROVGdCQ3F1ZUFGdlVrR2d4b0FaaU9uT3NLSHJ5RXBHQWI2YTY2OXNmRUdUSmU1VmJ6QVdIZnhoWnBFYVA0eTBzbkxrcnRYTFE5SXNVNjh3UEJMbE1uNVMwUjhsMmxqQy0wT0JVQkR1OWItME9TSkRTVk1OaEItSU02THA2Sm51dHBlM3c?oc=5",
+   "veiculo": "Congresso em Foco",
+   "trecho": "",
+   "data": "2027-01-01T07:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do veículo Congresso em Foco, debate-se a incidência da Contribuição sobre Bens e Serviços (CBS) trazida pela reforma tributária. O título indica uma análise sobre quais produtos serão alcançados por esse novo tributo federal.",
+   "pratica": "Na prática, profissionais e empresas devem acompanhar a regulamentação para mapear a carga tributária sobre seus produtos e adaptar seus sistemas de conformidade fiscal.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços prevista no contexto da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "bf1b7f06fda31256",
+   "titulo": "CBS começa em 2027 e substitui PIS e Cofins | PNBA",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlRBYnVXM1ZwbEJkNWt6Uk9XdVFRbU5SRDBaVDdTYTBMcS1QOEk4VXcyNG9PRW9FY09xR08xaVZ4TGwxc3FwZWxnNTBOSl83YkNSVjFJMVFsNVJxZ3Vwa3BHdEtUWTNoQ2dyUzBPampzUGRydzRubk90WUVVQXFxY1lKMTZvUQ?oc=5",
+   "veiculo": "pnba.com.br",
+   "trecho": "",
+   "data": "2027-01-01T06:53-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a Contribuição sobre Bens e Serviços (CBS) tem início previsto para o ano de 2027. A nova exação chega para substituir o PIS e a Cofins no âmbito do sistema tributário nacional.",
+   "pratica": "Na prática, as empresas e profissionais da área contábil e jurídica devem se preparar para a transição normativa e operacional decorrente da substituição do PIS e da Cofins pela CBS.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços que substituirá o PIS e a Cofins."
+    },
+    {
+     "termo": "PIS e Cofins",
+     "explicacao": "Contribuições federais que serão substituídas pela CBS segundo a manchete."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "517986b62bc7a573",
+   "titulo": "Governo prorroga desconto na gasolina até 31 de janeiro, mas reduz alívio em R 0,10 por litro",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUtIcV8tWmp1Q3V1N3dmUng5LTR5Q3JLU0VXdl9zell0ckJkajktVGFhZHRUWU56bkhDNUE2aWVvZTZNTFhVSWdxT1BwckVFQVprZ04taDYzdFpQa3dKQmFzbDU4eXNxOEdYTzBNU0RqSzJXOTRPeEFndUtmX1ZsQTFFMEhQZktVaE1RNzNTTndXNV9iTk1vbTZJOHBRUzVqNXVzMjNldjE1dWNjSHhCRU0yRzhCZUNfU0g1WFZ6QmItYldnV1VRUnZWNmllcEla?oc=5",
+   "veiculo": "bra1.com.br",
+   "trecho": "",
+   "data": "2027-01-01T06:06-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Governo",
+   "resumo": "Segundo a manchete, o governo prorrogou o desconto na gasolina até o dia 31 de janeiro de 2027. No entanto, a medida reduziu o alívio fiscal em R$ 0,10 por litro.",
+   "pratica": "Na prática, a redução do desconto implica um pequeno aumento na carga tributária ou no preço final da gasolina para os consumidores e contribuintes durante o período.",
+   "termos": [
+    {
+     "termo": "desconto na gasolina",
+     "explicacao": "Redução temporária de tributos ou encargos incidentes sobre o combustível."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d8befb2a5ace7d5b",
+   "titulo": "Passarinho: Centrão reclama do Orçamento, Fux propõe mudanças no STF e mínimo sobe",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd25rZGNldUdUamVFV1U4MVRNY0NuOXJkM3d1MklwTHdSOGVoVXRnNDg1WS1PMWlFcWg0VUZiRkVnS2x4RkdBTS01d3ZOc1FjeFJJZmU1eF9nbi1pal9GX3N3S0pjTWZ4WVVRZmp0dFBDekt6alhZTWEtWXNaTmxZdWQyTXBPYU1sZTFobEx6V1pDdFA4OHJLNTBYOG0?oc=5",
+   "veiculo": "Rádio Corredor",
+   "trecho": "",
+   "data": "2027-01-01T05:41-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o Centrão fez reclamações a respeito do Orçamento. Além disso, a notícia menciona que houve uma proposta de mudanças no STF e que o valor do salário mínimo sofreu um reajuste.",
+   "pratica": "A movimentação no Orçamento e a alteração do salário mínimo exigem atenção de profissionais de finanças públicas e tributaristas quanto aos impactos fiscais e orçamentários.",
+   "termos": [
+    {
+     "termo": "Orçamento",
+     "explicacao": "Peça legislativa que estima as receitas e fixa as despesas públicas para o exercício financeiro."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4691071befb01eb3",
+   "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd205emxBbVB6REJSU2tvMzBLb0NOb0sxYm4wWGN3MkYzbE5oZGJ2ajRoTkp1bHI2UjRGdWlMMW13b2x5V3FOdkVDanNjUEQ5WW5RTnhCVlV2M0NnSTF2Yy1IcDZpY0tlLWdTb0FqZEdubmhDaGk2QV81N1JxR2dIZlByZjd3dXp5dWtzS0ZRb0RhSUZ2QTBYSlo5dVZXa0VqV3V4Q2U0bUgxS2k2aF90U3VhNjQ1bGNjR1E?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2027-01-01T05:20-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o mercado de carbono passa a ser discutido na interseção entre a política climática e a reforma tributária brasileira. O debate envolve a regulação e o tratamento tributário aplicável a esse novo mercado.",
+   "pratica": "Na prática, empresas e profissionais devem acompanhar as discussões legislativas para antecipar os impactos fiscais da regulação do mercado de carbono em seus negócios.",
+   "termos": [
+    {
+     "termo": "mercado de carbono",
+     "explicacao": "Sistema de comercialização de créditos de emissão de gases de efeito estufa."
+    },
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que redesenham o sistema de impostos do país."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "606255cdac7ac41f",
    "titulo": "Estado do Rio vai cobrar até 8% sobre herança e doação no exterior",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd05KWUViUnY5RVd1eXFuZkVtZXNzckFYdjFmdjJjNTZiQk91MUlORVdJSElhT0lxcTRSRkgtNTExSTZYQmM0dWxySWo1d1FYc1F0bW1ud1VHMXU5OEk2SXNHQTdwS1VQLXE3RWJjSGFDMmk1aXVqMzNCaUZtLTFxbDdMLVp6aGp4TjNnTWdMMy04RUlw?oc=5",
@@ -49936,7 +50732,8 @@
   "2026-12-28": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, impulsionados pela adaptação operacional das empresas: 80,3% das notas fiscais já realizam o destaque da CBS, mesmo com o adiamento da reforma e a manutenção da cobrança de novos impostos para janeiro de 2027. O tema importa porque reflete a intensa movimentação e o avanço na adequação dos emissores ao novo modelo. Além disso, o STF limitou os efeitos de decisão que havia afastado o ICMS sobre a subvenção de energia para pessoas de baixa renda, definindo o alcance temporal ou espacial da medida estadual. Por fim, registra-se a prorrogação, pelo Estado, de benefícios fiscais de ICMS para a indústria até o final de 2027, estendendo incentivos relevantes para a atividade produtiva.",
   "2026-12-29": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, com ênfase na transição para o novo sistema que prevê o início da cobrança e a entrada em vigor do \"Imposto do Pecado\" em março de 2027, além da extinção de PIS e Cofins no início do ano. Outro assunto de grande relevância é a ampliação do prazo, pela Receita Federal, para a inscrição no CNPJ técnico até fevereiro de 2027, concedendo fôlego aos contribuintes. Além disso, registra-se a decisão do STF que barrou a devolução de ICMS pago sobre o subsídio da tarifa social. Esses temas importam porque exigem atenção imediata das empresas e cidadãos quanto ao compliance, apuração de créditos e adaptação às novas regras de consumo.",
   "2026-12-30": "Bem-vindo ao boletim de direito tributário. Os destaques de hoje concentram-se nas mudanças trazidas pela Reforma Tributária e em relevantes negociações na esfera federal. Primeiramente, destaca-se o adiamento da cobrança dos novos tributos da reforma para março de 2027, medida que altera o cronograma de transição e impacta diretamente a adaptação tecnológica, a contagem de estoques e a formação de preços pelas empresas. No âmbito da transação e da dívida ativa, ganha forte repercussão o acordo histórico de cerca de R$ 10 bilhões firmado entre a Procuradoria-Geral da Fazenda Nacional e o Grupo Pão de Açúcar, com o aval do Assaí, encerrando litígios de mais de duas décadas e arbitragens. Por fim, o STF limitou os efeitos de decisões relacionadas ao ICMS sobre a Tarifa Social e sobre subsídios de energia elétrica.",
-  "2026-12-31": "Nesta edição, destacam-se três temas fundamentais para o cenário tributário. Primeiramente, o STF decidiu que aposentados portadores de doença grave podem cessar o pagamento do Imposto de Renda e pedir a restituição dos últimos cinco anos sem passar obrigatoriamente pelo INSS, garantindo maior agilidade ao contribuinte. Em segundo lugar, o STF e o STJ acumularam derrotas somando R$ 82,2 bilhões desfavoráveis aos cofres federais em 2026, evidenciando importantes reveses para a União. Por fim, no contexto da Reforma Tributária, houve o anúncio da implementação gradual do sistema de *split payment* a partir de 2027 e o adiamento de prazos, enquanto especialistas reforçam que as empresas devem manter suas adaptações operacionais."
+  "2026-12-31": "Nesta edição, destacam-se três temas fundamentais para o cenário tributário. Primeiramente, o STF decidiu que aposentados portadores de doença grave podem cessar o pagamento do Imposto de Renda e pedir a restituição dos últimos cinco anos sem passar obrigatoriamente pelo INSS, garantindo maior agilidade ao contribuinte. Em segundo lugar, o STF e o STJ acumularam derrotas somando R$ 82,2 bilhões desfavoráveis aos cofres federais em 2026, evidenciando importantes reveses para a União. Por fim, no contexto da Reforma Tributária, houve o anúncio da implementação gradual do sistema de *split payment* a partir de 2027 e o adiamento de prazos, enquanto especialistas reforçam que as empresas devem manter suas adaptações operacionais.",
+  "2027-01-01": "O boletim de hoje destaca as principais novidades sobre a reforma tributária e as recentes medidas voltadas ao Microempreendedor Individual (MEI). Na reforma tributária, ressalta-se o início da vigência da Contribuição sobre Bens e Serviços (CBS), que substitui o PIS e a Cofins, além da aparição dos novos tributos nas notas fiscais, cujas cobranças efetivas começam em março. Para o MEI, o destaque é o perdão automático das dívidas previdenciárias e fiscais, com elevação do teto para R$ 110 mil. Esses temas importam porque alteram substancialmente a dinâmica operacional dos contribuintes, impactam a rotina de conformidade fiscal e exigem atenção imediata aos novos marcos normativos e prazos de transição."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -50946,9 +51743,16 @@
   "Taxa de incêndio": "Cobrança instituída pelo Estado relacionada à prestação de serviços de prevenção e combate a incêndios.",
   "Regularização de obras": "Procedimento necessário para acertar a situação de construções perante a Receita Federal e obter a certidão negativa.",
   "horas extras": "Remuneração paga pelo trabalho prestado além da jornada normal.",
-  "Passivo": "Conjunto de obrigações e dívidas de uma empresa."
+  "Passivo": "Conjunto de obrigações e dívidas de uma empresa.",
+  "PIS e a Cofins": "Antigas contribuições federais sobre o faturamento que passam a ser aposentadas segundo a notícia.",
+  "desoneração": "Isenção ou redução da carga tributária incidente sobre um produto ou atividade.",
+  "regularização de obras": "Procedimento perante a Receita Federal para acerto da situação fiscal de construções.",
+  "Contribuições previdenciárias": "Tributos destinados ao financiamento da seguridade social devidos por empresas e trabalhadores.",
+  "desconto na gasolina": "Redução temporária de tributos ou encargos incidentes sobre o combustível.",
+  "Orçamento": "Peça legislativa que estima as receitas e fixa as despesas públicas para o exercício financeiro.",
+  "mercado de carbono": "Sistema de comercialização de créditos de emissão de gases de efeito estufa."
  },
- "atualizado_em": "2026-12-31T13:55-03:00",
+ "atualizado_em": "2027-01-01T14:05-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
