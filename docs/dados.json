@@ -1,6 +1,655 @@
 {
  "itens": [
   {
+   "id": "5f0b33d28cd7c2db",
+   "titulo": "Condomínio vai ter que emitir nota fiscal? Entenda o impacto real da reforma tributária nas despesas mensais",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tUmNlMmFsM3lkcTRMVElpQU1rY0RLbVZOdmNCRUhNTk1UT1pSVHV0MXZaMkRsSmJTWVpubVRvTC1XeGNBUUt1OUtBcFkyVGl4SFJYWEdPU1RfLXpEVkhMYkdfRGpxN0Q2N2k1cGdSOTNfQzVBSDRoaXlqWHpDdw?oc=5",
+   "veiculo": "Crusoé",
+   "trecho": "",
+   "data": "2027-01-02T12:41-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se o impacto real da reforma tributária nas despesas mensais de condomínios. A análise aborda a possível obrigatoriedade de emissão de nota fiscal por condomínios em decorrência das novas regras.",
+   "pratica": "Administradores de condomínios e profissionais da contabilidade devem acompanhar a regulamentação para entender eventuais novas obrigações acessórias e reflexos nos custos mensais.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais na estrutura de cobrança de impostos no Brasil."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "af078478f48ed71a",
+   "titulo": "Novo imposto sobre consumo fica para março",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTYwamNSMUVFZ0VDNEtBZ0lRU1JBOGczSjR6RGp2WnRiV0ZrNjBJdkpYZURlSGtrRkllekp3S3YyMXJXblhNSUNwQVJBVkIyOEJlZ1hDR2dVd2N2bXVtOXpvdjhHX0p4TVFOeEZfcTkwRHdiajd3VVYwdnE1QXpVbUJjdXgyN1doR1g3YWpLZHE0eFFXSzZPWA?oc=5",
+   "veiculo": "Diário Carioca",
+   "trecho": "",
+   "data": "2027-01-02T12:40-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete do Diário Carioca, a implementação do novo imposto sobre consumo foi adiada para o mês de março de 2027. A notícia indica uma alteração no cronograma de vigência das discussões ou normas relativas à tributação do consumo.",
+   "pratica": "Na prática, as empresas e os profissionais da área ganham um fôlego temporário para adequar seus sistemas e planejar a conformidade com as novas regras de tributação do consumo.",
+   "termos": [
+    {
+     "termo": "imposto sobre consumo",
+     "explicacao": "Tributo incidente sobre a circulação de mercadorias e prestação de serviços, com foco central nas discussões da reforma tributária."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "1bbfdc24bb250d65",
+   "titulo": "Jerônimo Rodrigues aumenta base de cálculo do ICMS antecipado sobre medicamentos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3hESldfdWozOHJVYk04RFQ3UWNmNnNBTjRzTkM0YmNqWWd0ZXg1OHZaVlA4anAzZEtJTEdoY284TWs3R3NUeVBIZmM1OWNaSFpGVXhoVU04UE9ZNzJSaUZyaVgxSUlEQ2w4LUJJazJDeU96VENUQTBMWUNxOW5McXdBN0Fkei1OR1dXRkM3ZndoZlRGTGNYVTd5R0tTVTNQakZaVnVBTm9Ga29TX2pVcEVHamdSejZWRm5XSG9ncFFTUQ?oc=5",
+   "veiculo": "Mais Região",
+   "trecho": "",
+   "data": "2027-01-02T12:03-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Governo Estadual",
+   "resumo": "Segundo a manchete, o governador Jerônimo Rodrigues promoveu o aumento da base de cálculo do ICMS antecipado incidente sobre medicamentos. A medida impacta diretamente a formação do preço e a carga tributária do setor farmacêutico no âmbito estadual.",
+   "pratica": "Na prática, os contribuintes e empresas do setor de medicamentos devem recalcular a carga tributária incidente sobre as operações sujeitas ao ICMS antecipado, elevando o custo de conformidade e o desembolso financeiro.",
+   "termos": [
+    {
+     "termo": "ICMS antecipado",
+     "explicacao": "Cobrança antecipada do imposto estadual realizada antes da ocorrência do fato gerador final da circulação da mercadoria."
+    },
+    {
+     "termo": "Base de cálculo",
+     "explicacao": "Valor sobre o qual se aplica a alíquota para determinar o montante do tributo devido."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b3dc7b7f4c6a9e34",
+   "titulo": "Pacote fiscal de 2027: o que muda nas contas públicas?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS0l5MTd5T290TFlsLWtrZnozZzdTQlN4ZkQzcklJaTVodzZJY1gzWVVsSV9pQlotVlVVQjhJU1FxYnQ5SUR5MjdYVzRKTXpmUnlUUm91Ukc2Sk5yQVpXbVNqMUVodnlvaFJwSXNZN3B0VTNXLXU2emtZMi0xbE9NeVdjNElrOWFS?oc=5",
+   "veiculo": "Belém.com.br",
+   "trecho": "",
+   "data": "2027-01-02T12:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete do veículo Belém.com.br, datada de 2 de janeiro de 2027, foi divulgado um pacote fiscal para o ano de 2027 com foco nas mudanças das contas públicas. A notícia aborda as diretrizes e os reflexos previstos para a gestão fiscal e orçamentária do período.",
+   "pratica": "Na prática, a medida exige que empresas, contadores e advogados acompanhem os desdobramentos normativos do pacote para antecipar impactos no planejamento financeiro e nas obrigações fiscais.",
+   "termos": [
+    {
+     "termo": "Pacote fiscal",
+     "explicacao": "Conjunto de medidas econômicas e tributárias adotadas pelo governo para ajustar as contas públicas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7f6b1d1b2e347608",
+   "titulo": "Ninecon recomenda manter testes da reforma tributária após decisão do STF adiar regras para 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3NCLVZGY05vYzJoRHk4YUNLU0p0bTk0WkNHTk1Edml4Z0VpNWhLQUtqZnJGUUtiVEdNc3hsS05ydjJZZXZRcXMweG1LRC1xWkNVUUZIMUNoNjBFWmw1UC12RmhzTEFaTWtUWjZTOGhoXzNGN2Fsd1o3eTg2ZHQzR0pXTm5kWV96Vm5XNF9halk0SkJMc2Q5MGgzVWpLNXZEdXdhbWZUQmJUR2pRR2RXMjBkQV9qdE5FRFA0V2RWZzRxVWpfc1E?oc=5",
+   "veiculo": "Brasil Inovador",
+   "trecho": "",
+   "data": "2027-01-02T11:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, a Ninecon recomendou a manutenção dos testes da reforma tributária. A recomendação ocorre após uma decisão do STF que adiou as regras para o ano de 2027.",
+   "pratica": "Na prática, as empresas devem continuar testando os novos procedimentos tributários internamente, mesmo com o adiamento da vigência das regras pelo Supremo Tribunal Federal.",
+   "termos": [
+    {
+     "termo": "reforma tributária",
+     "explicacao": "Mudança estrutural na cobrança de impostos no Brasil."
+    },
+    {
+     "termo": "STF",
+     "explicacao": "Supremo Tribunal Federal, corte máxima do Poder Judiciário brasileiro."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "03edde7600549ee9",
+   "titulo": "MEI: como consultar o perdão de dívidas em 2027?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFREVEk2U1J0aHA5TlNiaFVfbEE3czJYY2RZMWNCMy05MlMzVmxvWWdjMC1MeFQtSUIzVjhKRW1aNzAzSmkyeFR1cDU0Zjdxc21Eb1BOZHRsRGFmWHNpeUk2cC1vRlJLeVVxdzlPZFQySldyc2ozWWVTR2ZoZmxlRDJDTUNsM3R3UElnYXBjMDBRZw?oc=5",
+   "veiculo": "Hora Brasil",
+   "trecho": "",
+   "data": "2027-01-02T11:05-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se como o Microempreendedor Individual (MEI) poderá consultar o perdão de dívidas em 2027. O tema envolve a regularização fiscal e a extinção de débitos tributários para essa categoria de contribuintes.",
+   "pratica": "Na prática, a medida orienta advogados e contadores a acompanharem os canais oficiais para verificar a situação de regularidade fiscal de clientes MEI. Como o trecho está ausente, é preciso aguardar a regulamentação específica para confirmar os procedimentos exatos.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual sujeito a regras simplificadas de tributação."
+    },
+    {
+     "termo": "Perdão de dívidas",
+     "explicacao": "Remissão ou anistia de débitos fiscais previstos em lei."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b2d7f83bafa11bb1",
+   "titulo": "Planejamento tributário 2027: como preparar a empresa",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa1V5dkVpYUJHR183UmhVT1AwX1pCM29zbFV4clhLRTFCUVBrRmQ1OHNMRUlIeDEzUkRobkhkNG1DaXk2OWNCOTYzT2YzVmwtVTRuR1Y3UjZzSmY4UXI2clc1Ql9mM3loZnpRQjIwdUVOcnNZMURzTGxscmFXOTh4LXN1eGFIazdiOHJiel85WXNnSzBTMWF6cG5oVG1pZw?oc=5",
+   "veiculo": "Portal Contábeis",
+   "trecho": "",
+   "data": "2027-01-02T11:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Planejamento e compliance",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Portal Contábeis aborda a preparação das empresas para o planejamento tributário no ano de 2027. O tema destaca a necessidade de antecipação estratégica por parte dos contribuintes e profissionais da área diante do cenário fiscal futuro.",
+   "pratica": "Na prática, orienta advogados e contadores a revisarem as estruturas corporativas e os regimes de apuração com antecedência para mitigar riscos e otimizar a carga tributária.",
+   "termos": [
+    {
+     "termo": "Planejamento tributário",
+     "explicacao": "Conjunto de ações legais para reduzir o pagamento de tributos."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "637215264f7d4df4",
+   "titulo": "Perdão de dívidas do MEI começa a valer em 2027; veja quem tem direito e quais são as regras",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZXZaNTJsMmhtVFpnSWstT1VBV1J2ZERaQnNZODJfZ2o4TzNMM3doQy14cTdqalFIWXJmWTR2ZnpxRnFiU1c0ZHh3RW0ycDhRcFZyU1BpNUQ4LTFxdXliaXlFMlU1aHIwcXZ5a1Y3Mjg1c1JRakVscWYtdGQ1U09zS0FkZV9iSHBDMUNaSndHb0VfZUp3MElrWl9CVW1OdGh2ODFaNGR3Y0w0MnZfRDVLTDJENm94ZUxMcWRpc2lGRjkwYTR6bHJBRmtYd3A?oc=5",
+   "veiculo": "Voz de Pernambuco",
+   "trecho": "",
+   "data": "2027-01-02T10:50-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o perdão de dívidas voltado para o MEI passa a valer a partir do ano de 2027. A notícia indica que há regras específicas e requisitos sobre quem tem direito a esse benefício fiscal.",
+   "pratica": "Na prática, advogados e contadores devem orientar os microempreendedores individuais a acompanharem as regulamentações futuras para verificar o enquadramento e a regularização de seus débitos.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos negócios."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "e21955460aea4ecc",
+   "titulo": "MEIs têm dívidas do INSS perdoadas automaticamente a partir de janeiro; veja quem tem direito",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOby1QT2QtbTVUYmdodW5CZ1dvdzY0Vk9hOXhUVXZvSGtpU0hfRVFfQUtrMG56Wlp3NWQwM1JHV2o4M0RlUkJXeHc3eDBoTzZpRUdOSWJBRUs1VF91d1htQzVtTDNwaFl4RmdDZFBfRC1MTFZ4dHlVM1FIem1zcmYxN2RLYkNDVjlQam1qeGRPMkFNRExoRkdlTzNITU9mNnA1TG9YRWdPYUtNLWFOMXZLVWpGaW1xMFlXVndET1V3?oc=5",
+   "veiculo": "GuarulhosWeb",
+   "trecho": "",
+   "data": "2027-01-02T10:47-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "",
+   "resumo": "Segundo a manchete, os Microempreendedores Individuais (MEIs) passam a contar com o perdão automático de dívidas do INSS a partir de janeiro. A medida beneficia determinados contribuintes que se enquadram nos requisitos para ter os débitos previdenciários cancelados.",
+   "pratica": "Na prática, a novidade exige que contadores e advogados verifiquem quais clientes MEIs possuem direito ao perdão automático para regularizar a situação fiscal.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual que possui regime tributário simplificado."
+    },
+    {
+     "termo": "INSS",
+     "explicacao": "Instituto Nacional do Seguro Social, responsável pela seguridade social."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0f2ccebfa2d0ffd6",
+   "titulo": "Reforma Tributária tem início adiado para março e amplia prazo de adaptação no campo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS01TbUlqYllZRHlTR0NfRDJPbjFiSGNqcHk3Z09PYjRubkx5cFdrVFFhWnhfbHJidVZsa0NONVFrbDloc2Vma25aNlZDT1VmQWVzQ0NFdml1SVVqSnREcXk3dVBVaDZjZzhCNHVHZ2l6Sll1TWI1Mm5rYmZlMmJVWEtHcnBOZnBOUU9xRTMyWnNlR25acE9Ia0xPeGNIWlVlT1RaWUwyTDNTa05ZdFgzR1VPOA?oc=5",
+   "veiculo": "Folha de Irati",
+   "trecho": "",
+   "data": "2027-01-02T10:08-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, o início da Reforma Tributária foi adiado para o mês de março. Além disso, a medida amplia o prazo de adaptação específico para o setor do campo.",
+   "pratica": "Na prática, a mudança exige que contribuintes, empresas e profissionais redobrem a atenção com o novo cronograma e utilizem o prazo estendido para ajustar suas operações rurais.",
+   "termos": [
+    {
+     "termo": "Reforma Tributária",
+     "explicacao": "Conjunto de alterações constitucionais e legais que modificam o sistema de cobrança de impostos no país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "b967ee5ff60958c8",
+   "titulo": "Remissão automática de débitos do MEI começa em 2027; teto anual pode subir para R$ 110 mil",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcEMxN2hSUTRTc3JRcTJ1MGNjakdZMG5obXVlSlE5THI2NmpJdkExQlVqcEtMaVJTQnYwcVJoQmRYSWM2UTJIcTBfbm1FOW1Yb0htWmZqc2s3cGEybUtIVDNacEU5VEwya3pncjhyYXc0dUpzaC16blA3eTlDWEZCNExRRkRZeFNRRlpROE1ockNpTjg5MDhHU0d1QXRTYkhnZmFWTE9TMlhLM1o4aHJDSHNwZ0twTmxQZXJfdWd2eGtiUDZGWFI0Y1Y4Yw?oc=5",
+   "veiculo": "BH 24 Horas",
+   "trecho": "",
+   "data": "2027-01-02T09:43-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Transação e dívida ativa",
+   "orgao": "",
+   "resumo": "Segundo a manchete, está prevista para 2027 a remissão automática de débitos do MEI, além da possibilidade de o teto anual da categoria subir para R$ 110 mil. A medida impacta diretamente a regularização fiscal dos microempreendedores individuais no país.",
+   "pratica": "Na prática, profissionais e contadores devem acompanhar a regulamentação para orientar os clientes sobre o perdão de dívidas e a adequação ao novo limite de faturamento anual quando a medida entrar em vigor.",
+   "termos": [
+    {
+     "termo": "Remissão",
+     "explicacao": "Perdão legal de uma dívida tributária."
+    },
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "ee9b699f6ebca71b",
+   "titulo": "Reforma tributária: condomínios poderão ter que emitir nota fiscal em 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdGRYSjVLdGZxeHcyRFd5SEZDeEVzcFc0akJTeTRFOUFYMWVwM1FPZ2NJMlhjczFab09iQ1hZWi1oaGNKYnRLZTIwNm9PcFlLejZybndrMzdQczdXd0tnQnItMEt5ajE4NU5zQ29EdkpSazhjLThjcWNNdzE2R3o5eWNaN055QU5hLW80S3lhMGNqRDh4RTFCSVNjM3VDb2diNS1iRUNmREEyTUVfanFLUHl3Tks3Yy1RM0VIUXBtaTF1UGo2TlE?oc=5",
+   "veiculo": "Fala Você Notícias",
+   "trecho": "",
+   "data": "2027-01-02T09:33-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a reforma tributária poderá trazer uma mudança importante para os condomínios a partir de 2027. A notícia indica que esses entes poderão ter a obrigação de emitir nota fiscal.",
+   "pratica": "Na prática, administradores de condomínios e profissionais contábeis devem ficar atentos a essa possível exigência burocrática e fiscal prevista para os próximos anos.",
+   "termos": [
+    {
+     "termo": "Nota Fiscal",
+     "explicacao": "Documento fiscal eletrônico utilizado para registrar operações e recolher tributos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "190d6e52b20a5734",
+   "titulo": "STJ julgará incidência de imposto e contribuições sobre HRA",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSHNqN0VYbGxPMWU4akVRV1JYaFZ2Nkp5NUs5MG5xMXJyNFl1N211dVpFT2ZNbGhwX3N6TzhZdkd4QnVJUUVxc1BXemE2RUgzaGFjelFtQnFSVlkzV1hGTGVIU09qOE14MGpSRlNfX2VNU0dPUnZPZXBJMmdyWmEtTkpQQW9hWWlpZldTTi1LMDM0NjZ3akFWVkFYbW5ZdkJ5bDVjbEV5a2tRQWs?oc=5",
+   "veiculo": "Jornal Impresso Brasil",
+   "trecho": "",
+   "data": "2027-01-02T09:32-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STJ",
+   "resumo": "Segundo a manchete do Jornal Impresso Brasil, o Superior Tribunal de Justiça julgará a incidência de imposto e contribuições sobre HRA. A notícia indica que a Corte se debruçará sobre a tributação aplicável a essa rubrica específica.",
+   "pratica": "Na prática, a definição do STJ trará segurança jurídica para contribuintes que lidam com HRA, orientando o correto recolhimento de tributos e evitando autuações fiscais.",
+   "termos": [
+    {
+     "termo": "HRA",
+     "explicacao": "Rubrica ou verba cuja incidência tributária será definida pelo Superior Tribunal de Justiça."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "8ec9bd30be3eb311",
+   "titulo": "Paraná prorroga benefícios de ICMS para o agronegócio até dezembro de 2028",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlV6WnhPWUNSVVhWR09FUlZ0NkxnYnlMNnlkMmVYM3dRZldNd3Rkd2RSOUl6NEw4S1dIX2szRlhJYWhNQ2RJUTk0QjFfdTZ1MFQ5bl8wRkdkSDlSRkdHNEwxdkYzYjdZc2VYRFI4UVNLSGtiMi1Xbi15b2lKOUI4N1BwNU1EaU1XS0ZabVJacWs5Z0RmZHdWblNDSEZHZDhzbHEzYWNoRGJ5c3c4ZDZCTm1NSnF6SlNU?oc=5",
+   "veiculo": "Preto no Branco",
+   "trecho": "",
+   "data": "2027-01-02T09:29-03:00",
+   "tipo": "Norma e legislação",
+   "tema": "ICMS",
+   "orgao": "Paraná",
+   "resumo": "Segundo a manchete, o Estado do Paraná prorrogou os benefícios fiscais de ICMS destinados ao agronegócio. A vigência dessas medidas foi estendida até dezembro de 2028.",
+   "pratica": "Na prática, a medida garante maior segurança jurídica e planejamento tributário para os contribuintes do setor agropecuário paranaense, que continuam a usufruir dos incentivos por mais tempo.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e prestação de serviços."
+    },
+    {
+     "termo": "benefícios de ICMS",
+     "explicacao": "Incentivos fiscais que reduzem o imposto a pagar para estimular determinados setores."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "52c8b8457b4828ef",
+   "titulo": "‘Imposto do pecado’: veja quando começa a cobrança e quais produtos serão taxados",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG8tUUppbzJfNXdXVldnbzctMmg1N0lSWnJZWEcwYloxajU2S3RwZkt3djgxY0NfZF80cmhIbUN4Yk1nYi1nQU01S2prZkZrOXh4YlZqWENhdy1QWGV5bzd4TVhpV2VBN19JSW8wa0NJdnA4MVdiRVJDczRaamtVMWZqNjN6bzJid1F2TkljMktXamRzZjdydzc3azJqZ0ZpcDUwY3hFeTJNRjFnVXc?oc=5",
+   "veiculo": "Radar Amazônico",
+   "trecho": "",
+   "data": "2027-01-02T09:04-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, discute-se a implementação do chamado imposto do pecado, detalhando quando se iniciará a cobrança e quais produtos serão taxados. A notícia aborda aspectos temporais e materiais dessa nova tributação relacionada à Reforma Tributária.",
+   "pratica": "Na prática, a medida exige que empresas e profissionais acompanhem o cronograma de vigência e a definição exata dos produtos alcançados para adequar seus planejamentos e sistemas de conformidade fiscal.",
+   "termos": [
+    {
+     "termo": "Imposto do pecado",
+     "explicacao": "Termo popular usado para se referir a tributos incidentes sobre produtos que geram externalidades negativas à saúde ou ao meio ambiente."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "17f079fe6bec81c3",
+   "titulo": "Reforma tributária ganha 60 dias e cobrança da CBS de 10,4% e do IBS só começa em 1º de março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNSHFIOWI0ZXg5aUFvaG9yRzBiSGVoOFBWQjRjYTdONGZ5dFMwZVR0OEY5LUQ1X1pEWTF0T01GdDFBbmoyc2prWmlmVDczanZOY1N0RHJuUHlSZ1c0LXhSWW9WalVmM1I0RVVLNlJDUUtFWm5ncDhXckViMEdlY1k?oc=5",
+   "veiculo": "Revista Empreende",
+   "trecho": "",
+   "data": "2027-01-02T08:37-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "Congresso",
+   "resumo": "Segundo a manchete, a reforma tributária ganhou um prazo adicional de 60 dias. Com isso, a cobrança da CBS à alíquota de 10,4% e do IBS foi adiada para iniciar em 1º de março de 2027.",
+   "pratica": "Na prática, as empresas ganham um fôlego temporário de 60 dias para adequar seus sistemas e rotinas contábeis antes do início efetivo da cobrança dos novos tributos.",
+   "termos": [
+    {
+     "termo": "CBS",
+     "explicacao": "Contribuição sobre Bens e Serviços instituída no âmbito da reforma tributária."
+    },
+    {
+     "termo": "IBS",
+     "explicacao": "Imposto sobre Bens e Serviços que substituirá tributos sobre o consumo estaduais e municipais."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0e0d509c01d397a6",
+   "titulo": "MT começa 2027 sem adicional de 2% de ICMS nas telecomunicações; decisão do STF já está valendo",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWhpR1V6bl9ueWRQRmRQU0RjNWxBdzNYWGNKU1dIMjYzR3o5QVh1elVORzROenFtVGd3UjZVUnlLak5WWS1wSXc5MU1wWGFUVjY1djZ3S3dSS19PT1lKbk1WQU9iRmdaRnVDVmp5RU1mTi1aY050VlpQcEZtQS1kMXlfR044b3VwRUZLSHRPSmQ2QTkzbzlxZktVQ1ZlTmJaUUk1UmcxYUIwVjJhQmxYVjNWWXhpRlU?oc=5",
+   "veiculo": "JBNEWS",
+   "trecho": "",
+   "data": "2027-01-02T08:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o estado de Mato Grosso inicia o ano de 2027 sem a cobrança do adicional de 2% de ICMS sobre o setor de telecomunicações. A medida decorre de uma decisão do Supremo Tribunal Federal que já está em vigor.",
+   "pratica": "Na prática, as empresas do setor de telecomunicações com atuação em Mato Grosso deixam de recolher esse percentual adicional de ICMS a partir do início de 2027.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e prestação de serviços de transporte interestadual, intermunicipal e de comunicação."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "899a3497d653abe7",
+   "titulo": "Reforma tributária: cobrança é adiada para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzBRV0R4dll1Y0dyTVl1aXA5RmkycjNmbmR3cWNGOXdseUx3T2Vac0lSaG5PMnZQbjctQk82b1VjNFk1eTJyX3lmVU9SZlBfeFljbnpPc0VSYzlqVTMydnlhNWVSZzMzemM2dDhEXzhhMmVNSXZxUklFUG5kY3RBenotc196eDlWUjVxNjdCY0wzU21zZHphSm1UZ3hTV0E?oc=5",
+   "veiculo": "Seu Crédito Digital",
+   "trecho": "",
+   "data": "2027-01-02T08:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a cobrança referente à reforma tributária foi adiada para março de 2027. A informação foi veiculada pelo Seu Crédito Digital em janeiro de 2027.",
+   "pratica": "Na prática, o adiamento altera o cronograma inicial de transição e recolhimento das novas exações, exigindo atenção de empresas e profissionais na adaptação dos sistemas de compliance.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Modificação estrutural nas regras de arrecadação de impostos do país."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "747050af231c0a28",
+   "titulo": "TJ-SP anula cobrança de ITBI feita antes do registro de imóvel em cartório",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDAweUJUTDZ4TEpkdENLWUhiTTJPcDVVWkNqZl9CZ0ZmWEdIdXl4aDNTbTlnMHNNMms1dWI1RThxSUxrcmlDZW5uOHFTMkswUzNkUkZEemtYV1dsVWh1YktVaFNLX1hVcFZ2NnNDMGhFM0xUNGdBQi1SbHNKakVlSUNWVXE1YWl6UmVheS1taDliSkR6ak42WDh4ZmR5V3o2S3JwYVdKd1E1RUloWnc?oc=5",
+   "veiculo": "Consultor Jurídico",
+   "trecho": "",
+   "data": "2027-01-02T07:55-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "TJ-SP",
+   "resumo": "Segundo a manchete, o Tribunal de Justiça de São Paulo anulou uma cobrança de ITBI realizada antes do registro do imóvel em cartório. A decisão segue a linha de proteção ao contribuinte quanto ao momento correto do fato gerador do imposto.",
+   "pratica": "Na prática, a decisão reforça a tese de que a cobrança do ITBI é indevida antes da transferência efetiva da propriedade no registro imobiliário, servindo de base para contestações em casos semelhantes.",
+   "termos": [
+    {
+     "termo": "ITBI",
+     "explicacao": "Imposto sobre a Transmissão de Bens Imóveis, cobrado pelo município na compra e venda de propriedades."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "17d0a3cea16a65b6",
+   "titulo": "ICMS de 12% sobre combustível de aviação exige mais 100 voos semanais e atendimento a aeroportos regionais em SP",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS2FfQ1lkQjFaWWtBenM2YU5MNG1mOUJJWFhITWRiZ1dycDlXUXgzRzVGSHV4dlNrRjFPUWEyV2ZKbmR3U0dIOU9kbkU4X016SE10aVJwdXZmSWtWc1lLSlpsQXZHbmtlbjRNX2hHZXh5N29PNktjZjh5V05UOEF2Um12RlRybE1MSThNOEhWSE8yU19HT09kaFU2MHBNdnY4UTVCTGhVblRlLXlfelhoUDYwdGhPWUxTanZNRDVxRlRJa3UwMDB0Mk9lUdIBywFBVV95cUxQS2FfQ1lkQjFaWWtBenM2YU5MNG1mOUJJWFhITWRiZ1dycDlXUXgzRzVGSHV4dlNrRjFPUWEyV2ZKbmR3U0dIOU9kbkU4X016SE10aVJwdXZmSWtWc1lLSlpsQXZHbmtlbjRNX2hHZXh5N29PNktjZjh5V05UOEF2Um12RlRybE1MSThNOEhWSE8yU19HT09kaFU2MHBNdnY4UTVCTGhVblRlLXlfelhoUDYwdGhPWUxTanZNRDVxRlRJa3UwMDB0Mk9lUQ?oc=5",
+   "veiculo": "AEROIN",
+   "trecho": "",
+   "data": "2027-01-02T07:49-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "Sefaz-SP",
+   "resumo": "Segundo a manchete, a aplicação da alíquota de 12% de ICMS sobre o combustível de aviação no Estado de São Paulo passa a exigir o acréscimo de 100 voos semanais e o atendimento a aeroportos regionais. Trata-se de uma condição imposta pelo Fisco estadual relacionada a benefícios ou reduções tributárias no setor.",
+   "pratica": "Na prática, companhias aéreas que desejam usufruir da tributação diferenciada precisarão ajustar suas malhas viárias e rotas para cumprir as novas exigências de voos e atendimento regional.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual sobre a circulação de mercadorias e serviços."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "057a19465d0f571b",
+   "titulo": "MEIs começam 2027 com perdão automático de dívidas previdenciárias",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTE5TUTVVX241cjk5dFJZZ1VRR1phczIxbVVsMmQ1YVBhY0VuelRqRzFsRkRQelJRaXhKU1duNjRUX3FJWTNhdG1sdV9yRnY1bmlJcHVtMWp4cVN0ZG1rTGltN2lBN0RKY0R6MHVDaXUwb1FFazlqNmtsSW9DNjdrd0NzRWlZbVFhSzlROC04WGxoUGVqSlBicmQwQ09Mb1hCTmw2TjVB?oc=5",
+   "veiculo": "Diário de Goiás",
+   "trecho": "",
+   "data": "2027-01-02T07:30-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Contribuições previdenciárias",
+   "orgao": "",
+   "resumo": "Segundo a manchete, os Microempreendedores Individuais (MEIs) iniciam o ano de 2027 com um perdão automático de suas dívidas previdenciárias. A notícia aponta a extinção de débitos dessa natureza para a categoria logo no começo de janeiro.",
+   "pratica": "Na prática, a medida pode aliviar a situação fiscal de diversos contribuintes enquadrados como MEI, eliminando pendências previdenciárias anteriores sem a necessidade de requerimento complexo, conforme indica o título.",
+   "termos": [
+    {
+     "termo": "MEI",
+     "explicacao": "Microempreendedor Individual, regime tributário simplificado para pequenos empreendedores no Brasil."
+    },
+    {
+     "termo": "Dívidas previdenciárias",
+     "explicacao": "Débitos relativos às contribuições destinadas à seguridade social."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "7069245a9f76d3bf",
+   "titulo": "Carf mantém tributação de bônus por desempenho de membros da Orquestra Sinfônica",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVQ0dFVweXNVOVNLSktHUFMxQnM2aTMyc0JwVWRhaHJ1b2s3QVJFTkVqczNJUllyQnRTUU5haXRVVm1xNTQ1QXlNajJGTllkQVM0bUVoQndYc0VJU3ZnUjlMQnJtYnpoNV9tNktId1F5QUxfVzVadFhfbzNxbnpkaHBoTGlqdjNuQWpXTnc2bERwZ2hES0w5b1I1ZEYwcVh5aDBwMmFvYzc1WGh5eXhULQ?oc=5",
+   "veiculo": "JOTA Info",
+   "trecho": "",
+   "data": "2027-01-02T07:29-03:00",
+   "tipo": "Decisão administrativa",
+   "tema": "Imposto de Renda",
+   "orgao": "CARF",
+   "resumo": "Segundo a manchete, o Conselho Administrativo de Recursos Fiscais (Carf) manteve a tributação incidente sobre bônus por desempenho pagos a membros da Orquestra Sinfônica. A decisão confirma o entendimento fiscal aplicável a essa modalidade de remuneração no âmbito administrativo.",
+   "pratica": "Na prática, a manutenção da autuação pelo Carf sinaliza que o Fisco continua exigindo tributos sobre premiações de desempenho, exigindo cautela na estruturação desse tipo de pagamento.",
+   "termos": [
+    {
+     "termo": "Carf",
+     "explicacao": "Órgão administrativo que julga recursos de autuações fiscais federais."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "63017c9f13958f05",
+   "titulo": "STF derruba cobrança extra de ICMS sobre telefone e internet em Mato Grosso",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGp6S043dENDNTFGLTlTazA0czRHQUVTbEd3YkVwcVdFWkpVTHE0S0paRnJUS1RKSTVEZTRlRVlvdzhRaWFvYUlOdmg3SW5jMzZEbVRDRTRyRWx6TW5RczdpQ0hyeC1HVzVtOWlfTUdPVnhNVUlXaEM5b0R4bjZqVElCcGdOSDhGdDhqTk5hWTEtUFhTLWNneUhOZTVDXzZjUUxBcVhrTU5qSzQ?oc=5",
+   "veiculo": "Nativa News",
+   "trecho": "",
+   "data": "2027-01-02T07:27-03:00",
+   "tipo": "Julgamento",
+   "tema": "ICMS",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, o Supremo Tribunal Federal derrubou a cobrança extra de ICMS sobre os serviços de telefone e internet no estado de Mato Grosso. Como o trecho não traz maiores detalhes, a decisão afeta a dinâmica de arrecadação e a exigência desse tributo estadual sobre telecomunicações.",
+   "pratica": "Na prática, a medida tende a desonerar empresas e consumidores que utilizam serviços de telefonia e internet no estado, exigindo atenção dos profissionais quanto à interrupção da cobrança e eventuais restituições, conforme os desdobramentos do julgado.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação."
+    }
+   ],
+   "importancia": 3,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "6c3150320491571f",
+   "titulo": "Simples Nacional adia mudanças da reforma tributária para março, mas acaba com regime de caixa em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXNiN0NLX3ozemJRLUZRVlNlbFlNQ1ZiRTlBWlNwdFNLcWN6Tlp2YWdLY3NXOXhueEFOajd3S1BSNjFFT0JYVl85SDZBZU1EYk1fUDNjQ1dTTVF4UTNwa1FSZExoR2dOMVFhRzBmMjQ0eWJZSzF3UWN3MXJHMkZvQWRodUxuMTZiVXdzMFJhY1c0TTAyQ0lLWlM2cFpnb0pRR3BqNkNmWUJUbTljVlpLTk9IRWZfek0?oc=5",
+   "veiculo": "Portal N10",
+   "trecho": "",
+   "data": "2027-01-02T07:25-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o Simples Nacional adiou as mudanças decorrentes da reforma tributária para março. Em contrapartida, o regime de caixa será encerrado já no mês de janeiro.",
+   "pratica": "Na prática, as empresas optantes pelo Simples ganham um fôlego temporal para as adaptações gerais da reforma, mas precisam se reorganizar imediatamente para o fim do regime de caixa em janeiro.",
+   "termos": [
+    {
+     "termo": "Simples Nacional",
+     "explicacao": "Regime compartilhado de arrecadação, cobrança e fiscalização de tributos para microempresas e empresas de pequeno porte."
+    },
+    {
+     "termo": "Regime de caixa",
+     "explicacao": "Critério de apuração de tributos em que a incidência ocorre no momento do efetivo recebimento das receitas."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "c2f31d3ab564525e",
+   "titulo": "Preço da gasolina: desconto do governo cai em janeiro e o ICMS sobe em fevereiro",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNakZQQm0tMGNXdGV2ZlExVlBMNmk2LTd0cnZWZWVOM0Y1RTlFWjhFMzB2dkFfNlg5a2xFY2FBYzg4ZVhKWWRpb1pwT1FldUJhbmNydl9pcUNmdEJ0eG8yamphUkdKbW0yYnhmcUdpMlBYcWVIMXg3NmpzZ3c4T1R6RlBEd3bSAYoBQVVfeXFMTjF2VXQxYkotWHQ5TUZ1Vnc2aGtUS1prQXBLT2wwQ0swZm9HU0pjVmY3cDRXd2hITmxqajM2YmlkWFNjcTlBQjZBX0Z4REdxMi0yMk02RzAzY2xCYTVhMlhaeVdQY2R3M3pjWXp6bHFrWG5BRWFWSU5wYUNibi1pcHkweldXUDdSVVNn?oc=5",
+   "veiculo": "O Rebate",
+   "trecho": "",
+   "data": "2027-01-02T07:16-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "ICMS",
+   "orgao": "",
+   "resumo": "Segundo a manchete, o preço da gasolina sofrerá impacto devido à queda de um desconto concedido pelo governo em janeiro. Além disso, haverá um aumento na cobrança do ICMS sobre o combustível a partir de fevereiro.",
+   "pratica": "Na prática, a alteração nos tributos e descontos exige que postos de combustíveis, distribuidores e contribuintes redobrem a atenção no cálculo e repasse dos valores aos consumidores.",
+   "termos": [
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual que incide sobre a circulação de mercadorias e a prestação de serviços de transporte e energia."
+    }
+   ],
+   "importancia": 1,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "a70288d9af15a83f",
+   "titulo": "Equiparação Hospitalar corta imposto federal de clínicas em 52,7% — Dentista sobe +8,29% e Médico +7,08%",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHR0YXVWZ2l2YmN4Mk5GWkR2Y0R1b2MxN2hpUDVlSFB4MHg4V0JLM1BhSjlzcXlHeHJidDQxSF9vVWI5ZzZuSDdMeGRRb1VTN0EwYzZmYVVmTV9LSU1lN3BiUVBoVnIwTkJyYWpEcFJnWkRPOEt4bUdqZVpRQzdVbW45SEJiSGQ0eGU3WmpBai0tNkdrSFN3?oc=5",
+   "veiculo": "PIRANOT",
+   "trecho": "",
+   "data": "2027-01-02T06:10-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "",
+   "resumo": "Segundo a manchete, a equiparação hospitalar reduziu o imposto federal de clínicas em 52,7%. Por outro lado, houve um aumento na carga tributária para profissionais autônomos, sendo de 8,29% para dentistas e de 7,08% para médicos.",
+   "pratica": "Na prática, clínicas podem se beneficiar de uma expressiva redução na carga tributária federal caso preencham os requisitos da equiparação hospitalar, enquanto profissionais liberais como médicos e dentistas enfrentam alta nos tributos.",
+   "termos": [
+    {
+     "termo": "Equiparação Hospitalar",
+     "explicacao": "Benefício fiscal que permite a certas clínicas médicas aplicarem as alíquotas reduzidas de imposto de renda e CSLL típicas de hospitais."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "d6ab0b4986497d3d",
+   "titulo": "Decisão do STF em processo de Chapecó muda cálculo do IPTU em Florianópolis",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3ZzeGFaTGZrcWJfYVNVY01zYU1DX09CNzN0bkZ2ODRsaW1mUDJaMHdpZjJvNHl1aTBiNU5ELV9BXzFuOWplbVJBb1Rra0JReTBpNktwZ2ZiVnQzMGhEV2R1Q2p6Y0pQSGg2V1BLRkdhSTl4eWNBQ2Y2cHhCZFRkeFdjalRqX2JsZDlPSGhjYWxJWGpYQ29jYWoxUUNTb0JaS0JFbTU1Wi02QUJpaGZHR0JHRm5JeEwwLTRSZXJkajhCX3R6NUE?oc=5",
+   "veiculo": "Santa Catarina em Pauta",
+   "trecho": "",
+   "data": "2027-01-02T06:00-03:00",
+   "tipo": "Julgamento",
+   "tema": "Outros temas",
+   "orgao": "STF",
+   "resumo": "Segundo a manchete, uma decisão do STF em um processo originado em Chapecó provocou alteração no cálculo do IPTU no município de Florianópolis. A notícia reflete o impacto de entendimentos da Suprema Corte sobre a sistemática de tributos municipais.",
+   "pratica": "Na prática, profissionais e contribuintes devem revisar os critérios de apuração do imposto municipal para verificar se estão em conformidade com o novo entendimento aplicável.",
+   "termos": [
+    {
+     "termo": "IPTU",
+     "explicacao": "Imposto predial e territorial urbano de competência municipal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "0a006f927893ba6d",
+   "titulo": "Advocacia autônoma deverá se inscrever no CNPJ em 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDRDY083R3JYUDBFQWtJZ0NwYU1SZVZORDVteU42ajFXZVNWNmpVQWZvOVptb29DVjdpT2VrblBJd25MZ1VVaVM5NFB4VTJTREdHYlgwT3BISHcySGhLbmFNTC13M1VxaXU2ZExWLTN4UHVHQmdwTnJoTTZBRjZYMUJsMDNNU3NCWVVTS1pGemdzdw?oc=5",
+   "veiculo": "OAB-BA",
+   "trecho": "",
+   "data": "2027-01-02T05:59-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Outros temas",
+   "orgao": "OAB-BA",
+   "resumo": "Segundo a manchete, a advocacia autônoma deverá se inscrever no CNPJ a partir do ano de 2027. A informação foi veiculada pela OAB-BA no início de janeiro de 2027.",
+   "pratica": "Profissionais da advocacia autônoma devem se preparar para a exigência de inscrição no CNPJ em 2027, o que pode impactar rotinas fiscais e cadastrais.",
+   "termos": [
+    {
+     "termo": "CNPJ",
+     "explicacao": "Cadastro Nacional da Pessoa Jurídica administrado pela Receita Federal."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
+   "id": "4f5ed3319fc10caa",
+   "titulo": "Reforma tributária exige planejamento de pequenos negócios",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOE5RZ2V6R3FONkQ0S0FiZlMwRFJoanNrVl9nX214ZmJ3VEpyMkNzM3RrWjZvajBUeDVkd19neHlkZG0yck50UF9McVdkM1BxallGN1JqNzBqb2hNVlF6VVdfVi1Sc285NjBYdlBVV2hDU2xrV1V6ZWZMc0tmamRLSFNJcG1zUW15dFAzSTN5WXQtclRod2xucm9ReXhlN3ZmTFpDMWlKaGF3OWZQNUpMQWFsdVdQN2tGeEZzekk5T0o0cVI00gHKAUFVX3lxTE1DNW9jN0EzZTNFc2NkRGJjQ1dJWUlIOGNrZDR4cnYwQmtTeWFFelVvMDBaMXJYbmY3ZV90QW5EaXlfQ25xMWZqaWlqLWxhNjIyYTJ4cDV6RHVOVXlUeDdYVTdYd3lLQ3htWlhjaGJXU0FlZ0RKeS1CUFBXSTdNRl9kaFJUOFU1bTFobWN5TC1WQS1lNHAtMnBGRnJmVDlzVFhDRlNEYXhMT3JUY21UbEZNdkY4MVdRaUs1amlnbTQzMk93RWo2Q25Fanc?oc=5",
+   "veiculo": "Correio Braziliense",
+   "trecho": "",
+   "data": "2027-01-02T05:00-03:00",
+   "tipo": "Notícia e debate",
+   "tema": "Reforma Tributária",
+   "orgao": "",
+   "resumo": "Segundo a manchete do Correio Braziliense, a reforma tributária exige que os pequenos negócios realizem planejamento. A notícia destaca a necessidade de adaptação desse segmento às novas regras do sistema tributário.",
+   "pratica": "Na prática, os pequenos negócios devem antecipar análises estratégicas para se adaptarem às exigências e impactos da reforma tributária.",
+   "termos": [
+    {
+     "termo": "Reforma tributária",
+     "explicacao": "Mudança ampla nas regras de cobrança de impostos no país."
+    },
+    {
+     "termo": "Planejamento",
+     "explicacao": "Organização prévia das atividades para otimizar a carga tributária e evitar riscos."
+    }
+   ],
+   "importancia": 2,
+   "analisado_por_ia": true
+  },
+  {
    "id": "c5b99ae899992609",
    "titulo": "Governo Lula acaba com benefício que reduzia cobrança de INSS em obras e pode encarecer casa própria",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbk9UNzBUZzB0Y3NKOFhhclpXZy1EV0VTLTkxaVBJWV9JbDJ3Z3ZRRi1lYnNXOVRLdlo4ODA2RjhwcnRsdnNLbVdLUmRUMWFVNkpsVnhoTWpOSkFHbmZWcEZ4X0hqYmt3UTllWWJCVm5pMUFuTTRxYzFtYW5taVRpR05rTXgzVEoyalMzTzN1YlNTWGZNNm5rWkd0bWVid2h1WkE?oc=5",
@@ -50733,7 +51382,8 @@
   "2026-12-29": "Nesta edição, destacam-se os desdobramentos da Reforma Tributária, com ênfase na transição para o novo sistema que prevê o início da cobrança e a entrada em vigor do \"Imposto do Pecado\" em março de 2027, além da extinção de PIS e Cofins no início do ano. Outro assunto de grande relevância é a ampliação do prazo, pela Receita Federal, para a inscrição no CNPJ técnico até fevereiro de 2027, concedendo fôlego aos contribuintes. Além disso, registra-se a decisão do STF que barrou a devolução de ICMS pago sobre o subsídio da tarifa social. Esses temas importam porque exigem atenção imediata das empresas e cidadãos quanto ao compliance, apuração de créditos e adaptação às novas regras de consumo.",
   "2026-12-30": "Bem-vindo ao boletim de direito tributário. Os destaques de hoje concentram-se nas mudanças trazidas pela Reforma Tributária e em relevantes negociações na esfera federal. Primeiramente, destaca-se o adiamento da cobrança dos novos tributos da reforma para março de 2027, medida que altera o cronograma de transição e impacta diretamente a adaptação tecnológica, a contagem de estoques e a formação de preços pelas empresas. No âmbito da transação e da dívida ativa, ganha forte repercussão o acordo histórico de cerca de R$ 10 bilhões firmado entre a Procuradoria-Geral da Fazenda Nacional e o Grupo Pão de Açúcar, com o aval do Assaí, encerrando litígios de mais de duas décadas e arbitragens. Por fim, o STF limitou os efeitos de decisões relacionadas ao ICMS sobre a Tarifa Social e sobre subsídios de energia elétrica.",
   "2026-12-31": "Nesta edição, destacam-se três temas fundamentais para o cenário tributário. Primeiramente, o STF decidiu que aposentados portadores de doença grave podem cessar o pagamento do Imposto de Renda e pedir a restituição dos últimos cinco anos sem passar obrigatoriamente pelo INSS, garantindo maior agilidade ao contribuinte. Em segundo lugar, o STF e o STJ acumularam derrotas somando R$ 82,2 bilhões desfavoráveis aos cofres federais em 2026, evidenciando importantes reveses para a União. Por fim, no contexto da Reforma Tributária, houve o anúncio da implementação gradual do sistema de *split payment* a partir de 2027 e o adiamento de prazos, enquanto especialistas reforçam que as empresas devem manter suas adaptações operacionais.",
-  "2027-01-01": "O boletim de hoje destaca as principais novidades sobre a reforma tributária e as recentes medidas voltadas ao Microempreendedor Individual (MEI). Na reforma tributária, ressalta-se o início da vigência da Contribuição sobre Bens e Serviços (CBS), que substitui o PIS e a Cofins, além da aparição dos novos tributos nas notas fiscais, cujas cobranças efetivas começam em março. Para o MEI, o destaque é o perdão automático das dívidas previdenciárias e fiscais, com elevação do teto para R$ 110 mil. Esses temas importam porque alteram substancialmente a dinâmica operacional dos contribuintes, impactam a rotina de conformidade fiscal e exigem atenção imediata aos novos marcos normativos e prazos de transição."
+  "2027-01-01": "O boletim de hoje destaca as principais novidades sobre a reforma tributária e as recentes medidas voltadas ao Microempreendedor Individual (MEI). Na reforma tributária, ressalta-se o início da vigência da Contribuição sobre Bens e Serviços (CBS), que substitui o PIS e a Cofins, além da aparição dos novos tributos nas notas fiscais, cujas cobranças efetivas começam em março. Para o MEI, o destaque é o perdão automático das dívidas previdenciárias e fiscais, com elevação do teto para R$ 110 mil. Esses temas importam porque alteram substancialmente a dinâmica operacional dos contribuintes, impactam a rotina de conformidade fiscal e exigem atenção imediata aos novos marcos normativos e prazos de transição.",
+  "2027-01-02": "Nesta edição, destacam-se as mudanças no cronograma da Reforma Tributária, que teve o início da cobrança da CBS (10,4%) e do IBS adiado para 1º de março de 2027, ampliando o prazo de adaptação no campo e exigindo planejamento dos pequenos negócios. No âmbito dos estados e dos tribunais, o Supremo Tribunal Federal derrubou a cobrança extra de 2% de ICMS sobre telefone e internet em Mato Grosso, impactando a dinâmica de arrecadação do setor de telecomunicações. Além disso, os Microempreendedores Individuais (MEIs) iniciam 2027 com o perdão automático de suas dívidas previdenciárias do INSS e a previsão de remissão de débitos, medidas fundamentais para a regularização fiscal da categoria."
  },
  "glossario": {
   "tributos": "Valores cobrados pelo Estado que, neste caso, incidem sobre o fornecimento de energia elétrica.",
@@ -51750,9 +52400,17 @@
   "Contribuições previdenciárias": "Tributos destinados ao financiamento da seguridade social devidos por empresas e trabalhadores.",
   "desconto na gasolina": "Redução temporária de tributos ou encargos incidentes sobre o combustível.",
   "Orçamento": "Peça legislativa que estima as receitas e fixa as despesas públicas para o exercício financeiro.",
-  "mercado de carbono": "Sistema de comercialização de créditos de emissão de gases de efeito estufa."
+  "mercado de carbono": "Sistema de comercialização de créditos de emissão de gases de efeito estufa.",
+  "imposto sobre consumo": "Tributo incidente sobre a circulação de mercadorias e prestação de serviços, com foco central nas discussões da reforma tributária.",
+  "Pacote fiscal": "Conjunto de medidas econômicas e tributárias adotadas pelo governo para ajustar as contas públicas.",
+  "Remissão": "Perdão legal de uma dívida tributária.",
+  "Nota Fiscal": "Documento fiscal eletrônico utilizado para registrar operações e recolher tributos.",
+  "HRA": "Rubrica ou verba cuja incidência tributária será definida pelo Superior Tribunal de Justiça.",
+  "benefícios de ICMS": "Incentivos fiscais que reduzem o imposto a pagar para estimular determinados setores.",
+  "Regime de caixa": "Critério de apuração de tributos em que a incidência ocorre no momento do efetivo recebimento das receitas.",
+  "Equiparação Hospitalar": "Benefício fiscal que permite a certas clínicas médicas aplicarem as alíquotas reduzidas de imposto de renda e CSLL típicas de hospitais."
  },
- "atualizado_em": "2027-01-01T14:05-03:00",
+ "atualizado_em": "2027-01-02T13:00-03:00",
  "tipos": [
   "Julgamento",
   "Decisão administrativa",
